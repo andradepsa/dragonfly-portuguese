@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "bus-passenger-report-narrative-viewpoint-portuguese",
-      "title": "From the Back Seat: Narrative Viewpoint in a Portuguese Bus Passenger Report",
+      "slug": "friend-advice-letter-empathy-mitigation-portuguese",
+      "title": "If I Were You, Gently: Empathy and Mitigation in a Portuguese Friend Advice Letter",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,15 +10,15 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T10:57:00Z",
       "published_long": "21 December 2026, 10:57 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how a Portuguese bus passenger report builds narrative viewpoint from seat position, tense choice, reported speech and evaluation. The method is a structured theoretical review of narratology, narrative tense and appraisal, followed by a replicable seven-operation protocol and a worked reading of a composite report about a crowded evening journey. The result is a new model, the back-seat viewpoint model, showing that a passenger who sees only part of an incident can still narrate it as a complete moral scene. The conclusion is that viewpoint is proved by grammatical and lexical traces, not by declaring a narrator biased or neutral. The article contributes an ENEM-oriented scaffold in which candidates locate who sees, who speaks, who judges and what remains outside the narrator field of vision in Portuguese narrative reports. Keywords and operations are defined in ordinary language, tested against counterexamples, and connected to classroom questions, editorial revision, public reading and responsible design for diverse Brazilian readers in schools, homes, streets, workplaces and public institutions across the country today.",
+      "abstract": "The objective of this article is to explain how a Portuguese friend advice letter combines empathy and mitigation so that counsel can be honest without becoming a command. The method is a structured theoretical review of politeness, speech acts and appraisal, followed by a replicable seven-operation protocol and a worked reading of a composite letter about a job change and a strained relationship. The result is a new model, the gentle-conditional model, in which acknowledgement, option framing, conditional verbs, hedges and autonomy clauses distribute responsibility between writer and reader. The conclusion is that mitigation is not vagueness: it is the grammatical space in which a friend can refuse advice without refusing the friendship. The article contributes an ENEM-oriented scaffold for proving how empathy, mitigation and directness interact in Portuguese personal letters. Keywords and operations are defined in ordinary language, tested against counterexamples, and connected to classroom questions, editorial revision, public reading and responsible design for diverse Brazilian readers in schools, homes, streets, workplaces and public institutions across the country today.",
       "keywords": [
-        "bus passenger report",
-        "narrative viewpoint",
-        "focalization",
-        "reported speech",
+        "advice letter",
+        "empathy",
+        "mitigation",
+        "politeness",
         "Portuguese"
       ],
-      "code": "TCP2oV0wTRXe",
+      "code": "rlyGxBUUKVYz",
       "republished": true
     }
   ],
@@ -273,11 +273,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1484042,
+  "batch_inbox_bytes": 1483573,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-TCP2oV0wTRXe"
+    "Dragonfly-rlyGxBUUKVYz"
   ]
 }

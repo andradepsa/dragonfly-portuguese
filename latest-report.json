@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "friend-advice-letter-empathy-mitigation-portuguese",
-      "title": "If I Were You, Gently: Empathy and Mitigation in a Portuguese Friend Advice Letter",
+      "slug": "sewing-manual-imperatives-diagrams-sequence-portuguese",
+      "title": "Pin, Fold, Stitch: Imperatives, Diagrams and Sequence in a Portuguese Sewing Manual",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,15 +10,15 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T10:57:00Z",
       "published_long": "21 December 2026, 10:57 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how a Portuguese friend advice letter combines empathy and mitigation so that counsel can be honest without becoming a command. The method is a structured theoretical review of politeness, speech acts and appraisal, followed by a replicable seven-operation protocol and a worked reading of a composite letter about a job change and a strained relationship. The result is a new model, the gentle-conditional model, in which acknowledgement, option framing, conditional verbs, hedges and autonomy clauses distribute responsibility between writer and reader. The conclusion is that mitigation is not vagueness: it is the grammatical space in which a friend can refuse advice without refusing the friendship. The article contributes an ENEM-oriented scaffold for proving how empathy, mitigation and directness interact in Portuguese personal letters. Keywords and operations are defined in ordinary language, tested against counterexamples, and connected to classroom questions, editorial revision, public reading and responsible design for diverse Brazilian readers in schools, homes, streets, workplaces and public institutions across the country today.",
+      "abstract": "The objective of this article is to explain how a Portuguese sewing manual joins imperative verbs, diagrams and sequence markers so that a beginner can transform flat fabric into a wearable garment. The method is a structured theoretical review of procedural discourse and instruction comprehension, followed by a replicable seven-operation protocol and a worked reading of a composite manual for a simple tote bag and an elastic-waist skirt. The result is a new model, pin-fold-stitch, in which goal framing, part naming, diagram anchoring, conditional warnings and fit checkpoints keep hands, cloth and machine in the same state. The conclusion is that an imperative succeeds only when the reader knows which edge, which side of the fabric and which prior fold it presupposes. The article therefore contributes an ENEM-oriented scaffold for proving interpretations of instructions with verbal and visual evidence, instead of merely underlining command verbs in Portuguese sewing texts. Keywords and operations are defined in ordinary language, tested against counterexamples, and connected to classroom questions, editorial revision, public reading and responsible design for diverse Brazilian readers in schools, homes, streets, workplaces and public institutions across the country today.",
       "keywords": [
-        "advice letter",
-        "empathy",
-        "mitigation",
-        "politeness",
+        "sewing manual",
+        "imperative mood",
+        "procedural sequence",
+        "diagram reading",
         "Portuguese"
       ],
-      "code": "rlyGxBUUKVYz",
+      "code": "uORGavxXhqVO",
       "republished": true
     }
   ],
@@ -273,11 +273,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1483573,
+  "batch_inbox_bytes": 1483112,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-rlyGxBUUKVYz"
+    "Dragonfly-uORGavxXhqVO"
   ]
 }

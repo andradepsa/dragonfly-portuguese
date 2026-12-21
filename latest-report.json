@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "radio-advertisement-1950s-persuasion-sound",
-      "title": "Sing It and Sell It: A 1950s Radio Advertisement, Persuasion and Sound",
+      "slug": "reader-comment-attacks-person-ad-hominem-argument",
+      "title": "Answer the Argument: Reader Comments, Personal Attack and the Ad Hominem Move",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:03:24Z",
+      "published_at": "2026-12-21T11:03:17Z",
       "published_long": "21 December 2026, 11:03 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how a 1950s radio advertisement persuaded through sound alone. The method is a structured theoretical analysis of twelve composite spot variants. The variants differ in voice, music, verbal claim, sound effects and repetition structure. The findings show that jingles, warm announcer voices and scene-setting effects carried the missing image. Single claims and triple brand-name repetition survived half-listening in kitchens and cars. Implied claims and gendered casting persuaded below the level of argument. The conclusion contributes a new framework for analysing audio advertising. The framework applies to podcasts, streaming spots and voice assistants today. It treats persuasion as layered sonic architecture rather than slogan plus music. Therefore critical listening should separate voice, melody, implication and repetition before believing any claim made by a friendly voice over music in a busy kitchen, a moving car or a noisy workshop at any hour of the working day.",
+      "abstract": "The objective of this article is to explain how a reader comment that attacks the person instead of the argument commits an ad hominem move and changes what a public discussion can still decide. The method is a structured theoretical review of argumentation schemes, online commenting, face and fallacy detection, followed by a replicable six-step protocol applied to composite comment threads invented for analysis. The result is a new framework that separates relevant credibility criticism from abusive, circumstantial and guilt-by-association attacks, showing why the target of a reply matters as much as its tone. The conclusion is that a comment section remains a place of reasoning only when replies answer claims with evidence, because a person can be wounded in public while the original argument stands untouched. The article contributes an ENEM-oriented scaffold for identifying ad hominem attacks, rescuing any legitimate concern hidden inside them and rewriting replies that return discussion to reasons, sources, consequences, counterarguments and the dignity of every participant who enters public discussion expecting reasons rather than personal trial by comment thread.",
       "keywords": [
-        "radio advertising",
-        "1950s",
-        "jingle",
-        "persuasion",
-        "sound"
+        "ad hominem",
+        "reader comments",
+        "argumentation",
+        "online discussion",
+        "fallacy"
       ],
-      "code": "hrC0ij8thVtq",
+      "code": "2EACLWOBXDum",
       "republished": true
     }
   ],
@@ -203,11 +203,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1071403,
+  "batch_inbox_bytes": 1070296,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-hrC0ij8thVtq"
+    "Dragonfly-2EACLWOBXDum"
   ]
 }

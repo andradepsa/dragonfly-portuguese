@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "causal-connective-swapped-argument-changes-direction",
-      "title": "The Sign Turned Around: How Swapping a Causal Connective Reverses an Argument",
+      "slug": "library-cellphone-rule-politeness-deontic-modality",
+      "title": "Silence, Please: A Library Rule About Cellphones, Politeness and Deontic Modality",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T10:59:30Z",
+      "published_at": "2026-12-21T10:59:26Z",
       "published_long": "21 December 2026, 10:59 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how swapping one causal connective can reverse the direction of an argument in Portuguese school writing. The method is a structured theoretical review of connectives, cohesion, coherence relations and argumentation, followed by a replicable six-step protocol applied to composite sentence pairs invented for analysis. The result is a new framework that separates cause, consequence, justification and concession, and shows why because, therefore, since and although are not interchangeable ornaments. The conclusion is that a connective is a traffic sign for reasoning: when the sign is turned around, evidence becomes conclusion, excuse becomes proof and a careful claim becomes a circular one. The article contributes an ENEM-oriented scaffold for testing connective choice by reversing clauses, naming the relation and checking what the reader is licensed to infer. Teachers, correctors and students can use the same tests during drafting, peer review and final revision, turning an invisible logical slip into a visible, discussable and repairable choice before the essay reaches its reader.",
+      "abstract": "The objective of this article is to explain how a library rule about cellphones balances politeness with deontic modality. The method is a structured theoretical analysis of twelve constructed variants of a composite notice. The variants differ in scope, modal force, agent visibility, reason giving and offered alternatives. The evidence indicates that courtesy in a rule is architectural, not ornamental. Narrow scope, honest modality, a stated reason and a legitimate alternative protect reader face. Blanket bans, hidden agents and threats damage trust even when courteous words are added. Sequence also matters, because partnership should precede restriction on the sign. The conclusion contributes a new framework for auditing institutional notices. The framework applies to libraries, classrooms, clinics, museums and offices. It treats a door sign as a compact act of governance. Readers are imagined, recruited or suspected by wording alone. Therefore modal choices deserve the same care as policy choices. Silence secured with dignity lasts longer than silence secured by fear.",
       "keywords": [
-        "causal connective",
-        "argument direction",
-        "cohesion",
-        "concession",
-        "school writing"
+        "library rule",
+        "cellphones",
+        "politeness",
+        "deontic modality",
+        "institutional discourse"
       ],
-      "code": "fA850nU5nIxK",
+      "code": "fXAVhEG9z06d",
       "republished": true
     }
   ],
@@ -273,11 +273,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1479148,
+  "batch_inbox_bytes": 1478742,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-fA850nU5nIxK"
+    "Dragonfly-fXAVhEG9z06d"
   ]
 }

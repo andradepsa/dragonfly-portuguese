@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "street-market-cry-poetry-vendor-voice-city",
-      "title": "Olha a Laranja: Poetry and Persuasion in Street Market Cries",
+      "slug": "advertisement-never-mentions-washing-dishes-ellipsis",
+      "title": "Tomorrow Can Wait: An Advertisement That Never Mentions Washing Dishes",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:10:00Z",
-      "published_long": "21 December 2026, 11:10 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how a Brazilian street market cry works as poetry and persuasion at once, stopping feet with rhythm, proof of freshness and a price spoken as public promise. The method is a structured theoretical review of speech acts, everyday practice, advertising discourse and visual grammar, followed by a replicable seven-operation protocol and a worked reading of composite cries at orange, fish and flower stalls. The result is a new model, the olha-a-laranja model, in which call, rhythm, demonstration, rivalry and regulars convert a passer-by into a customer in seconds. The conclusion is that the cry is proved by uptake in the street, not by cleverness on the page. The article contributes an ENEM-oriented scaffold for analysing orality, persuasion and urban voice in Portuguese. Keywords and operations are defined in ordinary language, tested against counterexamples, and connected to classroom questions, editorial revision, public reading and responsible design for diverse Brazilian readers in schools, homes, streets, workplaces and public institutions across the country today.",
+      "published_at": "2026-12-21T10:37:21Z",
+      "published_long": "21 December 2026, 10:37 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how an advertisement for a dishwashing product can persuade without ever mentioning washing dishes, plates, grease or the sink. The method is a structured theoretical review of advertising discourse, relevance theory, pragmatic implication and ellipsis, followed by a six-test protocol applied to a composite advertisement built around an evening meal that ends in lamplight rather than labour. The result is a model of strategic omission in which ellipsis removes the chore grammatically, implicature invites the viewer to supply it, and the product inherits credit for time, tenderness and a clean morning that the text never promises in so many words. The conclusion is that the missing chore is the advertisement's hardest-working element, because what viewers infer they rarely dispute. This contribution gives teachers of Portuguese a scaffold for distinguishing what an advertisement says, implies and carefully refuses to say. The protocol is ready for classroom use with printed storyboards and highlighters.",
       "keywords": [
-        "market cry",
-        "vendor voice",
-        "street poetry",
-        "persuasion",
-        "Portuguese"
+        "advertising ellipsis",
+        "implicature",
+        "strategic omission",
+        "domestic labour",
+        "advertising discourse"
       ],
-      "code": "1jovAe0Fh4P3",
+      "code": "TDtcUMLB4vsF",
       "republished": true
     }
   ],
@@ -203,11 +203,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1073562,
+  "batch_inbox_bytes": 1071616,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-1jovAe0Fh4P3"
+    "Dragonfly-TDtcUMLB4vsF"
   ]
 }

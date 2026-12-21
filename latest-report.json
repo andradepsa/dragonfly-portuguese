@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "science-fair-poster-reading-path-title-graph-portuguese",
-      "title": "Read Me in Ninety Seconds: Title, Graph and Reading Path in the Science Fair Poster",
+      "slug": "research-cited-without-source-cellphones-school-opinion",
+      "title": "The Ghost Study: Research Without a Source in Opinions on Cellphones at School",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "science-communication",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:08:19Z",
-      "published_long": "21 December 2026, 11:08 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how a Portuguese science fair poster succeeds or fails in the ninety seconds a visitor grants it, through title, graph, layout and reading path. The method is a structured theoretical review of multimodality, genre analysis and argumentation in science, joined to a six-step protocol applied to a composite poster about shade trees and playground temperature. The result is a framework of six features showing that posters persuade by choreographing attention before they present evidence. The conclusion is that students should design the reading path first and decorate last, because a poster that cannot be entered cannot be believed however sound its experiment. This contribution gives teachers an auditable way to mark visual scientific Portuguese beyond colour, effort and board size, and it treats attention as an ethical resource that student writers must earn honestly rather than capture through decoration, exaggeration or noise.",
+      "published_at": "2026-12-21T11:04:33Z",
+      "published_long": "21 December 2026, 11:04 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how research cited without a source in an opinion text about cellphones at school borrows scientific authority while escaping scientific accountability. The method is a structured theoretical review of technology in education, mobile learning evidence, hedging, evidentiality and argumentation, followed by a replicable six-step protocol applied to composite opinion paragraphs invented for analysis. The result is a new framework that separates a claim, a citation and a checkable source, showing why phrases such as studies prove and research shows must name who studied whom, where, how and with what limits. The conclusion is that cellphone policy deserves evidence rather than ventriloquism, because an unnamed study can be made to say whatever the writer already believed about distraction, learning, safety or freedom. The article contributes an ENEM-oriented scaffold for auditing research claims, replacing ghost citations with real sources and calibrating conclusions to the strength, population and context of the evidence actually available to students, teachers, families, school leaders and examination correctors who must distinguish a checkable study from a persuasive ghost in everyday public debate.",
       "keywords": [
-        "science fair poster",
-        "multimodality",
-        "graph reading",
-        "visual hierarchy",
-        "science communication"
+        "ghost citation",
+        "cellphones at school",
+        "opinion writing",
+        "evidence",
+        "source audit"
       ],
-      "code": "b4X25YB3LliL",
+      "code": "4bCqNcT5WnOI",
       "republished": true
     }
   ],
@@ -203,11 +203,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1071409,
+  "batch_inbox_bytes": 1070570,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-b4X25YB3LliL"
+    "Dragonfly-4bCqNcT5WnOI"
   ]
 }

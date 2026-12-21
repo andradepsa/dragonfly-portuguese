@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "sewing-manual-imperatives-diagrams-sequence-portuguese",
-      "title": "Pin, Fold, Stitch: Imperatives, Diagrams and Sequence in a Portuguese Sewing Manual",
+      "slug": "group-chat-slang-school-essays-portuguese-register-switching",
+      "title": "From Group Chat to Essay: Slang, Register Switching and Portuguese School Writing",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T10:57:00Z",
-      "published_long": "21 December 2026, 10:57 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how a Portuguese sewing manual joins imperative verbs, diagrams and sequence markers so that a beginner can transform flat fabric into a wearable garment. The method is a structured theoretical review of procedural discourse and instruction comprehension, followed by a replicable seven-operation protocol and a worked reading of a composite manual for a simple tote bag and an elastic-waist skirt. The result is a new model, pin-fold-stitch, in which goal framing, part naming, diagram anchoring, conditional warnings and fit checkpoints keep hands, cloth and machine in the same state. The conclusion is that an imperative succeeds only when the reader knows which edge, which side of the fabric and which prior fold it presupposes. The article therefore contributes an ENEM-oriented scaffold for proving interpretations of instructions with verbal and visual evidence, instead of merely underlining command verbs in Portuguese sewing texts. Keywords and operations are defined in ordinary language, tested against counterexamples, and connected to classroom questions, editorial revision, public reading and responsible design for diverse Brazilian readers in schools, homes, streets, workplaces and public institutions across the country today.",
+      "published_at": "2026-12-21T10:36:31Z",
+      "published_long": "21 December 2026, 10:36 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how slang from messaging groups enters school essays in Portuguese, and how teachers should respond. The method combines a structured theoretical review with composite example analysis. Sources cover moral panic about new media language, instant messaging variation, register theory, and recent studies of transfer into academic writing. The findings show three routes of entry: automaticity under time pressure, expressive need for evaluative force, and audience echo from peer groups. Evidence indicates selective transfer mediated by proficiency, task conditions, and revision, not general language ruin. Abbreviations fade quickly, while stance markers persist because formal synonyms feel weak. The conclusion is that correction should diagnose source, function, awareness, and examination cost before penalising a form. Therefore, the article contributes a practical framework for teaching register switching without contempt for student repertoire. It offers teachers a marking protocol and students a route to formal voice with judgement intact.",
       "keywords": [
-        "sewing manual",
-        "imperative mood",
-        "procedural sequence",
-        "diagram reading",
-        "Portuguese"
+        "slang",
+        "messaging groups",
+        "school essays",
+        "register switching",
+        "Portuguese writing"
       ],
-      "code": "uORGavxXhqVO",
+      "code": "180eo45obyxr",
       "republished": true
     }
   ],
@@ -273,11 +273,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1483112,
+  "batch_inbox_bytes": 1480834,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-uORGavxXhqVO"
+    "Dragonfly-180eo45obyxr"
   ]
 }

@@ -1,1 +1,1 @@
-{"total": 0, "page_size": 100, "shard_size": 1000, "pages": 1, "shards": ["articles-index/0001.json"], "by_day": {}, "by_discipline": {"Portuguese": 0}, "discipline_shards": {"Portuguese": ["articles-index/by-discipline/portuguese-0001.json"]}, "latest": []}
+{"total":0,"page_size":100,"shard_size":1000,"pages":1,"shards":["articles-index/0001.json"],"by_day":{},"by_discipline":{"Portuguese":0},"discipline_shards":{"Portuguese":["articles-index/by-discipline/portuguese-0001.json"]},"latest":[]}

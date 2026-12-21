@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "library-cellphone-rule-politeness-deontic-modality",
-      "title": "Silence, Please: A Library Rule About Cellphones, Politeness and Deontic Modality",
+      "slug": "building-inspection-report-evidence-hedging-portuguese",
+      "title": "Cracks, Stains, Perhaps: Evidence and Hedging in a Portuguese Building Inspection Report",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T10:59:26Z",
-      "published_long": "21 December 2026, 10:59 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how a library rule about cellphones balances politeness with deontic modality. The method is a structured theoretical analysis of twelve constructed variants of a composite notice. The variants differ in scope, modal force, agent visibility, reason giving and offered alternatives. The evidence indicates that courtesy in a rule is architectural, not ornamental. Narrow scope, honest modality, a stated reason and a legitimate alternative protect reader face. Blanket bans, hidden agents and threats damage trust even when courteous words are added. Sequence also matters, because partnership should precede restriction on the sign. The conclusion contributes a new framework for auditing institutional notices. The framework applies to libraries, classrooms, clinics, museums and offices. It treats a door sign as a compact act of governance. Readers are imagined, recruited or suspected by wording alone. Therefore modal choices deserve the same care as policy choices. Silence secured with dignity lasts longer than silence secured by fear.",
+      "published_at": "2026-12-21T10:57:00Z",
+      "published_long": "21 December 2026, 10:57 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how a Portuguese building inspection report balances evidence and hedging when cracks, stains and sounds suggest hidden defects. The method is a structured theoretical review of hedging, evidentiality, epistemic modality and appraisal, followed by a replicable seven-operation protocol and a worked reading of a composite report on an ageing apartment block. The result is a new model, the crack-stain-perhaps model, in which observation, measurement, inference, alternative causes and recommended tests are kept grammatically distinct. The conclusion is that a hedge protects truth only when it is calibrated to evidence; vague caution merely transfers risk to the reader. The article contributes an ENEM-oriented scaffold for distinguishing fact, inference and recommendation in Portuguese technical reports. Keywords and operations are defined in ordinary language, tested against counterexamples, and connected to classroom questions, editorial revision, public reading and responsible design for diverse Brazilian readers in schools, homes, streets, workplaces and public institutions across the country today.",
       "keywords": [
-        "library rule",
-        "cellphones",
-        "politeness",
-        "deontic modality",
-        "institutional discourse"
+        "building inspection report",
+        "evidence",
+        "hedging",
+        "epistemic modality",
+        "Portuguese"
       ],
-      "code": "fXAVhEG9z06d",
+      "code": "puw4ySAxj24T",
       "republished": true
     }
   ],
@@ -273,11 +273,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1478742,
+  "batch_inbox_bytes": 1483048,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-fXAVhEG9z06d"
+    "Dragonfly-puw4ySAxj24T"
   ]
 }

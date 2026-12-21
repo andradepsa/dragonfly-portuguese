@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "note-to-boss-report-deadline-indirect-speech-acts",
-      "title": "Could Friday Hold? A Note to the Boss, a Report Deadline and Indirect Speech Acts",
+      "slug": "causal-connective-swapped-argument-changes-direction",
+      "title": "The Sign Turned Around: How Swapping a Causal Connective Reverses an Argument",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:00:43Z",
-      "published_long": "21 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how a note to a boss asking about a report deadline uses indirect speech acts. The method is a structured theoretical analysis of twelve composite note variants. The variants differ in grounding, request form, options, cost display and closing. The findings show that conventional indirectness outperforms both direct commands and vague hints. Grounding, two options and factual cost make the request easy to grant. Repeated apology and yes-or-no questions make it easy to ignore. Answerability decides whether politeness becomes an actual reply. The conclusion contributes a new framework for upward requests at work. The framework audits emails, chat messages and document comments alike. It treats a short note as a negotiation of status and time. Writers remain professionals rather than petitioners when moves are ordered well. Therefore indirectness should be conventional, grounded, brief and easy to answer in one short reply from a busy manager.",
+      "published_at": "2026-12-21T10:59:30Z",
+      "published_long": "21 December 2026, 10:59 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how swapping one causal connective can reverse the direction of an argument in Portuguese school writing. The method is a structured theoretical review of connectives, cohesion, coherence relations and argumentation, followed by a replicable six-step protocol applied to composite sentence pairs invented for analysis. The result is a new framework that separates cause, consequence, justification and concession, and shows why because, therefore, since and although are not interchangeable ornaments. The conclusion is that a connective is a traffic sign for reasoning: when the sign is turned around, evidence becomes conclusion, excuse becomes proof and a careful claim becomes a circular one. The article contributes an ENEM-oriented scaffold for testing connective choice by reversing clauses, naming the relation and checking what the reader is licensed to infer. Teachers, correctors and students can use the same tests during drafting, peer review and final revision, turning an invisible logical slip into a visible, discussable and repairable choice before the essay reaches its reader.",
       "keywords": [
-        "indirect speech acts",
-        "workplace requests",
-        "report deadline",
-        "politeness",
-        "email writing"
+        "causal connective",
+        "argument direction",
+        "cohesion",
+        "concession",
+        "school writing"
       ],
-      "code": "5It0tODypXV4",
+      "code": "fA850nU5nIxK",
       "republished": true
     }
   ],
@@ -273,11 +273,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1479315,
+  "batch_inbox_bytes": 1479148,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-5It0tODypXV4"
+    "Dragonfly-fA850nU5nIxK"
   ]
 }

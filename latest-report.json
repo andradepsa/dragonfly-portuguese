@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "research-cited-without-source-cellphones-school-opinion",
-      "title": "The Ghost Study: Research Without a Source in Opinions on Cellphones at School",
+      "slug": "radio-advertisement-1950s-persuasion-sound",
+      "title": "Sing It and Sell It: A 1950s Radio Advertisement, Persuasion and Sound",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:04:33Z",
-      "published_long": "21 December 2026, 11:04 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how research cited without a source in an opinion text about cellphones at school borrows scientific authority while escaping scientific accountability. The method is a structured theoretical review of technology in education, mobile learning evidence, hedging, evidentiality and argumentation, followed by a replicable six-step protocol applied to composite opinion paragraphs invented for analysis. The result is a new framework that separates a claim, a citation and a checkable source, showing why phrases such as studies prove and research shows must name who studied whom, where, how and with what limits. The conclusion is that cellphone policy deserves evidence rather than ventriloquism, because an unnamed study can be made to say whatever the writer already believed about distraction, learning, safety or freedom. The article contributes an ENEM-oriented scaffold for auditing research claims, replacing ghost citations with real sources and calibrating conclusions to the strength, population and context of the evidence actually available to students, teachers, families, school leaders and examination correctors who must distinguish a checkable study from a persuasive ghost in everyday public debate.",
+      "published_at": "2026-12-21T11:03:24Z",
+      "published_long": "21 December 2026, 11:03 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how a 1950s radio advertisement persuaded through sound alone. The method is a structured theoretical analysis of twelve composite spot variants. The variants differ in voice, music, verbal claim, sound effects and repetition structure. The findings show that jingles, warm announcer voices and scene-setting effects carried the missing image. Single claims and triple brand-name repetition survived half-listening in kitchens and cars. Implied claims and gendered casting persuaded below the level of argument. The conclusion contributes a new framework for analysing audio advertising. The framework applies to podcasts, streaming spots and voice assistants today. It treats persuasion as layered sonic architecture rather than slogan plus music. Therefore critical listening should separate voice, melody, implication and repetition before believing any claim made by a friendly voice over music in a busy kitchen, a moving car or a noisy workshop at any hour of the working day.",
       "keywords": [
-        "ghost citation",
-        "cellphones at school",
-        "opinion writing",
-        "evidence",
-        "source audit"
+        "radio advertising",
+        "1950s",
+        "jingle",
+        "persuasion",
+        "sound"
       ],
-      "code": "4bCqNcT5WnOI",
+      "code": "hrC0ij8thVtq",
       "republished": true
     }
   ],
@@ -203,11 +203,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1070570,
+  "batch_inbox_bytes": 1071403,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-4bCqNcT5WnOI"
+    "Dragonfly-hrC0ij8thVtq"
   ]
 }

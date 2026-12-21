@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "group-chat-slang-school-essays-portuguese-register-switching",
-      "title": "From Group Chat to Essay: Slang, Register Switching and Portuguese School Writing",
+      "slug": "reader-letter-edited-publication-voice-changes",
+      "title": "Whose Voice Is Printed? A Reader Letter Edited for Publication and Its Voice Changes",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T10:36:31Z",
+      "published_at": "2026-12-21T10:36:05Z",
       "published_long": "21 December 2026, 10:36 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how slang from messaging groups enters school essays in Portuguese, and how teachers should respond. The method combines a structured theoretical review with composite example analysis. Sources cover moral panic about new media language, instant messaging variation, register theory, and recent studies of transfer into academic writing. The findings show three routes of entry: automaticity under time pressure, expressive need for evaluative force, and audience echo from peer groups. Evidence indicates selective transfer mediated by proficiency, task conditions, and revision, not general language ruin. Abbreviations fade quickly, while stance markers persist because formal synonyms feel weak. The conclusion is that correction should diagnose source, function, awareness, and examination cost before penalising a form. Therefore, the article contributes a practical framework for teaching register switching without contempt for student repertoire. It offers teachers a marking protocol and students a route to formal voice with judgement intact.",
+      "abstract": "The objective of this article is to explain how a reader letter changes voice when an editor prepares it for publication, and why those small changes matter for democratic participation in Portuguese-language newspapers. The method is a structured theoretical review of gatekeeping, appraisal, politeness and hedging, followed by a six-test protocol applied to a composite letter about a cut night-bus timetable, shown before and after editing. The result is a voice-shift model in which cutting, headlining, standardising spelling, softening modality and reordering paragraphs move the writer from neighbour to citizen, gaining clarity and public standing while losing anger, humour and local knowledge. The conclusion is that editing a reader letter is never neutral tidying: it is a negotiation over who may sound like the public. This contribution gives teachers a scaffold for comparing drafts, tracking pronouns and modality, and debating fairness in the letters page. The model is designed for direct classroom and newsroom use with printed draft pairs.",
       "keywords": [
-        "slang",
-        "messaging groups",
-        "school essays",
-        "register switching",
-        "Portuguese writing"
+        "reader letter",
+        "editorial gatekeeping",
+        "voice shift",
+        "appraisal",
+        "modality"
       ],
-      "code": "180eo45obyxr",
+      "code": "pAAFCqGCj9cs",
       "republished": true
     }
   ],
@@ -273,11 +273,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1480834,
+  "batch_inbox_bytes": 1480988,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-180eo45obyxr"
+    "Dragonfly-pAAFCqGCj9cs"
   ]
 }

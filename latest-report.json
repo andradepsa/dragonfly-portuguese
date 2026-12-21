@@ -1,0 +1,17 @@
+{
+  "approved": [],
+  "rejected": [
+    {
+      "file": "textual-cohesion-in-portuguese-cohesive-devices-review.json",
+      "reasons": [
+        "generation/LaTeX compilation: LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref10' on page 6 undefined on input line 143.\n\n\nLaTeX Warning: Citation `ref1' on page 6 undefined on input line 143.\n\n\nLaTeX Warning: Citation `ref3' on page 6 undefined on input line 145.\n\n[6]\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 147.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 147.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 149.\n\n\nLaTeX Warning: Citatio"
+      ]
+    }
+  ],
+  "deferred": [],
+  "test": false,
+  "max_per_batch": 500,
+  "batch_inbox_bytes": 43404,
+  "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
+  "showcase_error": ""
+}

@@ -13,8 +13,8 @@ Submit from an AI/program with an already-authorized route:
 
     python3 program/github_api.py submit article.json --dry-run   # validate+route
     python3 program/github_api.py submit article.json             # Contents API
-    python3 program/github_api.py dispatch Portuguese            # run workflow now
-    python3 program/github_api.py status Portuguese              # last runs
+    python3 program/github_api.py dispatch Mathematics            # run workflow now
+    python3 program/github_api.py status Mathematics              # last runs
 
 The program reads a token only from the environment (CI secret / secure
 vault injection), never from an argument, and never prints or stores it.

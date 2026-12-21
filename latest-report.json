@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "building-inspection-report-evidence-hedging-portuguese",
-      "title": "Cracks, Stains, Perhaps: Evidence and Hedging in a Portuguese Building Inspection Report",
+      "slug": "bus-passenger-report-narrative-viewpoint-portuguese",
+      "title": "From the Back Seat: Narrative Viewpoint in a Portuguese Bus Passenger Report",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,15 +10,15 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T10:57:00Z",
       "published_long": "21 December 2026, 10:57 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how a Portuguese building inspection report balances evidence and hedging when cracks, stains and sounds suggest hidden defects. The method is a structured theoretical review of hedging, evidentiality, epistemic modality and appraisal, followed by a replicable seven-operation protocol and a worked reading of a composite report on an ageing apartment block. The result is a new model, the crack-stain-perhaps model, in which observation, measurement, inference, alternative causes and recommended tests are kept grammatically distinct. The conclusion is that a hedge protects truth only when it is calibrated to evidence; vague caution merely transfers risk to the reader. The article contributes an ENEM-oriented scaffold for distinguishing fact, inference and recommendation in Portuguese technical reports. Keywords and operations are defined in ordinary language, tested against counterexamples, and connected to classroom questions, editorial revision, public reading and responsible design for diverse Brazilian readers in schools, homes, streets, workplaces and public institutions across the country today.",
+      "abstract": "The objective of this article is to explain how a Portuguese bus passenger report builds narrative viewpoint from seat position, tense choice, reported speech and evaluation. The method is a structured theoretical review of narratology, narrative tense and appraisal, followed by a replicable seven-operation protocol and a worked reading of a composite report about a crowded evening journey. The result is a new model, the back-seat viewpoint model, showing that a passenger who sees only part of an incident can still narrate it as a complete moral scene. The conclusion is that viewpoint is proved by grammatical and lexical traces, not by declaring a narrator biased or neutral. The article contributes an ENEM-oriented scaffold in which candidates locate who sees, who speaks, who judges and what remains outside the narrator field of vision in Portuguese narrative reports. Keywords and operations are defined in ordinary language, tested against counterexamples, and connected to classroom questions, editorial revision, public reading and responsible design for diverse Brazilian readers in schools, homes, streets, workplaces and public institutions across the country today.",
       "keywords": [
-        "building inspection report",
-        "evidence",
-        "hedging",
-        "epistemic modality",
+        "bus passenger report",
+        "narrative viewpoint",
+        "focalization",
+        "reported speech",
         "Portuguese"
       ],
-      "code": "puw4ySAxj24T",
+      "code": "TCP2oV0wTRXe",
       "republished": true
     }
   ],
@@ -273,11 +273,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1483048,
+  "batch_inbox_bytes": 1484042,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-puw4ySAxj24T"
+    "Dragonfly-TCP2oV0wTRXe"
   ]
 }

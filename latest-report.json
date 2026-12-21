@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "bakery-slogan-wordplay-local-identity",
-      "title": "Rise and Shine, Neighbour: A Bakery Slogan, Wordplay and Local Identity",
+      "slug": "bank-app-message-fraud-warning-trust-design-portuguese",
+      "title": "We Will Never Ask: Fraud Warnings and Trust in the Bank App Message",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:04:52Z",
-      "published_long": "21 December 2026, 11:04 UTC (GMT)",
-      "abstract": "The objective of this article is to examine how wordplay in a bakery slogan creates local identity. The method compares twelve invented slogan variants for one neighbourhood shop through a five-layer protocol. Layers cover pun mechanism, product naming, place naming, voice and repeatability. Results show that a joke understood instantly beats a cleverer joke understood slowly. Variants joining bread and street in a single pun served strangers and regulars alike. Friendly voice and harmless humour encouraged residents to repeat the slogan aloud. That repetition turned buyers into unpaid ambassadors for the shop. Cleverness that excluded or mocked people damaged trust. The conclusion offers an original audit for small shops generally. Cafés, barbers and grocers face the same miniature rhetoric. A slogan succeeds when it invites belonging rather than guarding it. Therefore the strongest bakery pun widens the doorway it decorates for neighbours, newcomers and children alike every single morning of the year.",
+      "published_at": "2026-12-21T11:08:55Z",
+      "published_long": "21 December 2026, 11:08 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how the bank app message guides action through negative promise and authentication language, using the push notification glowing on a locked phone screen as its central case. The method is a structured theoretical review of genre, register, multimodality and procedural reading, followed by a replicable six-test protocol applied to a composite example involving the pensioner with the phone and the fraudster impersonating staff. The result is a new framework showing how wording, layout and omission distribute effort, trust and risk between the bank security team and the customer deciding whether to tap. Evidence from the line-by-line analysis indicates that clarity is a social achievement rather than a stylistic ornament. The conclusion is that everyday genres deserve the same close reading as literary texts, because they train citizens to act on public words. This contribution gives teachers a precise language for bank app message, fraud warning and digital trust in ordinary Portuguese life. It also offers writers a testable route from first draft to reader-tested revision without losing courtesy, precision or speed where financial safety is at stake.",
       "keywords": [
-        "bakery slogan",
-        "wordplay",
-        "local identity",
-        "linguistic landscape",
-        "small business"
+        "bank app message",
+        "fraud warning",
+        "digital trust",
+        "security communication",
+        "financial literacy"
       ],
-      "code": "dyYanvk0lZhu",
+      "code": "fpNHlRx3UqXD",
       "republished": true
     }
   ],
@@ -203,11 +203,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1069694,
+  "batch_inbox_bytes": 1076681,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-dyYanvk0lZhu"
+    "Dragonfly-fpNHlRx3UqXD"
   ]
 }

@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "condominium-meeting-minutes-reported-decisions-portuguese",
-      "title": "Condominium meeting minutes and reported decisions in Portuguese institutional writing",
+      "slug": "perfume-advertisement-adjectives-lightness-brightness",
+      "title": "Luminous, Airy, Radiant: A Perfume Advertisement of Lightness and Brightness Adjectives",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T10:35:31Z",
-      "published_long": "21 December 2026, 10:35 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how condominium meeting minutes in Portuguese transform spoken disagreement into reported decisions that look settled, collective and legally calm. The method is a structured theoretical review of genre analysis, reported speech, evidentiality and argumentation, followed by a replicable protocol applied to three composite minutes invented for analysis. The result is a new framework with five tests for agency, modality, tense, anaphora and dissent, showing how passive clauses, nominalisations and reporting verbs redistribute responsibility. The conclusion is that minutes do not merely record a meeting; they rewrite conflict as procedure, and readers must recover who proposed, who resisted and who finally decided. The article contributes an ENEM-oriented reading scaffold for institutional genres, where small grammatical choices carry large consequences for accountability, memory and trust among neighbours. The framework also distinguishes necessary compression from consequential erasure, because a usable record must shorten talk without deleting the people who can later be held responsible for each obligation, deadline, charge and promise made in the assembly.",
+      "published_at": "2026-12-21T10:32:34Z",
+      "published_long": "21 December 2026, 10:32 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how a perfume advertisement built only with adjectives of lightness and brightness persuades without describing ingredients, price or use. The method is a structured theoretical review of advertising discourse, fragrance semiotics and appraisal theory, followed by a six-test protocol and a worked reading of a composite advertisement. The result is a model in which luminous, airy, radiant and kindred adjectives transfer visual and tactile qualities to smell, construct an ideal wearer and suppress every heavy, dark or ordinary association. The conclusion is that restriction is the advertisement's rhetoric: by refusing nouns of substance and verbs of action, the text sells a state of being rather than a liquid in a bottle. This contribution extends advertising analysis into a new model for teaching Portuguese adjectives, with an ENEM-oriented scaffold based on selection, synaesthesia and exclusion. Portuguese adjective placement, suffixation and agreement are treated as resources that intensify or soften the promised state of being.",
       "keywords": [
-        "condominium minutes",
-        "reported decisions",
-        "reported speech",
-        "institutional genre",
-        "accountability"
+        "perfume advertisement",
+        "adjectives",
+        "lightness",
+        "brightness",
+        "advertising discourse"
       ],
-      "code": "erCyLpl3M4hu",
+      "code": "fL4YvrCTpTgH",
       "republished": true
     }
   ],
@@ -273,11 +273,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1480752,
+  "batch_inbox_bytes": 1482598,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-erCyLpl3M4hu"
+    "Dragonfly-fL4YvrCTpTgH"
   ]
 }

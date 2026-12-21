@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "school-lab-report-passive-voice-evidence-portuguese",
-      "title": "The Beaker Did It: Passive Voice and Evidence in the Portuguese School Lab Report",
+      "slug": "science-fair-poster-reading-path-title-graph-portuguese",
+      "title": "Read Me in Ninety Seconds: Title, Graph and Reading Path in the Science Fair Poster",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "science-communication",
@@ -10,15 +10,15 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T11:08:19Z",
       "published_long": "21 December 2026, 11:08 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how the Portuguese school lab report uses passive voice, nominalisation and measured hedging to turn classroom bench work into evidence that a stranger could check. The method is a structured theoretical review of science writing research, academic literacy and metadiscourse, joined to a six-step protocol applied to a composite lab report about heating water and recording temperature. The result is a framework of six features showing that passive constructions help only when agency, instruments and uncertainty remain recoverable from the text. The conclusion is that students should be taught to audit every passive sentence for its missing actor, because a lab report earns trust by showing who measured, with what, and how far the numbers can be believed. This contribution gives teachers a precise instrument for marking scientific Portuguese beyond neatness, memorised headings and copied conclusions, and it aligns Portuguese lessons with the reproducibility ethic that public science requires from every writer who asks strangers to believe measured claims.",
+      "abstract": "The objective of this article is to explain how a Portuguese science fair poster succeeds or fails in the ninety seconds a visitor grants it, through title, graph, layout and reading path. The method is a structured theoretical review of multimodality, genre analysis and argumentation in science, joined to a six-step protocol applied to a composite poster about shade trees and playground temperature. The result is a framework of six features showing that posters persuade by choreographing attention before they present evidence. The conclusion is that students should design the reading path first and decorate last, because a poster that cannot be entered cannot be believed however sound its experiment. This contribution gives teachers an auditable way to mark visual scientific Portuguese beyond colour, effort and board size, and it treats attention as an ethical resource that student writers must earn honestly rather than capture through decoration, exaggeration or noise.",
       "keywords": [
-        "lab report",
-        "passive voice",
-        "scientific writing",
-        "evidence",
-        "Portuguese school genres"
+        "science fair poster",
+        "multimodality",
+        "graph reading",
+        "visual hierarchy",
+        "science communication"
       ],
-      "code": "C32aZzEc3TVo",
+      "code": "b4X25YB3LliL",
       "republished": true
     }
   ],
@@ -203,11 +203,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1072992,
+  "batch_inbox_bytes": 1071409,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-C32aZzEc3TVo"
+    "Dragonfly-b4X25YB3LliL"
   ]
 }

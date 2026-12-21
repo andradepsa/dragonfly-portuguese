@@ -1,0 +1,220 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Portuguese (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-rw2PfgoUN3SL
+% Published: 21 December 2026, 08:15 UTC (GMT) (2026-12-21T08:15:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PORTUGUESE}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Portuguese \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Portuguese \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Software Localisation into Portuguese: Plurals, Gender and the Grammar inside the Interface},pdfauthor={Dragonfly Journal of Portuguese},
+  pdfsubject={Dragonfly Journal of Portuguese},pdfkeywords={software localisation, Portuguese, plural, grammatical gender, user interface}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PORTUGUESE\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Software Localisation into Portuguese: Plurals, Gender and the Grammar inside the Interface\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 08:15 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}UNESCO Open Science, OECD Learning Compass 2030\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this article is to examine software localisation into Portuguese, where interface strings contain variables for numbers, names and objects that change grammar around them. The method is a theoretical analysis of recurring string types, including notifications, error messages, counters, greetings and permission requests, comparing literal translation with grammar-aware design. The result is a string-design protocol that separates message intent from surface form, supplies plural and gender variants, and tests interfaces with real data. Evidence from translation theory shows that English source strings hide assumptions about number, gender and formality that Portuguese cannot reproduce word by word. The conclusion argues that localisation quality is decided before translation begins, in how developers write and annotate strings. Therefore, product teams should internationalise grammar, fund linguistic testing and treat Portuguese variants as design requirements rather than translator improvisation. This contribution extends equivalence debates into interface engineering, where a missing plural form becomes a visible bug.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} software localisation, Portuguese, plural, grammatical gender, user interface}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-rw2PfgoUN3SL} (\url{https://d-fly.pages.dev/r/Dragonfly-rw2PfgoUN3SL})\\[3pt]
+\textbf{Published:} 21 December 2026, 08:15 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Software Localisation into Portuguese: Plurals, Gender and the Grammar inside the Interface. Dragonfly Journal of Portuguese. Published 21 December 2026, 08:15 UTC (GMT). \texttt{Dragonfly-rw2PfgoUN3SL}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A Portuguese user opens an application and reads that she has 1 novas mensagens. The sentence is small, friendly and wrong. One new message should be 1 nova mensagem, with singular noun and adjective agreeing. The error looks like a translator's slip, yet the translator may never have seen the number. The interface string probably arrived as a fragment with a variable inside, translated once for all values, then assembled by code that knew nothing about Portuguese grammar. The user meets the result as a product defect. Trust leaks through a plural.
+
+Similar fractures appear everywhere. A greeting says Bem-vindo, Maria, using masculine welcome for a woman whose name the system knows. A counter announces 0 itens selecionados, 2 itens selecionado or Você tem 5 amigo online. A permission dialog asks whether to allow access to suas fotos, then reuses the string for documents, contacts and location until possessives and articles collide. Error messages mix formal and informal address, calling the user você in one screen and tu in the next, or hiding behind infinitives that sound like machine speech. Each string may have been translated correctly in isolation. The interface still speaks broken Portuguese because grammar lives between strings, variables and data.
+
+English source text hides the problem. English plurals are comparatively simple, adjectives do not agree, articles barely change and second-person address avoids formality choices. A developer writing \{count\} new messages reasonably imagines one string with a number inserted. Portuguese needs at least singular and plural variants, and sometimes zero behaves differently from other plurals in style if not in grammar. Names bring gender, objects bring gender, and verbs must agree with subjects that variables supply. Localisation into Portuguese is therefore not word replacement. It is grammar engineering under interface constraints.
+
+Pym's account of translation competence in an electronic age is a useful starting point, because digital text changes what translators must generate and choose \cite{ref1}. In software, the translator chooses among variants that code will later select, often without seeing the selection logic. Chesterman's translator-centred view adds that these choices are made by people inside workflows \cite{ref2}. A localiser who receives decontextualised strings in a spreadsheet, without screenshots, character limits or variable definitions, is being asked to guess grammar. Blaming that person for agreement errors misdiagnoses a design failure as a language failure.
+
+This article proposes a string-design protocol for Portuguese localisation. Its contribution is original in joining translation theory to interface engineering: message intent, variable typing, plural categories, gender agreement, formality policy and linguistic testing are treated as one system. The argument does not demand that every application become a grammar textbook. It demands that teams stop designing English strings as if Portuguese morphology were decoration. Users forgive missing features sooner than they forgive being addressed incorrectly by a product that claims to speak their language.
+
+The market makes these errors expensive. Brazil is a large digital economy, Portugal anchors European Portuguese, and Portuguese-speaking users in Angola, Mozambique and diaspora communities judge products against local norms. A banking application that mishandles agreement undermines confidence in statements and fees. A health application that greets patients incorrectly or garbles appointment counts creates anxiety before care begins. A government service that mixes formality levels may confuse citizens who already distrust bureaucracy. Grammar is therefore not cosmetic polish applied after features ship. It is part of whether a service feels competent, respectful and safe to use with money, health and identity documents.
+
+Developers sometimes answer that users understand despite errors. Understanding is too low a bar. Users also understand a shop sign with misspellings, yet they infer carelessness about everything else. Interface Portuguese is read as evidence of investment in the market. Correct agreement signals that Portuguese users were imagined during design, not appended after launch. Incorrect agreement signals the opposite, however sophisticated the underlying technology may be. Localisation quality thus shapes adoption, ratings, support burden and willingness to pay. Product teams that measure conversion should measure linguistic trust as one of its causes.
+
+The stakes are visible in ordinary moments: a mother checking school messages, a driver reading delivery counts, a patient confirming an appointment, a seller counting orders, a student submitting work before midnight. Each person deserves sentences that agree with the facts on screen. When grammar breaks, users must spend attention repairing the product instead of completing their task. That attention tax falls hardest on people with least time, least connectivity and least reason to trust institutions. Correct Portuguese is therefore an equity feature, not a luxury for purists.
+
+\section{Theoretical Background}
+Translation theory clarifies why literal string translation fails. Baker's levels of equivalence show that word-level matching can destroy phrase and text-level grammar \cite{ref3}. Translating new as novas and messages as mensagens is lexically defensible and grammatically disastrous when the count is one. Equivalence must be judged at the level of the rendered message, with real data inserted, not at the level of the isolated string. A localisation memory that rewards exact matches can therefore reward errors, reusing a plural fragment where singular agreement is required. Quality metrics that count translated strings without rendering them measure production, not communication.
+
+Munday's survey of translation theories helps connect purpose to form \cite{ref4}. Interface strings have purposes: notify, warn, confirm, invite, apologise, instruct. Portuguese realises those purposes with choices about pronoun, verb mood, diminutive and word order that English leaves open. A confirmation button saying Excluir or Apagar, a warning saying Atenção or Cuidado, and an apology saying Desculpe or Lamentamos each position the product differently toward the user. Purpose-driven localisation writes a voice guide before translating strings, so that thousands of micro-decisions cohere. Without such a guide, each translator invents a product personality screen by screen.
+
+Venuti's domestication critique takes a technical turn in software \cite{ref5}. Fluent Portuguese interfaces often domesticate not only language but interaction norms: date formats, decimal commas, currency placement, name order, address fields and assumptions about family names. A form that demands first name and last name may mangle Portuguese naming practices with multiple surnames. A date picker that starts weeks on Sunday or Monday encodes cultural rhythm. Domestication here is not only ideological. It is usability. Users should not have to think like English speakers to complete Portuguese tasks.
+
+Bassnett's historical perspective reminds us that translation technologies have always reshaped labour \cite{ref6}. Translation memories, machine translation and generative tools now draft interface strings at scale. Post-editing research warns that fluent output anchors human choices \cite{ref7}. In localisation, anchoring is dangerous because a fluent string with wrong agreement looks finished. A post-editor scanning hundreds of strings may approve novas mensagens without noticing the variable that will sometimes be one. Automation must therefore be paired with rendering tests that insert edge-case data: zero, one, two, large numbers, feminine and masculine names, long object names and empty states.
+
+Díaz-Cintas and Hayes describe English as a hub that reorganises other language flows \cite{ref8}. Software intensifies that hub because English is often the source language, the programming language's vocabulary and the design team's working language at once. Portuguese arrives late, after layouts, databases and analytics events have hardened around English assumptions. Internationalisation is the discipline of reversing that lateness. It asks developers to externalise strings, type variables, support plural categories, allow text expansion and avoid concatenating fragments. Translation then becomes possible. Without internationalisation, localisation is repair work performed under deadline and blamed for structural defects.
+
+Inclusive language adds a contemporary layer that theory must handle honestly. Portuguese debates over gender-neutral forms, including -e endings and pronoun elu, are active in universities, activism, media and some product teams. Software cannot pretend the debate does not exist, nor can translators settle it string by string. Products need an explicit policy, informed by audience, brand, accessibility and regional norms, with variants where users can choose how they are addressed. The protocol's contribution is procedural: decide consciously, document the decision, implement consistently and allow user preference where grammar refers to the user. Accidental masculines and random neutral forms both signal absence of thought.
+
+Terminology governance is equally theoretical and practical. Core objects such as account, file, folder, settings, download and share receive Portuguese names that must remain stable across screens, help pages, notifications and support scripts. Brazilian and European Portuguese diverge on everyday technology vocabulary, from celular and telemóvel to tela and ecrã, mouse and rato in some contexts, and ônibus and autocarro beyond software. A product serving both markets needs variant management, not a single Portuguese file with apologies. Translation memories should store variants by locale, and reviewers should know which market each string serves. Treating Portuguese as one undifferentiated target guarantees that someone receives a foreign product in their own language.
+
+Voice interfaces extend string grammar into speech. A smart speaker that announces timers, reminders and messages must pronounce numbers, names and agreement correctly in Portuguese. Speech synthesis errors are heard as personality defects. Dialogue design must handle confirmation, correction and apology with formality policy intact. A voice assistant that switches address forms mid-conversation sounds unstable. Localisation for voice therefore needs listening tests, not only screen tests, and scripts written for breath and interruption. The string-design protocol travels to voice when variables, variants and edge cases are tested aloud.
+
+Regional variation inside Brazil and Portugal further complicates variant design. Technology vocabulary, forms of address and everyday nouns differ by region, age and profession. A product for farmers, drivers, nurses or teenagers cannot use one neutral Portuguese without sounding distant from all of them. Localisation research with users should identify which terms signal belonging and which signal corporate translation. The protocol does not require a variant for every region. It requires conscious choice of register, documented in the voice guide, with terminology tested among intended users rather than approved only by headquarters staff who may speak another variety.
+
+\section{Approach}
+The approach is theoretical and string-based. It examines recurring interface message types and asks what Portuguese grammar each type requires. Selection criteria are frequency, user visibility and agreement risk. Notifications carry counts. Counters carry selected objects. Greetings carry names and gender. Permission dialogs carry possessives and object gender. Error messages carry formality and blame. Empty states carry encouragement without data. Onboarding flows carry imperatives and pronouns. Together these types cover most screens where Portuguese users judge whether a product truly speaks to them.
+
+The method follows five steps. First, state message intent in plain language: inform, warn, confirm, invite or apologise. Second, type every variable: number, person name, object noun, date, currency or free text. Third, list Portuguese agreement consequences for each variable, including plural, gender, article, possessive, adjective and verb. Fourth, design variants or sentence structures that avoid impossible agreement without sounding evasive. Fifth, test rendered screens with edge-case data in Brazilian and European Portuguese. This protocol treats strings as small programs whose output is a sentence, and tests them as programs deserve.
+
+Exclusion rules keep the scope practical. The article does not teach programming, choose localisation platforms or settle Brazilian versus European Portuguese terminology for every domain. It focuses on grammar-aware string design that any platform can support. It also excludes marketing copy, legal terms and help-centre articles, although they share voice and terminology decisions. Interface strings are the hardest case because variables, space limits and reuse collide. A protocol that works there can inform longer texts. A protocol designed only for documents will fail on the home screen.
+
+Evidence comes from translation scholarship applied to interface mechanisms. Pym and Chesterman frame digital competence and translator labour \cite{ref1}\cite{ref2}. Baker and Munday supply equivalence levels and purpose \cite{ref3}\cite{ref4}. Venuti and Bassnett ground domestication and technology history \cite{ref5}\cite{ref6}. Post-editing research warns against fluent anchoring \cite{ref7}. English-hub analysis explains late Portuguese arrival \cite{ref8}. No product audit is invented. Examples are constructed to display grammatical mechanisms that any Portuguese speaker can verify: singular and plural agreement, gendered welcome, possessive collision and formality drift. The test of each example is whether rendered Portuguese sounds like a person or a database.
+
+A worked example shows the protocol in action. The English string is You have \{count\} new \{object\}, with object values message, photo and file. Literal Portuguese produces agreement chaos across gender and number. The protocol first separates intent: notify the user of new items. It then types count as number and object as gendered noun. Variants are written for singular and plural for each object, with zero rewritten as absence. Rendered tests insert one message, two photos, zero files and one thousand messages. Layout tests check notification truncation. Only then is the string approved. The extra variants cost minutes in design and save support tickets, screenshots of ridicule and user distrust after release.
+
+The approach also audits reuse. A string approved for a settings screen may be reused in email, push notification, wearable display and voice response, where length, formality and variable values differ. Reuse saves money and multiplies risk. The protocol requires reuse approval by context, not by text match alone. Translation memories should carry context notes, screenshots and variable definitions with each segment. A match without context is a hypothesis, not a translation. Reviewers should be empowered to reject memory matches that render incorrectly, even when rejection lowers leverage statistics that managers celebrate.
+
+Documentation for translators is part of the method. Each string should carry intent, screenshot, variable definitions, character guidance, formality level and examples of rendered output. Questions from translators should reach product owners quickly, and answers should update the string record for every language. Portuguese questions often reveal design defects that benefit all locales, such as concatenated fragments, ambiguous objects or missing plural categories. Teams should therefore treat localisation queries as bug reports about internationalisation. A question about gender agreement in Portuguese may expose a data model that cannot support many languages. Fixing the model once is cheaper than forcing every translator to improvise around it forever.
+
+\section{Development and Discussion}
+Notifications show the plural problem in its purest form. English needs one and many; Portuguese needs agreement across noun, adjective, participle and sometimes verb. Você tem 1 nova mensagem, 2 novas mensagens and Nenhuma mensagem nova are three different sentences, not one sentence with numbers swapped. Zero deserves editorial thought. Nenhuma mensagem nova sounds human; 0 novas mensagens sounds like a counter wearing a sentence costume. Good localisation chooses forms by intent. A badge may show a number alone. A notification should speak. String design must therefore allow translators to supply variants keyed to plural categories and to rewrite zero as absence rather than arithmetic.
+
+Counters and selection states multiply agreement targets. Itens selecionados, fotos selecionadas, arquivos selecionados and pastas selecionadas differ by noun gender. If the object noun itself is a variable, adjectives cannot be fixed in the string. Solutions include repeating the noun inside each variant, restructuring to avoid adjectives, or supplying gender metadata with object types. Evitar particípios pode salvar a gramática e matar a naturalidade. A interface that always says Seleção: 3 itens avoids agreement by sounding like a warehouse label. Sometimes that is right for dense professional tools. Consumer products usually need warmer sentences, which means engineering must carry gender information instead of forcing translators into evasive fragments.
+
+Greetings and profile strings raise gender and respect. Bem-vindo and bem-vinda depend on the user, while bem-vindo(a) looks bureaucratic and bem-vindes belongs to inclusive language debates that products must decide consciously rather than accidentally. Names do not reliably reveal gender, and inferring gender from names can misgender users. Better design asks preference where relevant, uses neutral constructions such as Que bom ver você, or stores grammatical gender as a user setting with privacy care. The worst option is default masculine presented as universal. Portuguese users notice. A product that knows a user's name, purchases and location but not how to welcome her feels careless in a personal way.
+
+Formality policy must be decided before strings multiply. Brazilian Portuguese interfaces often use você with friendly imperatives, while European Portuguese may prefer infinitive constructions, omitted pronouns or more formal address depending on product and audience. Mixing tu, você and o senhor across screens creates a product with several personalities. Verb forms follow the choice: clica, clique, clicar and por favor clique are not interchangeable decorations. A voice guide should specify address, apology style, humour limits, diminutive use and terminology for core objects. Translators then apply policy consistently, and reviewers can judge deviations. Without policy, consistency tools merely enforce yesterday's improvisation.
+
+Permission dialogs combine grammar with trust. Permitir acesso às suas fotos, aos seus contatos and à sua localização require different contractions and possessives. Reusing one string with an object variable guarantees errors. The protocol therefore forbids concatenating translated fragments around variables unless grammar has been tested for every value. Full-sentence variants cost more strings and save user trust. The same rule applies to deletion confirmations, sharing dialogs and payment warnings, where misunderstanding has consequences beyond embarrassment. In high-stakes strings, clarity outranks string economy. A deleted photo cannot be restored by a translation memory discount.
+
+Error messages test blame and repair. English often says Something went wrong, a sentence that hides agency. Portuguese equivalents range from Algo deu errado to Ocorreu um erro and Não foi possível concluir. Each choice positions product and user differently. Messages that blame users for invalid input need particular care: Senha incorreta is factual, Você digitou a senha errada is accusatory, and Confira a senha e tente novamente guides repair. Localisation should translate recovery paths, not only failure labels. Numbers, dates and currency inside errors must follow Portuguese formats, with decimal commas and thousand separators that users can verify against bank statements and tickets.
+
+Text expansion and layout belong in grammar discussions. Portuguese strings often run longer than English, especially when agreement variants and polite forms are added. Buttons truncate, tabs wrap, notifications cut off the verb that carries meaning. Designers should reserve expansion space, allow two-line buttons where needed and test longest variants, not average ones. Character limits given to translators must reflect rendered layout, not spreadsheet convenience. A limit that forces abbreviation of agreement endings manufactures errors. Responsive design already adapts to screen sizes; it can adapt to language length when teams treat Portuguese as a design input rather than a final layer.
+
+Linguistic testing closes the protocol. Testers should render screens with zero, one, two and one thousand items; feminine, masculine and neutral names; short and long object names; Brazilian and European settings; and users who read with screen readers. Screenshots for translators should show variables in context, with notes explaining intent and limits. Bug reports should classify agreement errors as localisation defects with severity, not as cosmetic suggestions. Metrics should track rendered-message quality, not only string coverage. These practices extend Chesterman's people-centred view into product operations \cite{ref2} and give Pym's variant selection an engineering home \cite{ref1}. They also counter fluent anchoring by forcing eyes onto rendered Portuguese \cite{ref7}.
+
+Dates, times and numbers deserve a dedicated pass because they hide inside otherwise correct sentences. Portuguese uses day-month-year order, decimal commas, thousand points or spaces, and currency formats that place symbols and spacing by locale. A delivery message promising arrival on 03/04 may mean March or April across the Atlantic. A price rendered with English decimal points can look like a thousandfold error. Relative time strings such as há 2 horas, em 3 dias and ontem às 18h require plural and preposition care. Localisation testing should include calendar boundaries, leap years, time zones and large numbers, because users verify these details against tickets, statements and appointments.
+
+Accessibility tools read interface Portuguese aloud and expose grammar to the ear. Screen readers pronounce abbreviations, symbols and agreement errors that sighted users skim. Alt text, button labels and form instructions must therefore be localised as carefully as visible strings. A button labelled with an icon and English tooltip excludes Portuguese blind users from independent action. Form errors announced by screen readers need the same blame and repair care as visual errors. The protocol includes accessibility strings in term bases and rendered tests, with disabled Portuguese speakers as testers rather than as afterthoughts. Inclusion that stops at English is not inclusion.
+
+Games and entertainment software add character voice to interface grammar. Menus, tutorials, inventory screens and achievement notices must match the tone of dubbed or subtitled dialogue. A heroic game that addresses the player formally in menus and intimately in cutscenes breaks immersion. Item names with gender and plural variants affect inventory grammar across hundreds of objects. Localisation teams need character bibles, terminology databases and playtesting in Portuguese, not only string delivery. The protocol scales to games when variable typing includes items, quests, currencies and player titles, and when testers play rather than merely read spreadsheets.
+
+Enterprise software presents the opposite temptation: dense screens where fragments and abbreviations are defended as professional. Portuguese professionals still deserve agreement, consistent terminology and readable warnings. A dashboard counter, audit log or approval dialog that garbles plurals undermines confidence in data. Enterprise localisation should involve domain users who know Portuguese professional vocabulary for finance, health, law or engineering. Generic technology translation cannot supply that register. The protocol therefore pairs string design with subject-matter review for high-stakes domains, where a wrong term can misstate obligation, dosage, deadline or liability.
+
+Machine translation and generative drafting can help if governed. They can propose variants, flag agreement risks and generate edge-case test data. They cannot be trusted to approve rendered Portuguese without human review, because fluency hides variable failure. Teams should require models to output variant sets with variable explanations, then test those variants in interface. Post-editors need authority to rewrite string architecture, not only polish words. Contracts that pay by word discourage variant creation, since one English string may need six Portuguese sentences. Pricing models must therefore reward rendered quality rather than source-word counts. Otherwise the market pays for the exact failure it complains about.
+
+Search and sorting inside applications also depend on Portuguese language design. Users search without accents, with diminutives, with regional synonyms and with misspellings shaped by Portuguese phonetics. A search box localised only in its hint text will fail Portuguese queries that English stemming cannot handle. Sorting names with accents, particles and compound surnames requires locale rules. Autocomplete suggestions must agree in gender and number when they complete phrases. These features rarely appear in translation budgets, yet users experience them as language competence. The protocol extends string design to search behaviour, because an interface speaks through results as well as labels.
+
+Notifications outside the application carry the same grammar into email subject lines, text messages and lock screens. A push notification truncated after the count may lose the noun that gives it meaning. Email greetings that mishandle gender greet users in their inbox with carelessness. Text messages with English date formats create appointment confusion. Channels should share term bases, voice policy and rendered tests, while respecting length and privacy constraints of each medium. A notification that reveals sensitive object names on a lock screen is a privacy failure in any language. Portuguese localisation must therefore join channel design, not merely translate channel templates after campaigns are built.
+
+Analytics and experimentation can mislead when language quality varies. An A/B test comparing onboarding flows in Portuguese may measure translation clarity rather than design merit. Conversion differences between Brazilian and European users may reflect terminology mismatch instead of market preference. Teams should log locale, variant and string version in experiments, and review Portuguese copy before attributing results to user behaviour. Otherwise data will confidently optimise around linguistic defects. Grammar-aware design thus protects not only users but also the evidence managers use to decide.
+
+Onboarding flows concentrate every risk in a few screens. First impressions include greetings, permission requests, tutorial imperatives, progress counters and success messages. A new user who meets agreement errors during onboarding learns that Portuguese was an afterthought before learning the product. Tutorial steps that say toque, clique or selecione must match device and formality policy. Progress messages such as passo 2 de 5 need number handling that survives larger flows. Success messages that congratulate users must choose gender and tone carefully. Teams should localise onboarding with senior translators and test it with new Portuguese users, because retention decisions happen while grammar is forming trust.
+
+Customer support inherits interface grammar. Help articles, chatbots and support macros must use the same object names, button labels and error wording that users see on screen. When support Portuguese differs from interface Portuguese, users cannot follow instructions or describe problems. Chatbots trained on English intents may answer Portuguese questions with translated fragments that mishandle agreement and formality. Localisation should therefore extend term bases to support content and train support teams to report string defects they hear from users. Every support conversation in Portuguese is field research about whether the interface speaks clearly.
+
+Legal and consent strings inside applications need special care. Privacy choices, cookie notices, subscription renewals and data-deletion confirmations carry legal consequences in Portuguese jurisdictions. Grammar errors there create ambiguity about consent, price, renewal date and cancellation rights. Translators with legal competence should review these strings, and product teams should test comprehension with ordinary users. A consent button that users tap without understanding is not informed consent in any language. Portuguese clarity protects users and companies alike, because disputes often begin with sentences nobody tested aloud.
+
+\section{Conclusion}
+Software localisation into Portuguese succeeds when grammar is designed, not improvised. The objective of this article was to examine plurals, gender, formality and variables inside interface strings. The method analysed notifications, counters, greetings, permissions and errors by intent, variable type and agreement consequence. The result is a string-design protocol: type variables, supply plural and gender variants, forbid unsafe concatenation, set formality policy and test rendered screens with edge-case data. Evidence from equivalence theory, domestication critique and English-hub production shows that literal string translation manufactures visible bugs.
+
+The conclusion is that localisation quality is decided before translation begins. Therefore, developers should internationalise grammar, translators should receive context and screenshots, and product teams should fund linguistic testing in Brazilian and European Portuguese. This contribution extends translation theory into interface engineering, where a missing plural form is not a typo but a design defect. Users judge products by sentences addressed to them. Those sentences deserve engineering.
+
+Future work should audit real applications with rendered-data tests and compare error rates across string-design practices. Researchers could measure trust, task completion and support tickets when agreement errors are fixed. Such evidence would persuade product managers who treat grammar as polish. Until then, the simplest reform is available in every sprint. Insert one, zero, a woman's name and a feminine object into every Portuguese string before release. If the interface still speaks correctly, localisation has begun.
+
+That beginning should be visible to users. Release notes in Portuguese, support pages that match interface terminology, and correction of reported agreement errors all signal respect. Users who report linguistic bugs are offering free quality assurance; dismissing their reports as cosmetic teaches them to stop helping. Product teams should triage Portuguese grammar reports with severity based on trust and comprehension, fix them in the string system rather than by patching one screen, and thank reporters in correct Portuguese. Few gestures build loyalty faster than a product that learns to address its users properly.
+
+The final measure is simple. A Portuguese user should be able to use the product for a week without meeting a sentence that reveals English scaffolding. Counts should agree, greetings should respect, permissions should parse, errors should guide repair and dates should mean what they appear to mean. When that happens, localisation disappears into use, which is its highest achievement. The grammar inside the interface has become invisible because it was engineered with care.
+
+Managers sometimes ask for the cheapest Portuguese version that will not embarrass the company. The protocol reframes that request. Embarrassment is already a business cost, measured in ratings, churn, support contacts and screenshots that travel farther than advertisements. Grammar-aware string design is cheaper than repeated repair because variants, term bases and tests are built once and reused across releases. The expensive option is the apparently cheap one: late translation, fragment reuse and user discovery of errors. Portuguese users deserve the engineering respect already given to payment systems and security. Language is infrastructure. Build it that way.
+
+A final test can be run by any team before the next release. Choose the twenty most visible Portuguese screens. Render each with zero, one, two and many items, with feminine and masculine names, and with Brazilian and European settings. Read every sentence aloud. Fix the string system wherever a sentence breaks, rather than patching the screenshot. Repeat until the interface sounds like a competent Portuguese speaker who knows the user, respects the user and can count. That is localisation worthy of the name.
+
+\begin{table}[htbp]\centering\caption{String-design checks for Portuguese localisation Source: Protocol proposed in this article.}\begin{tabular}{lll}\toprule Variable & Risk & Design response \\ Count & Plural agreement & Supply singular, plural and zero variants \\ Person name & Gendered welcome & Neutral greeting or user preference \\ Object noun & Adjective agreement & Carry gender metadata or restructure \\ Permission object & Contractions and possessives & Full-sentence variants, no concatenation \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}S = I + V + G + T\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this article.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Pym, A. (2003). Redefining translation competence in an electronic age: In defence of a minimalist approach. \textit{Meta}. \href{https://doi.org/10.7202/008533ar}{https://doi.org/10.7202/008533ar}
+\bibitem{ref2} Chesterman, A. (2009). The name and nature of translator studies. \textit{Hermes: Journal of Language and Communication in Business}. \href{https://doi.org/10.7146/hjlcb.v22i42.96844}{https://doi.org/10.7146/hjlcb.v22i42.96844}
+\bibitem{ref3} Baker, M. (2018). In Other Words: A Coursebook on Translation. \textit{Routledge}. \href{https://doi.org/10.4324/9781315619187}{https://doi.org/10.4324/9781315619187}
+\bibitem{ref4} Munday, J. (2016). Introducing Translation Studies: Theories and Applications. \textit{Routledge}. \href{https://doi.org/10.4324/9781315691862}{https://doi.org/10.4324/9781315691862}
+\bibitem{ref5} Venuti, L. (2017). The Translator's Invisibility: A History of Translation. \textit{Routledge}. \href{https://doi.org/10.4324/9781315098746}{https://doi.org/10.4324/9781315098746}
+\bibitem{ref6} Bassnett, S. (2014). Translation Studies. \textit{Routledge}. \href{https://doi.org/10.4324/9781315837840}{https://doi.org/10.4324/9781315837840}
+\bibitem{ref7} Moorkens, J. (2018). Translators' perceptions of literary post-editing using statistical and neural machine translation. \textit{Translation Spaces}. \href{https://doi.org/10.1075/ts.18014.moo}{https://doi.org/10.1075/ts.18014.moo}
+\bibitem{ref8} Díaz-Cintas, J.; Hayes, L. (2023). Role reversal: An overview of audiovisual translation into English. \textit{Íkala, Revista de Lenguaje y Cultura}. \href{https://doi.org/10.17533/udea.ikala.v28n2a01}{https://doi.org/10.17533/udea.ikala.v28n2a01}
+\end{thebibliography}
+\end{document}

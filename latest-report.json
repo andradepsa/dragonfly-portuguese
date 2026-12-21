@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "bank-queue-chronicle-character-to-character-relay",
-      "title": "The Relay of Strangers: A Bank-Queue Chronicle Moving from Character to Character",
+      "slug": "school-lab-report-passive-voice-evidence-portuguese",
+      "title": "The Beaker Did It: Passive Voice and Evidence in the Portuguese School Lab Report",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "science-communication",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T10:34:47Z",
-      "published_long": "21 December 2026, 10:34 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how a chronicle of a bank queue can move from character to character without losing its single scene, its clock or its comic pressure. The method is a structured theoretical review of chronicle studies, narrative tense and anaphora, followed by a six-test protocol applied to a composite queue chronicle written for analysis. The result is a relay model in which each handover is carried by a shared object, a repeated gesture or a numbered ticket, so that focalisation changes while place and waiting time remain continuous. The conclusion is that the queue is not background but syntax: its order licenses the shifts, rations attention among strangers and turns bureaucratic delay into a portrait of a city. This contribution offers teachers of Portuguese a scaffold for reading chronicles through handovers, pronouns, verb tense and the small props that bind one life to the next in line.",
+      "published_at": "2026-12-21T11:08:19Z",
+      "published_long": "21 December 2026, 11:08 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how the Portuguese school lab report uses passive voice, nominalisation and measured hedging to turn classroom bench work into evidence that a stranger could check. The method is a structured theoretical review of science writing research, academic literacy and metadiscourse, joined to a six-step protocol applied to a composite lab report about heating water and recording temperature. The result is a framework of six features showing that passive constructions help only when agency, instruments and uncertainty remain recoverable from the text. The conclusion is that students should be taught to audit every passive sentence for its missing actor, because a lab report earns trust by showing who measured, with what, and how far the numbers can be believed. This contribution gives teachers a precise instrument for marking scientific Portuguese beyond neatness, memorised headings and copied conclusions, and it aligns Portuguese lessons with the reproducibility ethic that public science requires from every writer who asks strangers to believe measured claims.",
       "keywords": [
-        "bank queue chronicle",
-        "focalisation relay",
-        "Brazilian chronicle",
-        "anaphora",
-        "narrative tense"
+        "lab report",
+        "passive voice",
+        "scientific writing",
+        "evidence",
+        "Portuguese school genres"
       ],
-      "code": "7IgKkWpkuxTY",
+      "code": "C32aZzEc3TVo",
       "republished": true
     }
   ],
@@ -203,11 +203,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1070396,
+  "batch_inbox_bytes": 1072992,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-7IgKkWpkuxTY"
+    "Dragonfly-C32aZzEc3TVo"
   ]
 }

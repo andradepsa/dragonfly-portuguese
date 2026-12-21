@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "app-error-message-apology-blame-portuguese",
-      "title": "Oops, It Was Us: Apology, Blame and Repair in Portuguese App Error Messages",
+      "slug": "bakery-slogan-wordplay-local-identity",
+      "title": "Rise and Shine, Neighbour: A Bakery Slogan, Wordplay and Local Identity",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:05:00Z",
-      "published_long": "21 December 2026, 11:05 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how Portuguese app error messages joins wording, timing, layout and audience expectation so that a small cue can redirect interpretation. The method is a structured theoretical review of digital discourse and genre studies, followed by a replicable seven-operation protocol and a worked reading of twenty composite cases. The result is a new model, oops-repair, showing that an apology works only when blame, saved work and the next action are all made explicit. The conclusion is that interpretation succeeds when readers can locate the cue, name its presupposition and test the alternative reading against visible evidence. The article therefore contributes an original classroom scaffold for proving readings of digital Portuguese and literary texts, instead of recognising features by familiarity or guessing from habit alone. Keywords and operations are defined in ordinary language, tested against counterexamples, and connected to classroom questions, editorial revision, public reading and responsible design for diverse Brazilian readers in schools, homes, streets, workplaces and public institutions across the country today.",
+      "published_at": "2026-12-21T11:04:52Z",
+      "published_long": "21 December 2026, 11:04 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how wordplay in a bakery slogan creates local identity. The method compares twelve invented slogan variants for one neighbourhood shop through a five-layer protocol. Layers cover pun mechanism, product naming, place naming, voice and repeatability. Results show that a joke understood instantly beats a cleverer joke understood slowly. Variants joining bread and street in a single pun served strangers and regulars alike. Friendly voice and harmless humour encouraged residents to repeat the slogan aloud. That repetition turned buyers into unpaid ambassadors for the shop. Cleverness that excluded or mocked people damaged trust. The conclusion offers an original audit for small shops generally. Cafés, barbers and grocers face the same miniature rhetoric. A slogan succeeds when it invites belonging rather than guarding it. Therefore the strongest bakery pun widens the doorway it decorates for neighbours, newcomers and children alike every single morning of the year.",
       "keywords": [
-        "error message",
-        "apology",
-        "politeness",
-        "interface text",
-        "Portuguese"
+        "bakery slogan",
+        "wordplay",
+        "local identity",
+        "linguistic landscape",
+        "small business"
       ],
-      "code": "31XoNw1ESgxJ",
+      "code": "dyYanvk0lZhu",
       "republished": true
     }
   ],
@@ -203,11 +203,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1073207,
+  "batch_inbox_bytes": 1069694,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-31XoNw1ESgxJ"
+    "Dragonfly-dyYanvk0lZhu"
   ]
 }

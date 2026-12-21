@@ -1,268 +1,268 @@
 {
- "abstract": "The objective of this review is to explain how modalization works in a Portuguese weather forecast that says it may rain by late afternoon. The method combines linguistic analysis of modal verbs, adverbs and conditional clauses with evidence from research on verbal and numerical probability. Illustrative Portuguese forecast sentences are examined beside studies of how readers interpret chance, likelihood and uncertainty. The results show that a modal verb does not merely weaken a prediction. It marks possibility, limits commitment, invites preparation and leaves room for a dry evening without making the forecast false. Evidence also shows that words alone leave the size of the risk unclear, while numbers alone can hide the place, period and reference class. The conclusion is that careful reading joins modal form, probability, time window, location and practical stakes before deciding what to do. This contribution offers students and teachers a novel classroom framework for reading forecasts as calibrated claims rather than promises or guesses. Therefore modalization becomes a tool for scientific literacy, everyday planning and responsible communication under uncertainty.",
- "article_type": "review",
- "author": "Paulo Sérgio de Andrade",
- "classification": [
-  "BNCC EM13LP07",
-  "modalization",
-  "weather forecast discourse",
-  "epistemic modality"
- ],
- "declarations": {
-  "author_contributions": "The author conceived the review, selected and analysed the sources, constructed the illustrative examples and wrote and revised the article.",
-  "conflict_of_interest": "The author declares no conflict of interest.",
-  "data_availability": "All sources used are cited in the reference list and are publicly traceable through their DOIs or publisher records. No new dataset was generated.",
-  "ethics": "No human participants, animals or personal data were involved in this review article. Illustrative Portuguese forecast sentences were constructed for linguistic analysis and are not presented as corpus data.",
-  "funding": "No external funding was received for this article.",
-  "license": "CC BY 4.0"
- },
- "discipline": "Portuguese",
- "equations": [],
- "keywords": [
-  "modalization",
-  "weather forecasts",
-  "epistemic modality",
-  "portuguese language",
-  "probability communication",
-  "critical reading"
- ],
- "language": "en",
- "orcid": "0009-0007-6299-2008",
- "published_at": "2026-12-21T12:20:00Z",
- "references": [
-  {
-   "authors": "Corbari, A. T.",
-   "database": "scielo",
-   "doi": "10.1590/1982-4017-160106-3715",
-   "source": "Linguagem em (Dis)curso",
-   "source_site": "https://www.scielo.br/",
-   "title": "Modalizadores: a negociação em artigo de opinião",
-   "year": 2016
+  "abstract": "The objective of this review is to explain how modalization works in a Portuguese weather forecast that says it may rain by late afternoon. The method combines linguistic analysis of modal verbs, adverbs and conditional clauses with evidence from research on verbal and numerical probability. Illustrative Portuguese forecast sentences are examined beside studies of how readers interpret chance, likelihood and uncertainty. The results show that a modal verb does not merely weaken a prediction. It marks possibility, limits commitment, invites preparation and leaves room for a dry evening without making the forecast false. Evidence also shows that words alone leave the size of the risk unclear, while numbers alone can hide the place, period and reference class. The conclusion is that careful reading joins modal form, probability, time window, location and practical stakes before deciding what to do. This contribution offers students and teachers a novel classroom framework for reading forecasts as calibrated claims rather than promises or guesses. Therefore modalization becomes a tool for scientific literacy, everyday planning and responsible communication under uncertainty.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "BNCC EM13LP07",
+    "modalization",
+    "weather forecast discourse",
+    "epistemic modality"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the review, selected and analysed the sources, constructed the illustrative examples and wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly traceable through their DOIs or publisher records. No new dataset was generated.",
+    "ethics": "No human participants, animals or personal data were involved in this review article. Illustrative Portuguese forecast sentences were constructed for linguistic analysis and are not presented as corpus data.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
   },
-  {
-   "authors": "Palmer, F. R.",
-   "database": "cambridge university press",
-   "source": "Cambridge University Press",
-   "source_site": "https://www.cambridge.org/",
-   "title": "Mood and Modality",
-   "url": "https://www.cambridge.org/core/journals/language/article/abs/mood-and-modality-2nd-edn-by-f-r-palmer-cambridge-textbooks-in-linguistics-cambridge-cambridge-university-press-2001-pp-xxii-236-isbn-0521800358-23/0782F2A965DCA0E84E3DC2029050F622",
-   "year": 2001
-  },
-  {
-   "authors": "Martin, J. R.; White, P. R. R.",
-   "database": "springer",
-   "doi": "10.1057/9780230511910",
-   "source": "Palgrave Macmillan",
-   "source_site": "https://link.springer.com/",
-   "title": "The Language of Evaluation: Appraisal in English",
-   "year": 2005
-  },
-  {
-   "authors": "Hyland, K.",
-   "database": "oxford academic",
-   "doi": "10.1093/applin/17.4.433",
-   "source": "Applied Linguistics",
-   "source_site": "https://academic.oup.com/",
-   "title": "Writing without conviction? Hedging in science research articles",
-   "year": 1996
-  },
-  {
-   "authors": "Perna, C. B. L.; Ibaños, A. M. T.; Porto, M. M.",
-   "database": "scielo",
-   "doi": "10.1590/1982-4017-22-03-483-500",
-   "source": "Linguagem em (Dis)curso",
-   "source_site": "https://www.scielo.br/",
-   "title": "Poder e conseguir: um estudo sobre seus usos por aprendizes de português brasileiro",
-   "year": 2022
-  },
-  {
-   "authors": "Gigerenzer, G.; Hertwig, R.; van den Broek, E.; Fasolo, B.; Katsikopoulos, K. V.",
-   "database": "wiley",
-   "doi": "10.1111/j.1539-6924.2005.00608.x",
-   "source": "Risk Analysis",
-   "source_site": "https://onlinelibrary.wiley.com/",
-   "title": "A 30% chance of rain tomorrow: How does the public understand probabilistic weather forecasts?",
-   "year": 2005
-  },
-  {
-   "authors": "Budescu, D. V.; Broomell, S.; Por, H.-H.",
-   "database": "sage journals",
-   "doi": "10.1111/j.1467-9280.2009.02284.x",
-   "source": "Psychological Science",
-   "source_site": "https://journals.sagepub.com/",
-   "title": "Improving communication of uncertainty in the reports of the Intergovernmental Panel on Climate Change",
-   "year": 2009
-  },
-  {
-   "authors": "Juanchich, M.; Sirota, M.",
-   "database": "taylor francis",
-   "doi": "10.1080/13669877.2014.983945",
-   "source": "Journal of Risk Research",
-   "source_site": "https://www.tandfonline.com/",
-   "title": "How to improve people's interpretation of probabilities of precipitation",
-   "year": 2016
-  },
-  {
-   "authors": "Abraham, S.; Bartlett, R.; Standage, M.; Black, A.; Charlton-Perez, A.; McCloy, R.",
-   "database": "wiley",
-   "doi": "10.1002/met.1487",
-   "source": "Meteorological Applications",
-   "source_site": "https://onlinelibrary.wiley.com/",
-   "title": "Do location-specific forecasts pose a new challenge for communicating uncertainty?",
-   "year": 2015
-  },
-  {
-   "authors": "Lingard, L.",
-   "database": "springer",
-   "doi": "10.1007/s40037-019-00559-y",
-   "source": "Perspectives on Medical Education",
-   "source_site": "https://link.springer.com/",
-   "title": "The academic hedge Part I: Modal tuning in your research writing",
-   "year": 2020
-  },
-  {
-   "authors": "Chen, C.; He, Q.",
-   "database": "sage journals",
-   "doi": "10.1177/21582440241229809",
-   "source": "SAGE Open",
-   "source_site": "https://journals.sagepub.com/",
-   "title": "A corpus-based study of metaphor of modalization in English academic writing",
-   "year": 2024
-  },
-  {
-   "authors": "Dhami, M. K.; Mandel, D. R.",
-   "database": "elsevier",
-   "doi": "10.1016/j.tics.2022.03.002",
-   "source": "Trends in Cognitive Sciences",
-   "source_site": "https://www.sciencedirect.com/",
-   "title": "Communicating uncertainty using words and numbers",
-   "year": 2022
-  },
-  {
-   "authors": "Vaughn, C.; Sherman-Morris, K.; Brown, M.; Gutter, B.",
-   "database": "wiley",
-   "doi": "10.1002/met.2205",
-   "source": "Meteorological Applications",
-   "source_site": "https://onlinelibrary.wiley.com/",
-   "title": "That's not what my app says: Perceptions of accuracy, consistency, and trust in weather apps",
-   "year": 2024
-  },
-  {
-   "authors": "Mylne, K.",
-   "doi": "10.62998/bwjw5735",
-   "source": "Met Office Forecasting Research Technical Report",
-   "title": "Communicating probability forecasts: will people understand?",
-   "year": 2024
-  }
- ],
- "sections": [
-  {
-   "text": "A weather forecast can say pode chover no fim da tarde, meaning it may rain by late afternoon. The sentence sounds simple, almost too ordinary for close analysis. Yet its smallest verb carries the whole logic of the message. Pode does not announce rain as a settled fact. It opens a possible future while refusing to guarantee that future. A listener who hears only the noun chuva, or rain, may cancel an outdoor plan at once. A listener who notices the modal verb asks a better question. How likely is the rain, where might it fall, and during which hours should caution rise?\n\nThis review addresses that problem because modal choices are often taught as grammar labels rather than reading tools. Students may identify a verb form correctly and still misread the claim. They may treat possibility as certainty when a forecast disappoints them. They may also treat possibility as vagueness and ignore a useful warning. The gap is therefore practical as well as linguistic. A forecast joins language, probability, geography, timing and decision making in one short public text. Reading it well requires attention to every layer at once.\n\nResearch on modalizers in Brazilian school writing shows why this attention matters. Corbari studied opinion articles by secondary students and found epistemic and deontic markers negotiating belief, obligation and the relation with readers [1]. Expressions of possibility appeared through verbs such as poder and dever, adverbs such as talvez and provavelmente, and clauses such as é provável que [1]. Those forms are not decorative additions to a complete proposition. They position the speaker toward the proposition and guide how strongly a reader should hold it. The same positioning occurs when a forecaster chooses pode, deve, vai or certamente.\n\nConsider four constructed Portuguese variants for one late afternoon. Vai chover no fim da tarde presents rain as expected. Deve chover no fim da tarde suggests a strong inference from present signs. Pode chover no fim da tarde keeps rain possible without ranking it as probable. Talvez chova no fim da tarde places doubt near the centre of the message. Each version could accompany the same cloudy sky. Each version nevertheless asks for a different degree of preparation. An umbrella is cheap insurance in the third case. Moving an outdoor ceremony indoors may require stronger evidence.\n\nThe objective here is to connect these linguistic distinctions with evidence about uncertainty communication. The aim is not to turn a language lesson into meteorology. Nor is it to replace numerical forecasts with impressionistic talk about words. The contribution is a reading framework that keeps both dimensions visible. Modal form tells readers how a claim is held. Probability, place and time tell readers what exactly is being claimed. Practical stakes tell readers how much caution the claim deserves. This original synthesis can advance classroom work on expressive choices in everyday scientific genres.\n\nA forecast is also a promise-like speech act in public life. People plan journeys, harvests, matches, markets and school events around it. When rain fails to arrive, they may accuse the forecaster of error. When rain arrives without warning, they may accuse the forecaster of silence. Modalization helps manage that social risk honestly. It admits that the atmosphere is partly predictable and partly open. It also protects trust by avoiding certainty that the evidence cannot support. The ethical question is whether the chosen hedge informs action or merely protects the speaker.\n\nThat question gives the review its guiding tension. A hedge can be precise when it matches the evidence. A hedge can be evasive when it hides available numbers. A categorical statement can be clear when confidence is genuinely high. A categorical statement can be reckless when models disagree. Good reading therefore asks about calibration rather than style alone. Calibration means the strength of wording fits the strength and limits of knowledge. The sections that follow build that idea from modality theory, forecast research and classroom analysis.\n\nEveryday forecasts also reveal how language distributes attention across time. No fim da tarde narrows the day without naming a clock hour. That vagueness may suit a broadcast heard while cooking or commuting. It may frustrate a coach deciding whether to water a pitch. Temporal expressions therefore deserve the same scrutiny as modal verbs. Amanhã cedo, durante a noite and ao longo do dia frame different risks. A precise modal beside a fuzzy period still leaves planning uncertain. Readers should treat time wording as part of the claim.\n\nPlace expressions work in a similar way. Na capital, no litoral and em áreas isoladas draw different maps in the mind. A resident may hear a citywide warning as a street-level promise. A traveller may hear a regional possibility as irrelevant to one valley. Modal force interacts with those imagined maps. Pode chover em pontos isolados sounds weaker than pode chover na cidade. The verb stays constant while the spatial scope changes the practical meaning. Teaching modalization without scope would miss half the message.\n\nThere is also a democratic reason to study such sentences. Weather information supports safety, work, food production and mobility. People with fewer resources often have less room for planning errors. A vague forecast can cost a street vendor a day of income. An overconfident forecast can expose outdoor workers to storms. Clear uncertainty language is therefore a public good, not a stylistic luxury. Schools can teach students to demand clarity without demanding false certainty. That demand is a mature form of scientific citizenship.",
-   "title": "Introduction"
-  },
-  {
-   "text": "Modality concerns how speakers present a state of affairs as possible, necessary, permitted, desired or known. Palmer treats mood and modality as a broad grammatical domain across languages [2]. His account separates epistemic judgments about truth from deontic judgments about obligation and permission [2]. The distinction matters in Portuguese because one verb can cross both territories. Você pode sair means you may leave, a matter of permission. Pode chover means it may rain, a matter of epistemic possibility. Context, subject and verb meaning decide which reading is active. Weather subjects make the epistemic reading especially clear.\n\nEpistemic modality forms a scale rather than a simple yes or no switch. At one end, certamente choverá presents rain as beyond reasonable doubt. Near the middle, provavelmente choverá ranks rain above its absence. Lower down, pode chover leaves both outcomes genuinely open. Ainda é possível que não chova explicitly preserves the dry alternative. The scale is useful, although everyday words do not map onto fixed percentages. Probably for one speaker may mean sixty percent. For another speaker it may mean eighty percent. Teaching the scale should therefore include its imprecision.\n\nSystemic functional accounts add an interpersonal dimension to that scale. Martin and White describe appraisal resources through which speakers align, distance or open space for other voices [3]. Modal expressions belong to engagement because they show how a proposition enters dialogue with alternatives [3]. Pode chover entertains the rainy possibility without closing the dry one. Sem dúvida vai chover contracts the dialogue around one outcome. A forecast audience is thus invited into a stance, not merely handed data. Listeners can accept, discount or contest that stance using local signs.\n\nHedging research makes a similar point for academic claims. Hyland argues that hedges qualify categorical commitment and help claims gain acceptance with precision and caution [4]. A hedge is therefore not automatically a sign of weak thinking [4]. It can mark the exact boundary between evidence and inference. Weather language offers a public version of the same discipline. Forecasters hedge because observations and models rarely justify absolute claims about one street. Readers should ask whether the hedge is proportionate, not whether it exists.\n\nPortuguese modal verbs add polysemy that students must learn to sort. Perna, Ibaños and Porto examine poder and conseguir among learners of Brazilian Portuguese [5]. Their semantic and pragmatic discussion shows poder covering possibility, permission and ability, while conseguir leans toward achievement [5]. A sentence such as a nuvem pode descarregar chuva uses capacity-like possibility. A sentence such as pode chover uses epistemic possibility about an event. Dever also shifts between obligation and inference. Deve chover usually means it is likely to rain, not that rain owes anyone obedience.\n\nVerb mood and clause structure reinforce these meanings. Talvez chova uses the subjunctive after talvez, signalling doubt. É possível que chova embeds rain inside an explicit possibility clause. Se o vento mudar, pode chover makes rain depend on a condition. A previsão indica chuva atribui the claim to a forecasting source. Each construction redistributes responsibility among speaker, evidence and future. Some forms foreground the forecaster. Others hide the human judge behind an impersonal construction. Critical readers notice who is committing, and how much.\n\nExplicit modalization can also become metaphorical in Hallidayan terms. An implicit expression packs judgment inside the clause, as in pode chover. An explicit projecting clause brings judgment to the surface, as in é provável que chova. Portuguese also offers há chance de chuva, where chance becomes a noun. Such forms turn probability itself into the topic of the sentence. That move can sound objective even when the underlying judgment remains uncertain. Form alone never guarantees honesty, calibration or care.\n\nProbability communication research explains why wording needs numerical companions. Gigerenzer and colleagues asked pedestrians in five cities what a thirty percent chance of rain meant [6]. Only in New York did a majority choose the standard meteorological interpretation [6]. Many European respondents understood rain during thirty percent of the time or over thirty percent of the area [6]. The reference class was missing, so each listener supplied a different one. A modal verb without a number leaves even more room for private completion.\n\nBudescu, Broomell and Por found a related problem in climate assessment language [7]. Readers assigned numbers to verbal probability terms that differed significantly from the intended guidelines [7]. Even access to a conversion table did not remove the mismatch. Their result warns teachers against treating provavelmente as a transparent percentage. Words carry habits, emotions and context beyond any official scale. A classroom scale is a starting point for discussion, not a dictionary of exact values.\n\nJuanchich and Sirota tested interventions for interpreting probabilities of precipitation [8]. Across two studies with 1337 participants, most people in the United Kingdom and the United States interpreted the probability incorrectly [8]. Naming the reference class helped when the target area was explicit [8]. Verbal probability alone did not solve the problem. This finding supports a combined reading protocol. Students should identify the event, area, period and probability before judging the modal verb. Without those anchors, calibration talk floats free of the forecast.\n\nNegation adds another layer that students often overlook. Pode não chover keeps dry weather possible without promising it. Não deve chover suggests that rain is unlikely, yet not excluded. Não vai chover sounds much closer to a firm dry prediction. The position and choice of negative forms shift commitment in subtle ways. English translations can flatten those shifts into one flat phrase. Portuguese examples preserve contrasts that reward slow reading. A classroom chart should include negative variants beside affirmative ones.\n\nAspect and tense also colour modal meaning. Pode chover amanhã projects possibility into a future interval. Podia chover ontem reports a past possibility that may not have happened. Poderá chover sounds formal and slightly distant in many registers. Deve estar chovendo no centro infers present rain elsewhere. Each form locates the judging moment differently. Forecast reading requires separating observation time, issue time and valid time. Confusing those moments produces unfair judgments about forecast quality.\n\nEvidential expressions show where knowledge comes from. Segundo os modelos, pode chover attributes possibility to computational models. Pelas nuvens, deve chover grounds inference in visible signs. A defesa civil alerta para chuva forte invokes an institutional warning. These frames affect trust before the modal verb even appears. They also tell readers what kind of update to expect. Model guidance changes with new runs. Visual signs change within minutes. Institutional alerts follow thresholds and protocols.",
-   "title": "Theoretical Background"
-  },
-  {
-   "text": "This article is a narrative review and linguistic analysis, not a corpus study. The approach has five steps designed for transparency and classroom reuse. First, the selection criteria favoured recognized work on modality, hedging and uncertainty communication. Second, the search prioritized sources with stable identifiers and clear relevance to forecast reading. Third, inclusion required a direct link to modal meaning, probability interpretation or public weather information. Fourth, exclusion removed purely technical forecasting studies with no communication component. Fifth, the analysis compared linguistic categories with empirical findings about interpretation. Each step keeps the synthesis answerable to cited evidence.\n\nThe sample of Portuguese sentences was constructed for illustration. It centres on the variant pode chover no fim da tarde and controlled alternatives. Changing one element at a time makes modal force visible. Vai chover strengthens expectation. Deve chover adds inference. Talvez chova foregrounds doubt. Há sessenta por cento de chance de chuva adds a number. Pode chover em pontos isolados narrows the area. The method is comparative rather than statistical. No frequency claim is made about Brazilian media or everyday speech.\n\nThree questions guide the analysis of every variant. What degree of commitment does the modal form express? What information about probability, place and time remains missing? What action would a reasonable reader take under different stakes? These questions separate grammar, information and decision. A sentence can be grammatically cautious yet practically useless. A sentence can be numerically rich yet socially misleading. A sentence can be brief and still sufficient for carrying an umbrella. Quality depends on the fit among claim, evidence and use.\n\nThe review protocol also distinguishes four kinds of uncertainty. Aleatory uncertainty comes from variability in the atmosphere itself. Epistemic uncertainty comes from incomplete observations and model limits. Communicative uncertainty comes from ambiguous words, numbers and reference classes. Decision uncertainty comes from unknown costs of acting or waiting. Modalization directly marks the first two kinds. It can worsen the third kind when wording stays vague. It helps the fourth kind only when readers connect wording to consequences.\n\nSource comparison followed a simple coding scheme. Linguistic sources were coded for modal type, scale, stance and clause structure. Communication sources were coded for format, interpretation error and recommended remedy. Weather application sources were coded for trust, consistency and probability of precipitation. Educational implications were drawn only where both literatures pointed the same way. This procedure avoids borrowing a laboratory result as if it were a classroom law. It also avoids treating a grammar category as proof of reader behaviour.\n\nAbraham and colleagues provide a useful bridge between formats and public understanding [9]. Their street survey included 274 members of the public in the United Kingdom [9]. Correct interpretation of a thirty percent chance of rain remained low, while age and education mattered [9]. Participants also judged rainfall intensity words differently from official assessments. The study therefore supports attention to ordinary descriptors as well as percentages. Leve, moderada and forte need the same scrutiny as pode and provavelmente.\n\nLingard offers a compact account of epistemic modality for writers [10]. Modal auxiliaries, adverbs and lexical verbs place a claim along a spectrum from weak possibility to strong certainty [10]. That spectrum informed the ordering of Portuguese examples in this review. The transfer is analogical, since Portuguese and English modal systems differ. Still, the pedagogical principle travels well. Writers and forecasters tune commitment through small formal choices. Readers can learn to hear that tuning.\n\nLimitations must be stated plainly. Constructed examples cannot show how often each form appears in real forecasts. Brazilian Portuguese varies by region, register and medium. Television, radio, applications and social media package uncertainty differently. The cited experiments come largely from Europe and North America. Their findings may not transfer unchanged to Brazilian audiences. The review therefore proposes a framework for inquiry and teaching. It does not claim measured effects on Brazilian students.\n\nA stronger future design would combine corpus and reader data. Researchers could collect forecasts across one rainy season in several cities. They could code modal verbs, adverbs, percentages, areas and time windows. Students could then interpret matched variants and choose actions for scenarios. Comparing choices would show which forms change preparation. Interviews could reveal whether pode sounds cautious, evasive or reassuring. Such data would test the framework rather than merely illustrate it.\n\nChen and He provide the coding distinction between implicit and explicit modalization used later in this review [11]. Their corpus study of English academic writing separates modal expressions inside clauses from projecting clauses that state likelihood openly [11]. The distinction transfers cautiously to Portuguese forecast sentences. Pode chover is implicit because possibility rides on the auxiliary verb. É provável que chova is explicit because probability governs the whole clause. Coding both forms lets students see stance move across grammar. It also prevents a narrow focus on auxiliary verbs alone.\n\nThe analysis treated translation as an interpretive aid, not as equivalence. Each Portuguese example received a plain English gloss for accessibility. Glosses preserve modal force as far as English allows. They cannot reproduce every register or regional nuance. Where a gloss sounded stronger than the Portuguese, wording was softened. Where a gloss sounded weaker, the contrast was noted in discussion. This care matters because the article itself is written in English. Translation choices are part of the evidence presentation.\n\nQuality control followed the same spirit as the reading protocol. Every empirical claim was checked against its cited source. Every constructed example was labelled as illustrative rather than observed. Numbers were retained only where sources reported them directly. Interpretations beyond a source were phrased as implications, not findings. This separation protects readers from inflated certainty. It also models the calibrated stance that the article recommends for forecasters.",
-   "title": "Approach"
-  },
-  {
-   "text": "The central finding is that pode chover performs three jobs at once. It states a possible event, calibrates commitment and prompts low-cost preparation. Removing pode changes the speech act from warning to prediction. Replacing pode with vai raises the expected probability sharply. Replacing pode with talvez lowers confidence and may reduce action. The evidence from modality theory supports this reading [2]. Appraisal theory adds that the dry alternative remains dialogically alive [3]. Hedging research shows why that openness can be responsible rather than evasive [4].\n\nA second finding concerns missing anchors. Pode chover no fim da tarde gives a broad period but no probability or area. Late afternoon might mean fifteen hundred hours or eighteen hundred hours. Rain might mean a brief shower or a storm with flooding. The modal verb cannot repair those omissions. Gigerenzer and colleagues show that even a precise thirty percent figure invites competing reference classes [6]. A bare modal leaves the reference class wholly implicit. Readers fill the gap with memory, mood and recent weather.\n\nNumbers help, but numbers do not interpret themselves. Juanchich and Sirota found that explicit reference classes improved interpretation under specified conditions [8]. Their two studies involved 1337 participants, a substantial evidence base [8]. Abraham and colleagues surveyed 274 people and still found low correct interpretation [9]. These results indicate that format design matters as much as forecast accuracy. A percentage beside a map, period and plain-language explanation serves readers better. A percentage alone can become another opaque symbol.\n\nVerbal scales need similar support. Budescu and colleagues demonstrate that intended and received meanings of probability words diverge [7]. Dhami and Mandel review evidence that senders prefer verbal probabilities while recipients often prefer numbers for consequential decisions [12]. Their synthesis also warns that assigning numeric ranges to words does not fully cure misunderstanding [12]. The classroom implication is balanced. Teach provavelmente as stronger than possivelmente, but not as a fixed percentage. Then ask what number, area and period would make the claim checkable.\n\nWeather applications intensify both the promise and the problem. Vaughn, Sherman-Morris, Brown and Gutter surveyed public perceptions of accuracy, consistency and trust in weather applications [13]. Perceived accuracy and consistency were positively associated with trust [13]. Many participants did not judge a precipitation forecast inaccurate when rain fell nearby rather than at their location [13]. Some still misread probability of precipitation as intensity, total or duration [13]. An application icon with one cloud can therefore hide several distinct claims. Modal language in a notification could restore nuance, if space allows.\n\nMylne reviews evidence on communicating probability forecasts to the public [14]. The review concludes that people generally understand probabilistic information and decide better when it is presented appropriately [14]. Numerical probability beside a verbal or visual description helps different audiences [14]. This finding counters the lazy assumption that uncertainty must be hidden. It also reframes pode chover as an invitation to add information. The modal opens the uncertainty. The number, map and timing help readers use it.\n\nTable one in this article orders illustrative Portuguese forms by commitment. The ordering is pedagogical, not a measured probability scale. Certamente and sem dúvida sit near categorical assurance. Deve and provavelmente signal strong expectation. Pode and é possível keep the outcome open. Talvez and quem sabe foreground doubt. Improvável pushes rain toward the unlikely end without excluding it. Students should debate borderline cases rather than memorize rigid equivalents. Disagreement itself reveals how context tunes modal force.\n\nContext can move a form along that scale. After three days of storms, pode chover may sound like a serious warning. During a dry season, the same words may sound like distant hope. A dark sky visible through the window strengthens the claim. A clear horizon weakens it, whatever the application says. Speaker authority matters too. A meteorologist, a grandmother and a phone notification carry different credibility. Modal meaning is therefore compositional and situational at once.\n\nThe stakes of action complete the interpretation. Carrying an umbrella costs little, so a weak possibility justifies action. Postponing a wedding costs much more, so stronger evidence is needed. Farmers, pilots, builders and event organizers face different thresholds. A single forecast sentence cannot prescribe one response for all readers. Good communication separates the probability judgment from the decision rule. Readers then apply their own costs, risks and alternatives. This separation is a mark of respect for audience autonomy.\n\nClassroom work can make these distinctions tangible in one lesson. Students first underline every modal marker in a short forecast. They then rewrite the sentence with vai, deve, pode and talvez. Next, they add a percentage, a neighbourhood and a two-hour window. Finally, they choose actions for a picnic, a football match and a street market. Discussion shows how wording changes decisions even when the sky stays imaginary. Assessment can reward justification, not one supposedly correct choice. The exercise joins grammar, reading, mathematics and civic judgment.\n\nA further activity compares sources for the same afternoon. One source may show a cloud icon and forty percent. Another may say pancadas isoladas, meaning isolated showers. A third may warn of chuva forte em pontos da cidade. Students identify event, area, period, intensity and commitment in each version. They then write a responsible forecast for their school community. The rewrite must include one modal form and one explicit anchor. Peer readers test whether the sentence supports a sensible decision.\n\nCorbari reminds us that modalizers negotiate relations with interlocutors, not only truth values [1]. A school forecast that says pode chover, tragam guarda-chuva combines possibility with advice. The advice is deontic, while the rain claim is epistemic. Separating those layers prevents a common confusion. Students learn that a recommendation can be firm even when the event is uncertain. Indeed, firm advice often makes sense precisely because the event is uncertain. Preparation is the rational bridge between possibility and action.\n\nPerna and colleagues help teachers handle poder with precision [5]. Learners must distinguish permission, ability and epistemic possibility in context [5]. Weather sentences provide a clean epistemic case because rain has no permission to grant. Contrast with você pode entrar, meaning you may come in. Contrast also with ele pode correr rápido, meaning he can run fast. The same verb changes function with subject and situation. That contrast teaches grammar as meaning in use.\n\nChen and He show that explicit modal clauses can sound more objective [11]. É provável que chova places probability in the main clause. Há alta chance de chuva turns chance into a noun phrase. Such forms may suit formal bulletins and risk communication. They can also hide the judging subject behind abstraction. Students should ask who estimated the chance and from what evidence. Objectivity of form is not the same as quality of evidence.\n\nLingard places modal auxiliaries, adverbs and lexical verbs on one spectrum [10]. Portuguese teaching can adapt that spectrum without copying English categories. Auxiliaries include pode, deve and vai. Adverbs include talvez, provavelmente and certamente. Lexical verbs include indica, sugere and aponta in forecast reports. Nouns include chance, risco and possibilidade. A rich inventory prevents the lesson from shrinking to one verb. It also shows how genres recruit several resources together.\n\nThe results therefore support a five-part reading protocol. Identify the modal marker and its strength. Name the event and its intensity. Locate the area and time window. Find the probability or ask why none is given. Decide what preparation the stakes justify. Each step is simple enough for secondary students. Together, the steps transform a throwaway sentence into an evidence claim. They also give teachers observable behaviours to assess.\n\nThis protocol has limits that should not be hidden. It cannot verify a forecast against radar or model output. It cannot tell whether forty percent was well calibrated over a season. It cannot settle regional meanings of tarde, pancada or temporal. It should therefore accompany, not replace, science teaching about atmosphere and data. Language analysis reveals how a claim is presented. Meteorological evidence judges whether the claim deserved trust. Both literacies belong in the same classroom conversation.\n\nA worked example shows how the protocol changes a decision. Suppose a school fair begins at sixteen hundred hours on Saturday. The morning forecast says pode chover no fim da tarde. One organiser hears rain and wants to cancel immediately. Another hears mere possibility and wants to ignore the warning. The protocol slows both reactions down. The marker is pode, so commitment is moderate to weak. The event is rain, but intensity remains unspecified. The period is late afternoon, overlapping the fair. The area and probability are missing, so the team checks a detailed source. If the chance is thirty percent for isolated showers, tents and drainage may suffice. If the chance is eighty percent for storms, postponement becomes prudent. The modal sentence started the inquiry rather than ending it.\n\nA second example concerns agricultural work. A farmer hears deve chover amanhã and considers delaying pesticide application. The inference is strong, yet timing and amount still matter. Light rain after application may differ from heavy rain before it. Soil moisture, crop stage and product guidance shape the decision. Modal strength alone cannot choose the hour of work. The farmer needs probability, accumulation and window. Language literacy and technical literacy meet in that request. Neither replaces the other, and both protect livelihoods.\n\nA third example involves risk communication during severe weather. Pode haver alagamentos means flooding may occur in some places. The modal is weak, but the consequence is severe. Low probability combined with high impact can justify strong action. Residents near streams should not wait for categorical wording. Here calibration includes impact, not probability alone. Teachers should stress that a small chance of a grave event deserves attention. Conversely, a high chance of drizzle may require only a jacket. Decision quality depends on both dimensions together.\n\nThese examples expose a common classroom misconception. Students may rank sentences only by how certain they sound. Certainty ranking is necessary, but it is not sufficient. A responsible reader also ranks consequence, reversibility and cost. Cancelling a picnic is reversible in a way that ignoring a flood warning is not. Carrying an umbrella is cheap in a way that renting a hall is not. Modal analysis becomes richer when grammar meets practical reasoning. The forecast sentence is small, but the decision system around it is not.",
-   "title": "Development and Discussion"
-  },
-  {
-   "text": "The objective of this review was to explain modalization in a Portuguese weather forecast that says it may rain by late afternoon. The method joined linguistic analysis of modal verbs, adverbs and conditional clauses with evidence on verbal and numerical probability. The results show that a modal verb does more than weaken a prediction. It marks possibility, limits commitment, invites preparation and preserves the dry alternative. Words alone leave the size of risk unclear. Numbers alone can hide place, period and reference class. Careful reading therefore joins modal form, probability, time window, location and practical stakes.\n\nThis contribution offers a novel framework for students and teachers. It treats forecasts as calibrated claims rather than promises or guesses. It gives modalization a clear role in scientific literacy and everyday planning. It also supports responsible communication under uncertainty. A forecaster who says pode chover is not failing to decide. The forecaster is reporting an open future in honest language. Readers honour that honesty by asking for anchors and preparing proportionately. Therefore the small verb pode deserves serious attention. It teaches how language holds knowledge, doubt and action together.\n\nThe framework also clarifies what better forecasts could look like. A strong public forecast would pair modal wording with a number. It would name the area, period and expected intensity in plain terms. It would separate the probability judgment from recommended action. It would update visibly when models or observations change. Such design respects readers who differ in numeracy, language and resources. It avoids both false certainty and empty vagueness. Modalization then becomes part of transparent risk communication.\n\nFor teachers, the lesson sequence is deliberately modest. One sentence can sustain grammar analysis, probability discussion and decision practice. Students underline markers, rewrite variants and defend preparations. They compare sources and produce a forecast for a real school event. Assessment rewards attention to commitment, anchors and stakes. No expensive material or specialised software is required. A printed forecast, a map and a clock are enough to begin. The activity fits language classes while speaking to science and mathematics.\n\nFor researchers, several questions remain open. How do Brazilian audiences rank pode, deve and provavelmente numerically? Which formats help students interpret probability of precipitation correctly? How do regional expressions for showers and storms affect perceived risk? Do explicit clauses such as é provável que increase trust or merely sound formal? Corpus work could map real forecast wording across media and seasons. Reader studies could test whether the five-part protocol improves decisions. Those studies would move the framework from reasoned proposal to tested intervention.\n\nThe lasting point is simple enough for a classroom wall. Possibility is information, not the absence of information. Pode chover tells readers that the future has more than one branch. Good reading asks how wide each branch is, where it falls and what it would cost. Good teaching gives students language for those questions. Good forecasting answers them without pretending that uncertainty has vanished. In that shared discipline, modalization earns its place. It connects grammar to judgment, and judgment to care for everyday life.\n\nA final caution concerns the temptation to turn this protocol into a mechanical score. No checklist can replace local knowledge, updated observations or accountable expertise. A resident who knows which street floods first holds evidence that a regional sentence cannot contain. A teacher who knows which students walk home holds stakes that a percentage cannot express. The protocol should therefore open conversation rather than close it. Students can ask what the forecast omits and whose experience might complete the picture. They can also ask when a warning should be repeated, translated or made more accessible. Those questions widen modalization from grammar into public responsibility.\n\nThat widening is the deepest educational promise of the topic. A modal verb teaches that knowledge can be honest without being complete. It shows that doubt can be structured, shared and acted upon. It gives learners a way to challenge both exaggeration and dismissal. In a media environment full of categorical headlines, that skill travels far beyond weather. Health advice, economic forecasts, election polls and climate projections all use modal language. Readers who can calibrate pode chover are better prepared for those larger claims. The late-afternoon shower becomes a training ground for democratic judgment under uncertainty.",
-   "title": "Conclusion"
-  }
- ],
- "slug": "modalization-weather-forecasts-portuguese-language-review",
- "tables": [
-  {
-   "caption": "Illustrative Portuguese forecast forms ordered by strength of commitment to late-afternoon rain.",
-   "rows": [
-    [
-     "Portuguese form",
-     "English gloss",
-     "Commitment",
-     "Reader question"
-    ],
-    [
-     "certamente vai chover",
-     "it will certainly rain",
-     "Categorical",
-     "What evidence justifies certainty?"
-    ],
-    [
-     "deve chover",
-     "it is likely to rain",
-     "Strong inference",
-     "Which signs support the inference?"
-    ],
-    [
-     "provavelmente choverá",
-     "it will probably rain",
-     "Probable",
-     "What percentage is intended?"
-    ],
-    [
-     "pode chover",
-     "it may rain",
-     "Possible",
-     "How likely, where and when?"
-    ],
-    [
-     "talvez chova",
-     "perhaps it will rain",
-     "Doubtful possibility",
-     "Is preparation still worthwhile?"
-    ],
-    [
-     "é improvável que chova",
-     "rain is unlikely",
-     "Unlikely",
-     "What small risk remains?"
-    ]
-   ],
-   "source": "Examples constructed for this review; ordering is pedagogical and is not a measured probability scale."
-  },
-  {
-   "caption": "Five-part protocol for reading a modalized weather forecast before acting.",
-   "rows": [
-    [
-     "Step",
-     "Reader action",
-     "Purpose"
-    ],
-    [
-     "1. Marker",
-     "Identify the modal verb, adverb or clause",
-     "Gauge strength of commitment"
-    ],
-    [
-     "2. Event",
-     "Name rain type and intensity",
-     "Separate drizzle from storm risk"
-    ],
-    [
-     "3. Anchor",
-     "Locate area and time window",
-     "Fix the reference class"
-    ],
-    [
-     "4. Number",
-     "Find probability or note its absence",
-     "Test calibration of the wording"
-    ],
-    [
-     "5. Decision",
-     "Match preparation to practical stakes",
-     "Act proportionately under uncertainty"
-    ]
-   ],
-   "source": "Protocol proposed in this review from the cited modality and uncertainty-communication literature."
-  }
- ],
- "title": "It may rain by late afternoon: modalization in Portuguese weather forecasts"
+  "discipline": "Portuguese",
+  "equations": [],
+  "keywords": [
+    "modalization",
+    "weather forecasts",
+    "epistemic modality",
+    "portuguese language",
+    "probability communication",
+    "critical reading"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-21T12:20:00Z",
+  "references": [
+    {
+      "authors": "Corbari, A. T.",
+      "database": "scielo",
+      "doi": "10.1590/1982-4017-160106-3715",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://www.scielo.br/",
+      "title": "Modalizadores: a negociação em artigo de opinião",
+      "year": 2016
+    },
+    {
+      "authors": "Palmer, F. R.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mood and Modality",
+      "url": "https://www.cambridge.org/core/journals/language/article/abs/mood-and-modality-2nd-edn-by-f-r-palmer-cambridge-textbooks-in-linguistics-cambridge-cambridge-university-press-2001-pp-xxii-236-isbn-0521800358-23/0782F2A965DCA0E84E3DC2029050F622",
+      "year": 2001
+    },
+    {
+      "authors": "Martin, J. R.; White, P. R. R.",
+      "database": "springer",
+      "doi": "10.1057/9780230511910",
+      "source": "Palgrave Macmillan",
+      "source_site": "https://link.springer.com/",
+      "title": "The Language of Evaluation: Appraisal in English",
+      "year": 2005
+    },
+    {
+      "authors": "Hyland, K.",
+      "database": "oxford academic",
+      "doi": "10.1093/applin/17.4.433",
+      "source": "Applied Linguistics",
+      "source_site": "https://academic.oup.com/",
+      "title": "Writing without conviction? Hedging in science research articles",
+      "year": 1996
+    },
+    {
+      "authors": "Perna, C. B. L.; Ibaños, A. M. T.; Porto, M. M.",
+      "database": "scielo",
+      "doi": "10.1590/1982-4017-22-03-483-500",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://www.scielo.br/",
+      "title": "Poder e conseguir: um estudo sobre seus usos por aprendizes de português brasileiro",
+      "year": 2022
+    },
+    {
+      "authors": "Gigerenzer, G.; Hertwig, R.; van den Broek, E.; Fasolo, B.; Katsikopoulos, K. V.",
+      "database": "wiley",
+      "doi": "10.1111/j.1539-6924.2005.00608.x",
+      "source": "Risk Analysis",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "A 30% chance of rain tomorrow: How does the public understand probabilistic weather forecasts?",
+      "year": 2005
+    },
+    {
+      "authors": "Budescu, D. V.; Broomell, S.; Por, H.-H.",
+      "database": "sage journals",
+      "doi": "10.1111/j.1467-9280.2009.02284.x",
+      "source": "Psychological Science",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Improving communication of uncertainty in the reports of the Intergovernmental Panel on Climate Change",
+      "year": 2009
+    },
+    {
+      "authors": "Juanchich, M.; Sirota, M.",
+      "database": "taylor francis",
+      "doi": "10.1080/13669877.2014.983945",
+      "source": "Journal of Risk Research",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "How to improve people's interpretation of probabilities of precipitation",
+      "year": 2016
+    },
+    {
+      "authors": "Abraham, S.; Bartlett, R.; Standage, M.; Black, A.; Charlton-Perez, A.; McCloy, R.",
+      "database": "wiley",
+      "doi": "10.1002/met.1487",
+      "source": "Meteorological Applications",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Do location-specific forecasts pose a new challenge for communicating uncertainty?",
+      "year": 2015
+    },
+    {
+      "authors": "Lingard, L.",
+      "database": "springer",
+      "doi": "10.1007/s40037-019-00559-y",
+      "source": "Perspectives on Medical Education",
+      "source_site": "https://link.springer.com/",
+      "title": "The academic hedge Part I: Modal tuning in your research writing",
+      "year": 2020
+    },
+    {
+      "authors": "Chen, C.; He, Q.",
+      "database": "sage journals",
+      "doi": "10.1177/21582440241229809",
+      "source": "SAGE Open",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "A corpus-based study of metaphor of modalization in English academic writing",
+      "year": 2024
+    },
+    {
+      "authors": "Dhami, M. K.; Mandel, D. R.",
+      "database": "elsevier",
+      "doi": "10.1016/j.tics.2022.03.002",
+      "source": "Trends in Cognitive Sciences",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Communicating uncertainty using words and numbers",
+      "year": 2022
+    },
+    {
+      "authors": "Vaughn, C.; Sherman-Morris, K.; Brown, M.; Gutter, B.",
+      "database": "wiley",
+      "doi": "10.1002/met.2205",
+      "source": "Meteorological Applications",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "That's not what my app says: Perceptions of accuracy, consistency, and trust in weather apps",
+      "year": 2024
+    },
+    {
+      "authors": "Mylne, K.",
+      "doi": "10.62998/bwjw5735",
+      "source": "Met Office Forecasting Research Technical Report",
+      "title": "Communicating probability forecasts: will people understand?",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "text": "A weather forecast can say pode chover no fim da tarde, meaning it may rain by late afternoon. The sentence sounds simple, almost too ordinary for close analysis. Yet its smallest verb carries the whole logic of the message. Pode does not announce rain as a settled fact. It opens a possible future while refusing to guarantee that future. A listener who hears only the noun chuva, or rain, may cancel an outdoor plan at once. A listener who notices the modal verb asks a better question. How likely is the rain, where might it fall, and during which hours should caution rise?\n\nThis review addresses that problem because modal choices are often taught as grammar labels rather than reading tools. Students may identify a verb form correctly and still misread the claim. They may treat possibility as certainty when a forecast disappoints them. They may also treat possibility as vagueness and ignore a useful warning. The gap is therefore practical as well as linguistic. A forecast joins language, probability, geography, timing and decision making in one short public text. Reading it well requires attention to every layer at once.\n\nResearch on modalizers in Brazilian school writing shows why this attention matters. Corbari studied opinion articles by secondary students and found epistemic and deontic markers negotiating belief, obligation and the relation with readers [1]. Expressions of possibility appeared through verbs such as poder and dever, adverbs such as talvez and provavelmente, and clauses such as é provável que [1]. Those forms are not decorative additions to a complete proposition. They position the speaker toward the proposition and guide how strongly a reader should hold it. The same positioning occurs when a forecaster chooses pode, deve, vai or certamente.\n\nConsider four constructed Portuguese variants for one late afternoon. Vai chover no fim da tarde presents rain as expected. Deve chover no fim da tarde suggests a strong inference from present signs. Pode chover no fim da tarde keeps rain possible without ranking it as probable. Talvez chova no fim da tarde places doubt near the centre of the message. Each version could accompany the same cloudy sky. Each version nevertheless asks for a different degree of preparation. An umbrella is cheap insurance in the third case. Moving an outdoor ceremony indoors may require stronger evidence.\n\nThe objective here is to connect these linguistic distinctions with evidence about uncertainty communication. The aim is not to turn a language lesson into meteorology. Nor is it to replace numerical forecasts with impressionistic talk about words. The contribution is a reading framework that keeps both dimensions visible. Modal form tells readers how a claim is held. Probability, place and time tell readers what exactly is being claimed. Practical stakes tell readers how much caution the claim deserves. This original synthesis can advance classroom work on expressive choices in everyday scientific genres.\n\nA forecast is also a promise-like speech act in public life. People plan journeys, harvests, matches, markets and school events around it. When rain fails to arrive, they may accuse the forecaster of error. When rain arrives without warning, they may accuse the forecaster of silence. Modalization helps manage that social risk honestly. It admits that the atmosphere is partly predictable and partly open. It also protects trust by avoiding certainty that the evidence cannot support. The ethical question is whether the chosen hedge informs action or merely protects the speaker.\n\nThat question gives the review its guiding tension. A hedge can be precise when it matches the evidence. A hedge can be evasive when it hides available numbers. A categorical statement can be clear when confidence is genuinely high. A categorical statement can be reckless when models disagree. Good reading therefore asks about calibration rather than style alone. Calibration means the strength of wording fits the strength and limits of knowledge. The sections that follow build that idea from modality theory, forecast research and classroom analysis.\n\nEveryday forecasts also reveal how language distributes attention across time. No fim da tarde narrows the day without naming a clock hour. That vagueness may suit a broadcast heard while cooking or commuting. It may frustrate a coach deciding whether to water a pitch. Temporal expressions therefore deserve the same scrutiny as modal verbs. Amanhã cedo, durante a noite and ao longo do dia frame different risks. A precise modal beside a fuzzy period still leaves planning uncertain. Readers should treat time wording as part of the claim.\n\nPlace expressions work in a similar way. Na capital, no litoral and em áreas isoladas draw different maps in the mind. A resident may hear a citywide warning as a street-level promise. A traveller may hear a regional possibility as irrelevant to one valley. Modal force interacts with those imagined maps. Pode chover em pontos isolados sounds weaker than pode chover na cidade. The verb stays constant while the spatial scope changes the practical meaning. Teaching modalization without scope would miss half the message.\n\nThere is also a democratic reason to study such sentences. Weather information supports safety, work, food production and mobility. People with fewer resources often have less room for planning errors. A vague forecast can cost a street vendor a day of income. An overconfident forecast can expose outdoor workers to storms. Clear uncertainty language is therefore a public good, not a stylistic luxury. Schools can teach students to demand clarity without demanding false certainty. That demand is a mature form of scientific citizenship.",
+      "title": "Introduction"
+    },
+    {
+      "text": "Modality concerns how speakers present a state of affairs as possible, necessary, permitted, desired or known. Palmer treats mood and modality as a broad grammatical domain across languages [2]. His account separates epistemic judgments about truth from deontic judgments about obligation and permission [2]. The distinction matters in Portuguese because one verb can cross both territories. Você pode sair means you may leave, a matter of permission. Pode chover means it may rain, a matter of epistemic possibility. Context, subject and verb meaning decide which reading is active. Weather subjects make the epistemic reading especially clear.\n\nEpistemic modality forms a scale rather than a simple yes or no switch. At one end, certamente choverá presents rain as beyond reasonable doubt. Near the middle, provavelmente choverá ranks rain above its absence. Lower down, pode chover leaves both outcomes genuinely open. Ainda é possível que não chova explicitly preserves the dry alternative. The scale is useful, although everyday words do not map onto fixed percentages. Probably for one speaker may mean sixty percent. For another speaker it may mean eighty percent. Teaching the scale should therefore include its imprecision.\n\nSystemic functional accounts add an interpersonal dimension to that scale. Martin and White describe appraisal resources through which speakers align, distance or open space for other voices [3]. Modal expressions belong to engagement because they show how a proposition enters dialogue with alternatives [3]. Pode chover entertains the rainy possibility without closing the dry one. Sem dúvida vai chover contracts the dialogue around one outcome. A forecast audience is thus invited into a stance, not merely handed data. Listeners can accept, discount or contest that stance using local signs.\n\nHedging research makes a similar point for academic claims. Hyland argues that hedges qualify categorical commitment and help claims gain acceptance with precision and caution [4]. A hedge is therefore not automatically a sign of weak thinking [4]. It can mark the exact boundary between evidence and inference. Weather language offers a public version of the same discipline. Forecasters hedge because observations and models rarely justify absolute claims about one street. Readers should ask whether the hedge is proportionate, not whether it exists.\n\nPortuguese modal verbs add polysemy that students must learn to sort. Perna, Ibaños and Porto examine poder and conseguir among learners of Brazilian Portuguese [5]. Their semantic and pragmatic discussion shows poder covering possibility, permission and ability, while conseguir leans toward achievement [5]. A sentence such as a nuvem pode descarregar chuva uses capacity-like possibility. A sentence such as pode chover uses epistemic possibility about an event. Dever also shifts between obligation and inference. Deve chover usually means it is likely to rain, not that rain owes anyone obedience.\n\nVerb mood and clause structure reinforce these meanings. Talvez chova uses the subjunctive after talvez, signalling doubt. É possível que chova embeds rain inside an explicit possibility clause. Se o vento mudar, pode chover makes rain depend on a condition. A previsão indica chuva atribui the claim to a forecasting source. Each construction redistributes responsibility among speaker, evidence and future. Some forms foreground the forecaster. Others hide the human judge behind an impersonal construction. Critical readers notice who is committing, and how much.\n\nExplicit modalization can also become metaphorical in Hallidayan terms. An implicit expression packs judgment inside the clause, as in pode chover. An explicit projecting clause brings judgment to the surface, as in é provável que chova. Portuguese also offers há chance de chuva, where chance becomes a noun. Such forms turn probability itself into the topic of the sentence. That move can sound objective even when the underlying judgment remains uncertain. Form alone never guarantees honesty, calibration or care.\n\nProbability communication research explains why wording needs numerical companions. Gigerenzer and colleagues asked pedestrians in five cities what a thirty percent chance of rain meant [6]. Only in New York did a majority choose the standard meteorological interpretation [6]. Many European respondents understood rain during thirty percent of the time or over thirty percent of the area [6]. The reference class was missing, so each listener supplied a different one. A modal verb without a number leaves even more room for private completion.\n\nBudescu, Broomell and Por found a related problem in climate assessment language [7]. Readers assigned numbers to verbal probability terms that differed significantly from the intended guidelines [7]. Even access to a conversion table did not remove the mismatch. Their result warns teachers against treating provavelmente as a transparent percentage. Words carry habits, emotions and context beyond any official scale. A classroom scale is a starting point for discussion, not a dictionary of exact values.\n\nJuanchich and Sirota tested interventions for interpreting probabilities of precipitation [8]. Across two studies with 1337 participants, most people in the United Kingdom and the United States interpreted the probability incorrectly [8]. Naming the reference class helped when the target area was explicit [8]. Verbal probability alone did not solve the problem. This finding supports a combined reading protocol. Students should identify the event, area, period and probability before judging the modal verb. Without those anchors, calibration talk floats free of the forecast.\n\nNegation adds another layer that students often overlook. Pode não chover keeps dry weather possible without promising it. Não deve chover suggests that rain is unlikely, yet not excluded. Não vai chover sounds much closer to a firm dry prediction. The position and choice of negative forms shift commitment in subtle ways. English translations can flatten those shifts into one flat phrase. Portuguese examples preserve contrasts that reward slow reading. A classroom chart should include negative variants beside affirmative ones.\n\nAspect and tense also colour modal meaning. Pode chover amanhã projects possibility into a future interval. Podia chover ontem reports a past possibility that may not have happened. Poderá chover sounds formal and slightly distant in many registers. Deve estar chovendo no centro infers present rain elsewhere. Each form locates the judging moment differently. Forecast reading requires separating observation time, issue time and valid time. Confusing those moments produces unfair judgments about forecast quality.\n\nEvidential expressions show where knowledge comes from. Segundo os modelos, pode chover attributes possibility to computational models. Pelas nuvens, deve chover grounds inference in visible signs. A defesa civil alerta para chuva forte invokes an institutional warning. These frames affect trust before the modal verb even appears. They also tell readers what kind of update to expect. Model guidance changes with new runs. Visual signs change within minutes. Institutional alerts follow thresholds and protocols.",
+      "title": "Theoretical Background"
+    },
+    {
+      "text": "This article is a narrative review and linguistic analysis, not a corpus study. The approach has five steps designed for transparency and classroom reuse. First, the selection criteria favoured recognized work on modality, hedging and uncertainty communication. Second, the search prioritized sources with stable identifiers and clear relevance to forecast reading. Third, inclusion required a direct link to modal meaning, probability interpretation or public weather information. Fourth, exclusion removed purely technical forecasting studies with no communication component. Fifth, the analysis compared linguistic categories with empirical findings about interpretation. Each step keeps the synthesis answerable to cited evidence.\n\nThe sample of Portuguese sentences was constructed for illustration. It centres on the variant pode chover no fim da tarde and controlled alternatives. Changing one element at a time makes modal force visible. Vai chover strengthens expectation. Deve chover adds inference. Talvez chova foregrounds doubt. Há sessenta por cento de chance de chuva adds a number. Pode chover em pontos isolados narrows the area. The method is comparative rather than statistical. No frequency claim is made about Brazilian media or everyday speech.\n\nThree questions guide the analysis of every variant. What degree of commitment does the modal form express? What information about probability, place and time remains missing? What action would a reasonable reader take under different stakes? These questions separate grammar, information and decision. A sentence can be grammatically cautious yet practically useless. A sentence can be numerically rich yet socially misleading. A sentence can be brief and still sufficient for carrying an umbrella. Quality depends on the fit among claim, evidence and use.\n\nThe review protocol also distinguishes four kinds of uncertainty. Aleatory uncertainty comes from variability in the atmosphere itself. Epistemic uncertainty comes from incomplete observations and model limits. Communicative uncertainty comes from ambiguous words, numbers and reference classes. Decision uncertainty comes from unknown costs of acting or waiting. Modalization directly marks the first two kinds. It can worsen the third kind when wording stays vague. It helps the fourth kind only when readers connect wording to consequences.\n\nSource comparison followed a simple coding scheme. Linguistic sources were coded for modal type, scale, stance and clause structure. Communication sources were coded for format, interpretation error and recommended remedy. Weather application sources were coded for trust, consistency and probability of precipitation. Educational implications were drawn only where both literatures pointed the same way. This procedure avoids borrowing a laboratory result as if it were a classroom law. It also avoids treating a grammar category as proof of reader behaviour.\n\nAbraham and colleagues provide a useful bridge between formats and public understanding [9]. Their street survey included 274 members of the public in the United Kingdom [9]. Correct interpretation of a thirty percent chance of rain remained low, while age and education mattered [9]. Participants also judged rainfall intensity words differently from official assessments. The study therefore supports attention to ordinary descriptors as well as percentages. Leve, moderada and forte need the same scrutiny as pode and provavelmente.\n\nLingard offers a compact account of epistemic modality for writers [10]. Modal auxiliaries, adverbs and lexical verbs place a claim along a spectrum from weak possibility to strong certainty [10]. That spectrum informed the ordering of Portuguese examples in this review. The transfer is analogical, since Portuguese and English modal systems differ. Still, the pedagogical principle travels well. Writers and forecasters tune commitment through small formal choices. Readers can learn to hear that tuning.\n\nLimitations must be stated plainly. Constructed examples cannot show how often each form appears in real forecasts. Brazilian Portuguese varies by region, register and medium. Television, radio, applications and social media package uncertainty differently. The cited experiments come largely from Europe and North America. Their findings may not transfer unchanged to Brazilian audiences. The review therefore proposes a framework for inquiry and teaching. It does not claim measured effects on Brazilian students.\n\nA stronger future design would combine corpus and reader data. Researchers could collect forecasts across one rainy season in several cities. They could code modal verbs, adverbs, percentages, areas and time windows. Students could then interpret matched variants and choose actions for scenarios. Comparing choices would show which forms change preparation. Interviews could reveal whether pode sounds cautious, evasive or reassuring. Such data would test the framework rather than merely illustrate it.\n\nChen and He provide the coding distinction between implicit and explicit modalization used later in this review [11]. Their corpus study of English academic writing separates modal expressions inside clauses from projecting clauses that state likelihood openly [11]. The distinction transfers cautiously to Portuguese forecast sentences. Pode chover is implicit because possibility rides on the auxiliary verb. É provável que chova is explicit because probability governs the whole clause. Coding both forms lets students see stance move across grammar. It also prevents a narrow focus on auxiliary verbs alone.\n\nThe analysis treated translation as an interpretive aid, not as equivalence. Each Portuguese example received a plain English gloss for accessibility. Glosses preserve modal force as far as English allows. They cannot reproduce every register or regional nuance. Where a gloss sounded stronger than the Portuguese, wording was softened. Where a gloss sounded weaker, the contrast was noted in discussion. This care matters because the article itself is written in English. Translation choices are part of the evidence presentation.\n\nQuality control followed the same spirit as the reading protocol. Every empirical claim was checked against its cited source. Every constructed example was labelled as illustrative rather than observed. Numbers were retained only where sources reported them directly. Interpretations beyond a source were phrased as implications, not findings. This separation protects readers from inflated certainty. It also models the calibrated stance that the article recommends for forecasters.",
+      "title": "Approach"
+    },
+    {
+      "text": "The central finding is that pode chover performs three jobs at once. It states a possible event, calibrates commitment and prompts low-cost preparation. Removing pode changes the speech act from warning to prediction. Replacing pode with vai raises the expected probability sharply. Replacing pode with talvez lowers confidence and may reduce action. The evidence from modality theory supports this reading [2]. Appraisal theory adds that the dry alternative remains dialogically alive [3]. Hedging research shows why that openness can be responsible rather than evasive [4].\n\nA second finding concerns missing anchors. Pode chover no fim da tarde gives a broad period but no probability or area. Late afternoon might mean fifteen hundred hours or eighteen hundred hours. Rain might mean a brief shower or a storm with flooding. The modal verb cannot repair those omissions. Gigerenzer and colleagues show that even a precise thirty percent figure invites competing reference classes [6]. A bare modal leaves the reference class wholly implicit. Readers fill the gap with memory, mood and recent weather.\n\nNumbers help, but numbers do not interpret themselves. Juanchich and Sirota found that explicit reference classes improved interpretation under specified conditions [8]. Their two studies involved 1337 participants, a substantial evidence base [8]. Abraham and colleagues surveyed 274 people and still found low correct interpretation [9]. These results indicate that format design matters as much as forecast accuracy. A percentage beside a map, period and plain-language explanation serves readers better. A percentage alone can become another opaque symbol.\n\nVerbal scales need similar support. Budescu and colleagues demonstrate that intended and received meanings of probability words diverge [7]. Dhami and Mandel review evidence that senders prefer verbal probabilities while recipients often prefer numbers for consequential decisions [12]. Their synthesis also warns that assigning numeric ranges to words does not fully cure misunderstanding [12]. The classroom implication is balanced. Teach provavelmente as stronger than possivelmente, but not as a fixed percentage. Then ask what number, area and period would make the claim checkable.\n\nWeather applications intensify both the promise and the problem. Vaughn, Sherman-Morris, Brown and Gutter surveyed public perceptions of accuracy, consistency and trust in weather applications [13]. Perceived accuracy and consistency were positively associated with trust [13]. Many participants did not judge a precipitation forecast inaccurate when rain fell nearby rather than at their location [13]. Some still misread probability of precipitation as intensity, total or duration [13]. An application icon with one cloud can therefore hide several distinct claims. Modal language in a notification could restore nuance, if space allows.\n\nMylne reviews evidence on communicating probability forecasts to the public [14]. The review concludes that people generally understand probabilistic information and decide better when it is presented appropriately [14]. Numerical probability beside a verbal or visual description helps different audiences [14]. This finding counters the lazy assumption that uncertainty must be hidden. It also reframes pode chover as an invitation to add information. The modal opens the uncertainty. The number, map and timing help readers use it.\n\nTable one in this article orders illustrative Portuguese forms by commitment. The ordering is pedagogical, not a measured probability scale. Certamente and sem dúvida sit near categorical assurance. Deve and provavelmente signal strong expectation. Pode and é possível keep the outcome open. Talvez and quem sabe foreground doubt. Improvável pushes rain toward the unlikely end without excluding it. Students should debate borderline cases rather than memorize rigid equivalents. Disagreement itself reveals how context tunes modal force.\n\nContext can move a form along that scale. After three days of storms, pode chover may sound like a serious warning. During a dry season, the same words may sound like distant hope. A dark sky visible through the window strengthens the claim. A clear horizon weakens it, whatever the application says. Speaker authority matters too. A meteorologist, a grandmother and a phone notification carry different credibility. Modal meaning is therefore compositional and situational at once.\n\nThe stakes of action complete the interpretation. Carrying an umbrella costs little, so a weak possibility justifies action. Postponing a wedding costs much more, so stronger evidence is needed. Farmers, pilots, builders and event organizers face different thresholds. A single forecast sentence cannot prescribe one response for all readers. Good communication separates the probability judgment from the decision rule. Readers then apply their own costs, risks and alternatives. This separation is a mark of respect for audience autonomy.\n\nClassroom work can make these distinctions tangible in one lesson. Students first underline every modal marker in a short forecast. They then rewrite the sentence with vai, deve, pode and talvez. Next, they add a percentage, a neighbourhood and a two-hour window. Finally, they choose actions for a picnic, a football match and a street market. Discussion shows how wording changes decisions even when the sky stays imaginary. Assessment can reward justification, not one supposedly correct choice. The exercise joins grammar, reading, mathematics and civic judgment.\n\nA further activity compares sources for the same afternoon. One source may show a cloud icon and forty percent. Another may say pancadas isoladas, meaning isolated showers. A third may warn of chuva forte em pontos da cidade. Students identify event, area, period, intensity and commitment in each version. They then write a responsible forecast for their school community. The rewrite must include one modal form and one explicit anchor. Peer readers test whether the sentence supports a sensible decision.\n\nCorbari reminds us that modalizers negotiate relations with interlocutors, not only truth values [1]. A school forecast that says pode chover, tragam guarda-chuva combines possibility with advice. The advice is deontic, while the rain claim is epistemic. Separating those layers prevents a common confusion. Students learn that a recommendation can be firm even when the event is uncertain. Indeed, firm advice often makes sense precisely because the event is uncertain. Preparation is the rational bridge between possibility and action.\n\nPerna and colleagues help teachers handle poder with precision [5]. Learners must distinguish permission, ability and epistemic possibility in context [5]. Weather sentences provide a clean epistemic case because rain has no permission to grant. Contrast with você pode entrar, meaning you may come in. Contrast also with ele pode correr rápido, meaning he can run fast. The same verb changes function with subject and situation. That contrast teaches grammar as meaning in use.\n\nChen and He show that explicit modal clauses can sound more objective [11]. É provável que chova places probability in the main clause. Há alta chance de chuva turns chance into a noun phrase. Such forms may suit formal bulletins and risk communication. They can also hide the judging subject behind abstraction. Students should ask who estimated the chance and from what evidence. Objectivity of form is not the same as quality of evidence.\n\nLingard places modal auxiliaries, adverbs and lexical verbs on one spectrum [10]. Portuguese teaching can adapt that spectrum without copying English categories. Auxiliaries include pode, deve and vai. Adverbs include talvez, provavelmente and certamente. Lexical verbs include indica, sugere and aponta in forecast reports. Nouns include chance, risco and possibilidade. A rich inventory prevents the lesson from shrinking to one verb. It also shows how genres recruit several resources together.\n\nThe results therefore support a five-part reading protocol. Identify the modal marker and its strength. Name the event and its intensity. Locate the area and time window. Find the probability or ask why none is given. Decide what preparation the stakes justify. Each step is simple enough for secondary students. Together, the steps transform a throwaway sentence into an evidence claim. They also give teachers observable behaviours to assess.\n\nThis protocol has limits that should not be hidden. It cannot verify a forecast against radar or model output. It cannot tell whether forty percent was well calibrated over a season. It cannot settle regional meanings of tarde, pancada or temporal. It should therefore accompany, not replace, science teaching about atmosphere and data. Language analysis reveals how a claim is presented. Meteorological evidence judges whether the claim deserved trust. Both literacies belong in the same classroom conversation.\n\nA worked example shows how the protocol changes a decision. Suppose a school fair begins at sixteen hundred hours on Saturday. The morning forecast says pode chover no fim da tarde. One organiser hears rain and wants to cancel immediately. Another hears mere possibility and wants to ignore the warning. The protocol slows both reactions down. The marker is pode, so commitment is moderate to weak. The event is rain, but intensity remains unspecified. The period is late afternoon, overlapping the fair. The area and probability are missing, so the team checks a detailed source. If the chance is thirty percent for isolated showers, tents and drainage may suffice. If the chance is eighty percent for storms, postponement becomes prudent. The modal sentence started the inquiry rather than ending it.\n\nA second example concerns agricultural work. A farmer hears deve chover amanhã and considers delaying pesticide application. The inference is strong, yet timing and amount still matter. Light rain after application may differ from heavy rain before it. Soil moisture, crop stage and product guidance shape the decision. Modal strength alone cannot choose the hour of work. The farmer needs probability, accumulation and window. Language literacy and technical literacy meet in that request. Neither replaces the other, and both protect livelihoods.\n\nA third example involves risk communication during severe weather. Pode haver alagamentos means flooding may occur in some places. The modal is weak, but the consequence is severe. Low probability combined with high impact can justify strong action. Residents near streams should not wait for categorical wording. Here calibration includes impact, not probability alone. Teachers should stress that a small chance of a grave event deserves attention. Conversely, a high chance of drizzle may require only a jacket. Decision quality depends on both dimensions together.\n\nThese examples expose a common classroom misconception. Students may rank sentences only by how certain they sound. Certainty ranking is necessary, but it is not sufficient. A responsible reader also ranks consequence, reversibility and cost. Cancelling a picnic is reversible in a way that ignoring a flood warning is not. Carrying an umbrella is cheap in a way that renting a hall is not. Modal analysis becomes richer when grammar meets practical reasoning. The forecast sentence is small, but the decision system around it is not.\n\nDecision stakes explain why the same forecast sentence can be adequate or irresponsible. Possible rain matters little for a walk with an umbrella nearby. It matters greatly for drying concrete, harvesting grapes or scheduling outdoor surgery. Readers therefore need probability joined to time window, location and consequence [6][7]. A bulletin that hides any one element forces guesswork onto the public. Numerical chances help only when the reference class is intelligible. Thirty percent of similar days, of the region or of the afternoon are different claims. Verbal hedges help only when speakers calibrate them consistently across bulletins. Teaching both forms together prevents false comfort from either numbers or words. Scientific literacy begins when readers ask, chance of what, where and when.\n\nForecasters also manage blame through modal choices, whether consciously or not. A categorical promise of dry weather invites anger when rain arrives. A heavily hedged bulletin can never be wrong and rarely helps planning. Responsible communication sits between those extremes and states uncertainty honestly [4][10]. It names the most likely outcome, the plausible alternative and the update time. It also separates observation, model output and human judgement where possible. Students can rewrite one bulletin for farmers, pilots and school principals. Each version should keep the same evidence while changing emphasis and advice. Comparing versions shows that modalization is audience design, not decoration. The exercise also exposes how easily certainty can be performed without evidence.\n\nAgricultural and maritime bulletins show modalization under life-and-death stakes. Fishers reading possible storms need thresholds for staying in harbour. Farmers deciding irrigation need soil moisture joined to rain probability. Such specialised bulletins model how general forecasts could improve [8][12]. They name decision points, update times and worst plausible outcomes. School students can imitate that structure for a weekend excursion forecast. Their bulletin must state chance, window, place and recommended preparation. Peer readers then decide whether to pack rain gear or cancel. Disagreement reveals which modal choices misled or underspecified risk. Revision after that test teaches calibration as a social achievement.\n\nUpdating forecasts publicly also teaches responsible revision under uncertainty. A bulletin that changes should say what evidence changed. Silent changes teach readers that forecasters hide mistakes. Explained changes teach that models respond to new observations [11][13]. Students tracking one storm across several bulletins see calibration live. They record modal verbs, probabilities, windows and eventual outcomes. Scoring their own earlier decisions prevents hindsight smugness. Uncertainty becomes manageable information rather than a personal failure. That attitude transfers to health, finance and climate communication.",
+      "title": "Development and Discussion"
+    },
+    {
+      "text": "The objective of this review was to explain modalization in a Portuguese weather forecast that says it may rain by late afternoon. The method joined linguistic analysis of modal verbs, adverbs and conditional clauses with evidence on verbal and numerical probability. The results show that a modal verb does more than weaken a prediction. It marks possibility, limits commitment, invites preparation and preserves the dry alternative. Words alone leave the size of risk unclear. Numbers alone can hide place, period and reference class. Careful reading therefore joins modal form, probability, time window, location and practical stakes.\n\nThis contribution offers a novel framework for students and teachers. It treats forecasts as calibrated claims rather than promises or guesses. It gives modalization a clear role in scientific literacy and everyday planning. It also supports responsible communication under uncertainty. A forecaster who says pode chover is not failing to decide. The forecaster is reporting an open future in honest language. Readers honour that honesty by asking for anchors and preparing proportionately. Therefore the small verb pode deserves serious attention. It teaches how language holds knowledge, doubt and action together.\n\nThe framework also clarifies what better forecasts could look like. A strong public forecast would pair modal wording with a number. It would name the area, period and expected intensity in plain terms. It would separate the probability judgment from recommended action. It would update visibly when models or observations change. Such design respects readers who differ in numeracy, language and resources. It avoids both false certainty and empty vagueness. Modalization then becomes part of transparent risk communication.\n\nFor teachers, the lesson sequence is deliberately modest. One sentence can sustain grammar analysis, probability discussion and decision practice. Students underline markers, rewrite variants and defend preparations. They compare sources and produce a forecast for a real school event. Assessment rewards attention to commitment, anchors and stakes. No expensive material or specialised software is required. A printed forecast, a map and a clock are enough to begin. The activity fits language classes while speaking to science and mathematics.\n\nFor researchers, several questions remain open. How do Brazilian audiences rank pode, deve and provavelmente numerically? Which formats help students interpret probability of precipitation correctly? How do regional expressions for showers and storms affect perceived risk? Do explicit clauses such as é provável que increase trust or merely sound formal? Corpus work could map real forecast wording across media and seasons. Reader studies could test whether the five-part protocol improves decisions. Those studies would move the framework from reasoned proposal to tested intervention.\n\nThe lasting point is simple enough for a classroom wall. Possibility is information, not the absence of information. Pode chover tells readers that the future has more than one branch. Good reading asks how wide each branch is, where it falls and what it would cost. Good teaching gives students language for those questions. Good forecasting answers them without pretending that uncertainty has vanished. In that shared discipline, modalization earns its place. It connects grammar to judgment, and judgment to care for everyday life.\n\nA final caution concerns the temptation to turn this protocol into a mechanical score. No checklist can replace local knowledge, updated observations or accountable expertise. A resident who knows which street floods first holds evidence that a regional sentence cannot contain. A teacher who knows which students walk home holds stakes that a percentage cannot express. The protocol should therefore open conversation rather than close it. Students can ask what the forecast omits and whose experience might complete the picture. They can also ask when a warning should be repeated, translated or made more accessible. Those questions widen modalization from grammar into public responsibility.\n\nThat widening is the deepest educational promise of the topic. A modal verb teaches that knowledge can be honest without being complete. It shows that doubt can be structured, shared and acted upon. It gives learners a way to challenge both exaggeration and dismissal. In a media environment full of categorical headlines, that skill travels far beyond weather. Health advice, economic forecasts, election polls and climate projections all use modal language. Readers who can calibrate pode chover are better prepared for those larger claims. The late-afternoon shower becomes a training ground for democratic judgment under uncertainty.\n\nThe conclusion of this review is that modalization in a Portuguese weather forecast marks possibility, limits commitment, invites preparation and leaves room for a dry evening. The method combined linguistic analysis of modal verbs, adverbs and conditional clauses with evidence on verbal and numerical probability. Results show that words alone leave the size of the risk unclear, while numbers alone can hide place, period and reference class. Careful reading therefore joins modal form, probability, time window, location and practical stakes before deciding what to do. This novel classroom framework treats forecasts as calibrated claims rather than promises or guesses, making modalization a tool for scientific literacy and responsible communication under uncertainty.",
+      "title": "Conclusion"
+    }
+  ],
+  "slug": "modalization-weather-forecasts-portuguese-language-review",
+  "tables": [
+    {
+      "caption": "Illustrative Portuguese forecast forms ordered by strength of commitment to late-afternoon rain.",
+      "rows": [
+        [
+          "Portuguese form",
+          "English gloss",
+          "Commitment",
+          "Reader question"
+        ],
+        [
+          "certamente vai chover",
+          "it will certainly rain",
+          "Categorical",
+          "What evidence justifies certainty?"
+        ],
+        [
+          "deve chover",
+          "it is likely to rain",
+          "Strong inference",
+          "Which signs support the inference?"
+        ],
+        [
+          "provavelmente choverá",
+          "it will probably rain",
+          "Probable",
+          "What percentage is intended?"
+        ],
+        [
+          "pode chover",
+          "it may rain",
+          "Possible",
+          "How likely, where and when?"
+        ],
+        [
+          "talvez chova",
+          "perhaps it will rain",
+          "Doubtful possibility",
+          "Is preparation still worthwhile?"
+        ],
+        [
+          "é improvável que chova",
+          "rain is unlikely",
+          "Unlikely",
+          "What small risk remains?"
+        ]
+      ],
+      "source": "Examples constructed for this review; ordering is pedagogical and is not a measured probability scale."
+    },
+    {
+      "caption": "Five-part protocol for reading a modalized weather forecast before acting.",
+      "rows": [
+        [
+          "Step",
+          "Reader action",
+          "Purpose"
+        ],
+        [
+          "1. Marker",
+          "Identify the modal verb, adverb or clause",
+          "Gauge strength of commitment"
+        ],
+        [
+          "2. Event",
+          "Name rain type and intensity",
+          "Separate drizzle from storm risk"
+        ],
+        [
+          "3. Anchor",
+          "Locate area and time window",
+          "Fix the reference class"
+        ],
+        [
+          "4. Number",
+          "Find probability or note its absence",
+          "Test calibration of the wording"
+        ],
+        [
+          "5. Decision",
+          "Match preparation to practical stakes",
+          "Act proportionately under uncertainty"
+        ]
+      ],
+      "source": "Protocol proposed in this review from the cited modality and uncertainty-communication literature."
+    }
+  ],
+  "title": "Possible Rain Later Today and Graded Certainty in a Daily Bulletin"
 }

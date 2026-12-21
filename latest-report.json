@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "reader-comment-attacks-person-ad-hominem-argument",
-      "title": "Answer the Argument: Reader Comments, Personal Attack and the Ad Hominem Move",
+      "slug": "interior-accent-job-interview-linguistic-prejudice",
+      "title": "Heard as a Hometown: Interior Accent and Linguistic Prejudice in Job Interviews",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:03:17Z",
-      "published_long": "21 December 2026, 11:03 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how a reader comment that attacks the person instead of the argument commits an ad hominem move and changes what a public discussion can still decide. The method is a structured theoretical review of argumentation schemes, online commenting, face and fallacy detection, followed by a replicable six-step protocol applied to composite comment threads invented for analysis. The result is a new framework that separates relevant credibility criticism from abusive, circumstantial and guilt-by-association attacks, showing why the target of a reply matters as much as its tone. The conclusion is that a comment section remains a place of reasoning only when replies answer claims with evidence, because a person can be wounded in public while the original argument stands untouched. The article contributes an ENEM-oriented scaffold for identifying ad hominem attacks, rescuing any legitimate concern hidden inside them and rewriting replies that return discussion to reasons, sources, consequences, counterarguments and the dignity of every participant who enters public discussion expecting reasons rather than personal trial by comment thread.",
+      "published_at": "2026-12-21T11:02:02Z",
+      "published_long": "21 December 2026, 11:02 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how an interior accent in a job interview can trigger linguistic prejudice even when the candidate answers with precision, knowledge and courtesy. The method is a structured theoretical review of accent bias, sociolinguistic variation, register and personnel selection, followed by a replicable six-step protocol applied to a composite interview invented for analysis. The result is a new framework that separates intelligibility, professional register and regional identity, showing why an accent is evidence of origin rather than evidence of incompetence. The conclusion is that fair selection must judge the content of answers through structured criteria, because an interviewer who hears a hometown before hearing an argument has already stopped listening. The article contributes an ENEM-oriented scaffold for distinguishing linguistic prejudice from legitimate communication requirements in school, media and workplace discourse. The framework is designed for candidates, interviewers, teachers and students who need a practical language for fairness in everyday selection, classroom discussion, teacher training, media analysis and public debate about fairness, dignity, opportunity and the many sounds of Brazilian professional life today.",
       "keywords": [
-        "ad hominem",
-        "reader comments",
-        "argumentation",
-        "online discussion",
-        "fallacy"
+        "linguistic prejudice",
+        "interior accent",
+        "job interview",
+        "accent bias",
+        "register"
       ],
-      "code": "2EACLWOBXDum",
+      "code": "mGIYADGNuYUn",
       "republished": true
     }
   ],
@@ -203,11 +203,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1070296,
+  "batch_inbox_bytes": 1071069,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-2EACLWOBXDum"
+    "Dragonfly-mGIYADGNuYUn"
   ]
 }

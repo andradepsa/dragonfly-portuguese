@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "advertisement-never-mentions-washing-dishes-ellipsis",
-      "title": "Tomorrow Can Wait: An Advertisement That Never Mentions Washing Dishes",
+      "slug": "app-error-message-apology-blame-portuguese",
+      "title": "Oops, It Was Us: Apology, Blame and Repair in Portuguese App Error Messages",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T10:37:21Z",
-      "published_long": "21 December 2026, 10:37 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how an advertisement for a dishwashing product can persuade without ever mentioning washing dishes, plates, grease or the sink. The method is a structured theoretical review of advertising discourse, relevance theory, pragmatic implication and ellipsis, followed by a six-test protocol applied to a composite advertisement built around an evening meal that ends in lamplight rather than labour. The result is a model of strategic omission in which ellipsis removes the chore grammatically, implicature invites the viewer to supply it, and the product inherits credit for time, tenderness and a clean morning that the text never promises in so many words. The conclusion is that the missing chore is the advertisement's hardest-working element, because what viewers infer they rarely dispute. This contribution gives teachers of Portuguese a scaffold for distinguishing what an advertisement says, implies and carefully refuses to say. The protocol is ready for classroom use with printed storyboards and highlighters.",
+      "published_at": "2026-12-21T11:05:00Z",
+      "published_long": "21 December 2026, 11:05 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how Portuguese app error messages joins wording, timing, layout and audience expectation so that a small cue can redirect interpretation. The method is a structured theoretical review of digital discourse and genre studies, followed by a replicable seven-operation protocol and a worked reading of twenty composite cases. The result is a new model, oops-repair, showing that an apology works only when blame, saved work and the next action are all made explicit. The conclusion is that interpretation succeeds when readers can locate the cue, name its presupposition and test the alternative reading against visible evidence. The article therefore contributes an original classroom scaffold for proving readings of digital Portuguese and literary texts, instead of recognising features by familiarity or guessing from habit alone. Keywords and operations are defined in ordinary language, tested against counterexamples, and connected to classroom questions, editorial revision, public reading and responsible design for diverse Brazilian readers in schools, homes, streets, workplaces and public institutions across the country today.",
       "keywords": [
-        "advertising ellipsis",
-        "implicature",
-        "strategic omission",
-        "domestic labour",
-        "advertising discourse"
+        "error message",
+        "apology",
+        "politeness",
+        "interface text",
+        "Portuguese"
       ],
-      "code": "TDtcUMLB4vsF",
+      "code": "31XoNw1ESgxJ",
       "republished": true
     }
   ],
@@ -203,11 +203,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1071616,
+  "batch_inbox_bytes": 1073207,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-TDtcUMLB4vsF"
+    "Dragonfly-31XoNw1ESgxJ"
   ]
 }

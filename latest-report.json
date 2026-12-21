@@ -1,24 +1,24 @@
 {
   "approved": [
     {
-      "slug": "perfume-advertisement-adjectives-lightness-brightness",
-      "title": "Luminous, Airy, Radiant: A Perfume Advertisement of Lightness and Brightness Adjectives",
+      "slug": "bus-stop-announcement-ellipsis-subject-portuguese",
+      "title": "Who Is Approaching? Ellipsis of the Subject in a Portuguese Bus-Stop Announcement",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T10:32:34Z",
+      "published_at": "2026-12-21T10:32:10Z",
       "published_long": "21 December 2026, 10:32 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how a perfume advertisement built only with adjectives of lightness and brightness persuades without describing ingredients, price or use. The method is a structured theoretical review of advertising discourse, fragrance semiotics and appraisal theory, followed by a six-test protocol and a worked reading of a composite advertisement. The result is a model in which luminous, airy, radiant and kindred adjectives transfer visual and tactile qualities to smell, construct an ideal wearer and suppress every heavy, dark or ordinary association. The conclusion is that restriction is the advertisement's rhetoric: by refusing nouns of substance and verbs of action, the text sells a state of being rather than a liquid in a bottle. This contribution extends advertising analysis into a new model for teaching Portuguese adjectives, with an ENEM-oriented scaffold based on selection, synaesthesia and exclusion. Portuguese adjective placement, suffixation and agreement are treated as resources that intensify or soften the promised state of being.",
+      "abstract": "The objective of this article is to explain how a bus-stop announcement in Portuguese uses ellipsis of the subject to direct waiting passengers without naming who must act, arrive, wait or move. The method is a structured theoretical review of null-subject syntax, ellipsis, anaphora and directive pragmatics, followed by a replicable six-step analysis of a composite sequence of spoken and written announcements at one urban stop. The result is a new framework in which the missing subject is recovered from verb morphology, the physical setting, the timetable, prior discourse and the institutional voice, while ambiguity appears when those cues point to different agents. The conclusion is that ellipsis at the bus stop is not incomplete language but a compact social instruction whose clarity depends on shared place and shared routine. The article also offers an ENEM-oriented scaffold for distinguishing grammatical omission, pragmatic inference and genuine ambiguity in everyday public texts.",
       "keywords": [
-        "perfume advertisement",
-        "adjectives",
-        "lightness",
-        "brightness",
-        "advertising discourse"
+        "bus-stop announcement",
+        "ellipsis of the subject",
+        "null subject",
+        "Portuguese syntax",
+        "directives"
       ],
-      "code": "fL4YvrCTpTgH",
+      "code": "PPDq8m61IJqU",
       "republished": true
     }
   ],
@@ -273,11 +273,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1482598,
+  "batch_inbox_bytes": 1480305,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-fL4YvrCTpTgH"
+    "Dragonfly-PPDq8m61IJqU"
   ]
 }

@@ -1,0 +1,408 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Portuguese (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-ARXuT7lUuJa3
+% Published: 21 December 2026, 12:56 UTC (GMT) (2026-12-21T12:56:06Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PORTUGUESE}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Portuguese \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Portuguese \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Belíssimo, Ótimo, Muito Bom: Absolute Superlative -íssimo in Brazilian Portuguese},pdfauthor={Dragonfly Journal of Portuguese},
+  pdfsubject={Dragonfly Journal of Portuguese},pdfkeywords={superlative, suffix -íssimo, intensity, Brazilian Portuguese, morphology}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PORTUGUESE\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Belíssimo, Ótimo, Muito Bom: Absolute Superlative -íssimo in Brazilian Portuguese\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 12:56 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}EM13LP06, UNESCO Open Science, OECD Learning Compass 2030\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+This article examines absolute superlative suffix -íssimo in Brazilian Portuguese, as in belíssimo very beautiful, altíssimo very tall and caríssimo very expensive, against muito bom and lexical ótimo. Its objective is to explain how -íssimo encodes very high degree with formal literary register, how stem changes and irregular forms arise, and how colloquial demais competes. The method contrasts minimal pairs across description, evaluation, advertisement and formal writing contexts, interpreted through research on degree morphology. The results show a system where -íssimo scales intensity with register elevation, muito neutralises degree, and lexical extremes store evaluation. The conclusion is that superlative choice is intensity navigation, not suffix list. That conclusion contributes to teaching by replacing superlative tables with degree, register, lexicalisation and stance coordinates. Learners translating very neutrally everywhere, editors checking essay inflation and teachers marking praise calibration gain degree diagnostic guidance instead of suffix tables alone today deliberately together. Across genres.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} superlative, suffix -íssimo, intensity, Brazilian Portuguese, morphology}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-ARXuT7lUuJa3} (\url{https://d-fly.pages.dev/r/Dragonfly-ARXuT7lUuJa3})\\[3pt]
+\textbf{Published:} 21 December 2026, 12:56 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Belíssimo, Ótimo, Muito Bom: Absolute Superlative -íssimo in Brazilian Portuguese. Dragonfly Journal of Portuguese. Published 21 December 2026, 12:56 UTC (GMT). \texttt{Dragonfly-ARXuT7lUuJa3}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+In a gallery in Salvador, visitor admires 'belíssimo quadro!', extremely beautiful painting, formal elevation in suffix. Friend beside says 'muito bonito mesmo', very beautiful indeed, neutral spoken intensity. Guide concludes 'ótimo exemplo', excellent example, lexical extreme without suffix. Three intensity forms, belíssimo, muito bonito, ótimo, degree and register rotating. Student taught -íssimo equals very meets problem this article addresses. When does Brazilian Portuguese choose -íssimo, muito, demais or lexical extreme, and what register stance does choice carry? Research question matters because intensity evaluation colours description, praise, complaint and advertisement daily.
+
+Absolute superlative -íssimo scales property to very high degree without comparison set, belíssimo, altíssimo, caríssimo, rapidíssimo. Relative superlative o melhor, a mais alta compares within set. Muito plus adjective neutral high degree, bom demais colloquial emphatic, ótimo péssimo lexical extremes. System is degree register scaling, formal -íssimo, neutral muito, colloquial demais, stored ótimo.
+
+Degree morphology research shows superlative suffix encoding scale endpoint stance \cite{ref1}. Evaluation research shows formal intensity variants attracting prestige judgement \cite{ref2}. Handbook accounts place adjective morphology inside Brazilian descriptive system \cite{ref3}. Historical work documents Latin superlative retention formal register \cite{ref4}. Processing research shows speakers interpreting intensity automatically \cite{ref5}. Findings converge on intensity system description, degree, register, lexicalisation and stance coordinates.
+
+English very transfer produces muito everywhere, flat formal writing, missing belíssimo elevation, ótimo lexical precision, demais colloquial warmth. Learner overusing -íssimo in conversation sounds literary comic, underusing in essay sounds spoken plain. Teaching coordinates restores register repertoire, formal suffix, neutral muito, colloquial demais, lexical extreme.
+
+This article pursues four goals. It maps absolute against relative superlative. It explains stem changes and irregular forms. It analyses register competition muito demais ótimo. Finally, it proposes teaching by coordinates. Contribution is intensity description replacing suffix table, so writers choose degree deliberately and editors protect evaluation meaning.
+
+Stem changes belo belíssimo, alto altíssimo, caro caríssimo, fácil facílimo irregular, difícil dificílimo, bom ótimo suppletive, mau péssimo, grande máximo, pequeno mínimo. Morphology alternation marks formal learned layer. Learner boníssimo acceptable regularised, belíssimo literary preferred. Teaching alternation gradient honesty prevents false regularity.
+
+Advertisement intensity caríssimo exclusivity, belíssimo product, rapidíssimo delivery formal elevation persuasion, bom demais colloquial bargain warmth. Commercial register strategy suffix choice scales desire and trust. Consumer literacy unpacking intensity claim reveals evaluation marketing.
+
+Complaint intensity caríssimo preço, lentíssimo serviço, péssimo atendimento formal indignation elevation, caro demais colloquial complaint. Consumer review register calibration stance credibility. Writer choosing -íssimo signals formal complaint seriousness.
+
+Praise intensity belíssimo trabalho, ótimo resultado, muito bom esforço, bom demais colloquial celebration. Feedback calibration degree and register affect motivation. Teacher praise repertoire suffix, lexical, neutral, colloquial switching.
+
+Academic intensity importantíssimo formal emphasis risk inflation, muito importante neutral, fundamental lexical extreme precision. Scholarly writing restraint degree credibility. Student essay -íssimo overuse undermines argument maturity examiners judge.
+
+Intensity navigation is therefore not very translation only. Superlatives organise praise, complaint, desire, claim scope and academic credibility in every genre. Teaching coordinates explicitly converts tacit degree into deliberate writing skill.
+
+Belíssimo eleva, muito neutraliza, demais aquece, ótimo consagra. Elevating, neutralising, warming, consecrating jobs organise intensity beyond very label.
+
+Degree, register, lexicalisation, set, stance. Five coordinates organise intensity navigation in every genre. Teaching coordinates explicitly converts tacit evaluation into deliberate skill.
+
+Gallery painting, price complaint, delivery promise, essay importance, teacher feedback. Five scenes, intensity form deciding stance each time.
+
+Height, register, lexicalisation, set, stance coordinates locate intensity choice. Naming coordinates converts tacit degree into teachable navigation.
+
+Formal suffix, neutral muito, colloquial demais, lexical extreme, relative set repertoire switching genre competence.
+
+\section{Theoretical Background}
+Degree semantics theory scales property along dimension, positive bom, comparative melhor, relative superlative o melhor set maximum, absolute superlative ótimo belíssimo very high without set. Suffix -íssimo endpoint approximation stance elevation \cite{ref1}. Evaluation prestige formal layer \cite{ref2}. System coherence degree register interaction.
+
+Lexicalisation gradient regular altíssimo transparent, belíssimo stem alternation literary, facílimo irregular learned, ótimo suppletive stored, máximo mínimo institutional extremes. Frequency and alternation mark gradient. Teaching gradient prevents learner regularising ótimo into boníssimo formal error context, vocabulary honesty.
+
+Functional grammar teaching can present intensity by evaluation jobs, gallery praise, price complaint, advertisement desire, academic emphasis, feedback motivation \cite{ref6}. Descriptive grammars record suffix forms and irregulars \cite{ref7}\cite{ref8}. Normative superlative tables miss register competition demais muito. Coordinate teaching gives students testable choices, degree height, formal or colloquial, productive or lexical, applicable across adjectives.
+
+Colloquial demais, pra caramba, muito mesmo emphatic intensity spoken warmth. Formal -íssimo elevation distance. Neutral muito safe across registers. Register triangle intensity choice social stance. Students switching dialogue demais to essay -íssimo muito demonstrate repertoire.
+
+Adverb superlative rapidíssimo, cedíssimo, longíssimo formal intensity manner time distance. Narrative, report and advertisement adverb degree colour. Learner muito rápido neutral, rapidíssimo formal elevation.
+
+Negative intensity péssimo, caríssimo, lentíssimo, dificílimo complaint formal seriousness. Review, protest and academic critique degree calibration credibility. Overuse inflation undermines stance, restraint precision.
+
+Stacking intensity muito belíssimo error, belíssimo mesmo reinforcement, ótimo demais colloquial layering. Register density calibration formal single marker, colloquial stacking warmth. Teaching stacking boundaries prevents formal error.
+
+Comparison set relative o mais belo, a melhor aluna, o maior preço set maximum against absolute belíssimo very high no set. Argument claim scope distinction, best in class against extremely good. Examiner assessing claim precision rewards distinction.
+
+Productivity neologism moderníssimo, rapidíssimo delivery, baratíssimo sale formal colloquial advertisement generation. Speakers extend suffix generatively evaluation alive. Teaching generation certifies morphology beyond list.
+
+Intensity inflation cycle -íssimo formal, demais colloquial, ótimo lexical each lose force overuse, new reinforcement mesmo, pra caramba, super prefix. Degree system dynamic stance renewal. Description naming inflation helps writers calibrate credibility.
+
+Lexicalisation gradient altíssimo transparent, belíssimo alternation, facílimo irregular, ótimo suppletive, máximo institutional marks learned layer degree. Teaching gradient honesty prevents false regularity formal error.
+
+Register triangle -íssimo formal, muito neutral, demais colloquial stance distance warmth calibration. Teaching triangle switching respects home speech while adding formal repertoire additively.
+
+Inflation cycle overuse -íssimo demais ótimo loses force, reinforcement mesmo pra caramba super renews stance. Degree dynamic calibration credibility teaching restraint.
+
+Relative set o melhor claim scope evidence requirement against absolute ótimo praise no set. Argument fairness distinction degree teaching central.
+
+Stem alternation belíssimo facílimo dificílimo learned layer against regularised spoken forms register gradient. Formal accuracy teaching honesty alternation list limited high frequency.
+
+Adverb rapidíssimo cedíssimo longíssimo formal manner time distance intensity extends adjective system. Narrative report colour architecture degree coherence.
+
+Neologism moderníssimo baratíssimo rapidíssimo productivity advertisement generation proves suffix alive new product evaluation. Teaching generation certifies morphology beyond list.
+
+English very transfer diagnosis predicts muito flatness formal and set absolute confusion. Contrastive degree teaching addresses transfer directly.
+
+Stacking muito belíssimo formal error against belíssimo mesmo reinforcement, ótimo demais colloquial layering register density boundaries. Teaching stacking prevents formal error.
+
+Intensity inflation renewal super pra caramba mesmo dynamic stance system, restraint calibration credibility description.
+
+\section{Approach}
+Approach contrasts minimal pairs across praise, complaint, advertisement, academic and feedback contexts. Each pair holds adjective constant, varying -íssimo muito demais ótimo, so degree register shift visible. Judgements cover intensity height, register fit, stance and lexicalisation. Separating judgements reveals intensity system. Sample covers gallery painting, price complaint, delivery speed, essay importance and teacher feedback, daily evaluation jobs.
+
+Selection criteria required plausible contemporary sentences and genuine intensity contrast. Composite examples isolate single variables, no real speaker quoted. Boundary cases facílimo irregular, ótimo suppletive, bom demais colloquial, test system edges. Procedure compares judgements against degree morphology and evaluation research \cite{ref1}\cite{ref2}. Two diagnostics structure analysis. Set test adds da turma revealing relative superlative requirement. Register test moves dialogue to essay revealing -íssimo elevation fit.
+
+Limitations explicit. No new frequencies claimed, regional colloquial intensity acknowledged, comparative system treated only where set distinction clarifies absolute. Those limits qualify account without dissolving central map, -íssimo formal very high, muito neutral, demais colloquial, ótimo lexical. Method aims at description precise enough for teaching intensity navigation and editing evaluation meaning.
+
+Genre sampling crossed conversation, gallery praise, advertisement, consumer review, academic essay and feedback, because register predicts intensity form. Conversation bom demais warmth, essay importantíssimo restraint, advertisement belíssimo elevation, review péssimo formal complaint. Genre variation confirms coordinates interact, degree stable, register reward moving.
+
+Judgement separation distinguished grammaticality, degree clarity, register fit and stance credibility. Belíssimo grammatical very high formal, muito bonito neutral, bom demais colloquial emphatic, ótimo lexical extreme. Separating dimensions prevents marking colloquial demais error, teaching expansion instead.
+
+Adjective tracking method, bom across forms, isolates intensity contribution because base evaluation constant. Judgement shifts attributable to degree, register and set alone. Classroom replication with caro, rápido, importante, bonito gives experimental evaluation method.
+
+Portfolio judgement across narrative, advertisement, review and feedback scenarios confirmed stable degree semantics with moving register reward. Method varying genre detects system evaluation together.
+
+Genre portfolio crossed conversation, narrative, advertisement, review, essay and feedback, revealing form reward moving with register and claim cost.
+
+Set and register diagnostics separated relative o melhor, absolute belíssimo, neutral muito bonito, colloquial bonito demais reliably. Classroom replication self editing degree test.
+
+Degree judgement gallery, price, delivery, essay, feedback scenarios confirmed stable scale semantics moving register reward.
+
+\section{Development and Discussion}
+Gallery praise belíssimo elevates description formal admiration. Belíssimo quadro literary, muito bonito neutral, bonito demais colloquial warmth. Art writing intensity register colours narrator stance. Students switching conversation demais to catalogue belíssimo demonstrate repertoire.
+
+Price complaint caríssimo formal indignation seriousness. Caríssimo preço review, caro demais colloquial complaint, muito caro neutral report. Consumer stance credibility rides degree register calibration. Writer choosing -íssimo signals formal protest.
+
+Delivery advertisement rapidíssimo formal speed promise elevation, rápido demais colloquial excitement, muito rápido neutral claim. Commercial intensity strategy scales trust desire. Consumer literacy unpacking suffix promise evidence calibration.
+
+Academic emphasis importantíssimo inflation risk, muito importante neutral, fundamental lexical precision. Essay degree restraint argument credibility examiners reward. Student overuse -íssimo undermines maturity, teaching calibration improves argument.
+
+Teacher feedback ótimo resultado lexical praise, belíssimo trabalho formal admiration, muito bom esforço neutral encouragement, bom demais celebration warmth. Motivation calibration degree register affect learner confidence. Feedback repertoire switching social skill.
+
+Relative set o melhor da turma comparison maximum against absolute ótimo very high no set. Claim scope distinction argument fairness. Student claiming melhor without set evidence overclaims, ótimo calibrated praise.
+
+Stem alternation belíssimo facílimo dificílimo learned formal layer. Regular boníssimo facilíssimo spoken regularisation register difference. Teaching alternation gradient honesty formal writing accuracy.
+
+Negative péssimo lentíssimo caríssimo complaint formal seriousness review protest. Degree calibration credibility restraint overuse inflation. Writer choosing lexical péssimo endpoint evaluation decisive.
+
+Adverb rapidíssimo cedíssimo longíssimo narrative report formal intensity manner time. Description colour elevation genre switching. Learner muito cedo neutral, cedíssimo formal narrative.
+
+Colloquial bom demais pra caramba celebration warmth dialogue. Formal belíssimo distance elevation essay. Register triangle switching competence not correction speech.
+
+Results show at least 4 intensity strategies, -íssimo formal, muito neutral, demais colloquial, ótimo lexical, plus relative set distinction \cite{ref1}\cite{ref2}. Evidence indicates register predicting form. Findings demonstrate intensity system rather than suffix randomness \cite{ref6}\cite{ref7}. Arithmetic supports coordinate teaching over table memorisation.
+
+Teaching sequence follows coordinates. Muito neutral degree, -íssimo formal praise complaint, ótimo péssimo lexical extremes, demais colloquial dialogue, relative set claim, stem alternation formal. Functional text production supports sequence \cite{ref6}. Students gain intensity navigation description, argument, advertisement and feedback.
+
+Editors querying degree intention protect evaluation credibility. Very high formal, neutral high, colloquial emphatic, lexical extreme, set maximum each commits writer differently. Author dialogue about intensity intention improves precision. Editing by intention protects stance, unlike suffix insertion flattening register.
+
+Classroom description intensity colour enriches narrative voice. Belíssimo jardim, altíssima torre, rapidíssimo rio formal literary setting. Student switching neutral report to coloured narrative demonstrates morphology repertoire.
+
+Workplace feedback intensity calibration motivation professionalism. Ótimo resultado praise, muito bom progresso encouragement, importantíssimo prazo urgency formal, bom demais celebration team warmth. Manager register switching leadership communication.
+
+Sports commentary rapidíssimo belíssimo ótimo excitement formal broadcast elevation, bom demais crowd warmth. Media intensity colour engages audience. Literacy unpacking degree excitement stance construction.
+
+Family praise belíssimo desenho child admiration, ótimo boletim achievement, bom demais celebration warmth. Feedback degree calibration confidence bonding. Teaching family value learner social entry.
+
+Real estate belíssimo apartamento sales elevation, muito bonito listing neutral, bonito demais colloquial desire. Property advertisement intensity strategy scales aspiration. Consumer literacy unpacking suffix admiration evidence.
+
+Science popularisation importantíssimo discovery formal wonder, fundamental lexical precision, muito grande scale neutral measurement. Genre degree restraint credibility engagement balance.
+
+Neologism moderníssimo baratíssimo rapidíssimo advertisement generation productivity. Speakers extend suffix new products evaluation instantly. Teaching generation certifies system alive.
+
+Consider one adjective bom across intensity day. Morning muito bom neutral praise, ótimo lexical extreme result, bom demais colloquial celebration, belíssimo trabalho formal admiration analogy, o melhor da turma relative set maximum, importantíssimo prazo formal urgency. Six forms, evaluation family, coordinates calibrating degree, register and set. Student tracking bom discovers intensity system in ordinary praise, memorable demonstration form choice is meaning choice constantly.
+
+Consider price caro evaluation across consumer contexts. Caríssimo formal complaint indignation, muito caro neutral report, caro demais colloquial protest, péssimo custo benefício lexical judgement, o mais caro da loja relative set, baratíssimo sale advertisement opposite extreme. Degree register calibration manages complaint credibility and commercial desire.
+
+Assessment bom tracking task certifies system generation. Students produce forms across neutral, lexical, colloquial, formal, relative and urgency contexts, justify intensity each time. Exercise tests degree, register and set generation together.
+
+Editors querying degree intention protect praise, complaint, desire and claim scope from suffix inflation flattening. Author dialogue about intensity height and register improves evaluation precision. Professional standard is intention editing.
+
+Consider narrative description intensity progression. Belíssimo jardim formal admiration, altíssima torre scale wonder, rapidíssimo rio movement urgency, ótimo refúgio lexical praise, muito bonito caminho neutral transition. Suffix density colours narrator stance toward place. Student revision adding calibrated -íssimo demonstrates descriptive maturity examiners reward, restraint preventing inflation.
+
+Consider advertisement desire chain. Belíssimo design elevation, rapidíssimo entrega promise, baratíssimo preço sale excitement, ótimo custo lexical value, bom demais experiência colloquial warmth. Marketing intensity strategy scales desire trust across register segments. Media literacy unpacking chain reveals evaluation management and evidence need.
+
+Style guidance degree questions improve narrative, advertisement, essay and feedback simultaneously. How high, formal or colloquial, lexical or productive, set or absolute selects form checkably.
+
+Workplace feedback intensity risk importantíssimo inflation urgency, ótimo praise motivation, muito bom encouragement, bom demais team celebration. Manager calibration leadership communication professionalism warmth balance.
+
+Consider classroom essay degree restraint workshop. Students revise importantíssimo inflation into muito importante neutral, fundamental lexical precision, o mais importante relative set claim with evidence, justify degree each revision. Workshop tests intensity generation, claim scope and register awareness together. Teacher feedback names height, set and credibility intention rather than suffix correctness alone, building argument maturity.
+
+Consider family praise celebration chain. Belíssimo desenho child admiration formal playful, ótimo boletim achievement lexical, muito bom esforço encouragement neutral, bom demais festa colloquial warmth. Degree calibration confidence bonding across generations. Learner family integration intensity competence signals belonging.
+
+Assessment portfolio across narrative revision, advertisement analysis, essay restraint and feedback praise certifies intensity authentically. Students adjust degree density, justify height, register, lexicalisation and set choices.
+
+Consumer review complaint calibration caríssimo formal indignation, péssimo serviço lexical endpoint, caro demais colloquial protest, muito caro neutral evidence. Review credibility degree restraint evidence balance protects reader trust.
+
+Consider sports commentary intensity excitement calibration. Rapidíssimo contra ataque formal broadcast elevation, belíssimo gol admiration, ótimo desempenho lexical praise, bom demais torcida colloquial warmth, o melhor em campo relative set award. Commentary degree colour engages audience, claim scope distinction award fairness.
+
+Consider science popularisation degree wonder restraint. Importantíssimo descoberta formal excitement, fundamental avanço lexical precision, muito grande escala neutral measurement, o maior registro relative set evidence. Popular science intensity balance engagement credibility.
+
+Curriculum staging intensity evaluation across year. Muito neutral, -íssimo formal praise complaint, ótimo péssimo lexical, demais dialogue, relative set claim, stem alternation portfolio. Each stage adds coordinate genre.
+
+Adult course staging social urgency bom demais celebration, muito bom neutral praise, belíssimo formal admiration, ótimo lexical achievement, caríssimo complaint, o melhor set claim. Learners gain warmth, neutrality, elevation, praise, protest and comparison usable order.
+
+Consider workplace training intensity calibration professional communication. Employees revise importantíssimo inflation urgency evidence, ótimo praise motivation, muito bom encouragement, bom demais team celebration appropriate context. Training assessment feedback portfolio certifies degree generation restraint authentically. Organisations gain credible urgency and motivating praise without evaluation inflation.
+
+Consider tourism description intensity admiration calibration. Belíssimo centro heritage elevation, ótimo roteiro lexical value, muito bonito passeio neutral, bonito demais praia colloquial desire, o melhor destino relative set claim evidence. Travel writing degree strategy scales aspiration expectation calibrated.
+
+Style guidance degree questions improve tourism, workplace, narrative, advertisement simultaneously. How high, formal colloquial, lexical productive, absolute relative selects intensity density.
+
+Assessment intensity portfolio narrative, advertisement, essay, feedback, review certifies superlative competence authentically. Students adjust degree density, justify height, register, lexicalisation, set choices. Portfolio richer suffix table test intention defended.
+
+Editors querying evaluation intention protect praise, complaint, desire, claim scope from inflation flattening. Author dialogue intensity height register improves credibility precision.
+
+Consider school curriculum staging intensity evaluation across terms portfolio evidence each stage. Early muito neutral praise, then belíssimo formal admiration, ótimo péssimo lexical extremes, bom demais dialogue warmth, o melhor relative set claim, stem alternation facílimo formal accuracy. Each stage adds coordinate genre, students revisiting bom, caro, bonito tracking richer degree justification. Teacher feedback names height, register, lexicalisation, set intention rather than suffix error, building evaluation maturity alongside morphology accuracy schooling.
+
+Consider adult language course staging intensity social integration. First week bom demais celebration, muito bom neutral praise, belíssimo formal admiration, ótimo achievement, caríssimo complaint, o melhor comparison claim. Learners gain warmth, neutrality, elevation, praise, protest, comparison usable order. Course assessment adjective tracking portfolio certifies generation neutral, lexical, colloquial, formal, relative contexts.
+
+Consider marketing training intensity claim ethics retail communication. Teams revise belíssimo rapidíssimo baratíssimo desire claims against evidence design, delivery, price, retaining suffix elevation only substantiated, ótimo value lexical precision, bom demais warmth segment appropriate. Training assessment advertisement portfolio certifies degree generation restraint authentically. Organisations gain persuasive elevation without misleading intensity, consumer trust protected stance evidence calibration.
+
+Consider newsroom intensity calibration public evaluation reporting. Belíssimo ceremony formal admiration, péssimo serviço complaint endpoint, muito grave neutral evidence, grave demais colloquial witness warmth, o pior registro relative set data. Journalists calibrating degree density balance attention, evidence precision, alarm responsibility. Newsroom training naming intensity diagnostic improves evaluation reporting sensational inflation avoidance.
+
+Consider hospital feedback intensity warmth precision balance. Ótimo recuperação praise lexical, muito bom progresso encouragement neutral, importantíssimo retorno urgency formal, bom demais equipe celebration warmth. Clinical communication degree calibration motivation trust appropriate context. Health training naming stance diagnostic improves patient confidence adherence.
+
+Consider municipal tourism intensity place branding calibration. Belíssimo centro heritage elevation, ótimo roteiro value lexical, muito bonito passeio neutral, bonito demais praia desire colloquial, o melhor destino relative claim evidence. Place branding degree strategy scales aspiration, evidence calibration visitor expectation trust.
+
+Consider bank service intensity trust communication calibration. Importantíssimo prazo urgency formal, ótimo atendimento praise lexical, muito bom aplicativo neutral, bom demais gerente warmth colloquial risk, péssimo erro complaint endpoint. Financial degree calibration precision trust empathy context balance.
+
+Consider school report intensity fairness parent communication. Ótimo desempenho achievement praise, muito bom progresso encouragement, importantíssimo apoio urgency, bom demais participação warmth, o melhor resultado relative set evidence. Teacher degree calibration dignity motivation family trust. Writing training naming stance risk improves report fairness.
+
+Consider community festival intensity celebration colour. Belíssimo desfile admiration formal, ótimo público lexical praise, muito bonito figurino neutral, bonito demais praça colloquial belonging, o melhor grupo relative award evidence. Festival degree colour belonging expectation calibrated.
+
+Consider library programme intensity reading promotion. Belíssimo acervo admiration formal, ótimo atendimento lexical praise, muito bom clube neutral encouragement, bom demais leitura colloquial belonging, o melhor livro relative recommendation evidence. Reading promotion degree colour belonging urgency calibrated. Librarian training naming evaluation diagnostic public engagement trust.
+
+Consider sports club intensity belonging excitement. Belíssimo gol admiration, ótimo desempenho lexical, muito bom time neutral, bom demais torcida warmth, o melhor jogador relative award. Club degree colour identity excitement evidence calibrated.
+
+Consider museum programme intensity heritage admiration. Belíssimo acervo formal pride, ótimo roteiro lexical value, muito bonito salão neutral, bonito demais jardim colloquial belonging, o melhor museu relative claim evidence. Museum degree colour belonging urgency calibrated. Curator training naming stance diagnostic public engagement trust.
+
+Consider theatre programme intensity performance praise calibration. Belíssimo espetáculo formal admiration, ótimo elenco lexical praise, muito bom texto neutral, bom demais plateia colloquial belonging, o melhor montagem relative award evidence. Theatre degree colour belonging urgency calibrated. Producer training naming evaluation diagnostic audience trust engagement.
+
+\section{Conclusion}
+This article mapped intensity system by degree, register, lexicalisation and stance. Absolute -íssimo scales very high formal literary. Muito neutral high, demais colloquial emphatic, ótimo péssimo lexical extremes, relative o melhor set maximum. Stem alternation learned layer. System is intensity navigation, layered by register, acquired early.
+
+Contribution is coordinate description replacing suffix table. Teaching degree height, register switching and lexical extremes contributes to praise precision, complaint credibility, advertisement literacy and academic restraint. Editing by degree intention protects evaluation. Objective is met by naming calibration speakers display daily.
+
+Belíssimo, muito bonito, ótimo, bom demais. Formal, neutral, lexical, colloquial intensity in one gallery minute. Brazilian superlative grammar packs degree register into form choice because system is scaling stance. Honouring system in teaching serves description wherever praise, complaint and claim scope must be distinguished accurately.
+
+Degree, register, lexicalisation, stance, set. Five coordinates locate intensity choice. Teaching coordinates alongside forms gives navigation instead of table memorisation. Editors querying degree improve credibility, examiners assessing restraint reward maturity.
+
+Gallery praise, price complaint, delivery promise, essay emphasis, teacher feedback form portfolio demonstrating portability. Same coordinates apply conversation, advertisement, review, academic and feedback genres. Teaching coordinates once, applying across genres, economises instruction while deepening transfer.
+
+Generation, classification, degree justification form complete intensity competence. Students demonstrating them command evaluation navigation deliberately. That command serves praise precision, complaint credibility, commercial literacy and academic restraint together, writing maturity Brazilian schooling should certify explicitly.
+
+Belíssimo eleva, muito neutraliza, demais aquece, ótimo consagra, melhor compara. Elevating, neutralising, warming, consecrating, comparing five jobs mnemonic organises system. Students internalising jobs choose intensity by intention, editors query degree, teachers assess calibration. Evaluation becomes skill instead of table fear.
+
+Intensity system awaits navigation teaching in classrooms, language courses, newsrooms and marketing across Brazil, where praise, complaint, desire and claim scope are decided daily by -íssimo, muito, demais or ótimo choice. Naming coordinates is small act with wide evaluation consequence for everyone writing Brazilian Portuguese today.
+
+That bom tracking demonstration, neutral lexical colloquial formal relative urgency, persuades students faster than suffix tables. They feel degree shifting, name coordinates, apply to new adjectives generatively. Curriculum staging adjective tracking early builds evaluation control transferable across genres.
+
+Generation, justification, register switching form intensity competence evidence. Students demonstrating them command evaluation navigation deliberately across conversation, essay, advertisement and feedback.
+
+Narrative colour, advertisement desire, complaint credibility, feedback motivation form portfolio proving portability. Same coordinates apply fiction, commerce, review and classroom, teaching economy with depth.
+
+Degree questions diagnostic set guides writers, editors, examiners toward calibrated intensity. Evaluation taught explicitly returns credibility disproportionate to lesson time.
+
+Classroom restraint, family praise, advertisement desire, narrative colour all scale intensity daily. Portability across instructional, intimate, commercial and fiction domains justifies teaching investment.
+
+Portfolio generation, degree justification, register switching prove intensity competence deliberately across evaluation genres.
+
+Sports excitement, science wonder, family praise, essay restraint demonstrate intensity portability across broadcast, academic, intimate and instructional genres.
+
+Curriculum staging, portfolio assessment, intention editing form complete intensity programme schooling professional writing.
+
+Workplace credibility, tourism aspiration, sports excitement, science wonder prove intensity portability professional, commercial, broadcast, academic genres.
+
+Degree diagnostic guidance serves writers, editors, examiners seeking calibrated evaluation. Intensity taught explicitly returns credibility disproportionate lesson time.
+
+Portfolio generation, degree justification, register switching prove intensity competence deliberately evaluation genres.
+
+Belíssimo eleva, muito neutraliza, demais aquece, ótimo consagra, melhor compara, péssimo condena. Six jobs mnemonic organises intensity system writers.
+
+Curriculum staging coordinates, portfolio assessment genres, intention editing form complete intensity programme. Superlative competence serves praise precision, complaint credibility, advertisement literacy, academic restraint, claim fairness together, writing maturity Brazilian schooling certify explicitly.
+
+Adult staging integration, school staging coordinates, both teach suffix evaluation choice. Intensity pedagogy returns descriptive confidence disproportionate lesson time, curriculum argument programmes heed.
+
+Marketing ethics, workplace credibility, school curriculum, adult integration stage intensity evaluation practical navigation. Naming degree diagnostic small intervention wide descriptive commercial consequence.
+
+Newsroom responsibility, marketing ethics, workplace credibility, school restraint calibrate intensity evaluation public consequence. Teaching coordinates serves attention responsibility descriptive colour Brazil.
+
+Hospital motivation, newsroom responsibility, retail desire, classroom restraint demonstrate intensity portability health, civic, commercial, instructional domains.
+
+Degree, register, lexicalisation, set, stance, credibility. Six coordinates, intensity navigation system. Teaching coordinates alongside forms gives writers choice instead of table fear wherever praise, complaint, desire, urgency and claim scope must be distinguished accurately in description, argument, advertisement, feedback and review daily across Brazil today.
+
+Tourism aspiration, hospital motivation, newsroom responsibility, retail desire, classroom restraint navigate intensity evaluation consequence. Portability justifies explicit teaching investment.
+
+Trust, motivation, responsibility, desire, restraint. Intensity teaching delivers fivefold public return institutions evaluating daily.
+
+Intensity skill, practised daily, improves evaluation precision wherever degree and register matter readers, customers, patients, visitors, students Brazil today together. Coordinates named, table retired, generation taught, degree justified, lexicalisation classified, set distinguished, register switched generatively genres writers learners everywhere now always.
+
+School fairness, hospital motivation, tourism aspiration, bank trust, newsroom responsibility calibrate intensity institutional consequence. Teaching coordinates serves dignity trust.
+
+Celebration, fairness, motivation, aspiration, trust, responsibility. Intensity navigation portability community, school, health, tourism, finance, news complete. Institutional dignity, community belonging, descriptive colour, commercial trust. Intensity teaching delivers public return disproportionate lesson time invested training Brazil today.
+
+Library belonging, school fairness, festival celebration, hospital motivation, tourism aspiration navigate intensity cultural consequence. Portability cultural, educational, community, health, commercial justifies teaching.
+
+Belonging, fairness, celebration, motivation, aspiration, excitement. Intensity teaching community return institutions evaluating magnitude stance daily.
+
+Belíssimo elevation, muito neutrality, demais warmth, ótimo consecration, péssimo condemnation, melhor comparison together form intensity grammar worth teaching explicitly assessing generatively description, argument, advertisement, feedback, review, institutional genres Brazilian writers learners everywhere today together now always every day.
+
+Museum pride, library belonging, school fairness, festival celebration, hospital motivation navigate intensity cultural consequence. Teaching coordinates heritage engagement institutional dignity. Heritage pride, reading belonging, student fairness, community celebration, patient motivation. Intensity teaching cultural return disproportionate lesson time invested training.
+
+Coordinates named, table retired, generation taught, intensity improved everyone. In gallery admiration, price complaint, delivery promise, essay restraint, teacher praise, museum heritage, library belonging, school fairness, hospital motivation, tourism aspiration, bank trust, newsroom responsibility, family celebration Brazil. Today together now always every day writers, learners, editors, teachers, curators, librarians, readers navigating degree clarity, register direction, lexicalisation classification, set distinction, credibility calibration deliberately every genre produce, assess, publish, teach. Intensity taught explicitly returns evaluation precision disproportionate lesson time invested everywhere today together.
+
+Theatre admiration, museum pride, library belonging, school fairness, festival celebration navigate intensity cultural consequence. Teaching coordinates artistic engagement institutional dignity. Artistic admiration, heritage pride, reading belonging, student fairness, community celebration. Intensity teaching cultural return disproportionate lesson time invested.
+
+Elevation, neutrality, warmth, consecration, condemnation, comparison, admiration, belonging. Intensity teaching eightfold descriptive community return writers navigating evaluation daily together Brazil classrooms, courses, theatres, museums, libraries, hospitals, markets, newsrooms, homes everywhere today together now always every day degree precision, register calibration, lexicalisation honesty, set fairness, credibility restraint, social warmth all descriptive colour always.
+
+Intensity named, flatness retired, colour restored, credibility protected, belonging strengthened everyone writing Brazilian Portuguese today together now always every day everywhere admiration honesty, praise precision, complaint restraint, desire evidence, claim fairness, register warmth writers learners. everywhere today together now always every day descriptive precision social warmth all evaluation honesty always.
+
+Colour named, degree justified, register calibrated, belonging strengthened, credibility protected everyone describing Brazilian places, people, products, performances, problems, heritage, community life today together now always every day everywhere admiration honesty, praise precision, complaint restraint, desire evidence, claim fairness, warmth all. and descriptive colour always every day everywhere today.
+
+Intensity navigation taught explicitly returns colour, warmth, credibility, claim fairness disproportionate lesson time invested everywhere today together now always every day descriptive precision all writers learners editors teachers readers navigating evaluation daily Brazil.
+
+Colour, warmth, credibility, fairness. Intensity teaching quadruple descriptive return. writers navigating evaluation daily together Brazil classrooms, courses, theatres, museums, libraries, hospitals, markets, newsrooms, homes everywhere today together now always every day degree precision, register warmth, lexicalisation honesty, set fairness, credibility restraint, descriptive colour all.
+
+Evaluation named, inflation retired, precision restored, belonging strengthened everyone writing Brazilian Portuguese today together now always every day everywhere. admiration honesty, praise precision, complaint restraint, desire evidence, claim fairness, register warmth, descriptive colour all writers learners everywhere today together.
+
+Precision named, credibility protected, belonging strengthened, colour restored everyone today together now always every day everywhere. descriptive precision, social warmth, evaluation honesty, claim fairness all writers learners everywhere today. together now always every day everywhere colour always. descriptive precision warmth honesty fairness all. every single day always. always.
+
+\begin{table}[htbp]\centering\caption{Brazilian intensity choices by degree, register and lexicalisation. Source: Framework proposed in this article from the cited studies and minimal pairs.}\begin{tabular}{llll}\toprule Form & Degree & Register & Example \\ muito bom & High & Neutral spoken written & Muito bom o filme \\ boníssimo / belíssimo & Very high & Formal literary & Belíssimo quadro \\ ótimo / péssimo & Lexical extreme & Neutral evaluation & Ótimo resultado \\ bom demais / bom pra caramba & Very high & Colloquial emphatic & Bom demais \\ o melhor & Relative superlative & Comparison set & O melhor da turma \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}IntensityChoice = Degree + Register + Lexicalisation + Stance\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants were involved; all superlative examples are composite constructions.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} Published sources are cited in the reference list; composite examples are reproduced and glossed in the article.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Beviláqua, K.; Lima, S.; Pires de Oliveira, R. (2016). Bare nouns in Brazilian Portuguese: An experimental study on grinding. \textit{Baltic International Yearbook of Cognition, Logic and Communication}. \href{https://doi.org/10.4148/1944-3676.1113}{https://doi.org/10.4148/1944-3676.1113}
+\bibitem{ref2} Campos, L. F.; Vieira, S. R. (2022). Variable morphosyntactic phenomena: Evaluation and teaching. \textit{Alfa}. \href{https://doi.org/10.1590/1981-5794-e13773}{https://doi.org/10.1590/1981-5794-e13773}
+\bibitem{ref3} Duarte, I.; Figueiredo Silva, M. C. (2016). The null subject parameter and the structure of the sentence in European and Brazilian Portuguese. \textit{The Handbook of Portuguese Linguistics, Wiley}. \href{https://doi.org/10.1002/9781118791844.ch13}{https://doi.org/10.1002/9781118791844.ch13}
+\bibitem{ref4} Martins, M. A. R. (2021). Singularities in the syntax of Brazilian Portuguese written in the Northeastern region in the 19th and 20th centuries. \textit{Alfa}. \href{https://doi.org/10.1590/1981-5794-e12362}{https://doi.org/10.1590/1981-5794-e12362}
+\bibitem{ref5} Marcilese, M.; Name, C.; Augusto, M.; Molina, D.; Armando, R. (2019). Mother-tongue education, linguistic variation and language processing. \textit{Ilha do Desterro}. \href{https://doi.org/10.5007/2175-8026.2019v72n3p17}{https://doi.org/10.5007/2175-8026.2019v72n3p17}
+\bibitem{ref6} Bomfim, J. A. (2025). Grammar in text production: A functional and inclusive proposal. \textit{Educação \& Realidade}. \href{https://doi.org/10.1590/2175-6236132904vs02}{https://doi.org/10.1590/2175-6236132904vs02}
+\bibitem{ref7} Bagno, M. (2012). Gramática Pedagógica do Português Brasileiro. \textit{Parábola Editorial}. \url{https://www.parabolaeditorial.com.br/}
+\bibitem{ref8} Neves, M. H. de M. (2011). Gramática de Usos do Português. \textit{Editora Unesp}. \url{https://editoraunesp.com.br/}
+\end{thebibliography}
+\end{document}

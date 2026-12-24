@@ -1,20 +1,35 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "entao-between-conclusion-topic-shift-and-hesitation.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xe3 in position 15338: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      "slug": "grading-apologies-from-desculpa-to-sinto-muito",
+      "title": "Grading Apologies from Desculpa to Sinto Muito",
+      "discipline": "Portuguese",
+      "bncc": "EM13LP704",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:30:00Z",
+      "published_long": "24 December 2026, 21:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine apology formulas graded by severity and distance and to explain its behaviour across spoken interaction and edited writing. Key notions include apology, speech act, severity and formality, each tested against attested examples. The method combines close analysis of examples such as “desculpa o atraso” with a structured review of research in pragmatics. Comparison with excuses that deny responsibility separates systematic patterning from accidental resemblance. The result shows an innovative core conditioned by condolence, surrounded by a contested periphery shaped by register and identity. Evidence indicates that grandparents exploit the pattern to manage interpretation, stance and social evaluation. Findings also reveal why prescriptive rulings alone fail to predict behaviour in spontaneous speech. The conclusion therefore contributes a conditional framework that teachers, editors and researchers can apply to new examples. That framework treats form, meaning, interaction and history as layered causes rather than rival explanations. The analysis foregrounds grading apologies sinto muito as organizing terms for the discussion that follows. Attention to speech act in attested usage keeps the argument answerable to observable evidence. Attention to severity in attested usage keeps the argument answerable to observable evidence.",
+      "keywords": [
+        "apology",
+        "speech act",
+        "severity",
+        "formality",
+        "face repair"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: entao-between-conclusion-topic-shift-and-hesitation | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xe3 in position 15338: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+      "code": "qGSpD6hGbE3s"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44920,
+  "batch_inbox_bytes": 44621,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-qGSpD6hGbE3s"
+  ]
 }

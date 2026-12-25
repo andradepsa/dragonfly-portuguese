@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "campsite-quiet-hours-notice-portuguese-modality-sleeping-neighbours",
-      "title": "Quiet hours notices at a campsite and Portuguese modality that protects sleeping neighbours",
+      "slug": "chess-club-score-sheet-portuguese-notation-disputed-move-argument",
+      "title": "A chess club score sheet and Portuguese notation when a disputed move needs argument",
       "discipline": "Portuguese",
-      "bncc": "EM13LP007",
+      "bncc": "EM13LP005",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:28:00Z",
-      "published_long": "25 December 2026, 21:28 UTC (GMT)",
-      "abstract": "The objective of this review is to examine quiet hours notices at a campsite and the Portuguese modality that protects sleeping neighbours after dark. The method reviews appraisal theory, discourse analysis and research on rules in shared spaces, then applies a declared protocol to composite notices on gates, washroom doors and reception boards. The result is that obligation softens or hardens through small modal choices, because must, should, please and thank you distribute authority differently among strangers. Evidence shows that notices naming sleep, children and dawn departures gain compliance without threats. The conclusion is that campsite rules should state the hour, the reason and the remedy together. Therefore site managers should test notices with tired arrivals and early risers. This contribution offers a new framework for deontic language in temporary communities. It treats a laminated notice as a nightly negotiation between freedom and rest. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
+      "published_at": "2026-12-25T21:36:00Z",
+      "published_long": "25 December 2026, 21:36 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a chess club score sheet and the Portuguese notation players use when a disputed move needs argument. The method reviews argumentation theory, genre studies and discourse analysis, then applies a declared protocol to composite score sheets with abbreviations, corrections and marginal notes. The result is that notation is frozen argument, because each symbol claims a move happened, in order, under agreed rules. Evidence shows that one illegible letter can reopen an entire evening of play. The conclusion is that score sheets should be taught as evidence texts, not clerical chores. Therefore clubs should train notation, correction and dispute language together. This contribution offers a new framework for argument in miniature procedural records. It links algebraic symbols, handwriting, memory and fairness between opponents who must keep playing together. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
       "keywords": [
-        "quiet hours",
-        "campsite notice",
-        "Portuguese modality",
-        "deontic language",
-        "sleep"
+        "chess score sheet",
+        "Portuguese notation",
+        "argumentation",
+        "disputed move",
+        "club rules"
       ],
-      "code": "qLOl6txILSoS"
+      "code": "6wtjvEVEtquP"
+    },
+    {
+      "slug": "sourdough-starter-jar-portuguese-recipe-cohesion-neighbours-feeding",
+      "title": "A sourdough starter jar and Portuguese recipe cohesion among neighbours who feed it",
+      "discipline": "Portuguese",
+      "bncc": "EM13LP002",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:30:00Z",
+      "published_long": "25 December 2026, 21:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a sourdough starter jar passed between neighbours and the Portuguese recipe cohesion that keeps it alive. The method reviews textual cohesion, genre studies and food language research, then applies a declared protocol to composite feeding notes taped to a glass jar. The result is that pronouns, imperatives and time markers do the work of a care rota, because the starter must be fed by whoever reads next. Evidence shows that a single ambiguous pronoun can starve or drown a culture shared by three households. The conclusion is that recipe cohesion is a social technology, not a grammar exercise. Therefore neighbours and teachers should read feeding notes as contracts of care. This contribution offers a new framework for cohesion in domestic procedural texts. It links pronoun reference, fermentation timing, handwriting and trust between households. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
+      "keywords": [
+        "sourdough starter",
+        "recipe cohesion",
+        "Portuguese pronouns",
+        "neighbours",
+        "feeding schedule"
+      ],
+      "code": "rcvlLxFpLiEf"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46589,
+  "batch_inbox_bytes": 94079,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-qLOl6txILSoS"
+    "Dragonfly-6wtjvEVEtquP",
+    "Dragonfly-rcvlLxFpLiEf"
   ]
 }

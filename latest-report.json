@@ -1,71 +1,62 @@
 {
   "approved": [
     {
-      "slug": "depois-de-and-the-garden-watered-once-the-sun-softened",
-      "title": "Depois de and the garden watered once the sun softened",
+      "slug": "por-fim-and-the-last-guest-welcomed-at-a-crowded-table",
+      "title": "Por fim and the last guest welcomed at a crowded table",
       "discipline": "Portuguese",
       "bncc": "EM13LGG102",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:33:00Z",
-      "published_long": "23 December 2026, 10:33 UTC (GMT)",
-      "abstract": "Depois de and the garden watered once the sun softened is the subject of this cognitive review of winter. Its objective is to trace depois de through work shared after a meal, always beside antes de and the mirror image placing action earlier. The method compares staged examples like “Ele rega o jardim depois que o sol baixa” across a garden watered in softer light and neighbouring settings. Inclusion criteria kept a routine flattened into rule in view while audience and register shifted around mention. Results show depois de foregrounding plants spared the harsh sun in most scenes, a finding antes de does not predict. Evidence indicates that setting, pause, and time jointly decide how one action placed after another is done is heard. The conclusion treats one action placed after another is done as scene-learned knowledge, checked against a delay mistaken for laziness. A novel contribution follows: a teachable map of scenes, signs, and risks for depois de. Therefore teaching can contrast depois de with antes de and build steadier judgement about sequence.",
+      "published_at": "2026-12-23T10:48:00Z",
+      "published_long": "23 December 2026, 10:48 UTC (GMT)",
+      "abstract": "Por fim and the last guest welcomed at a crowded table is the subject of this insistent review of parliament. Its objective is to trace por fim through perseverance rewarded at last, always beside enfim and relief or summary after a long stretch. The method compares staged examples like “Ele tentou três vezes e, por fim, conseguiu” across a third attempt finally succeeding and neighbouring settings. Inclusion criteria kept relief mistaken for exhaustion in view while audience and register shifted around summer. Results show por fim foregrounding rest arriving after a long day in most scenes, a finding enfim does not predict. Evidence indicates that setting, pause, and closure jointly decide how the final item closing a sequence is heard. The conclusion treats the final item closing a sequence as scene-learned knowledge, checked against a signature read as celebration only. A novel contribution follows: a teachable map of scenes, signs, and risks for por fim. Therefore teaching can contrast por fim with enfim and build steadier judgement about sequence.",
       "keywords": [
-        "time",
+        "closure",
         "sequence",
-        "prepositions",
-        "routines"
+        "discourse markers",
+        "lists"
       ],
-      "code": "FJ4qH4y9sUYM"
+      "code": "4ioN1nN4ugoP"
     },
     {
-      "slug": "manchete-and-the-headline-shouting-from-the-newsstand-at-dawn",
-      "title": "Manchete and the headline shouting from the newsstand at dawn",
+      "slug": "ter-razao-and-the-map-proved-right-at-the-crossroads",
+      "title": "Ter razao and the map proved right at the crossroads",
       "discipline": "Portuguese",
-      "bncc": "EM13LGG401",
+      "bncc": "EM13LGG102",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T12:36:00Z",
-      "published_long": "23 December 2026, 12:36 UTC (GMT)",
-      "abstract": "Manchete and the headline shouting from the newsstand at dawn is the subject of this exhausted review of deficit. Its objective is to trace manchete through memory archived in newsprint, always beside legenda and the caption that explains a photograph. The method compares staged examples like “Ele leu só a manchete e já opinou” across an opinion formed from a headline alone and neighbouring settings. Inclusion criteria kept a headline read as the whole story in view while audience and register shifted around experience. Results show manchete foregrounding news announced to a passing crowd in most scenes, a finding legenda does not predict. Evidence indicates that setting, pause, and genres jointly decide how the headline that announces the main news is heard. The conclusion treats the headline that announces the main news as scene-learned knowledge, checked against haste mistaken for knowledge. A novel contribution follows: a teachable map of scenes, signs, and risks for manchete. Therefore teaching can contrast manchete with legenda and build steadier judgement about journalism.",
+      "published_at": "2026-12-24T02:30:00Z",
+      "published_long": "24 December 2026, 02:30 UTC (GMT)",
+      "abstract": "This review examines ter razao and the map proved right at the crossroads through scenes where ter razão carries being right in a claim or judgement. The objective is explaining ter razão by honesty asked of oneself, set against estar certo and being right stated as a state. The method stages examples such as Ela tinha razão sobre a chuva in a map vindicated at a crossroads, holding facts constant while audience and register change. Comparison, inclusion criteria, and scenario records keep victory valued over truth visible instead of forcing every token into one class. Results show that ter razão foregrounds respect kept inside disagreement where estar certo would suggest being right stated as a state. Evidence from staged scenes indicates that pause, audience, and setting decide the reading more than a bare gloss. The conclusion is that being right in a claim or judgement is learned scene by scene, with evidence honoured over pride checked against named risks. The novel contribution is a teachable vocabulary of scenes, signs, risks, and rival forms for ter razão. Therefore learners can compare ter razão and estar certo, predict forecast luck read as wisdom, and choose wording with steadier confidence.",
       "keywords": [
-        "genres",
-        "journalism",
-        "headlines",
-        "reading"
+        "collocations",
+        "agreement",
+        "verbs",
+        "argumentation"
       ],
-      "code": "4NB5u2yWOnFM"
+      "code": "VlwxKFeuofKc"
     }
   ],
   "rejected": [
     {
-      "file": "antes-de-and-the-checklist-read-before-locking-the-gate.json",
+      "file": "as-vezes-and-the-occasional-visit-that-keeps-a-friendship-warm.json",
       "reasons": [
-        "title too similar to published 'antes-de-tudo-and-the-breath-taken-before-the-hard-news' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'antes', 'before', 'de', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'levar-a-serio-and-the-joke-that-landed-as-a-promise' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'as', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: antes-de-and-the-checklist-read-before-locking-the-gate | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'antes-de-tudo-and-the-breath-taken-before-the-hard-news' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'antes', 'before', 'de', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "perder-a-cabeca-and-the-temper-that-flares-in-traffic.json",
-      "reasons": [
-        "title too similar to published 'passport-application-form-agendamento-police-portuguese' (title word overlap 50%/26%, must be under 50%; shared words: ['a', 'and', 'in', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'bird-ringing-notebooks-and-the-feather-codes-that-age-a-bird-in-the-hand' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'and', 'in', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'a-nivel-de-bureaucratic-hedge' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'and', 'in', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: perder-a-cabeca-and-the-temper-that-flares-in-traffic | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'passport-application-form-agendamento-police-portuguese' (title word overlap 50%/26%, must be under 50%; shared words: ['a', 'and', 'in', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'bird-ringing-notebooks-and-the-feather-codes-that-age-a-bird-in-the-hand' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'and', 'in', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'a-nivel-de-bureaucratic-hedge' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'and', 'in', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: as-vezes-and-the-occasional-visit-that-keeps-a-friendship-warm | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'levar-a-serio-and-the-joke-that-landed-as-a-promise' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'as', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 186578,
+  "batch_inbox_bytes": 138585,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-FJ4qH4y9sUYM",
-    "Dragonfly-4NB5u2yWOnFM"
+    "Dragonfly-4ioN1nN4ugoP",
+    "Dragonfly-VlwxKFeuofKc"
   ]
 }

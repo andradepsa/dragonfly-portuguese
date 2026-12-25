@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "chess-club-score-sheet-portuguese-notation-disputed-move-argument",
-      "title": "A chess club score sheet and Portuguese notation when a disputed move needs argument",
+      "slug": "theatre-cloakroom-ticket-portuguese-word-order-lost-umbrella",
+      "title": "A theatre cloakroom ticket and Portuguese word order when an umbrella goes missing",
       "discipline": "Portuguese",
-      "bncc": "EM13LP005",
+      "bncc": "EM13LP008",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:36:00Z",
-      "published_long": "25 December 2026, 21:36 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a chess club score sheet and the Portuguese notation players use when a disputed move needs argument. The method reviews argumentation theory, genre studies and discourse analysis, then applies a declared protocol to composite score sheets with abbreviations, corrections and marginal notes. The result is that notation is frozen argument, because each symbol claims a move happened, in order, under agreed rules. Evidence shows that one illegible letter can reopen an entire evening of play. The conclusion is that score sheets should be taught as evidence texts, not clerical chores. Therefore clubs should train notation, correction and dispute language together. This contribution offers a new framework for argument in miniature procedural records. It links algebraic symbols, handwriting, memory and fairness between opponents who must keep playing together. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
+      "published_at": "2026-12-25T21:32:00Z",
+      "published_long": "25 December 2026, 21:32 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a theatre cloakroom ticket and the Portuguese word order that matters when an umbrella goes missing. The method reviews syntax, genre studies and service encounter research, then applies a declared protocol to composite tickets, stubs and counter exchanges after a performance. The result is that tiny word order choices decide who must prove ownership, because number, colour and item sequence distribute responsibility between attendant and audience. Evidence shows that a ticket reading umbrella black number forty sends searches differently from one reading number forty black umbrella. The conclusion is that cloakroom Portuguese should be designed as a retrieval system, not a receipt. Therefore theatres should test tickets with wet, hurried and forgetful audiences. This contribution frames counter syntax as retrieval design in its own right. It links word order, numbered hooks, memory and trust at the counter. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
       "keywords": [
-        "chess score sheet",
-        "Portuguese notation",
-        "argumentation",
-        "disputed move",
-        "club rules"
+        "cloakroom ticket",
+        "Portuguese syntax",
+        "word order",
+        "theatre",
+        "lost property"
       ],
-      "code": "6wtjvEVEtquP"
-    },
-    {
-      "slug": "sourdough-starter-jar-portuguese-recipe-cohesion-neighbours-feeding",
-      "title": "A sourdough starter jar and Portuguese recipe cohesion among neighbours who feed it",
-      "discipline": "Portuguese",
-      "bncc": "EM13LP002",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:30:00Z",
-      "published_long": "25 December 2026, 21:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a sourdough starter jar passed between neighbours and the Portuguese recipe cohesion that keeps it alive. The method reviews textual cohesion, genre studies and food language research, then applies a declared protocol to composite feeding notes taped to a glass jar. The result is that pronouns, imperatives and time markers do the work of a care rota, because the starter must be fed by whoever reads next. Evidence shows that a single ambiguous pronoun can starve or drown a culture shared by three households. The conclusion is that recipe cohesion is a social technology, not a grammar exercise. Therefore neighbours and teachers should read feeding notes as contracts of care. This contribution offers a new framework for cohesion in domestic procedural texts. It links pronoun reference, fermentation timing, handwriting and trust between households. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
-      "keywords": [
-        "sourdough starter",
-        "recipe cohesion",
-        "Portuguese pronouns",
-        "neighbours",
-        "feeding schedule"
-      ],
-      "code": "rcvlLxFpLiEf"
+      "code": "gWGj31gJKBVV"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94079,
+  "batch_inbox_bytes": 47816,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-6wtjvEVEtquP",
-    "Dragonfly-rcvlLxFpLiEf"
+    "Dragonfly-gWGj31gJKBVV"
   ]
 }

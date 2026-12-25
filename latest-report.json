@@ -1,12 +1,35 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "warm-spell-heatwave-evening-news-verb-and-adjective-choices",
+      "title": "Calling a heatwave a warm spell on evening news and verb and adjective choices in Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T19:40:00Z",
+      "published_long": "25 December 2026, 19:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine calling a heatwave a warm spell on evening news and verb and adjective choices in Portuguese. The method combines a structured review of metaphor, media discourse and climate communication with a replicable coding protocol for headlines, verbs, adjectives and health warnings. Attention falls on how soft words can lower perceived risk while temperatures, duration and vulnerable groups demand action. Results show that warm spell framing invites leisure imagery, whereas heatwave framing supports warning, preparation and accountability. Evidence also indicates that verbs assigning agency to weather, authorities or citizens change who must respond. Findings further suggest that precise news language pairs measured thresholds with plain advice and named responsibility. The conclusion is that evening news should name heat risk accurately without panic or euphemism. Therefore this article contributes a practical test for journalists and teachers who judge whether words match the thermometer and the risk outside.",
+      "keywords": [
+        "heatwave",
+        "warm spell",
+        "evening news",
+        "lexical choice",
+        "Portuguese discourse"
+      ],
+      "code": "B6VMf1CGOSPw"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 48012,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-B6VMf1CGOSPw"
+  ]
 }

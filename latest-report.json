@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "warm-spell-heatwave-evening-news-verb-and-adjective-choices",
-      "title": "Calling a heatwave a warm spell on evening news and verb and adjective choices in Portuguese",
+      "slug": "chalk-abbreviations-mechanic-workshop-price-board-customer-trust",
+      "title": "Chalk abbreviations on a mechanic workshop price board and customer trust",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:40:00Z",
-      "published_long": "25 December 2026, 19:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine calling a heatwave a warm spell on evening news and verb and adjective choices in Portuguese. The method combines a structured review of metaphor, media discourse and climate communication with a replicable coding protocol for headlines, verbs, adjectives and health warnings. Attention falls on how soft words can lower perceived risk while temperatures, duration and vulnerable groups demand action. Results show that warm spell framing invites leisure imagery, whereas heatwave framing supports warning, preparation and accountability. Evidence also indicates that verbs assigning agency to weather, authorities or citizens change who must respond. Findings further suggest that precise news language pairs measured thresholds with plain advice and named responsibility. The conclusion is that evening news should name heat risk accurately without panic or euphemism. Therefore this article contributes a practical test for journalists and teachers who judge whether words match the thermometer and the risk outside.",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine chalk abbreviations on a mechanic workshop price board and how compressed Portuguese writing shapes customer trust. The method combines research on literacy practices, workplace discourse and signage with a protocol coding abbreviations, prices, service scope, revision marks and customer questions. Results show that abbreviations signal insider competence and honest speed when regulars can decode them and newcomers receive patient explanation. Evidence indicates that trust falls when chalk prices omit parts, labour boundaries or conditions that later appear on invoices. The conclusion is that brevity itself is neither transparent nor deceptive; surrounding explanation decides its effect. A novel contribution is a board-to-invoice audit tracing each abbreviated line into the final bill. Therefore workshops should keep chalk character while adding scope notes customers can photograph. The review also compares chalk boards, printed price lists and application quotations, showing how medium, revision visibility and explanation at reception jointly decide whether compressed writing reads as honesty or concealment.",
       "keywords": [
-        "heatwave",
-        "warm spell",
-        "evening news",
-        "lexical choice",
-        "Portuguese discourse"
+        "abbreviations",
+        "price board",
+        "workshop discourse",
+        "customer trust",
+        "Portuguese literacy"
       ],
-      "code": "B6VMf1CGOSPw"
+      "code": "G6iQ83kpOVZE"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48012,
+  "batch_inbox_bytes": 49700,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-B6VMf1CGOSPw"
+    "Dragonfly-G6iQ83kpOVZE"
   ]
 }

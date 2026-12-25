@@ -1,57 +1,35 @@
 {
   "approved": [
     {
-      "slug": "fruit-sellers-naming-ripeness-adjectives-promise-sweetness-portuguese",
-      "title": "Fruit sellers naming ripeness and adjectives that promise sweetness in Portuguese",
+      "slug": "campsite-quiet-hours-notice-portuguese-modality-sleeping-neighbours",
+      "title": "Quiet hours notices at a campsite and Portuguese modality that protects sleeping neighbours",
       "discipline": "Portuguese",
-      "bncc": "EM13LP006",
+      "bncc": "EM13LP007",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:12:00Z",
-      "published_long": "25 December 2026, 21:12 UTC (GMT)",
-      "abstract": "The objective of this review is to examine fruit sellers naming ripeness and the adjectives that promise sweetness in Portuguese market speech. The method reviews appraisal theory, discourse analysis and food language research, then applies a declared protocol to a composite market stall exchange. The result is that ripeness adjectives do three jobs at once, describing fruit, grading time until eating and building trust between seller and buyer. Evidence shows that words for ripe, sweet, fresh and ready today carry different promises that buyers test by touch, smell and memory of past purchases. The conclusion is that market adjectives should be taught as precise temporal and sensory language, not as colourful decoration. Therefore teachers and researchers should record stall speech with consent and analyse it beside the fruit it describes. This contribution offers a new framework for reading evaluation in everyday food talk. Hands pressing fruit, noses checking fragrance and memories of last week complete the meaning that adjectives begin at the stall.",
+      "published_at": "2026-12-25T21:28:00Z",
+      "published_long": "25 December 2026, 21:28 UTC (GMT)",
+      "abstract": "The objective of this review is to examine quiet hours notices at a campsite and the Portuguese modality that protects sleeping neighbours after dark. The method reviews appraisal theory, discourse analysis and research on rules in shared spaces, then applies a declared protocol to composite notices on gates, washroom doors and reception boards. The result is that obligation softens or hardens through small modal choices, because must, should, please and thank you distribute authority differently among strangers. Evidence shows that notices naming sleep, children and dawn departures gain compliance without threats. The conclusion is that campsite rules should state the hour, the reason and the remedy together. Therefore site managers should test notices with tired arrivals and early risers. This contribution offers a new framework for deontic language in temporary communities. It treats a laminated notice as a nightly negotiation between freedom and rest. The study also records hesitations, repairs and counterexamples in ordinary settings where readers decide quickly.",
       "keywords": [
-        "ripeness adjectives",
-        "market speech",
-        "evaluation",
-        "food language",
-        "Portuguese discourse"
+        "quiet hours",
+        "campsite notice",
+        "Portuguese modality",
+        "deontic language",
+        "sleep"
       ],
-      "code": "whEiOc57sc6r"
-    },
-    {
-      "slug": "portuguese-warnings-gas-cylinder-delivery-receipts-imperatives-safety",
-      "title": "Portuguese warnings on gas cylinder delivery receipts imperatives abbreviations and safety",
-      "discipline": "Portuguese",
-      "bncc": "EM13LP006",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:47:00Z",
-      "published_long": "25 December 2026, 20:47 UTC (GMT)",
-      "abstract": "The objective of this review is to examine Portuguese warnings on gas cylinder delivery receipts, where imperatives, abbreviations and safety instructions must be understood quickly at a doorway. The method reviews genre, multimodality and register research, then builds a declared composite set of cylinder stencils, delivery receipts, empty return notes and doorstep explanations. Results show that short imperative forms work best when verb, object and danger are explicit, while heavy abbreviation and buried signature lines create disputes about leaks, deposits and empty cylinders. The analysis also shows that colour, pictograms and placement carry meaning that words alone cannot, especially for readers with limited literacy or little time. In conclusion, gas cylinder Portuguese contributes a novel model for teaching safety genres, where grammar choices protect bodies, money and trust during an ordinary city delivery. Doorstep explanation, colour, pictograms, tick boxes, separated amounts and signature placement are analysed as one multimodal genre that must work under hurry, noise and unequal literacy.",
-      "keywords": [
-        "Portuguese imperatives",
-        "gas cylinder warnings",
-        "delivery receipts",
-        "safety genres",
-        "abbreviations",
-        "multimodality"
-      ],
-      "code": "xFnQY90NEArD"
+      "code": "qLOl6txILSoS"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94817,
+  "batch_inbox_bytes": 46589,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-whEiOc57sc6r",
-    "Dragonfly-xFnQY90NEArD"
+    "Dragonfly-qLOl6txILSoS"
   ]
 }

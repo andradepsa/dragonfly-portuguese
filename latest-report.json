@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "hedged-rain-verbs-forecasts-harvest-timing-small-farms",
-      "title": "Hedged rain verbs in forecasts and harvest timing on small farms",
+      "slug": "second-person-imperatives-guiding-hands-puncture-repair",
+      "title": "Second person imperatives guiding hands through a puncture repair sequence",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
@@ -10,47 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:36:00Z",
       "published_long": "25 December 2026, 20:36 UTC (GMT)",
-      "abstract": "The objective of this review is to examine hedged rain verbs in forecasts, where may, might and could rain carry probabilities, and harvest timing on small farms where a wrong reading costs a season. The method combines research on modality, hedging and risk communication with a protocol coding forecast wording, stated probabilities, lead times and farm decisions. Results show that hedged verbs without numbers are read as anything from near certainty to polite dismissal, depending on recent weather, trust and what the crop can survive. Evidence indicates that pairing hedged verbs with percentages, timing windows and consequence guidance improves decisions without pretending certainty. The conclusion is that hedging is honest only when its probability can be recovered by the listener. A novel contribution is a forecast-to-field audit tracing one hedged verb into a harvest decision. Therefore forecasters should anchor every may rain in a number, a window and a practical implication. The review also compares radio forecasts, phone applications and extension advice, showing how wording, channel and local knowledge jointly decide whether uncertainty helps or harms small farms.",
+      "abstract": "The objective of this review is to examine second person imperatives guiding hands through a puncture repair sequence in a bicycle inner tube tutorial, and how verb forms, pronouns and ordering carry a novice from wheel removal to reinflation. The method combines research on genre, cohesion and multimodal instruction with a protocol coding each imperative, its object, pronoun reference and safety warning. Results show that successful tutorials alternate command, check and encouragement, while pronoun chains keep tube, tyre and valve distinct when hands are dirty and patience is thin. Evidence indicates that missing checks, ambiguous pronouns and skipped warnings cause most novice failures, not lack of mechanical talent. The conclusion is that imperative grammar is a safety technology when sequence and reference are explicit. A novel contribution is a step-and-check audit for instructional texts in Portuguese. Therefore tutorial writers should pair every irreversible action with a visible check. The review also compares printed tutorials, video captions and workshop demonstrations, showing how wording, image and gesture jointly decide whether instructions can be followed at the roadside.",
       "keywords": [
-        "hedging",
-        "weather forecasts",
-        "modal verbs",
-        "harvest decisions",
-        "Portuguese discourse"
+        "imperatives",
+        "tutorial discourse",
+        "cohesion",
+        "pronoun reference",
+        "Portuguese literacy"
       ],
-      "code": "11YAVfD7C7Ix"
-    },
-    {
-      "slug": "obligation-markers-reading-room-notices-negotiation-quiet",
-      "title": "Obligation markers on reading room notices and the negotiation of quiet",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:36:00Z",
-      "published_long": "25 December 2026, 20:36 UTC (GMT)",
-      "abstract": "The objective of this review is to examine obligation markers on reading room notices, where modal verbs and impersonal constructions demand silence, and the negotiation of quiet among readers who must share acoustic space. The method combines research on speech acts, politeness and linguistic landscapes with a protocol coding notices for obligation strength, stated reasons, exceptions and enforcement. Results show that absolute prohibitions without reasons invite testing, while notices explaining who benefits from quiet and where conversation is welcome achieve steadier compliance. Evidence indicates that graduated zones, from silent to conversational, resolve more conflict than a single rule for every room. The conclusion is that quiet is negotiated through wording, layout and alternatives, not imposed by modal verbs alone. A novel contribution is a notice-and-zone audit linking obligation language to observed sound and disputes. Therefore libraries should pair every obligation with a reason, an exception route and a place where talking is allowed. The review also compares reading rooms, examination halls and hospital wards, showing how obligation, justification and spatial alternatives jointly decide whether silence feels like care or control.",
-      "keywords": [
-        "modal obligation",
-        "reading room notices",
-        "politeness",
-        "linguistic landscape",
-        "Portuguese discourse"
-      ],
-      "code": "kEgPmlWzVq3E"
+      "code": "9mSTbdFoKvfG"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 93895,
+  "batch_inbox_bytes": 46413,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-11YAVfD7C7Ix",
-    "Dragonfly-kEgPmlWzVq3E"
+    "Dragonfly-9mSTbdFoKvfG"
   ]
 }

@@ -1,8 +1,27 @@
 {
   "approved": [
     {
-      "slug": "ainda-bem-relief-evaluation-timetables-portuguese",
-      "title": "Ainda Bem: Relief Evaluation and Narrow Escapes in Everyday Talk",
+      "slug": "ainda-que-factual-concession-portuguese",
+      "title": "Ainda Que Todos Saibam: Factual Concession and Shared Knowledge",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:00:00Z",
+      "published_long": "21 December 2026, 16:00 UTC (GMT)",
+      "abstract": "This article examines the concessive clause with ainda que conceding a fact treated as shared, illustrated by 'Ainda que todos saibam, ninguém comenta' (although everyone knows, nobody comments). Its goal is to separate grammatical constraint from genre habit and social signal. Methodologically, the analysis varies one feature at a time and records how judgements move. The data show speakers tracking asymmetry even when school rules point elsewhere. One pitfall deserves emphasis: treating ainda que as a simple synonym of mas loses the asymmetry: the conceded clause is backgrounded and the main clause carries the point the speaker defends. On register, the picture is clear: formal writing keeps ainda que with the subjunctive, while speech often prefers mesmo assim as a separate connector after a full stop. The result is a diagnostic routine that predicts judgements and separates motivated choice from error. The keywords ainda que, factual concession, shared knowledge, subjunctive summarise the territory that the diagnostics are designed to map. Therefore the pattern deserves teaching as a system of choices, not as a list of exceptions.",
+      "keywords": [
+        "ainda que",
+        "factual concession",
+        "shared knowledge",
+        "subjunctive"
+      ],
+      "code": "bZ5btFgn7Qtz"
+    },
+    {
+      "slug": "ainda-que-mesmo-que-concessive-portuguese",
+      "title": "Ainda que Chova, Mesmo que Doa: Concessives of Persistence",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,62 +29,240 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T12:00:00Z",
       "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "This article examines ainda bem in everyday talk about timetables and narrow escapes, where the expression conveys relief that a feared outcome did not happen or a good one did. The objective is to explain how such a small form can closes a worry sequence with shared relief and gratitude. The method combines close analysis of composite examples, substitution with felizmente, and diagnostics involving position, prosody, negation and cancellation. Results show that ainda bem contributes stance, timing and social alignment beyond its dictionary gloss, and that deleting it changes what hearers may challenge. Evidence from contrasting contexts indicates gradient rather than categorical behaviour, with register and shared history shaping interpretation. The analysis therefore contributes a novel account of ainda bem as an instruction for weighting information, not as ornamental filler. In conclusion, teaching and editing should treat ainda bem as meaningful guidance whose risks include the possibility that relief can prematurely close discussion of causes that still matter. The discussion keeps everyday talk about timetables and narrow escapes in view while comparing neighbouring forms and their distinct pragmatic consequences for participants.",
+      "abstract": "At issue is concessive clauses with ainda que and mesmo que expressing persistence despite obstacles, exemplified by 'Ainda que chova, iremos à feira' (even if it rains, we will go to the market). The aim is to make tacit speaker knowledge explicit enough to teach and to test. Analysis proceeds through substitution, reordering and continuation tests applied to six core examples. Results reveal a stable ordering of factors, with concession outweighing mere frequency. Choosing the indicative turns a hypothetical obstacle into a conceded fact and changes the argumentative move. Motivational and political speech exploits the frame for resolve, while reports of real obstacles prefer embora with factual framing. Readers gain a procedure for deciding, with reasons, between the rival variants. The keywords concessive clause, ainda que, mesmo que, subjunctive summarise the territory that the diagnostics are designed to map. In conclusion, therefore, conditioned choice, not chaos or decay, is the right description. A second illustration, 'Mesmo que doa, continue o tratamento' (even if it hurts, continue the treatment), confirms the same conditioning from another angle.",
       "keywords": [
-        "ainda bem",
-        "relief",
-        "evaluation",
-        "narrow escape",
-        "everyday talk"
+        "concessive clause",
+        "ainda que",
+        "mesmo que",
+        "subjunctive"
       ],
-      "code": "ODCI60y5GmHS"
+      "code": "O4WrdNP5yffa"
     },
     {
-      "slug": "ainda-persistence-presupposition-medical-followup-messages-portuguese",
-      "title": "Ainda in Pain: Persistence Presupposition in Medical Follow-Up Messages in Portuguese",
+      "slug": "airline-cabin-crew-safety-demonstration-prosody-portuguese",
+      "title": "Safety Demonstration Prosody by Portuguese-Speaking Cabin Crew",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this article is to explain the cabin crew safety prosody heard during safety demonstrations before take-off on domestic flights in Brazilian airline cabins. This novel study asks how chunking and stress in memorised safety scripts supports passengers recalling actions under stress for ancient listeners and crystalline speakers. The method combined field recordings, resonant listening judgements and acoustic analysis of adaptation, warmth and reset. Examples such as “aperte o cinto de segurança” and “máscaras cairão automaticamente” were compared with casual crew conversation in the galley. The result shows clarity and reset patterning together rather than acting as a single private cue. Findings indicate that recognition of the safety pattern depends on duration, timing, stance and the thin setting. Evidence from Brazilian airline cabins therefore challenges crystalline stereotypes about regional and genre-based Portuguese speech. The conclusion contributes a narrow framework for teachers, broadcasters, guides and researchers working with safety demonstrations before take-off on domestic flights. Therefore respecting the cabin crew safety prosody means valuing passengers recalling actions under stress while keeping hopeful communication clear.",
+      "keywords": [
+        "cabin crew safety prosody",
+        "Brazilian airline cabins Portuguese",
+        "safety pattern",
+        "safety speech",
+        "applied phonetics"
+      ],
+      "code": "HVn4eNsj6AVR"
+    },
+    {
+      "slug": "alt-text-generation-portuguese-museum-images",
+      "title": "Alt-Text Generation for Portuguese Museum Images and Blind Readers",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:19:33Z",
+      "published_long": "21 December 2026, 17:19 UTC (GMT)",
+      "abstract": "This article examines what makes generated Portuguese alt text useful, rather than merely fluent, for blind visitors browsing museum collections. Its objective is to give blind and low-vision museum visitors an evidence-based account of alt text, museum images, accessibility rather than another leaderboard or impressionistic survey. The method combines corpus sampling, manual annotation and model evaluation around spatial layout, material description and colour naming, using examples such as “escultura em bronze de mulher sentada” (bronze sculpture of a seated woman) and “fotografia antiga da praça central” (old photograph of the central square). Results show that task success and description usefulness ratings changes materially once genre, region and background are separated, and that headline scores hide the failures that matter most in practice. The analysis also demonstrates that uncertainty hedging and reading order interact: improving one while ignoring the other merely moves errors to a less visible place. The conclusion therefore recommends reporting task success and description usefulness ratings by stratum, publishing annotation decisions, and treating inventing details that a sighted curator never verified as a design constraint from the start. This contribution is novel in joining linguistic description of Portuguese usage with an auditable evaluation protocol that other teams can rerun. Title terms such as alt-text, generation, portuguese, museum, images name the problem; measurement choices are linguistic choices.",
+      "keywords": [
+        "alt text",
+        "museum images",
+        "accessibility",
+        "vision language models"
+      ],
+      "code": "BCNwaRtqTF90"
+    },
+    {
+      "slug": "alt-text-writing-school-website-images",
+      "title": "Describing the Photograph: Alt Text Writing for the School Website",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:01:00Z",
-      "published_long": "21 December 2026, 12:01 UTC (GMT)",
-      "abstract": "This article examines persistence Presupposition in Medical Follow-Up Messages in Portuguese through the form ainda and its everyday consequences. The objective is to explain how persistence presupposition operates inside medical follow-up messages and why hearers accept its effects. The method is a close analysis of four composite examples, each glossed, contrasted with a near alternative, and tested against possible repair. A closer reading shows that persistence ainda presupposes an earlier state and asserts its continuation at the reference time. It follows from the examples that written follow-ups freeze the presupposed baseline, so a wrong baseline follows the patient across visits. The findings show that wording around ainda allocates responsibility, credibility and care before explicit argument begins. The conclusion is that making this background work visible gives readers, teachers and institutions a practical lever, and the article contributes a novel account of persistence presupposition in medical follow-up messages. Key terms include ainda, persistence presupposition, medical messages, Brazilian Portuguese, each tied to observable choices speakers and writers make.",
+      "published_at": "2026-12-21T16:06:00Z",
+      "published_long": "21 December 2026, 16:06 UTC (GMT)",
+      "abstract": "This article examines the alt text description in Portuguese writing, reading, assessment and teaching, asking what student writers must decide when an image needs a textual equivalent. The objective is to show that alt text teaches selection, relevance and respect for readers who cannot see the image. The approach combines close analysis of classroom episodes, artefacts and wording such as 'alunas apresentam um vulcão de papelão' (students present a cardboard volcano), with established research on alt text and accessibility. The analysis finds that benefit and risk arise together: writers learn that accessibility is composition, not a technical afterthought, while poor alt text can expose identities or misrepresent the event it claims to open. Evidence from observable traces, student talk and subsequent performance can separate genuine growth in image from mere compliance with routine. The conclusion therefore recommends explicit teaching, transparent criteria and gradual withdrawal of support around the alt text description. Keywords in the argument are alt text, accessibility, image description, treated as connected practices rather than isolated techniques.",
       "keywords": [
-        "ainda",
-        "persistence presupposition",
-        "medical messages",
-        "Brazilian Portuguese",
-        "symptom reports"
+        "alt text",
+        "accessibility",
+        "image description",
+        "school website",
+        "multimodal writing"
       ],
-      "code": "Pq37fHTTnx6x"
+      "code": "qnhCpzJwNM0l"
+    },
+    {
+      "slug": "altered-auditory-feedback-pitch-shift-portuguese",
+      "title": "Hearing Oneself Shifted: Pitch-Shifted Feedback and Portuguese Vowels",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:15:00Z",
+      "published_long": "21 December 2026, 12:15 UTC (GMT)",
+      "abstract": "The objective of this study is to clarify the reflexive correction talkers make when their own vocal quality returns altered in Portuguese utterance. The method combines a critical evaluation of available evidence with a fully specified experimental design. Composite examples such as sustained vowels and short constructions heard through headphones with shifted pitch anchor the discussion in familiar words. The principal contrast examined here is upward against downward pitch shifts and against unshifted management trials. Evidence from prior work signals that talkers will oppose the shift within a few hundred milliseconds, but only partly. The design therefore indices fundamental-frequency compensation in cents, response latency and vowel formant drift and response latency and vowel formant drift under controlled circumstances. A major nuisance variable, namely that bone conduction leaks the unshifted vocal quality and weakens the manipulation, is treated as a factor rather than ignored. The judgement is that disciplined assessment can independent grammatical profile from performance noise. This contribution provides a novel and repeatable model whose usefulness extends to understanding auditory-motor management in stuttering and vocal quality disorders.",
+      "keywords": [
+        "altered",
+        "auditory",
+        "feedback",
+        "Portuguese phonetics",
+        "experimental design"
+      ],
+      "code": "q77D8UwNKnFl"
+    },
+    {
+      "slug": "alternating-rhythm-pretonic-syllables-portuguese",
+      "title": "Alternating Rhythm across Pretonic Syllables in Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:30:00Z",
+      "published_long": "21 December 2026, 17:30 UTC (GMT)",
+      "abstract": "This article examines alternating strong-weak patterning in syllables before the stress, illustrated by pretonic syllables in responsabilidade and pretonic syllables in constitucional. The objective is to explain how rhythmic alternation organising duration before the main prominence produces the pattern listeners hear. The method combines controlled comparison with measurement of duration ratios of successive pretonic syllables and listening checks. The analysis contrasts the target with alternating rhythm versus even syllable timing and controls for segmental composition differences between syllables. Results show a reliable shift in the measured value across conditions, with substantial overlap between distributions. Evidence from the diagnostics separates the genuine pattern from recording artefacts and register effects. The findings explain why speakers adjust the pattern without awareness while learners often miss it entirely. Applications follow for speech synthesis prosody for long words, where borderline cases need defensible decisions. The conclusion argues that mechanism, measurement and perception must be described together. A testable prediction is stated: alternation will strengthen as words grow longer. Examples and diagnostics are chosen so that readers can retest the account on new recordings and other varieties of the language.",
+      "keywords": [
+        "alternating rhythm",
+        "pretonic syllables",
+        "prosody",
+        "duration"
+      ],
+      "code": "t9yrB5iDUkBL"
+    },
+    {
+      "slug": "alternative-length-cue-testwiseness-reading-items",
+      "title": "The Longest-Alternative Cue: Testwiseness, Item Writing and Fair Reading Assessment",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This article examines the longest-alternative cue in school reading tests, with attention to testwiseness, multiple choice and distractor design. The objective is to explain how option-length imbalance and qualifier stuffing in keys shape outcomes for teachers who write internal reading examinations. The approach is a structured review and classroom design analysis, comparing research evidence with artefacts such as a set of four-option items with uneven alternative lengths. Worked examples, including the key carries three clauses while distractors carry one, show where ordinary routines succeed and where they quietly mislead. Results of the analysis indicate that small design decisions move accuracy without passage access more than exhortation or extra drilling. Findings also show that the belief that students never notice surface cues survives mainly where evidence is never collected. A practical sequence is proposed in which teachers impose a length band for all alternatives and then verify change with observable indicators. The conclusion is that the longest-alternative cue in school reading tests should be taught explicitly, assessed fairly and revisited across the term. Therefore the article contributes a novel, evidence-aware framework that other teachers can adapt, test and extend in their own classrooms.",
+      "keywords": [
+        "testwiseness",
+        "multiple choice",
+        "distractor design",
+        "reading items",
+        "fairness"
+      ],
+      "code": "7lIvZpi5CHEg"
+    },
+    {
+      "slug": "alternative-question-ou-scope-portuguese",
+      "title": "Quer Chá ou Café? Scope in Alternative Questions",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This paper takes up alternative questions with ou and their contrast with yes-no questions containing ou, using 'Você quer chá ou café' (do you want tea or coffee) as its entry point. Its goal is to separate grammatical constraint from genre habit and social signal. The study design holds vocabulary constant while context, register and structure change around it. The examples show that alternative question predicts judgements better than a categorical rule. Answering sim to an alternative question frustrates waiters and schedulers, a classic pragmatic trap for learners. Service encounters rely on alternative questions to narrow choices politely, while examinations use them to force discrimination. The result is a diagnostic routine that predicts judgements and separates motivated choice from error. The keywords alternative question, ou, scope, intonation summarise the territory that the diagnostics are designed to map. The article therefore contributes evidence and tools rather than another usage slogan. A second illustration, 'Ele vem hoje ou amanhã' (is he coming today or tomorrow), confirms the same conditioning from another angle.",
+      "keywords": [
+        "alternative question",
+        "ou",
+        "scope",
+        "intonation"
+      ],
+      "code": "zm0deBPW1cJY"
+    },
+    {
+      "slug": "alto-gradable-adjective-basketball-jockey-portuguese",
+      "title": "Alto para Quem? Gradable Adjectives and Comparison Classes in Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:36:00Z",
+      "published_long": "21 December 2026, 12:36 UTC (GMT)",
+      "abstract": "This article examines alto para Quem? Gradable Adjectives and Comparison Classes in Portuguese through the form alto and its everyday consequences. The objective is to explain how gradable adjective semantics operates inside sports commentary and everyday description and why hearers accept its effects. The method is a close analysis of four composite examples, each glossed, contrasted with a near alternative, and tested against possible repair. The pattern suggests that gradable alto is true relative to a comparison class and a contextual standard. On inspection, it turns out that measurement requests convert gradable talk into comparable data. The findings show that wording around alto allocates responsibility, credibility and care before explicit argument begins. The conclusion is that making this background work visible gives readers, teachers and institutions a practical lever, and the article contributes a novel account of gradable adjective semantics in sports commentary and everyday description. Key terms include gradable adjectives, alto, comparison class, Brazilian Portuguese, each tied to observable choices speakers and writers make.",
+      "keywords": [
+        "gradable adjectives",
+        "alto",
+        "comparison class",
+        "Brazilian Portuguese",
+        "semantics"
+      ],
+      "code": "hLJ3lFCnchXC"
     }
   ],
   "rejected": [
     {
-      "file": "ainda-mora-com-seus-pais-presupposition-insult.json",
+      "file": "aldeia-dayah-village-arabic-settlement.json",
       "reasons": [
-        "abstract too similar to published 'a-partir-de-price-anchor-implicature-portuguese' (abstract similarity 0.57, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'bus-passenger-report-narrative-viewpoint-portuguese' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'from', 'in', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'bakery-slogan-inversion-fresh-bread-oven-portuguese-review' (title word overlap 50%/26%, must be under 50%; shared words: ['a', 'from', 'in', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'cover-letter-job-application-fit-story-portuguese' (title word overlap 50%/28%, must be under 50%; shared words: ['a', 'from', 'in', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'alferes-al-faris-arabic-military-title' (title word overlap 50%/31%, must be under 50%; shared words: ['arabic', 'from', 'in', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ainda-mora-com-seus-pais-presupposition-insult | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'a-partir-de-price-anchor-implicature-portuguese' (abstract similarity 0.57, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: aldeia-dayah-village-arabic-settlement | discipline: Portuguese | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'bus-passenger-report-narrative-viewpoint-portuguese' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'from', 'in', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'bakery-slogan-inversion-fresh-bread-oven-portuguese-review' (title word overlap 50%/26%, must be under 50%; shared words: ['a', 'from', 'in', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'cover-letter-job-application-fit-story-portuguese' (title word overlap 50%/28%, must be under 50%; shared words: ['a', 'from', 'in', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n4. title too similar to published 'alferes-al-faris-arabic-military-title' (title word overlap 50%/31%, must be under 50%; shared words: ['arabic', 'from', 'in', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "ainda-nao-word-order-negation-portuguese.json",
+      "file": "alternative-seja-seja-ora-ora-portuguese.json",
       "reasons": [
-        "title too similar to published 'double-negation-negative-concord-review' (title word overlap 57%/27%, must be under 50%; shared words: ['in', 'nao', 'negation', 'of']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "abstract too similar to published 'abstract-nouns-ez-eza-idade-competition-portuguese' (abstract similarity 0.72, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ainda-nao-word-order-negation-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'double-negation-negative-concord-review' (title word overlap 57%/27%, must be under 50%; shared words: ['in', 'nao', 'negation', 'of']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: alternative-seja-seja-ora-ora-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abstract-nouns-ez-eza-idade-competition-portuguese' (abstract similarity 0.72, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "amapa-french-contact-nasal-vowels-oyapock.json",
+      "reasons": [
+        "PDF missing title: expected text \"Vendors between Two Rivers: Nasal Monophthongs in Oiapoque Stallholders' Negotia\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: amapa-french-contact-nasal-vowels-oyapock | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Vendors between Two Rivers: Nasal Monophthongs in Oiapoque Stallholders' Negotia\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "ambisyllabicity-intervocalic-consonants-portuguese.json",
+      "reasons": [
+        "title too similar to published 'bus-stop-announcement-ellipsis-subject-portuguese' (title word overlap 50%/19%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'bank-statement-extrato-bancario-fees-portuguese' (title word overlap 50%/19%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'car-insurance-policy-apolice-seguro-franquia-portuguese' (title word overlap 50%/18%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'comment-sorting-relevance-visibility-portuguese-platforms' (title word overlap 50%/19%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'cover-letter-job-application-fit-story-portuguese' (title word overlap 50%/19%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'informed-consent-tcle-research-ethics-portuguese' (title word overlap 50%/16%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'invoice-nota-fiscal-tax-proof-consumer-portuguese' (title word overlap 50%/21%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'laboratory-report-laudo-exame-reference-values-portuguese' (title word overlap 50%/18%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'abstractive-summarization-portuguese-news-faithfulness' (title word overlap 50%/27%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'age-of-arrival-grammar-accent-portuguese-immigrants' (title word overlap 50%/21%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ambisyllabicity-intervocalic-consonants-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'bus-stop-announcement-ellipsis-subject-portuguese' (title word overlap 50%/19%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'bank-statement-extrato-bancario-fees-portuguese' (title word overlap 50%/19%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'car-insurance-policy-apolice-seguro-franquia-portuguese' (title word overlap 50%/18%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n4. title too similar to published 'comment-sorting-relevance-visibility-portuguese-platforms' (title word overlap 50%/19%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n5. title too similar to published 'cover-letter-job-application-fit-story-portuguese' (title word overlap 50%/19%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n6. title too similar to published 'informed-consent-tcle-research-ethics-portuguese' (title word overlap 50%/16%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n7. title too similar to published 'invoice-nota-fiscal-tax-proof-consumer-portuguese' (title word overlap 50%/21%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n8. title too similar to published 'laboratory-report-laudo-exame-reference-values-portuguese' (title word overlap 50%/18%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n9. title too similar to published 'abstractive-summarization-portuguese-news-faithfulness' (title word overlap 50%/27%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n10. title too similar to published 'age-of-arrival-grammar-accent-portuguese-immigrants' (title word overlap 50%/21%, must be under 50%; shared words: ['in', 'of', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "ambos-dual-quantifier-ambos-os-dois-portuguese.json",
+      "reasons": [
+        "abstract too similar to published 'abstract-nouns-ez-eza-idade-competition-portuguese' (abstract similarity 0.73, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "title too similar to published 'ambos-dual-formal-talk' (title word overlap 50%/25%, must be under 50%; shared words: ['ambos', 'dual', 'in', 'os']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ambos-dual-quantifier-ambos-os-dois-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abstract-nouns-ez-eza-idade-competition-portuguese' (abstract similarity 0.73, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n2. title too similar to published 'ambos-dual-formal-talk' (title word overlap 50%/25%, must be under 50%; shared words: ['ambos', 'dual', 'in', 'os']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 173462,
+  "batch_inbox_bytes": 662460,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ODCI60y5GmHS",
-    "Dragonfly-Pq37fHTTnx6x"
+    "Dragonfly-bZ5btFgn7Qtz",
+    "Dragonfly-O4WrdNP5yffa",
+    "Dragonfly-HVn4eNsj6AVR",
+    "Dragonfly-BCNwaRtqTF90",
+    "Dragonfly-qnhCpzJwNM0l",
+    "Dragonfly-q77D8UwNKnFl",
+    "Dragonfly-t9yrB5iDUkBL",
+    "Dragonfly-7lIvZpi5CHEg",
+    "Dragonfly-zm0deBPW1cJY",
+    "Dragonfly-hLJ3lFCnchXC"
   ]
 }

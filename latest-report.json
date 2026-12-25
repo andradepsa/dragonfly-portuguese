@@ -1,54 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "implicatura-and-the-meaning-suggested-over-a-cooling-coffee",
-      "title": "Implicatura and the meaning suggested over a cooling coffee",
-      "discipline": "Portuguese",
-      "bncc": "EM13LGG401",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T12:33:00Z",
-      "published_long": "23 December 2026, 12:33 UTC (GMT)",
-      "abstract": "This review examines implicatura and the meaning suggested over a cooling coffee through scenes where implicatura carries meaning suggested beyond literal words. The objective is explaining implicatura by a hint trusted to shared context, set against pressuposição and a fact assumed inside a sentence. The method stages examples such as O café já esfriou, disse ela olhando o relógio in irony at a morning meeting, holding facts constant while audience and register change. Comparison, inclusion criteria, and scenario records keep a hint read as a remark visible instead of forcing every token into one class. Results show that implicatura foregrounds inference rewarded with understanding where pressuposição would suggest a fact assumed inside a sentence. Evidence from staged scenes indicates that pause, audience, and setting decide the reading more than a bare gloss. The conclusion is that meaning suggested beyond literal words is learned scene by scene, with meaning carried beyond literal words checked against named risks. The novel contribution is a teachable vocabulary of scenes, signs, risks, and rival forms for implicatura. Therefore learners can compare implicatura and pressuposição, predict politeness hiding a verdict, and choose wording with steadier confidence.",
-      "keywords": [
-        "pragmatics",
-        "implicature",
-        "conversation",
-        "inference"
-      ],
-      "code": "hvvkuB6QN7jL"
-    },
-    {
-      "slug": "ultimamente-and-the-rain-that-keeps-returning-to-the-valley",
-      "title": "Ultimamente and the rain that keeps returning to the valley",
-      "discipline": "Portuguese",
-      "bncc": "EM13LGG102",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T11:21:00Z",
-      "published_long": "23 December 2026, 11:21 UTC (GMT)",
-      "abstract": "This review examines ultimamente and the rain that keeps returning to the valley through staged scenes where ultimamente carries a recent stretch with a repeated pattern. The objective is to explain ultimamente by weather tracked with attention, set against antigamente and a distant era set against the present. The method stages examples such as “Ultimamente, chove quase toda tarde” in afternoon rain returning to a valley, holding facts steady while audience, register, and margin change. Comparison, inclusion criteria, and scenario records keep effort treated as obsession visible instead of forcing every token into one class. Results show that ultimamente foregrounds care offered before collapse where antigamente would suggest a distant era set against the present. Evidence from the staged scenes indicates that pause, audience, and setting decide the reading more than a bare gloss of time. The conclusion is that a recent stretch with a repeated pattern is learned scene by scene, with a budget adjusted with honesty checked against named risks such as a pattern read as permanent fate. The novel contribution is a teachable vocabulary of scenes, signs, risks, and rival forms for ultimamente. Therefore learners can compare ultimamente and antigamente, predict tiredness mistaken for laziness, and choose wording with steadier confidence in recency.",
-      "keywords": [
-        "time",
-        "recency",
-        "aspect",
-        "weather"
-      ],
-      "code": "Y7BneZQBf30l"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98842,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-hvvkuB6QN7jL",
-    "Dragonfly-Y7BneZQBf30l"
-  ]
+  "code_check": []
 }

@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "euphemistic-phrasing-clinic-appointment-slips-dread-diagnosis",
-      "title": "Euphemistic phrasing on clinic appointment slips and dread before diagnosis",
+      "slug": "hedged-rain-verbs-forecasts-harvest-timing-small-farms",
+      "title": "Hedged rain verbs in forecasts and harvest timing on small farms",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
@@ -10,26 +10,47 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:36:00Z",
       "published_long": "25 December 2026, 20:36 UTC (GMT)",
-      "abstract": "The objective of this review is to examine euphemistic phrasing on clinic appointment slips, where softened wording tries to protect patients, and the dread before diagnosis that vague language can unintentionally intensify. The method combines research on euphemism, metaphor and health communication with a protocol coding appointment slips for clarity, softness, action required and time horizon. Results show that gentle wording helps when it accompanies precise instructions, while vagueness about purpose, preparation and waiting times leaves patients imagining the worst. Evidence indicates that plain language with humane framing reduces anxiety more reliably than euphemism alone. The conclusion is that kindness in clinic writing is clarity delivered gently, not information withheld softly. A novel contribution is a clarity-with-care audit for patient-facing slips and messages. Therefore clinics should state purpose, preparation and next steps in plain words, reserving softness for tone rather than facts. The review also compares appointment slips, text reminders and results letters, showing how wording, timing and channel jointly decide whether patients arrive prepared or frightened.",
+      "abstract": "The objective of this review is to examine hedged rain verbs in forecasts, where may, might and could rain carry probabilities, and harvest timing on small farms where a wrong reading costs a season. The method combines research on modality, hedging and risk communication with a protocol coding forecast wording, stated probabilities, lead times and farm decisions. Results show that hedged verbs without numbers are read as anything from near certainty to polite dismissal, depending on recent weather, trust and what the crop can survive. Evidence indicates that pairing hedged verbs with percentages, timing windows and consequence guidance improves decisions without pretending certainty. The conclusion is that hedging is honest only when its probability can be recovered by the listener. A novel contribution is a forecast-to-field audit tracing one hedged verb into a harvest decision. Therefore forecasters should anchor every may rain in a number, a window and a practical implication. The review also compares radio forecasts, phone applications and extension advice, showing how wording, channel and local knowledge jointly decide whether uncertainty helps or harms small farms.",
       "keywords": [
-        "euphemism",
-        "clinic notices",
-        "patient anxiety",
-        "health discourse",
-        "Portuguese pragmatics"
+        "hedging",
+        "weather forecasts",
+        "modal verbs",
+        "harvest decisions",
+        "Portuguese discourse"
       ],
-      "code": "AWAVBhRJ20rT"
+      "code": "11YAVfD7C7Ix"
+    },
+    {
+      "slug": "obligation-markers-reading-room-notices-negotiation-quiet",
+      "title": "Obligation markers on reading room notices and the negotiation of quiet",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:36:00Z",
+      "published_long": "25 December 2026, 20:36 UTC (GMT)",
+      "abstract": "The objective of this review is to examine obligation markers on reading room notices, where modal verbs and impersonal constructions demand silence, and the negotiation of quiet among readers who must share acoustic space. The method combines research on speech acts, politeness and linguistic landscapes with a protocol coding notices for obligation strength, stated reasons, exceptions and enforcement. Results show that absolute prohibitions without reasons invite testing, while notices explaining who benefits from quiet and where conversation is welcome achieve steadier compliance. Evidence indicates that graduated zones, from silent to conversational, resolve more conflict than a single rule for every room. The conclusion is that quiet is negotiated through wording, layout and alternatives, not imposed by modal verbs alone. A novel contribution is a notice-and-zone audit linking obligation language to observed sound and disputes. Therefore libraries should pair every obligation with a reason, an exception route and a place where talking is allowed. The review also compares reading rooms, examination halls and hospital wards, showing how obligation, justification and spatial alternatives jointly decide whether silence feels like care or control.",
+      "keywords": [
+        "modal obligation",
+        "reading room notices",
+        "politeness",
+        "linguistic landscape",
+        "Portuguese discourse"
+      ],
+      "code": "kEgPmlWzVq3E"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47322,
+  "batch_inbox_bytes": 93895,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-AWAVBhRJ20rT"
+    "Dragonfly-11YAVfD7C7Ix",
+    "Dragonfly-kEgPmlWzVq3E"
   ]
 }

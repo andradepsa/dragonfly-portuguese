@@ -1,77 +1,295 @@
 {
   "approved": [
     {
-      "slug": "bilingual-aphasia-recovery-portuguese-patients",
-      "title": "When Two Languages Break Differently: Bilingual Aphasia and Recovery",
+      "slug": "bilingual-executive-control-advantage-evidence",
+      "title": "The Bilingual Advantage Debate: Executive Control Under Scrutiny",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T14:27:00Z",
-      "published_long": "21 December 2026, 14:27 UTC (GMT)",
-      "abstract": "Why does “Ele entende nas duas, fala numa só” (He understands in both, speaks in only one) matter for understanding aphasia? This study takes that question as its objective and pursues it among bilingual adults after stroke affecting language in hospital wards and speech therapy clinics. The approach reviews empirical literature through the lenses of shared representation, control failure and recovery patterns, then tests the resulting account against six glossed composite examples. Evidence assembled here shows development proceeding unevenly, with social context repeatedly outweighing purely individual explanations. A further finding is that therapy must pick one language and abandon the other misleads practice despite its intuitive appeal. One concrete implication is that bilingual assessment with premorbid history in both languages, a step illustrated by the example “Na terapia treinam as duas” (In therapy they train both), where bilingual treatment can transfer gains across languages. Therefore the article concludes with design principles for support, assessment and teaching, and contributes a Portuguese-centred corrective to generic claims about aphasia. The discussion closes with research priorities and a practical agenda for supporting aphasia without stigma or waste, grounded in observable behaviour in hospital wards and speech therapy clinics.",
+      "published_at": "2026-12-21T14:17:00Z",
+      "published_long": "21 December 2026, 14:17 UTC (GMT)",
+      "abstract": "Research on bilingual advantage is rich, scattered and sometimes contradictory. This article organises it around bilingual and monolingual adults and children in laboratory studies and the phenomenon of claims about bilingual executive control. Its objective is synthesis with judgement, not summary without verdict. The approach reviews longitudinal, experimental and intervention evidence, then checks claims against six composite examples drawn from attention tasks, school settings and ageing clinics. Results highlight inhibitory control and monitoring demands interacting under social conditions that institutions can influence. The evidence also shows that bilingualism makes children generally smarter in every domain persists mainly as folklore. One concrete implication is that clinicians should not use advantage claims to dismiss real language difficulties, a step illustrated by the example “A vovó mistura e toda a gente entende” (Grandma mixes and everyone understands), where cooperative contexts lower the need to inhibit a language. Therefore the conclusion contributes a conditional model of bilingual advantage, practical implications for education and care, and an agenda for Portuguese-focused research. The discussion closes with research priorities and a practical agenda for supporting bilingual advantage without stigma or waste, grounded in observable behaviour in attention tasks, school settings and ageing clinics.",
       "keywords": [
-        "aphasia",
-        "bilingual brain",
-        "recovery",
-        "assessment",
-        "rehabilitation"
+        "bilingual advantage",
+        "executive control",
+        "cognition",
+        "replication",
+        "attention"
       ],
-      "code": "C89RBJSrdiI7"
+      "code": "EZOfRkyIEowY"
     },
     {
-      "slug": "bilingual-dictionary-polysemy-equivalence-splitting",
-      "title": "Splitting Polysemy in Bilingual Dictionaries: When One Word Needs Several Equivalents",
+      "slug": "bilingual-identity-adolescents-diaspora",
+      "title": "Between Languages, Between Selves: Bilingual Adolescents in the Diaspora",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T14:21:00Z",
+      "published_long": "21 December 2026, 14:21 UTC (GMT)",
+      "abstract": "This review asks how language choice as identity work unfolds for adolescents of Portuguese-speaking families abroad, and what should change in practice as a result. Its objective is explanatory and practical at once. The method synthesises empirical literature, giving greatest weight to longitudinal, experimental and meta-analytic work, and then examines six composite examples situated in secondary schools, youth groups and social media. Across both sources, results converge on investment and imagined communities as decisive, moderated by social context and identity. The analysis finds no support for the claim that refusing the home language is simple ingratitude or laziness. One concrete implication is that youth programmes that make Portuguese a peer language, not only a parent language, a step illustrated by the example “Eu entendo a vovó, mas respondo na outra” (I understand grandma, but I answer in the other), where receptive identity can persist without production. Therefore the conclusion contributes design principles for support and assessment, and a research agenda specific to identity in Portuguese-speaking communities. The discussion closes with research priorities and a practical agenda for supporting identity without stigma or waste, grounded in observable behaviour in secondary schools, youth groups and social media.",
+      "keywords": [
+        "identity",
+        "adolescence",
+        "diaspora",
+        "heritage language",
+        "belonging"
+      ],
+      "code": "Np0VjxTfYOc5"
+    },
+    {
+      "slug": "bilingual-tip-of-tongue-frequency-lag-lexical-access",
+      "title": "On the Tip of Two Tongues: Frequency Lag and Word Retrieval in Bilinguals",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:19:00Z",
+      "published_long": "21 December 2026, 16:19 UTC (GMT)",
+      "abstract": "This research project examines the higher rate of tip-of-the-tongue states in bilingual word retrieval among bilingual speakers across the lifespan, a topic where confident advice commonly outruns the findings. The objective is to explain how tip of the tongue develops, varies and can be supported, without reducing it to a single cause. The method combines a structured synthesis of peer-reviewed research with analysis of six composite, glossed examples drawn from laboratory naming research projects and everyday bilingual conversation. Four mechanisms organise the analysis: frequency lag hypothesis, weakened phonological links, competition from the other tongue, ageing interactions. Results show that these mechanisms interact, that results depend on word frequency in each tongue and age of the speaker, and that three common misconceptions fail against the record. Findings also indicates that environment moderates every impact, so identical behaviour can carry different meanings in different settings. The conclusion is hence conditional: assessment should separate knowledge from retrieval speed before judging proficiency. This contribution is novel in joining process, measurement and practice for tip of the tongue, and it should help researchers, teachers and families ask sharper questions. The discussion returns repeatedly to tongues and bilinguals.",
+      "keywords": [
+        "tip of the tongue",
+        "frequency lag",
+        "lexical retrieval",
+        "bilinguals",
+        "word frequency"
+      ],
+      "code": "LnXIlsBUi6EC"
+    },
+    {
+      "slug": "bill-gesture-waiter-nod-portuguese",
+      "title": "The Writing-in-Air Gesture: Asking for the Bill in Brazil",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine the writing-in-air gesture and to explain how miming writing to request the restaurant bill works as social action in Brazilian Portuguese. The approach is comparative sequence analysis of routines in a table where conversation continues while payment is arranged, contrasting embodied conduct with calling the waiter over, which interrupts the table's story and coding preparation, peak, uptake and repair. Examples such as “a conta, por favor, quando puder” show how diners splitting costs and a waiter across the room coordinate voice, gaze, posture, objects and timing. The findings show that success depends less on the size of a movement than on its placement relative to speech and to the other person's displayed understanding. Evidence from failure and repair, especially when the gesture is answered with a menu because it was read as ordering, reveals the norms that smooth performance hides. The conclusion is that miming writing to request the restaurant bill belongs inside the description of Portuguese, not outside it as decoration. Therefore the article contributes a novel four-move framework for teachers, designers and researchers of oral and multimodal interaction, with attention to region, generation, accessibility and the unequal distribution of monitoring work in everyday encounters across Brazil today.",
+      "keywords": [
+        "conversation analysis",
+        "multimodality",
+        "Brazilian Portuguese",
+        "oral interaction",
+        "hand scribbling on an invisible pad"
+      ],
+      "code": "bNSzj38i2GJh"
+    },
+    {
+      "slug": "bilro-lace-pattern-terminology-portuguese-craftswomen",
+      "title": "Bilro Lace Patterns in Portuguese: Terminology Craftswomen Count, Pin and Pass On",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:00:00Z",
-      "published_long": "21 December 2026, 15:00 UTC (GMT)",
-      "abstract": "This article examines the division of polysemous headwords into sense-specific equivalents in bilingual dictionaries, a problem situated in Portuguese-English and Portuguese-Spanish reference publishing. Its objective is to explain how bilingual lexicographers, translators and teachers can handle bilingual entries, sense indicators and collocation examples so that a comma-separated list of equivalents transfers the hardest decision to the least equipped reader. The method combines critical review of the literature with analysis of named cases, including 'banco' and 'manga'. Keywords guiding the analysis are bilingual dictionaries, polysemy, Portuguese, each treated as a practical commitment rather than a label. Results show that failure follows recognisable patterns, notably when equivalents listed without sense indicators. Evidence from comparable practice indicates that quality improves once each equivalent carries a sense discriminator. The study therefore proposes explicit criteria, an audit routine and teaching points that small teams can adopt. Findings also demonstrate that collocations separate competing equivalents, while undocumented judgement repeatedly produces avoidable error. The conclusion is that the division of polysemous headwords into sense-specific equivalents in bilingual dictionaries deserves the same documented rigour as any safety-critical craft. This contribution should help practitioners defend decisions, help auditors test them and help teachers explain them.",
+      "published_at": "2026-12-21T17:54:00Z",
+      "published_long": "21 December 2026, 17:54 UTC (GMT)",
+      "abstract": "This article examines bilro lace pattern terminology among Portuguese craftswomen, a problem situated in lace schools, coastal workshops and craft fairs. Its objective is to explain how lace makers, teachers, lexicographers and translators can handle the pattern vocabulary taught at the lace pillow so that one tension does not decide outcomes by default: a pattern counted in bobbins resists translation into prose. The method combines critical review of the literature with analysis of named cases, including 'renda de bilro', 'bilro' and 'almofada de renda'. Evidence from the cases shows that stitch variants carry town labels and that patterns archive chants and counts with cards. The findings also reveal a recurring failure in which stitch names are standardised away from town usage. A new framework is proposed in which handmade claims state process and maker, while teaching adapts counting for different learners. The conclusion therefore contributes an original and testable account for lace makers, teachers, lexicographers and translators, linking 'picado' and 'ponto da renda' to graded scrutiny, public criteria and dated revision.",
       "keywords": [
-        "bilingual dictionaries",
-        "polysemy",
-        "Portuguese",
-        "lexicography",
-        "equivalence"
+        "bilro lace",
+        "pattern terminology",
+        "Portuguese craftswomen",
+        "bobbin lace",
+        "heritage craft"
       ],
-      "code": "pzpLO7qqmQap"
+      "code": "JFf72rsioVUA"
     },
     {
-      "slug": "bilingual-emotion-words-autobiographical-memory-portuguese",
-      "title": "Feeling in Two Languages: Emotion Words and Autobiographical Memory in Bilinguals",
+      "slug": "bimodal-bilingual-code-blending-libras-portuguese",
+      "title": "Two Channels at Once: Code-Blending in Libras-Portuguese Bilinguals",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:29:00Z",
-      "published_long": "21 December 2026, 16:29 UTC (GMT)",
-      "abstract": "This model examines the emotional resonance of words and memories across a bilingual's languages among bilingual adults recalling life events in each of their languages, a topic where confident advice often outruns the the record. The objective is to explain how emotion lexicon develops, varies and can be supported, without reducing it to a single cause. The method combines a structured synthesis of peer-reviewed inquiry with analysis of six composite, glossed examples drawn from bilingual families, therapy rooms and migration narratives. Four mechanisms organise the analysis: embodied emotional learning, setting of encoding, emotional distance in later languages, code-switching for affect. Results show that these mechanisms interact, that outcomes depend on age and setting of acquisition and emotional intensity of the word, and that three common misconceptions fail against the record. The record also indicates that setting moderates every effect, so identical behaviour can carry different meanings in different settings. The conclusion is thus conditional: clinical and educational professional work should ask which tongue carries the feeling. This contribution is novel in joining mechanism, measurement and professional work for emotion lexicon, and it should help researchers, teachers and families ask sharper questions.",
+      "published_at": "2026-12-21T16:28:00Z",
+      "published_long": "21 December 2026, 16:28 UTC (GMT)",
+      "abstract": "This explanation examines simultaneous production of sign and speech in bimodal bilinguals among deaf and hearing bilinguals fluent in Libras and Portuguese, a topic where confident advice often outruns the empirical results. The objective is to explain how bimodal bilingualism develops, varies and can be supported, without reducing it to a single cause. The method combines a structured synthesis of peer-reviewed investigation with analysis of six composite, glossed illustrations drawn from deaf communities, interpreter training and bimodal families. Four processes organise the analysis: simultaneous articulation, grammatical integration, dominance in blending, control without suppression. Results show that these processes interact, that outcomes depend on hearing status of the bilingual and age of sign exposure, and that three common misconceptions fail against the record. Empirical results also indicates that context moderates every impact, so identical observable performance can carry different meanings in different settings. The conclusion is consequently conditional: bimodal empirical results should reshape general theories of bilingual control. This contribution is novel in joining mechanism, measurement and practice for bimodal bilingualism, and it should help researchers, teachers and families ask sharper questions.",
       "keywords": [
-        "emotion lexicon",
-        "autobiographical memory",
-        "bilinguals",
-        "affective language",
+        "bimodal bilingualism",
+        "code-blending",
+        "Libras",
+        "sign language",
         "Portuguese"
       ],
-      "code": "VJA3QjllyMnw"
+      "code": "AXmSYjM4osir"
+    },
+    {
+      "slug": "bingo-caller-rhyme-talk-portuguese",
+      "title": "Bingo Callers, Rhymes and Number Talk in Brazilian Community Halls",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine bingo callers, rhymes and number talk in brazilian community halls and to explain how bingo calling formulas that turn numbers into rhymes works as social action in Brazilian Portuguese. The approach is comparative sequence analysis of routines in a community hall fundraiser with cards, beans and prizes, contrasting embodied conduct with reading bare numbers, which offers no memory hook and coding preparation, peak, uptake and repair. Examples such as “vinte e dois, dois patinhos na lagoa” show how callers, players and children checking grandparents' cards coordinate voice, gaze, posture, objects and timing. The findings show that success depends less on the size of a movement than on its placement relative to speech and to the other person's displayed understanding. Evidence from failure and repair, especially when a rhyme is misheard and a false bingo stops the game, reveals the norms that smooth performance hides. The conclusion is that bingo calling formulas that turn numbers into rhymes belongs inside the description of Portuguese, not outside it as decoration. Therefore the article contributes a novel four-move framework for teachers, designers and researchers of oral and multimodal interaction, with attention to region, generation, accessibility and the unequal distribution of monitoring work in everyday encounters across Brazil today.",
+      "keywords": [
+        "conversation analysis",
+        "multimodality",
+        "Brazilian Portuguese",
+        "oral interaction",
+        "number announced then rhymed"
+      ],
+      "code": "vuRqKwZAAghK"
+    },
+    {
+      "slug": "birdwatcher-call-imitation-portuguese-field-guides",
+      "title": "Call Imitation and Identification in Portuguese Birdwatching",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:00:00Z",
+      "published_long": "21 December 2026, 15:00 UTC (GMT)",
+      "abstract": "This article examines birdwatcher call imitation in wetlands at dawn where binoculars rise at the first repeated note, where guides, photographers, farmers, schoolchildren and birds who answer or flee must coordinate action through brief, recognisable formulas. Its objective is to explain how wording, timing and permission organise trust, belonging and risk. The method compares six public or composite formulas, their literal glosses, their place in sequence and their social effects, drawing on sociolinguistic literature and on field guides, reserve signage and birding club newsletters. The result shows a dual mechanism: formulas coordinate bodies and decisions quickly, while also sorting insiders from newcomers who hear only local colour. Evidence from repair, laughter, correction and hesitation supports that finding across the contrast between visual identification and acoustic identification. The analysis therefore argues that imitation and comparison train attention to pattern, place and season. It also weighs the danger that playback can disturb breeding birds and mislead beginners against the benefit that shared sound metaphors include people with low vision. The conclusion contributes an original, practical account of Portuguese variation and recommends that training, signage and assessment begin from the spoken repertoire people already use under pressure.",
+      "keywords": [
+        "birdwatching",
+        "imitation",
+        "listening",
+        "ethics",
+        "field guides"
+      ],
+      "code": "5Bj9VilrodsY"
+    },
+    {
+      "slug": "birth-certificate-certidao-nascimento-portuguese",
+      "title": "Birth Certificates in Portuguese: Filiation, Registration and a Life of Documents",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:55:00Z",
+      "published_long": "21 December 2026, 12:55 UTC (GMT)",
+      "abstract": "The birth certificate issued by the registry office is examined as an everyday genre whose wording shapes decisions in the maternity ward desk and the family document folder, touching portuguese, filiation, registration, life. The objective is to identify the moves readers depend on, the risks that undermine them and the revisions that help most. The method combines genre analysis, comparison of current versions and evaluation against task completion by parents, registrars and every institution that later asks. The result shows that early, explicit treatment of child name and sex and date, time and place of birth separates usable versions from confusing ones. Evidence indicates that names spelled differently from parents documents and birthplace municipality confused with hospital neighbourhood are the failure modes readers meet most often in practice. The conclusion recommends that issuers read names back letter by letter before signing and confirm municipality against the hospital address before attempting larger redesign of the document. This contribution extends the study of institutional genres to a text read under pressure and rarely analysed. Therefore clarity in the birth certificate issued by the registry office should be treated as service quality, measured by whether readers can act, verify and appeal.",
+      "keywords": [
+        "birth",
+        "certificate",
+        "genre analysis",
+        "plain language",
+        "brazilian portuguese"
+      ],
+      "code": "z9WZ6qEBJe2d"
+    },
+    {
+      "slug": "birth-certificate-marginal-annotations-translation",
+      "title": "Translating Birth Certificates with Marginal Annotations: Names, Dates and Civil Status",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:27:00Z",
+      "published_long": "21 December 2026, 13:27 UTC (GMT)",
+      "abstract": "This article examines the translation of birth certificates and their marginal annotations between Portuguese and other languages, a problem situated in immigration, marriage and citizenship files requiring civil documents. Its objective is to explain how sworn translators, registry officials and immigration lawyers can make defensible decisions when fidelity, fluency, audience comprehension and institutional risk conflict. The method combines close comparison of representative cases, including a marginal note recording a later marriage and a name corrected by court order in the margin, with a structured audit of decisions, safeguards and failure modes drawn from professional guidance and scholarly literature. The results show that serious problems cluster at predictable points, notably where translating the main entry and ignoring margins and where normalising names to target spelling, while explicit briefs, staged revision and documented terminology measurably improve consistency. Evidence from the coded cases indicates that translating every marginal note in position and describing seals and stamps in brackets prevent more damage than late-stage polishing, because early choices constrain every later segment. The article therefore contributes a practical, auditable framework for training, quality assurance and professional judgement in Portuguese-language mediation. In conclusion, quality in this domain is not the absence of disagreement but the presence of explicit criteria, shared evidence and locatable responsibility, so that translating birth certificates with marginal annotations can be discussed, taught.",
+      "keywords": [
+        "legal translation",
+        "Portuguese",
+        "translation studies",
+        "quality assurance",
+        "professional practice"
+      ],
+      "code": "dNG03x9O77pC"
+    },
+    {
+      "slug": "birthday-collection-vaquinha-message-portuguese",
+      "title": "Group Gift Collection Messages in Portuguese: Suggested Amounts, Deadlines and Quiet Opt-Outs",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:15:00Z",
+      "published_long": "21 December 2026, 13:15 UTC (GMT)",
+      "abstract": "The group collection message known as vaquinha is examined as an everyday genre whose wording shapes decisions in the friends or work messaging group, touching collection, messages, portuguese, suggested. The objective is to identify the moves readers depend on, the risks that undermine them and the revisions that help most. The method combines genre analysis, comparison of current versions and evaluation against task completion by contributors, organisers and the celebrated person kept unaware. The result shows that early, explicit treatment of occasion and gift idea and suggested amount and its flexibility separates usable versions from confusing ones. Evidence indicates that suggested amounts treated as minimums and public lists shaming non-contributors are the failure modes readers meet most often in practice. The conclusion recommends that issuers call the amount a suggestion twice and keep contributor lists private before attempting larger redesign of the document. This contribution extends the study of institutional genres to a text read under pressure and rarely analysed. Therefore clarity in the group collection message known as vaquinha should be treated as service quality, measured by whether readers can act, verify and appeal.",
+      "keywords": [
+        "group",
+        "collection",
+        "genre analysis",
+        "plain language",
+        "brazilian portuguese"
+      ],
+      "code": "7W4eHoUAr6f0"
+    },
+    {
+      "slug": "birthday-wall-message-formulas-portuguese-social-media",
+      "title": "Happy Birthday, Many Years: Formula and Sincerity in Portuguese Birthday Messages",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:12:48Z",
+      "published_long": "21 December 2026, 13:12 UTC (GMT)",
+      "abstract": "This article examines birthday message formulas in Portuguese digital communication, focusing on birthday messages, formula and sincerity. Its objective is to explain how a small, easily missed cue organises interpretation in settings such as a profile wall filling with near-identical wishes by noon. The method combines composite cases, minimal contrasts and close pragmatic analysis of examples including parabens, muitos anos de vida repeated forty times and a platform reminder prompting the message. The analysis shows that the central mechanism is using a shared script to mark the day when originality would be riskier than repetition. Evidence from the cases indicates a recurring tension between effort display against ritual adequacy, with direct consequences for trust, belonging and visibility. Failure and repair are treated as evidence: when the cue misfires, participants reveal the norm they expected. The conclusion therefore contributes a novel framework for reading social media and everyday Portuguese interaction, with implications for platform design, moderation and media literacy teaching. Because whether the celebrated person feels remembered by many or known by few, the stakes exceed etiquette and reach questions of access, income and care.",
+      "keywords": [
+        "birthday messages",
+        "formula",
+        "sincerity",
+        "social media",
+        "Portuguese"
+      ],
+      "code": "ZlgiO9GcDuc1"
+    },
+    {
+      "slug": "bispo-episcopus-overseer-bishop-portuguese",
+      "title": "Bispo from Episcopus: The Overseer Whose Title Shrank",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:00:00Z",
+      "published_long": "21 December 2026, 18:00 UTC (GMT)",
+      "abstract": "How did bispo, meaning bishop, reach its present shape and value? This study answers with documents, not anecdotes. Its objective is to trace bispo from Episcopus: The Overseer Whose Title Shrank through dioceses, cathedrals, and royal courts and the speakers who carried it. The approach scores rival derivations of bispo for sound, sense, chronology, and contact, with counterexamples kept visible. Evidence shows a Greek overseer title compressed by centuries of sound change linking households, institutions, and markets across several centuries. Findings separate documented steps for bispo from probable ones and reject inherited stories that fail dated tests. In particular, the claim that that bispo was shortened recently by informal speech does not survive comparison with episcopus and episcopal. Results indicate prestige and frequency decided among variants of bispo as much as phonology did. The original contribution extends etymology into social history for bispo and its neighbours. A four-step protocol makes the bispo analysis replicable for other words and other archives. The conclusion follows for bispo: contact explains survival better than purity or single invention. Teachers, editors, and lexicographers gain a graded account of bispo they can cite without overstating certainty. Small forms like bispo, handled carefully, carry large and checkable history.",
+      "keywords": [
+        "bispo",
+        "bishop",
+        "episcopus",
+        "church hierarchy",
+        "sound change"
+      ],
+      "code": "Ft2C7MpE6qZ6"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "biombo-byobu-japanese-screen-loanword.json",
+      "reasons": [
+        "abstract too similar to published 'alferes-al-faris-arabic-military-title' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biombo-byobu-japanese-screen-loanword | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'alferes-al-faris-arabic-military-title' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 127883,
+  "batch_inbox_bytes": 610913,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-C89RBJSrdiI7",
-    "Dragonfly-pzpLO7qqmQap",
-    "Dragonfly-VJA3QjllyMnw"
+    "Dragonfly-EZOfRkyIEowY",
+    "Dragonfly-Np0VjxTfYOc5",
+    "Dragonfly-LnXIlsBUi6EC",
+    "Dragonfly-bNSzj38i2GJh",
+    "Dragonfly-JFf72rsioVUA",
+    "Dragonfly-AXmSYjM4osir",
+    "Dragonfly-vuRqKwZAAghK",
+    "Dragonfly-5Bj9VilrodsY",
+    "Dragonfly-z9WZ6qEBJe2d",
+    "Dragonfly-dNG03x9O77pC",
+    "Dragonfly-7W4eHoUAr6f0",
+    "Dragonfly-ZlgiO9GcDuc1",
+    "Dragonfly-Ft2C7MpE6qZ6"
   ]
 }

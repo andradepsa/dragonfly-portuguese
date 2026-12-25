@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "chalk-abbreviations-mechanic-workshop-price-board-customer-trust",
-      "title": "Chalk abbreviations on a mechanic workshop price board and customer trust",
+      "slug": "modal-verbs-school-closure-messages-rainy-mornings-parental-certainty",
+      "title": "Modal verbs in school closure messages on rainy mornings and parental certainty",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
@@ -10,26 +10,47 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine chalk abbreviations on a mechanic workshop price board and how compressed Portuguese writing shapes customer trust. The method combines research on literacy practices, workplace discourse and signage with a protocol coding abbreviations, prices, service scope, revision marks and customer questions. Results show that abbreviations signal insider competence and honest speed when regulars can decode them and newcomers receive patient explanation. Evidence indicates that trust falls when chalk prices omit parts, labour boundaries or conditions that later appear on invoices. The conclusion is that brevity itself is neither transparent nor deceptive; surrounding explanation decides its effect. A novel contribution is a board-to-invoice audit tracing each abbreviated line into the final bill. Therefore workshops should keep chalk character while adding scope notes customers can photograph. The review also compares chalk boards, printed price lists and application quotations, showing how medium, revision visibility and explanation at reception jointly decide whether compressed writing reads as honesty or concealment.",
+      "abstract": "The objective of this review is to examine modal verbs in school closure messages on rainy mornings and how wording shapes parental certainty in Portuguese. The method combines research on modality, institutional discourse and digital messaging with a protocol coding obligation, possibility, timing, sender authority and update promises. Results show that parents read small modal differences as practical instructions about transport, work absence and childcare, not as grammar decoration. Evidence indicates that messages mixing possibility with firm deadlines produce the most confusion and repeated questions. The conclusion is that modal choice is a safety and equity issue when families must decide before dawn. A novel contribution is a certainty ladder separating forecast, decision, recommendation and confirmed closure. Therefore schools should state decision status, next update time and transport consequences in every rainy morning message. The review also compares municipal, school level and classroom messages, showing how sender authority and update rhythm alter the force of identical modal verbs when families must act before official confirmation arrives.",
       "keywords": [
-        "abbreviations",
-        "price board",
-        "workshop discourse",
-        "customer trust",
-        "Portuguese literacy"
+        "modal verbs",
+        "school closure messages",
+        "certainty",
+        "Portuguese discourse",
+        "parent communication"
       ],
-      "code": "G6iQ83kpOVZE"
+      "code": "OuEZ5AFy088G"
+    },
+    {
+      "slug": "shift-worker-testimonies-arguments-saturday-opening-public-libraries",
+      "title": "Shift worker testimonies in arguments for Saturday opening of public libraries",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine shift worker testimonies in arguments for Saturday opening of public libraries in Portuguese public debate. The method combines research on argumentation, testimony and public sphere discourse with a protocol coding claims, evidence, rebuttals, concessions and speaking positions. Results show that testimony persuades when a concrete Saturday routine exposes weekday opening hours as a hidden filter on access. Evidence indicates that opponents shift ground toward cost and staffing once worker routines make exclusion visible. The conclusion is that argument quality depends on whether testimony is answered on its own terms or dismissed as anecdote. A novel contribution is a rebuttal map separating access claims, cost claims and staffing solutions. Therefore library consultations should record testimony, publish responses and cost Saturday staffing transparently. The review also compares hearings, petitions and media reports, showing how the same testimony gains or loses force as it moves between spoken routine, written record and journalistic summary of library access.",
+      "keywords": [
+        "argumentation",
+        "shift workers",
+        "public libraries",
+        "testimony",
+        "Portuguese discourse"
+      ],
+      "code": "xGHTG612VkR1"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49700,
+  "batch_inbox_bytes": 99296,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-G6iQ83kpOVZE"
+    "Dragonfly-OuEZ5AFy088G",
+    "Dragonfly-xGHTG612VkR1"
   ]
 }

@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "windowless-rooms-called-cosy-rental-listings-cropped-photographs",
-      "title": "Windowless rooms called cosy in rental listings with cropped photographs",
+      "slug": "euphemistic-phrasing-clinic-appointment-slips-dread-diagnosis",
+      "title": "Euphemistic phrasing on clinic appointment slips and dread before diagnosis",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine windowless rooms called cosy in rental listings with cropped photographs in Portuguese housing discourse. The method combines research on euphemism, appraisal and visual framing with a protocol coding adjectives, omitted features, photograph angles, price claims and viewing outcomes. Results show that cosy converts a missing window into intimacy while cropped images remove scale, ventilation and neighbouring walls from judgement. Evidence indicates that renters discount adjectives after wasted viewings, yet scarcity keeps euphemistic listings effective. The conclusion is that lexical softening and visual cropping work together as one persuasive system. A novel contribution is an omission audit pairing every warm adjective with the feature it replaces. Therefore listing platforms should require window, area and ventilation disclosure beside photographs. The review also compares platform listings, agency windows and informal notices, showing how scarcity, ranking algorithms and staging conventions reward warm adjectives precisely where measurable room features are weakest for searching renters.",
+      "published_at": "2026-12-25T20:36:00Z",
+      "published_long": "25 December 2026, 20:36 UTC (GMT)",
+      "abstract": "The objective of this review is to examine euphemistic phrasing on clinic appointment slips, where softened wording tries to protect patients, and the dread before diagnosis that vague language can unintentionally intensify. The method combines research on euphemism, metaphor and health communication with a protocol coding appointment slips for clarity, softness, action required and time horizon. Results show that gentle wording helps when it accompanies precise instructions, while vagueness about purpose, preparation and waiting times leaves patients imagining the worst. Evidence indicates that plain language with humane framing reduces anxiety more reliably than euphemism alone. The conclusion is that kindness in clinic writing is clarity delivered gently, not information withheld softly. A novel contribution is a clarity-with-care audit for patient-facing slips and messages. Therefore clinics should state purpose, preparation and next steps in plain words, reserving softness for tone rather than facts. The review also compares appointment slips, text reminders and results letters, showing how wording, timing and channel jointly decide whether patients arrive prepared or frightened.",
       "keywords": [
         "euphemism",
-        "rental listings",
-        "adjectives",
-        "photographs",
-        "Portuguese discourse"
+        "clinic notices",
+        "patient anxiety",
+        "health discourse",
+        "Portuguese pragmatics"
       ],
-      "code": "96qp9psnqtwJ"
+      "code": "AWAVBhRJ20rT"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49514,
+  "batch_inbox_bytes": 47322,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-96qp9psnqtwJ"
+    "Dragonfly-AWAVBhRJ20rT"
   ]
 }

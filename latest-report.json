@@ -1,77 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "handwritten-price-tags-corner-shop-window-fading-sun",
-      "title": "Handwritten price tags in a corner shop window fading in the sun and reading Portuguese",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:40:00Z",
-      "published_long": "25 December 2026, 19:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine handwritten price tags in a corner shop window fading in the sun and reading Portuguese. The method combines a structured review of linguistic landscape, multimodality and literacy research with a replicable coding protocol for tags, placement, fading and shopper interpretation. Attention falls on how ink, cardboard, tape, sunlight and shop routine turn small texts into public information. Results show that fading tags create uncertainty about price, product and currency that conversation must repair. Evidence also indicates that handwriting carries trust, local identity and evidence of recent price change. Findings further suggest that legible renewal, consistent placement and oral confirmation preserve character without ambiguity. The conclusion is that price tags should be read as fragile public texts requiring care. Therefore this article contributes a practical test for shopkeepers, teachers and inspectors who judge whether a window still speaks clearly to neighbours and strangers passing on the pavement.",
-      "keywords": [
-        "price tags",
-        "corner shop",
-        "linguistic landscape",
-        "handwriting",
-        "Portuguese reading"
-      ],
-      "code": "KDeQ7ChiK2II"
-    },
-    {
-      "slug": "market-stall-banners-price-before-product-word-order",
-      "title": "Market stall banners placing the price before the product and word order in Portuguese",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:40:00Z",
-      "published_long": "25 December 2026, 19:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine market stall banners placing the price before the product and word order in Portuguese. The method combines a structured review of syntax, information structure and processing research with a replicable coding protocol for banner text, layout and shopper reading. Attention falls on how a large price, a product name and a unit note compete for the first glance. Results show that price first order works as focus, inviting comparison before identification is complete. Evidence also indicates that ambiguity grows when units, qualities or conditions trail in small letters. Findings further suggest that clear banners align visual hierarchy with grammatical hierarchy and honest conditions. The conclusion is that word order on banners should be read as syntax, design and consumer protection together. Therefore this article contributes a practical test for stallholders, teachers and inspectors who judge whether a price truly leads shoppers toward accurate comparison in crowded market aisles.",
-      "keywords": [
-        "word order",
-        "market banners",
-        "information structure",
-        "Portuguese syntax",
-        "prices"
-      ],
-      "code": "sXImC7NhpG73"
-    },
-    {
-      "slug": "parents-arguing-shade-trees-schoolyard-municipal-hearing",
-      "title": "Parents arguing for shade trees in the schoolyard at a municipal hearing in Portuguese",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:40:00Z",
-      "published_long": "25 December 2026, 19:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine parents arguing for shade trees in the schoolyard at a municipal hearing in Portuguese. The method combines a structured review of argumentation theory, heat research and public discourse with a replicable coding protocol for claims, evidence, objections and replies. Attention falls on how families turn hot concrete, thirsty children and waiting time into reasons officials must answer. Results show that strong arguments join lived experience to measured shade, health risk and maintenance plans. Evidence also indicates that weak replies invoke cost or roots without answering the heat children endure daily. Findings further suggest that hearings improve when speakers name trade offs, propose phased planting and demand dated commitments. The conclusion is that shade trees should be debated as health infrastructure, not decoration. Therefore this article contributes a practical test for citizens and officials who must judge whether a hearing heard the argument.",
-      "keywords": [
-        "argumentation",
-        "schoolyard shade",
-        "public hearing",
-        "Portuguese discourse",
-        "heat"
-      ],
-      "code": "l8AOzCk5PDrS"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 139004,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-KDeQ7ChiK2II",
-    "Dragonfly-sXImC7NhpG73",
-    "Dragonfly-l8AOzCk5PDrS"
-  ]
+  "code_check": []
 }

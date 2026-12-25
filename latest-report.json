@@ -1,20 +1,57 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "portuguese-shopping-lists-receipt-grammar-ellipsis.json",
-      "reasons": [
-        "title too similar to published 'bluesky-block-lists-portuguese-collective-defence' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'lists', 'on', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "fruit-sellers-naming-ripeness-adjectives-promise-sweetness-portuguese",
+      "title": "Fruit sellers naming ripeness and adjectives that promise sweetness in Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "EM13LP006",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:12:00Z",
+      "published_long": "25 December 2026, 21:12 UTC (GMT)",
+      "abstract": "The objective of this review is to examine fruit sellers naming ripeness and the adjectives that promise sweetness in Portuguese market speech. The method reviews appraisal theory, discourse analysis and food language research, then applies a declared protocol to a composite market stall exchange. The result is that ripeness adjectives do three jobs at once, describing fruit, grading time until eating and building trust between seller and buyer. Evidence shows that words for ripe, sweet, fresh and ready today carry different promises that buyers test by touch, smell and memory of past purchases. The conclusion is that market adjectives should be taught as precise temporal and sensory language, not as colourful decoration. Therefore teachers and researchers should record stall speech with consent and analyse it beside the fruit it describes. This contribution offers a new framework for reading evaluation in everyday food talk. Hands pressing fruit, noses checking fragrance and memories of last week complete the meaning that adjectives begin at the stall.",
+      "keywords": [
+        "ripeness adjectives",
+        "market speech",
+        "evaluation",
+        "food language",
+        "Portuguese discourse"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-shopping-lists-receipt-grammar-ellipsis | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'bluesky-block-lists-portuguese-collective-defence' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'lists', 'on', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "whEiOc57sc6r"
+    },
+    {
+      "slug": "portuguese-warnings-gas-cylinder-delivery-receipts-imperatives-safety",
+      "title": "Portuguese warnings on gas cylinder delivery receipts imperatives abbreviations and safety",
+      "discipline": "Portuguese",
+      "bncc": "EM13LP006",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:47:00Z",
+      "published_long": "25 December 2026, 20:47 UTC (GMT)",
+      "abstract": "The objective of this review is to examine Portuguese warnings on gas cylinder delivery receipts, where imperatives, abbreviations and safety instructions must be understood quickly at a doorway. The method reviews genre, multimodality and register research, then builds a declared composite set of cylinder stencils, delivery receipts, empty return notes and doorstep explanations. Results show that short imperative forms work best when verb, object and danger are explicit, while heavy abbreviation and buried signature lines create disputes about leaks, deposits and empty cylinders. The analysis also shows that colour, pictograms and placement carry meaning that words alone cannot, especially for readers with limited literacy or little time. In conclusion, gas cylinder Portuguese contributes a novel model for teaching safety genres, where grammar choices protect bodies, money and trust during an ordinary city delivery. Doorstep explanation, colour, pictograms, tick boxes, separated amounts and signature placement are analysed as one multimodal genre that must work under hurry, noise and unequal literacy.",
+      "keywords": [
+        "Portuguese imperatives",
+        "gas cylinder warnings",
+        "delivery receipts",
+        "safety genres",
+        "abbreviations",
+        "multimodality"
+      ],
+      "code": "xFnQY90NEArD"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44771,
+  "batch_inbox_bytes": 94817,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-whEiOc57sc6r",
+    "Dragonfly-xFnQY90NEArD"
+  ]
 }

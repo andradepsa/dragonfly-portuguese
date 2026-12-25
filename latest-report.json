@@ -1,48 +1,47 @@
 {
   "approved": [
     {
-      "slug": "application-form-library-monitor-ficha-inscricao",
-      "title": "Why Do You Want This Job? The Library Monitor Application Form",
+      "slug": "asr-elderly-telephone-portuguese-speech",
+      "title": "Speech Recognition for Elderly Portuguese Telephone Speech: Pauses, Repairs and Appointment Lines",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:21:00Z",
-      "published_long": "21 December 2026, 16:21 UTC (GMT)",
-      "abstract": "This article examines the application form in Portuguese writing, reading, assessment and teaching, asking how a small application form teaches self-presentation within institutional fields. The objective is to show that form fields are an argument about what an institution values in a candidate. The approach combines close analysis of classroom episodes, artefacts and wording such as 'por que você quer ser monitor' (why you want to be a monitor), with established research on application and form. The analysis finds that benefit and risk arise together: real application writing gives genre teaching an authentic audience and stake, while personal data collected from children needs protection the paper form rarely mentions. Evidence from observable traces, student talk and subsequent performance can separate genuine growth in field from mere compliance with routine. The conclusion therefore recommends explicit teaching, transparent criteria and gradual withdrawal of support around the application form. Keywords in the argument are application form, ficha de inscrição, form literacy, treated as connected practices rather than isolated techniques. A further finding concerns equity, because prior familiarity with selection differs sharply among students entering the same classroom.",
+      "published_at": "2026-12-21T17:10:00Z",
+      "published_long": "21 December 2026, 17:10 UTC (GMT)",
+      "abstract": "This article, Speech Recognition for Elderly Portuguese Telephone Speech: Pauses, Repairs and Appointment Lines, examines how speech recognition handles pauses and self-repairs in elderly Portuguese telephone calls. Its objective is to give health call centres and older callers an evidence-based account of speech recognition, elderly speech and telephone grounded in observable Portuguese usage. The method combines corpus sampling, manual annotation and comparative evaluation around pause modelling, self-repair detection and channel noise, using examples such as “é para marcar a consulta” (it is to book the appointment) and “espere, vou buscar o cartão” (wait, I will fetch the card). Results show that appointment booking completion by voice changes materially once genre, region, channel and audience background are separated, and that headline averages hide the failures that matter most in practice. The analysis also demonstrates that confirmation strategies and fallback to humans interact, so improving one while ignoring the other merely moves errors to a less visible place. The conclusion therefore recommends reporting appointment booking completion by voice by stratum, publishing annotation decisions, and treating systems that hang up on slow speakers as a design constraint from the start. This novel contribution joins linguistic description with an auditable protocol that other teams can rerun, adapt and challenge on their own Portuguese material without specialised infrastructure.",
       "keywords": [
-        "application form",
-        "ficha de inscrição",
-        "form literacy",
-        "selection",
-        "school library"
+        "speech recognition",
+        "elderly speech",
+        "telephone",
+        "Portuguese"
       ],
-      "code": "UkAQegTePC0U"
+      "code": "ZCX6m1OfI8PO"
     },
     {
-      "slug": "appointment-ordinance-portaria-nomeacao-portuguese",
-      "title": "One Signature, New Office: The Portaria de Nomeação",
+      "slug": "assessment-literacy-rubric-calibration-school",
+      "title": "Same Text, Same Level: Rubric Calibration in School Assessment Literacy",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine the Portaria de Nomeação, centred on the portaria de nomeação as written in official gazettes of federal, state and municipal bodies. The method is structured move analysis of composite specimens, coding six recurrent moves, four failure patterns and the checks that the appointee, personnel units and the public can apply before acting on who occupies which commissioned post from which date. Attention falls on how the appointing authority's cabinet uses dated facts, named responsibilities, quantities and closing formulas, including “O Ministro de Estado, no uso de suas atribuições” and “Publicada no Diário Oficial da União de 13 de maio”. The main result is that the portaria de nomeação succeeds or fails at its joints, where identification, evidence, deadline and signature carry consequences that fluent prose cannot repair, because an unpublished appointment exercises power without legal existence. Evidence from the specimens shows small wording choices allocating risk among writer, reader and the person named. The conclusion contributes a reusable audit protocol for nomear, exonerar and cargo em comissão, transferable to teaching, supervision and document redesign in Brazilian Portuguese professional practice.",
+      "published_at": "2026-12-21T17:38:00Z",
+      "published_long": "21 December 2026, 17:38 UTC (GMT)",
+      "abstract": "This article examines rubric calibration in school writing assessment in teacher assessment-literacy training, where teachers apply the same rubric to the same text and reach different levels. Its objective is to distinguish anchor scripts discussed until levels converge from rubric words interpreted privately and to explain the consequences for learners and teachers. The approach combines literature review, artefact audit and a bounded classroom pilot design centred on blind double marking with discrepancy discussion. The example “para mim, isso é nível três” (for me, this is level three) anchors the analysis whenever abstraction threatens to drift from practice. Findings from the reviewed evidence show that hidden criteria, not learner effort alone, drive many avoidable errors. The study therefore proposes agreement rates before and after calibration as a check on whether scores and corrections mean what institutions claim. Results are interpreted through validity, equity, workload and transfer rather than through score gains alone. The contribution is an original, feasible framework that departments can pilot without exotic technology or extra staffing. In conclusion, treating rubric calibration in school writing assessment as a design problem contributes to fairer teaching, clearer feedback and more defensible assessment.",
       "keywords": [
-        "portaria de nomeação",
-        "nomear",
-        "exonerar",
-        "professional genre",
-        "Brazilian Portuguese"
+        "rubric calibration in school writing assessment",
+        "teacher education",
+        "professional development",
+        "mentoring",
+        "teacher assessment-literacy training"
       ],
-      "code": "9WjfvdRZMYCY"
+      "code": "4fm6A2XoskWa"
     },
     {
-      "slug": "appositive-relative-comma-parenthetical-portuguese",
-      "title": "Meu Irmão, Que Mora Longe, Ligou: Appositive Relatives",
+      "slug": "assim-como-additive-comparative-clause-portuguese",
+      "title": "Assim Como o Pai, o Filho: Additive Comparison with Assim Como",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
@@ -50,126 +49,66 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T16:00:00Z",
       "published_long": "21 December 2026, 16:00 UTC (GMT)",
-      "abstract": "This article examines the appositive relative clause set off by commas, illustrated by 'Meu irmão, que mora longe, ligou ontem' (my brother, who lives far away, called yesterday). Its goal is to separate grammatical constraint from genre habit and social signal. Analysis proceeds through substitution, reordering and continuation tests applied to four core examples. Results reveal a stable ordering of factors, with restrictive contrast outweighing mere frequency. One pitfall deserves emphasis: omitting the commas turns background information into a restrictive filter and can imply, absurdly, that there are several brothers or cities in play. On register, the picture is clear: edited prose guards the comma pair carefully, while speech marks the same boundary with intonation. What emerges is a compact routine teachers and editors can apply to new sentences. The keywords appositive relative, comma, parenthetical, nonrestrictive summarise the territory that the diagnostics are designed to map. Therefore the article contributes a teachable account for teachers, editors and translators. A second illustration, 'A cidade, que já foi capital, guarda museus' (the city, which was once the capital, keeps museums), confirms the same conditioning from another angle.",
+      "abstract": "The study investigates the additive comparative assim como linking parallel cases, starting from 'Assim como o pai, o filho gosta de música' (just as the father does, the son likes music). The aim is to show which factors condition the alternation and how strongly each factor weighs. The approach combines constructed minimal pairs with diagnostics drawn from published descriptions. The data show speakers tracking sequence confusion even when school rules point elsewhere. One pitfall deserves emphasis: reading assim como as a temporal connector, as in assim que, confuses parallelism with sequence. On register, the picture is clear: formal and journalistic prose favour assim como for balanced parallels, while speech prefers que nem or igual a. A practical diagnostic emerges, usable in classrooms, newsrooms and translation work. The keywords assim como, additive comparison, parallelism, formal summarise the territory that the diagnostics are designed to map. The contribution, therefore, is a modest framework that extends earlier descriptions with explicit conditions. A second illustration, 'Assim como choveu ontem, choverá amanhã' (just as it rained yesterday, it will rain tomorrow), confirms the same conditioning from another angle.",
       "keywords": [
-        "appositive relative",
-        "comma",
-        "parenthetical",
-        "nonrestrictive"
+        "assim como",
+        "additive comparison",
+        "parallelism",
+        "formal"
       ],
-      "code": "dRA31CfpcQrK"
+      "code": "noXRvmRsV9DY"
     },
     {
-      "slug": "aprosodia-emotional-intonation-portuguese-aphasia",
-      "title": "When Melody Fades: Aprosodia after Stroke in Portuguese Speakers",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:47:00Z",
-      "published_long": "21 December 2026, 12:47 UTC (GMT)",
-      "abstract": "The objective of this study is to clarify the flattening of emotional intonation despite preserved words in Portuguese talk. The method combines a critical modelling of available evidence with a fully specified experimental design. Composite examples such as emotional and linguistic intonation procedures after right-hemisphere stroke anchor the discussion in everyday words. The core contrast examined here is emotional prosody against linguistic prosody such as issue marking. Evidence from preceding work points to that emotional contours will flatten more than grammatical ones, dissociating the two functions. The design therefore quantities pitch spectrum in semitones, contour identification and emotion recognition by auditors and contour identification and emotion recognition by auditors under controlled settings. A major alternative explanation, namely that depression and fatigue also flatten pitch, is treated as a quantity rather than ignored. The verdict is that disciplined assessment can apart grammatical regularity from performance noise. This contribution supplies a novel and reproducible model whose worth extends to rehabilitation that trains prosody as communication, not decoration.",
-      "keywords": [
-        "aprosodia",
-        "emotional",
-        "intonation",
-        "Portuguese phonetics",
-        "experimental design"
-      ],
-      "code": "dJHDXFUrwLxt"
-    },
-    {
-      "slug": "aproveite-imperative-urgency-brazilian-advertising",
-      "title": "Take Advantage Now: Aproveite and Manufactured Urgency in Brazilian Advertising",
+      "slug": "assim-que-temporal-trigger-instruction-manuals-portuguese",
+      "title": "Assim Que: Temporal Triggers and Ordered Steps in Instruction Manuals",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:20:20Z",
-      "published_long": "21 December 2026, 11:20 UTC (GMT)",
-      "abstract": "This article examines the imperative aproveite and manufactured urgency in Brazilian Portuguese public discourse, taking “Aproveite só hoje o desconto especial” as its opening case. The objective is to explain how imperative pressure, deadline invention and scarcity framing shape what audiences notice, believe and repeat. The method is a close analysis of composite retail advertisements built on deadline imperatives, compared against an offer stating dates, stock and conditions calmly. The main finding is that só hoje resets daily, so urgency survives its own falsehood. A second result shows that calm conditions increase trust among older shoppers. Evidence from the composite corpus, coded across 24 items, indicates that small wording choices redistribute horn, pump and blame. The conclusion is that the imperative aproveite and manufactured urgency should be read as a consequential civic and commercial practice, not as decoration. This contribution offers a novel framework for teachers, editors, campaigners and citizens who must judge such texts quickly. It therefore extends discourse analysis toward the suspicion, the quay and the everyday silent reading alone. The discussion also weighs augmentative, almanac and the standing of the clinic in each case.",
-      "keywords": [
-        "aproveite",
-        "imperative",
-        "urgency",
-        "Brazilian advertising",
-        "persuasion"
-      ],
-      "code": "RefU2h7VOgQZ"
-    },
-    {
-      "slug": "aqui-em-casa-domestic-deixis-family-video-calls-portuguese",
-      "title": "Aqui em Casa: Domestic Deixis in Family Video Calls in Portuguese",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:19:00Z",
-      "published_long": "21 December 2026, 12:19 UTC (GMT)",
-      "abstract": "This article examines domestic Deixis in Family Video Calls in Portuguese through the form aqui em casa and its everyday consequences. The objective is to explain how domestic spatial deixis operates inside family video calls and why hearers accept its effects. The method is a close analysis of four composite examples, each glossed, contrasted with a near alternative, and tested against possible repair. Read closely, the pattern shows that aqui em casa anchors talk to a domestic origo and claims membership in that household. The contrasts confirm that children learn the phrase as a boundary marker between family space and outside rules. The findings show that wording around aqui em casa allocates responsibility, credibility and care before explicit argument begins. The conclusion is that making this background work visible gives readers, teachers and institutions a practical lever, and the article contributes a novel account of domestic spatial deixis in family video calls. Key terms include aqui em casa, domestic deixis, video calls, Brazilian Portuguese, each tied to observable choices speakers and writers make.",
-      "keywords": [
-        "aqui em casa",
-        "domestic deixis",
-        "video calls",
-        "Brazilian Portuguese",
-        "family talk"
-      ],
-      "code": "iHjOOSzCIxM5"
-    },
-    {
-      "slug": "aracaju-sergipano-final-vowel-raising-bus-announcements",
-      "title": "Final Vowel Raising in Aracaju Bus Announcements and Terminal Talk",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T12:00:00Z",
       "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this article is to explain the Aracaju final raising heard during bus announcements in a crowded terminal at peak hour in Aracaju. This novel study asks how height of unstressed final vowels before pauses supports passengers catching the right stop name in noise for coastal listeners and sticky speakers. The method combined field recordings, silky listening judgements and acoustic analysis of rounding, shouting and irony. Examples such as “próxima parada centro da cidade” and “desce pela porta de trás” were compared with full final vowels in careful classroom reading. The result shows rounding and warmth patterning together rather than acting as a single northern cue. Findings indicate that recognition of the raising pattern depends on reset, timing, stance and the upstairs setting. Evidence from Aracaju therefore challenges narrow stereotypes about regional and genre-based Portuguese speech. The conclusion contributes a elegant framework for teachers, broadcasters, guides and researchers working with bus announcements in a crowded terminal at peak hour. Therefore respecting the Aracaju final raising means valuing passengers catching the right stop name in noise while keeping dry communication clear.",
+      "abstract": "This article examines assim que in instruction manuals and appliance guides, where the expression conveys the moment at which a condition is met and the next step should begin. The objective is to explain how such a small form can ties an action tightly to a trigger so that timing errors become less likely. The method combines close analysis of composite examples, substitution with quando, and diagnostics involving position, prosody, negation and cancellation. Results show that assim que contributes stance, timing and social alignment beyond its dictionary gloss, and that deleting it changes what hearers may challenge. Evidence from contrasting contexts indicates gradient rather than categorical behaviour, with register and shared history shaping interpretation. The analysis therefore contributes a novel account of assim que as an instruction for weighting information, not as ornamental filler. In conclusion, teaching and editing should treat assim que as meaningful guidance whose risks include the possibility that an overly tight reading can make a flexible sequence sound like an emergency. The discussion keeps instruction manuals and appliance guides in view while comparing neighbouring forms and their distinct pragmatic consequences for participants.",
       "keywords": [
-        "Aracaju final raising",
-        "Aracaju Portuguese",
-        "raising pattern",
-        "bus speech",
-        "applied phonetics"
+        "assim que",
+        "temporal clause",
+        "instructions",
+        "sequence",
+        "trigger"
       ],
-      "code": "jIwiLJVgfFvB"
+      "code": "OsSuDcWoDknn"
     },
     {
-      "slug": "araucaria-pine-nut-lexicon-portuguese-southern-forests",
-      "title": "Araucaria Pine-Nut Lexicon in Southern Forests: Portuguese Words for Seed, Season and Law",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:53:00Z",
-      "published_long": "21 December 2026, 17:53 UTC (GMT)",
-      "abstract": "This article examines the araucaria pine-nut lexicon in Portuguese southern forests, a problem situated in araucaria forests, roadside stalls and municipal markets. Its objective is to explain how collectors, vendors, lexicographers and forest officers can handle the pine-nut vocabulary spoken at stalls and trails so that one tension does not decide outcomes by default: a protected tree feeds families its law must also protect. The method combines critical review of the literature with analysis of named cases, including 'pinheiro-do-paraná', 'pinha' and 'pinhão'. Evidence from the cases shows that season dates and collection rules appear together and that origin labels distinguish local from imported seed. The findings also reveal a recurring failure in which collection bans are announced without the season dates families plan by. A new framework is proposed in which danger warnings accompany cone-fall vocabulary, while storage terms extend recipes beyond the season honestly. The conclusion therefore contributes an original and testable account for collectors, vendors, lexicographers and forest officers, linking 'coleta do pinhão' and 'safra do pinhão' to graded scrutiny, public criteria and dated revision.",
-      "keywords": [
-        "araucaria",
-        "pine nut",
-        "Portuguese lexicon",
-        "southern forests",
-        "food heritage"
-      ],
-      "code": "5soX57f3Jvf6"
-    },
-    {
-      "slug": "arbitration-clause-translation-portuguese-contracts",
-      "title": "Translating Arbitration Clauses in Portuguese Contracts: Seat, Scope and Waiver",
+      "slug": "asylum-credibility-interview-terminology-portuguese-interpreters",
+      "title": "Credibility Interviews in Asylum Cases: Portuguese Terminology Interpreters Must Keep Exact",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:41:00Z",
-      "published_long": "21 December 2026, 15:41 UTC (GMT)",
-      "abstract": "This article examines the translation of arbitration clauses in Portuguese-language commercial contracts, a problem situated in international commercial contracts with Brazilian or Portuguese parties. Its objective is to explain how contract translators, arbitration lawyers and in-house counsel can make defensible decisions when fidelity, fluency, audience comprehension and institutional risk conflict. The method combines close comparison of representative cases, including a seat of arbitration in a neutral city and carve-outs for urgent court relief, with a structured audit of decisions, safeguards and failure modes drawn from professional guidance and scholarly literature. The results show that serious problems cluster at predictable points, notably where translating seat as venue and changing jurisdiction and where losing carve-outs in summarised clauses, while explicit briefs, staged revision and documented terminology measurably improve consistency. Evidence from the coded cases indicates that mapping clause architecture before drafting and keeping defined terms capitalised consistently prevent more damage than late-stage polishing, because early choices constrain every later segment. The article therefore contributes a practical, auditable framework for training, quality assurance and professional judgement in Portuguese-language mediation. In conclusion, quality in this domain is not the absence of disagreement but the presence of explicit criteria, shared evidence and locatable responsibility, so that translating arbitration clauses in portuguese contracts can be discussed, taught and improved rather than left to intuition alone.",
+      "published_at": "2026-12-21T17:45:00Z",
+      "published_long": "21 December 2026, 17:45 UTC (GMT)",
+      "abstract": "This article examines asylum credibility interview terminology for Portuguese interpreters, a problem situated in asylum offices, legal aid interviews and appeal hearings. Its objective is to explain how interpreters, case officers, lawyers and applicants can handle the interpreted credibility interview and its written record so that one tension does not decide outcomes by default: small shifts in hedging can be read as deception by decision makers. The method combines critical review of the literature with analysis of named cases, including 'fundado receio', 'agente de perseguição' and 'proteção interna'. Evidence from the cases shows that uncertainty markers are interpreted, never silently removed and that dates keep their stated precision in the written record. The findings also reveal a recurring failure in which an applicant's approximate date hardens into a false exact date in the record. A new framework is proposed in which kinship and place names are checked back with the applicant, while interpreters flag terms with no stable equivalent instead of improvising. The conclusion therefore contributes an original and testable account for interpreters, case officers, lawyers and applicants, linking 'relato consistente' and 'data aproximada' to graded scrutiny, public criteria and dated revision.",
+      "keywords": [
+        "asylum interpreting",
+        "credibility",
+        "legal terminology",
+        "Portuguese",
+        "human rights"
+      ],
+      "code": "33V6fub9pNGh"
+    },
+    {
+      "slug": "asylum-hearing-interpreting-portuguese-brazil",
+      "title": "Interpreting Asylum Hearings in Portuguese: Credibility, Trauma and the Record",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:20:00Z",
+      "published_long": "21 December 2026, 12:20 UTC (GMT)",
+      "abstract": "This article examines the interpreting of asylum and refugee-status hearings involving Portuguese, a problem situated in refugee determination procedures in Brazil and Portuguese-speaking applicants abroad. Its objective is to explain how interpreters, adjudicators and legal aid lawyers can make defensible decisions when fidelity, fluency, audience comprehension and institutional risk conflict. The method combines close comparison of representative cases, including dates of flight narrated out of sequence and names of armed groups with local meanings, with a structured audit of decisions, safeguards and failure modes drawn from professional guidance and scholarly literature. The results show that serious problems cluster at predictable points, notably where tidying chronology until credibility is distorted and where softening violence into euphemism, while explicit briefs, staged revision and documented terminology measurably improve consistency. Evidence from the coded cases indicates that briefing on first-person interpreting before hearings and flagging dialect mismatch on the record prevent more damage than late-stage polishing, because early choices constrain every later segment. The article therefore contributes a practical, auditable framework for training, quality assurance and professional judgement in Portuguese-language mediation. In conclusion, quality in this domain is not the absence of disagreement but the presence of explicit criteria, shared evidence and locatable responsibility, so that interpreting asylum hearings in portuguese can be discussed, taught and improved rather than left to intuition alone.",
       "keywords": [
         "legal translation",
         "Portuguese",
@@ -177,333 +116,150 @@
         "quality assurance",
         "professional practice"
       ],
-      "code": "SHBVWTdsnHiM"
+      "code": "TpSW0JsP1YV8"
     },
     {
-      "slug": "argentine-spanish-portuguese-foz-taxi-drivers",
-      "title": "Argentine Spanish and Portuguese in Foz do Iguaçu Taxi Talk",
+      "slug": "atabaque-drum-terminology-candomble-portuguese-lexicography",
+      "title": "Atabaque Drum Terminology in Candomblé: Portuguese Lexicography With Religious Respect",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:55:00Z",
-      "published_long": "21 December 2026, 17:55 UTC (GMT)",
-      "abstract": "This article examines argentine Spanish and Portuguese in Foz do Iguaçu Taxi Talk, focusing on taxi drivers serving Argentine visitors in Foz do Iguaçu, Paraná. The objective is to describe fare, waterfall and hotel vocabulary switched between Spanish and Portuguese as a conditioned repertoire rather than as error, slang or local colour. The method combines contrasted encounters with audience shift, domain shift, repair analysis and metalinguistic comment, checked against sociolinguistic and Portuguese-linguistics literature. The anchor example and its neighbouring contrast show how greeting, vocabulary, address and code choice change with interlocutor and setting across the taxi rank, hotel door and border bridge queue. Results show that variants persist because they enact professional pride in being understood across a triple border and organise trust, caution and belonging in everyday encounters. Evidence from the diagnostics separates community norms from outsider stereotypes and from incomplete learning of the standard. The findings explain why speakers alternate confidently while institutions misread the same alternation as deficiency. Applications for teaching, public services and community documentation follow from the diagnostic routine proposed here. The conclusion argues that form, function and social signal must be described as layers of one repertoire, and that how service workers learn languages that no course ever taught them depends on whose description is believed.",
+      "published_at": "2026-12-21T17:46:00Z",
+      "published_long": "21 December 2026, 17:46 UTC (GMT)",
+      "abstract": "This article examines atabaque drum terminology in Candomblé Portuguese lexicography, a problem situated in terreiros, music schools and ethnomusicology archives. Its objective is to explain how drummers, religious leaders, lexicographers and translators can handle the glossary of atabaque drums and rhythms so that one tension does not decide outcomes by default: sacred vocabulary recorded without permission becomes extraction. The method combines critical review of the literature with analysis of named cases, including 'atabaque rum', 'atabaque rumpi' and 'atabaque lê'. Evidence from the cases shows that communities decide which terms may be published and that entries link drums, rhythms and roles together. The findings also reveal a recurring failure in which glossaries publish restricted terms communities did not release. A new framework is proposed in which spelling follows community preference with variants noted, while consent for recordings is recorded beside each item. The conclusion therefore contributes an original and testable account for drummers, religious leaders, lexicographers and translators, linking 'toque sagrado' and 'couro do atabaque' to graded scrutiny, public criteria and dated revision.",
       "keywords": [
-        "taxi drivers serving argentine visitors",
-        "Portuguese sociolinguistics",
-        "linguistic variation",
-        "register and repertoire",
-        "foz do iguaçu"
+        "atabaque",
+        "Candomblé",
+        "Portuguese lexicography",
+        "drum terminology",
+        "religious vocabulary"
       ],
-      "code": "tWoVJ5B0r508"
+      "code": "E6ePQpcr3HkH"
     },
     {
-      "slug": "argument-mining-portuguese-essays-claims-premises",
-      "title": "Argument Mining in Portuguese Essays: Claims, Premises and Relations",
+      "slug": "ate-que-boundary-event-clause-portuguese",
+      "title": "Até Que Enfim: Boundary Events and the End of Waiting",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:49:00Z",
-      "published_long": "21 December 2026, 15:49 UTC (GMT)",
-      "abstract": "The objective of this paper is to clarify the phenomenon under investigation for Portuguese language technology. Predictably, the method combines corpus examination, protocol design and slice-based evaluation around premise indicator absence. Results from the protocol indicate that register convention dependence can hide inside seemingly solid performance. In conclusion, argument mining for Portuguese argumentative essays advances when Portuguese variability is treated as cue instead than interference. Consequently the paper contributes standards for developers, evaluators and corpus designers working in Portuguese. A novel contribution is an auditable protocol linking analogy, granularity, improvement, learnability, adaptability and sensitivity to decisions about media examination. Examples including “logo conclui-se que” indicate how conclusion restatement challenges overall scores and casual inspection. Evidence from failure taxonomy, robustness checks and calibration consequently matters as much as headline accuracy. Cases including “embora haja críticas” show how example-based support challenges overall scores and casual inspection. For clarity, resources such as Carolina and student essays ground the analysis in attested Portuguese usage. The examination compares transformer sequence labeling with discourse marker features, using edge accuracy and essay-level agreement as complementary standards.",
+      "published_at": "2026-12-21T16:00:00Z",
+      "published_long": "21 December 2026, 16:00 UTC (GMT)",
+      "abstract": "This article examines the clause ate que marking the boundary that ends a duration, illustrated by 'Esperei até que ela chegasse' (i waited until she arrived). The purpose is to replace a memorised rule with conditions that predict fresh judgements. The method compares minimal pairs, applies substitution and paraphrase tests, and checks continuations across genres. Results reveal a stable ordering of factors, with duration outweighing mere frequency. One pitfall deserves emphasis: confusing até que with até plus infinitive or with a time expression loses the sense that an event, not a clock, ends the waiting. On register, the picture is clear: narrative and memoir favour até que for suspense, while schedules prefer explicit times. What emerges is a compact routine teachers and editors can apply to new sentences. The keywords ate que, boundary event, duration, subjunctive summarise the territory that the diagnostics are designed to map. Therefore the pattern deserves teaching as a system of choices, not as a list of exceptions. A second illustration, 'Ficamos até que a chuva passasse' (we stayed until the rain passed), confirms the same conditioning from another angle. Central notions include enfim, events, each examined through the examples and diagnostics.",
       "keywords": [
-        "argument mining",
-        "Portuguese",
-        "essays",
-        "claims",
-        "premises"
+        "ate que",
+        "boundary event",
+        "duration",
+        "subjunctive"
       ],
-      "code": "WbotiJswD31T"
+      "code": "xYHK2iE80dUV"
     },
     {
-      "slug": "argument-quality-scoring-portuguese-school-essays",
-      "title": "Argument Quality Scoring for Portuguese School Essays Beyond Surface Fluency",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:06:34Z",
-      "published_long": "21 December 2026, 17:06 UTC (GMT)",
-      "abstract": "This article examines scoring argument quality in Portuguese school essays separately from spelling, length and connective density. Its objective is to give writing teachers and assessment designers an evidence-based account of argument quality, essay scoring, feedback rather than another leaderboard or impressionistic survey. The method combines corpus sampling, manual annotation and model evaluation around claim-evidence links, counterargument handling and connective stuffing, using examples such as “em primeiro lugar cabe destacar” (first of all it is worth highlighting) and “por outro lado há quem defenda” (on the other hand some defend). Results show that agreement with human argument ratings changes materially once genre, region and background are separated, and that headline scores hide the failures that matter most in practice. The analysis also demonstrates that length bias and feedback usefulness interact: improving one while ignoring the other merely moves errors to a less visible place. The conclusion therefore recommends reporting agreement with human argument ratings by stratum, publishing annotation decisions, and treating rewarding connective sprinkling over actual reasoning as a design constraint from the start. This contribution is novel in joining linguistic description of Portuguese usage with an auditable evaluation protocol that other teams can rerun. Title terms such as argument, quality, scoring, portuguese, school name the problem; measurement choices are linguistic choices.",
-      "keywords": [
-        "argument quality",
-        "essay scoring",
-        "feedback",
-        "education"
-      ],
-      "code": "sV3uOJH9Yj1l"
-    },
-    {
-      "slug": "aria-shop-nouns-padaria-livraria-papelaria-portuguese",
-      "title": "Padaria, Livraria, Papelaria: The Shop Suffix -aria and Street-Level Commerce",
+      "slug": "atestado-medical-certificate-excuse-genre-portuguese",
+      "title": "The Atestado on the Desk: Medical Certificates as an Excuse Genre",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:56:24Z",
-      "published_long": "21 December 2026, 17:56 UTC (GMT)",
-      "abstract": "The objective of this article is to examine shop and trade nouns in -aria such as padaria, livraria and papelaria as a window on Portuguese word structure and lexical meaning. Forms such as padaria (bakery), livraria (bookshop) and papelaria (stationery shop) anchor an analysis that moves from form inventory to semantics, variation and use. The method combines morphological analysis of attested examples, comparison across registers and regions, and a review of theoretical accounts of derivation, inflection and lexicalisation. The central question is explicit: Why does one ending name both the shop, the trade and sometimes the product range? Results show a coherent pattern with principled exceptions, since padaria sells bread, while livraria sells books and barbearia provides a service rather than goods. Evidence from neighbourhood commerce, shop signage, delivery apps and small-business registration indicates that speakers exploit the pattern productively while stored items drift toward specialised senses. The article makes an original contribution by separating mechanism, meaning and social evaluation, three layers that textbook lists often merge. In conclusion, shop and trade nouns in -aria such as padaria, livraria and papelaria demonstrates how Portuguese builds new vocabulary from old material, and the findings contribute a replicable framework for describing neighbouring formations in teaching, lexicography and terminology work.",
+      "published_at": "2026-12-21T17:17:00Z",
+      "published_long": "21 December 2026, 17:17 UTC (GMT)",
+      "abstract": "This article examines the medical certificate atestado presented to justify an absence at school or work, taking a secretary desk on Monday morning, with a stamped paper unfolded from a backpack as its guiding scene. The objective is to explain how the student, the school secretary, the doctor who signed and the teacher who must accept recognise the act, judge its timing and decide what response it obliges. Key terms from the title, atestado, desk, medical, certificates, excuse, genre, frame an analysis of form, force and audience. The method pairs a spoken excuse that invites doubt with a stamped document that transfers trust to an institution, varying wording, witnesses and delay while holding the scene steady. Examples such as “Segue atestado médico em anexo” (medical certificate attached) show the formula working under ordinary social pressure. Results show that the genre borrows medical authority so the bearer need not argue about the body at all, so success depends less on vocabulary than on uptake. Evidence from the contrasts indicates that refusal, repair and laughter reveal the hidden rule most clearly. The study therefore contributes a teachable account in which students learn how stamps, letterheads and formulas distribute credibility across people. In conclusion, the analysis offers classroom moves and a habit of asking who witnesses, who pays and who may refuse.",
       "keywords": [
-        "-aria",
-        "shop nouns",
-        "padaria",
-        "Portuguese lexicology"
+        "genre",
+        "excuses",
+        "institutional documents",
+        "school discourse",
+        "authority"
       ],
-      "code": "MxN8bNrseuYv"
-    },
-    {
-      "slug": "arm-touch-attention-elderly-portuguese",
-      "title": "Touching the Arm to Request Attention From Elders in Brazil",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine touching the arm to request attention from elders in brazil and to explain how gentle arm touch as an attention-getting device works as social action in Brazilian Portuguese. The approach is comparative sequence analysis of routines in a noisy family party where an elder wears hearing aids, contrasting embodied conduct with calling the name louder, which can sound like scolding and coding preparation, peak, uptake and repair. Examples such as “vó, olha aqui, é a foto do casamento” show how grandchildren, elders and relatives competing with music coordinate voice, gaze, posture, objects and timing. The findings show that success depends less on the size of a movement than on its placement relative to speech and to the other person's displayed understanding. Evidence from failure and repair, especially when the touch startles an elder who did not see the approach, reveals the norms that smooth performance hides. The conclusion is that gentle arm touch as an attention-getting device belongs inside the description of Portuguese, not outside it as decoration. Therefore the article contributes a novel four-move framework for teachers, designers and researchers of oral and multimodal interaction, with attention to region, generation, accessibility and the unequal distribution of monitoring work in everyday encounters across Brazil today.",
-      "keywords": [
-        "conversation analysis",
-        "multimodality",
-        "Brazilian Portuguese",
-        "oral interaction",
-        "hand approaching within the visual field"
-      ],
-      "code": "yw4VOvYfSu7h"
-    },
-    {
-      "slug": "article-acquisition-o-a-um-uma-portuguese-children",
-      "title": "O, A, Um, Uma: Articles and Reference in Child Portuguese",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T14:10:00Z",
-      "published_long": "21 December 2026, 14:10 UTC (GMT)",
-      "abstract": "This review asks how definite and indefinite article use unfolds for children between two and seven years, and what should change in practice as a result. Its objective is explanatory and practical at once. The method synthesises empirical literature, giving greatest weight to longitudinal, experimental and meta-analytic work, and then examines six composite examples situated in picture description and story retelling. Across both sources, results converge on discourse status and generic reference as decisive, moderated by social context and identity. The analysis finds no support for the claim that every missing article is a mistake to drill. One concrete implication is that sorting games by o and a build gender networks for frequent nouns, a step illustrated by the example “Uma menina chegou, a menina sentou” (A girl arrived, the girl sat down), where first and second mention are distinguished. Therefore the conclusion contributes design principles for support and assessment, and a research agenda specific to articles in Portuguese-speaking communities. The discussion closes with research priorities and a practical agenda for supporting articles without stigma or waste, grounded in observable behaviour in picture description and story retelling.",
-      "keywords": [
-        "articles",
-        "definiteness",
-        "gender agreement",
-        "reference",
-        "Brazilian Portuguese"
-      ],
-      "code": "32swu9JNkkcI"
-    },
-    {
-      "slug": "artificial-intelligence-terminology-portuguese-calques",
-      "title": "Artificial Intelligence Terminology in Portuguese: Calques under Scrutiny",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:00:00Z",
-      "published_long": "21 December 2026, 15:00 UTC (GMT)",
-      "abstract": "This article examines the evaluation of Portuguese calques and loans for artificial intelligence concepts, a problem situated in research, product localisation and public debate. Its objective is to explain how terminologists, researchers and technology journalists can handle research abstracts, product interfaces and glossaries so that a calque can smuggle in a theory of mind that the English term only implied. The method combines critical review of the literature with analysis of named cases, including 'aprendizado de máquina' and 'rede neural'. Keywords guiding the analysis are artificial intelligence, terminology, Portuguese, each treated as a practical commitment rather than a label. Results show that failure follows recognisable patterns, notably when metaphors literalised into claims about understanding. Evidence from comparable practice indicates that quality improves once candidate terms are judged for misleading implications. The study therefore proposes explicit criteria, an audit routine and teaching points that small teams can adopt. Findings also demonstrate that research and product vocabularies are aligned, while undocumented judgement repeatedly produces avoidable error. The conclusion is that the evaluation of Portuguese calques and loans for artificial intelligence concepts deserves the same documented rigour as any safety-critical craft. This contribution should help practitioners defend decisions, help auditors test them and help teachers explain them.",
-      "keywords": [
-        "artificial intelligence",
-        "terminology",
-        "Portuguese",
-        "calques",
-        "glossaries"
-      ],
-      "code": "tvd5g9t6l1G0"
-    },
-    {
-      "slug": "aspect-perfect-imperfect-l2-portuguese",
-      "title": "Comi or Comia? Aspect Choice for Learners of Portuguese",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T14:42:00Z",
-      "published_long": "21 December 2026, 14:42 UTC (GMT)",
-      "abstract": "Research on aspect is rich, scattered and sometimes contradictory. This article organises it around intermediate learners narrating past events and the phenomenon of perfect and imperfect aspect in learner narration. Its objective is synthesis with judgement, not summary without verdict. The approach reviews longitudinal, experimental and intervention evidence, then checks claims against six composite examples drawn from storytelling tasks, interviews and diary writing. Results highlight viewpoint aspect and lexical aspect interaction interacting under social conditions that institutions can influence. The evidence also shows that imperfect means the action was not completed in reality persists mainly as folklore. One concrete implication is that story frames separating scene setting from plot events, a step illustrated by the example “Ontem eu comi na casa dela” (Yesterday I ate at her house), where a bounded completed event takes the perfect. Therefore the conclusion contributes a conditional model of aspect, practical implications for education and care, and an agenda for Portuguese-focused research. The discussion closes with research priorities and a practical agenda for supporting aspect without stigma or waste, grounded in observable behaviour in storytelling tasks, interviews and diary writing.",
-      "keywords": [
-        "aspect",
-        "preterite",
-        "imperfect",
-        "narrative",
-        "Portuguese L2"
-      ],
-      "code": "k0yj7sPCd1j4"
-    },
-    {
-      "slug": "aspect-sentiment-portuguese-hotel-reviews",
-      "title": "Aspect-Based Sentiment in Portuguese Hotel Reviews Beyond Star Ratings",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:49:34Z",
-      "published_long": "21 December 2026, 16:49 UTC (GMT)",
-      "abstract": "This article examines extracting aspect-level sentiment from Portuguese hotel reviews where praise and complaint share one sentence. Its objective is to give hotel managers and tourism researchers an evidence-based account of aspect sentiment, hotel reviews, opinion mining rather than another leaderboard or impressionistic survey. The method combines corpus sampling, manual annotation and model evaluation around aspect terms, implicit aspects and sentiment polarity, using examples such as “quarto limpo mas chuveiro fraco” (clean room but weak shower) and “café da manhã maravilhoso demais” (breakfast absolutely wonderful). Results show that aspect extraction and polarity F1 changes materially once genre, region and background are separated, and that headline scores hide the failures that matter most in practice. The analysis also demonstrates that comparative opinions and review fraud interact: improving one while ignoring the other merely moves errors to a less visible place. The conclusion therefore recommends reporting aspect extraction and polarity F1 by stratum, publishing annotation decisions, and treating averaging away the broken shower inside a five-star review as a design constraint from the start. This contribution is novel in joining linguistic description of Portuguese usage with an auditable evaluation protocol that other teams can rerun. Title terms such as aspect-based, sentiment, portuguese, hotel, reviews name the problem; measurement choices are linguistic choices.",
-      "keywords": [
-        "aspect sentiment",
-        "hotel reviews",
-        "opinion mining",
-        "tourism"
-      ],
-      "code": "9gZZLJ6bN9tK"
-    },
-    {
-      "slug": "aspirar-a-regency-aim-inhale-portuguese",
-      "title": "Aspirar ao Cargo, Aspirar o Perfume: Two Regencies of Aspirar",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The study investigates the regency split between aspirar a meaning aim at and aspirar meaning inhale, starting from 'Ela aspira ao cargo de diretora' (she aspires to the post of principal). Its objective is to explain the choice through structure, meaning and register rather than through a single categorical rule. Methodologically, the analysis varies one feature at a time and records how judgements move. The data show speakers tracking examination usage even when school rules point elsewhere. Dropping the preposition in the ambition sense, as in aspira o cargo, is a classic examination trap and a marker of hurried writing. Job advertisements and examination boards police the distinction, whereas everyday speech often generalises the transitive pattern. The analysis yields predictions about boundary cases that earlier lists left unexplained. The keywords verb regency, aspirar, preposition a, polysemy summarise the territory that the diagnostics are designed to map. The contribution, therefore, is a modest framework that extends earlier descriptions with explicit conditions. A second illustration, 'Ele aspirou o perfume das flores' (he inhaled the scent of the flowers), confirms the same conditioning from another angle.",
-      "keywords": [
-        "verb regency",
-        "aspirar",
-        "preposition a",
-        "polysemy"
-      ],
-      "code": "h9r4OVlS15S3"
+      "code": "pma3geHJNMi8"
     }
   ],
   "rejected": [
     {
-      "file": "applicative-voice-dative-arguments-portuguese.json",
+      "file": "assentado-portuguese-agrarian-reform-settlement-meetings.json",
       "reasons": [
-        "title too similar to published 'school-lab-report-passive-voice-evidence-portuguese' (title word overlap 57%/25%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'voice']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'asmr-whisper-sibilants-portuguese-short-video' (title word overlap 57%/27%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'voice']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'across-the-board-extraction-coordination-portuguese' (abstract similarity 0.64, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "abstract too similar to published 'argentine-spanish-portuguese-foz-taxi-drivers' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: applicative-voice-dative-arguments-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'school-lab-report-passive-voice-evidence-portuguese' (title word overlap 57%/25%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'voice']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'asmr-whisper-sibilants-portuguese-short-video' (title word overlap 57%/27%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'voice']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'across-the-board-extraction-coordination-portuguese' (abstract similarity 0.64, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: assentado-portuguese-agrarian-reform-settlement-meetings | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'argentine-spanish-portuguese-foz-taxi-drivers' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "appositive-restrictive-nonrestrictive-portuguese.json",
-      "reasons": [
-        "PDF must be 10-15 pages: 9"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: appositive-restrictive-nonrestrictive-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "approximation-prefixes-pseudo-quasi-semi-portuguese.json",
+      "file": "assibilation-pedir-peco-medir-meco-portuguese.json",
       "reasons": [
         "abstract too similar to published 'abstract-nouns-ez-eza-idade-competition-portuguese' (abstract similarity 0.74, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: approximation-prefixes-pseudo-quasi-semi-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abstract-nouns-ez-eza-idade-competition-portuguese' (abstract similarity 0.74, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: assibilation-pedir-peco-medir-meco-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abstract-nouns-ez-eza-idade-competition-portuguese' (abstract similarity 0.74, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "apraxia-of-speech-portuguese-prosodic-errors.json",
+      "file": "assim-que-temporal-trigger-clause-portuguese.json",
       "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n[7]\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 160.\n\n[8]\n\nLaTeX Warning: Citation `ref3' on page 9 undefined on input line 171.\n\n\nLaTeX Warning: Citation `ref3' on page 9 undefined on input line 171.\n\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 173.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+        "title too similar to published 'assim-que-mal-temporal-onset' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'assim', 'events', 'que']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: apraxia-of-speech-portuguese-prosodic-errors | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n[7]\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 160.\n\n[8]\n\nLaTeX Warning: Citation `ref3' on page 9 undefined on input line 171.\n\n\nLaTeX Warning: Citation `ref3' on page 9 undefined on input line 171.\n\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 173.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: assim-que-temporal-trigger-clause-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'assim-que-mal-temporal-onset' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'assim', 'events', 'que']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "aquele-negocio-vague-noun-portuguese.json",
+      "file": "assin-entailment-negation-portuguese-inference.json",
       "reasons": [
-        "abstract too similar to published 'a-partir-de-price-anchor-implicature-portuguese' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'textual-cohesion-in-portuguese-cohesive-devices-review' (title word overlap 57%/27%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'textual']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: aquele-negocio-vague-noun-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'a-partir-de-price-anchor-implicature-portuguese' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: assin-entailment-negation-portuguese-inference | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'textual-cohesion-in-portuguese-cohesive-devices-review' (title word overlap 57%/27%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'textual']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "arabic-portuguese-pharyngeal-emphatic-transfer.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref8' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 167.\n\n[8]\n\nLaTeX Warning: Citation `ref3' on page 9 undefined on input line 169.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: arabic-portuguese-pharyngeal-emphatic-transfer | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref8' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 167.\n\n[8]\n\nLaTeX Warning: Citation `ref3' on page 9 undefined on input line 169.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "aria-collective-cavalaria-infantaria-artilharia-portuguese.json",
+      "file": "astro-pejorative-poetastro-medicastro-portuguese.json",
       "reasons": [
         "abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: aria-collective-cavalaria-infantaria-artilharia-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: astro-pejorative-poetastro-medicastro-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "armazem-makhzan-warehouse-storehouse-arabic.json",
+      "file": "ata-de-reuniao-minutes-writing-genre-portuguese.json",
       "reasons": [
-        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xe9 in position 15125: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+        "title too similar to published 'condominium-meeting-minutes-reported-decisions-portuguese' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'institutional', 'minutes', 'writing']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'leilao-de-gado-auctioneer-chant-rhythm-portuguese' (abstract similarity 0.83, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: armazem-makhzan-warehouse-storehouse-arabic | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xe9 in position 15125: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ata-de-reuniao-minutes-writing-genre-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'condominium-meeting-minutes-reported-decisions-portuguese' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'institutional', 'minutes', 'writing']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'leilao-de-gado-auctioneer-chant-rhythm-portuguese' (abstract similarity 0.83, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "armenian-portuguese-sao-paulo-heritage-schools.json",
+      "file": "ate-o-diretor-riu-scalar-presupposition-portuguese.json",
       "reasons": [
-        "abstract too similar to published 'argentine-spanish-portuguese-foz-taxi-drivers' (abstract similarity 0.57, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "abstract too similar to published 'antes-de-sair-temporal-presupposition-portuguese' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: armenian-portuguese-sao-paulo-heritage-schools | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'argentine-spanish-portuguese-foz-taxi-drivers' (abstract similarity 0.57, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ate-o-diretor-riu-scalar-presupposition-portuguese | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'antes-de-sair-temporal-presupposition-portuguese' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "arquia-suffixoid-monarquia-oligarquia-anarquia-portuguese.json",
+      "file": "ate-onde-sei-parenthetical-limit-portuguese.json",
       "reasons": [
-        "abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: arquia-suffixoid-monarquia-oligarquia-anarquia-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ate-onde-sei-parenthetical-limit-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.67, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "arretado-evaluation-adjective-northeast-praise-anger.json",
+      "file": "atorio-adjectives-obrigatorio-satisfatorio-portuguese.json",
       "reasons": [
-        "abstract too similar to published 'aparecida-cida-conceicao-ceicao-marian-names-brazil' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "abstract too similar to published 'algia-patia-medical-compounds-portuguese' (abstract similarity 0.63, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: arretado-evaluation-adjective-northeast-praise-anger | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'aparecida-cida-conceicao-ceicao-marian-names-brazil' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "arte-de-trovar-fragmentary-poetics-treatise.json",
-      "reasons": [
-        "abstract too similar to published 'alferes-al-faris-arabic-military-title' (abstract similarity 0.61, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: arte-de-trovar-fragmentary-poetics-treatise | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'alferes-al-faris-arabic-military-title' (abstract similarity 0.61, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "as-vesperas-de-imminent-event-portuguese.json",
-      "reasons": [
-        "abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.66, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: as-vesperas-de-imminent-event-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.66, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "asmr-whisper-creaky-voice-portuguese.json",
-      "reasons": [
-        "title too similar to published 'asmr-whisper-sibilants-portuguese-short-video' (title word overlap 56%/31%, must be under 50%; shared words: ['and', 'asmr', 'in', 'portuguese', 'voice']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: asmr-whisper-creaky-voice-portuguese | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'asmr-whisper-sibilants-portuguese-short-video' (title word overlap 56%/31%, must be under 50%; shared words: ['and', 'asmr', 'in', 'portuguese', 'voice']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: atorio-adjectives-obrigatorio-satisfatorio-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'algia-patia-medical-compounds-portuguese' (abstract similarity 0.63, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1447118,
+  "batch_inbox_bytes": 785571,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-UkAQegTePC0U",
-    "Dragonfly-9WjfvdRZMYCY",
-    "Dragonfly-dRA31CfpcQrK",
-    "Dragonfly-dJHDXFUrwLxt",
-    "Dragonfly-RefU2h7VOgQZ",
-    "Dragonfly-iHjOOSzCIxM5",
-    "Dragonfly-jIwiLJVgfFvB",
-    "Dragonfly-5soX57f3Jvf6",
-    "Dragonfly-SHBVWTdsnHiM",
-    "Dragonfly-tWoVJ5B0r508",
-    "Dragonfly-WbotiJswD31T",
-    "Dragonfly-sV3uOJH9Yj1l",
-    "Dragonfly-MxN8bNrseuYv",
-    "Dragonfly-yw4VOvYfSu7h",
-    "Dragonfly-32swu9JNkkcI",
-    "Dragonfly-tvd5g9t6l1G0",
-    "Dragonfly-k0yj7sPCd1j4",
-    "Dragonfly-9gZZLJ6bN9tK",
-    "Dragonfly-h9r4OVlS15S3"
+    "Dragonfly-ZCX6m1OfI8PO",
+    "Dragonfly-4fm6A2XoskWa",
+    "Dragonfly-noXRvmRsV9DY",
+    "Dragonfly-OsSuDcWoDknn",
+    "Dragonfly-33V6fub9pNGh",
+    "Dragonfly-TpSW0JsP1YV8",
+    "Dragonfly-E6ePQpcr3HkH",
+    "Dragonfly-xYHK2iE80dUV",
+    "Dragonfly-pma3geHJNMi8"
   ]
 }

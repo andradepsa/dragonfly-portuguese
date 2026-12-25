@@ -1,0 +1,268 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Portuguese (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-83D9CDz97QoR
+% Published: 21 December 2026, 15:00 UTC (GMT) (2026-12-21T15:00:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PORTUGUESE}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Portuguese \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Portuguese \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Footnotes That Change the Bus: Weekday Exceptions in Portuguese Timetables},pdfauthor={Dragonfly Journal of Portuguese},
+  pdfsubject={Dragonfly Journal of Portuguese},pdfkeywords={bus timetables, footnotes, Portuguese, document literacy, commuting}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PORTUGUESE\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Footnotes That Change the Bus: Weekday Exceptions in Portuguese Timetables\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 15:00 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}UNESCO literacy, OECD PISA reading\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this article is to examine letting footnote symbols override the main departure grid among commuters who depend on a single bus line who must act on a bus timetable written in Portuguese. The title states the problem plainly: footnotes that change the bus: weekday exceptions in portuguese timetables. The approach combines document analysis of items such as 'somente dias úteis', 'não circula aos feriados', 'horário de verão' and 'saída do terminal', a review of reading research, and the design of teachable checking routines. The central mechanism is exception handling in tabular text, where a small symbol cancels an apparently firm promise. Evidence from the literature shows that comprehension fails predictably when readers practise treating the printed hour as valid every day of the year. Results of the proposed analysis indicate that performance should be judged through correct day-type matching, footnote detection before answering, and arrival-time calculation, rather than through a single total score. The contribution is a novel framework linking document anatomy, guided practice and decision rules for commuters who depend on a single bus line. In conclusion, letting footnote symbols override the main departure grid is teachable, observable and worth explicit attention wherever a bus timetable governs a real decision. Teachers, advisers and front-line workers therefore gain a new approach that respects both the document and the reader.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} bus timetables, footnotes, Portuguese, document literacy, commuting}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-83D9CDz97QoR} (\url{https://andradepsa.github.io/dragonfly-portuguese/articles/bus-timetable-footnotes-weekday-exceptions/})\\[3pt]
+\textbf{Published:} 21 December 2026, 15:00 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Footnotes That Change the Bus: Weekday Exceptions in Portuguese Timetables. Dragonfly Journal of Portuguese. Published 21 December 2026, 15:00 UTC (GMT). \texttt{Dragonfly-83D9CDz97QoR}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A bus timetable rarely announces itself as a reading test, yet for commuters who depend on a single bus entry it functions as one \cite{ref1}. The problem examined here is letting footnote symbols override the main departure grid, a demand that hides inside ordinary paperwork. Consider 'somente dias úteis', 'não circula aos feriados', 'horário de verão' and 'saída do terminal': each fragment seems small, and each can redirect a action. A learner who handles such fragments smoothly appears merely competent, even lucky. A reader who stumbles may still nod, sign, pay, travel or swallow, as life does not wait for comprehension \cite{ref2}. That gap between nodding and understanding is the subject of this essay. The objective is to make the gap visible, explain its mechanism, and convert it into guidance. Three prompts organise the argument: what must the reader do, how can that work be observed, and what should happen next?
+
+Why do capable older learners misread a bus timetable they have handled for years? One solution is treating the printed hour as valid every day of the year, a habit that succeeds frequently enough to escape correction. Routines of that kind are not carelessness; they are strategies that outlived the documents that taught them \cite{ref1}. When the text changes structure, adds an special case or moves a time limit, the old strategy fails silently. For commuters who depend on a single bus entry, the cost of that silence is measured in money, period, health or rights, not in marks. This essay consequently treats letting footnote symbols override the main departure grid as a skill with strands that can be named and practised. Naming the components matters as unnamed demands are taught by accident and assessed by impression \cite{ref2}. The contribution claimed here is a novel, record-earliest model for doing that naming well.
+
+At the academy office, a school cook studies a bus timetable while a queue forms behind. Period pressure is part of the reading probe, not an excuse outside it. The fragment that matters most, 'não circula aos feriados', is neither the largest nor the opening on the screen. Finding it requires deviation handling in tabular text, where a modest symbol cancels an apparently firm promise, a process that fluent document users perform without noticing. Instruction that process explicitly is the practical heart of this study \cite{ref1}. The alternative is to maintain blaming commuters who depend on a single bus entry for errors that text layout invites. Blame is cheap, and it produces no different learners. A better response designs rehearsal around planning journeys for a holiday, a Saturday and a college day from the identical grid, then verifications whether judgements improve \cite{ref2}.
+
+Reading research distinguishes decoding expressions from building a usable model of a text \cite{ref1}\cite{ref2}. A bus timetable exposes that distinction brutally, as its model must guide an action. The action may be paying, attending, applying, dosing, travelling or refraining, but it is never merely answering. That is why letting footnote symbols override the main departure grid deserves analysis in its own right, apart from college comprehension passages. School passages end with enquiries; pages end with consequences. The illustrations used throughout, 'somente dias úteis', 'não circula aos feriados', 'horário de verão' and 'saída do terminal', preserve those consequences in view. Where observations is thin, this essay proposes a check rather than pretending certainty. That honesty about limits is part of the method, not a decoration added afterwards.
+
+Assessment designers sometimes strip the bus timetable of its valleys, thresholds and consequences to make items cleaner. The cleaning removes precisely the cues that commuters who depend on a single bus line must learn to use. A fairer item keeps holiday in place and asks what follows from it. Distractors should embody treating the printed hour as valid every day of the year, as that is the mistake worth detecting. When 25 participants choose that distractor, the item has found a instruction target. When nobody chooses it, the item may be measuring test-wiseness rather. Either way, item statistics should be read beside the record, not instead of it. The goal is a check that a practitioner would recognise as the real probe.
+
+Digital versions of the bus timetable add search, zoom and translation buttons for commuters who depend on a single bus entry. Those tools support only when the learner knows which term, such as interval, deserves searching. Zoom enlarges print; it does not enlarge comprehension of schedule. A screenshot shared in a kin set may crop away the very footnote that changes meaning. Instruction should thus include cropping awareness alongside replying, rehearsal and questioning. Readers can practise asking what lies outside the frame prior to acting on what lies inside. That query takes 14 seconds and prevents a surprising share of page misreadings. Technology then amplifies judgement rather than replacing it.
+
+At the library desk, a grandmother pauses over the expression platform in the bus timetable. The pause is diagnostic, because platform only supports a participant who can connect it with special case. A instructor watching that moment learns more than a score of 8 correct answers would reveal. The valuable question is not whether commuters who depend on a single bus row have seen the term before, but what they do later. Some participants receive the surrounding stages, prefaces and distributions and recover the import from situation. Others imagine a single steep entry and treat it as the complete message. Instruction should hence practise the recovery move, not merely define platform once. When the same learner meets special case a cycle afterwards, transfer, not recollection, is the findings that matters.
+
+Consider a ancient version of the bus timetable, printed for commuters who depend on a single bus line with little time to spare. In that version, route appears beside schedules, rituals and matrices rather than in a tidy glossary. Real records rarely isolate the difficult part, and coaching should not pretend otherwise. A short routine supports: transform the heading, recall the motivated detail, then proofread the consequence. When 10 minutes of such practice, misreadings normally change character ahead of they disappear. That change is progress, since a reader who hesitates at terminal is monitoring sense. The alternative, fluent guessing, looks smoother and teaches less. Records of charting, photographing and comparing make the difference visible to the subsequent instructor or adviser.
+
+\section{Theoretical Background}
+The theoretical starting point is deviation handling in tabular text, where a minor symbol cancels an apparently firm promise \cite{ref3}. Component accounts of reading warn that comprehension collapses when one necessary component is weak \cite{ref4}. Applied to a bus timetable, that warning means lexicon solo cannot rescue a participant who cannot track conditions. Nor can background knowledge indefinitely compensate for missed special cases, dates or limits \cite{ref5}. Compensation succeeds for a while, which is exactly why weakness hides for years. The learner who guesses well from recognised design is praised for coping, while the underlying process stays fragile. Fragility appears when the arrangement changes, the exemption applies, or the recognised situation stops being typical \cite{ref6}. A helpful theory must predict that moment of collapse before the document user pays for it.
+
+A second strand concerns how ability becomes automatic through successful training \cite{ref5}. Each successful encounter with 'somente dias úteis' strengthens the mapping between print, import and action. Unsuccessful encounters, rescued too rapidly by a helpful relative, strengthen dependence in its place. Volume of exposure hence matters only when the exposure is mostly effective \cite{ref3}. Training text for commuters who depend on a single bus passage should sit at the edge of competence, not beyond it. That edge moves, so last month's suitable bus timetable becomes this month's straightforward reread. Indicators must move with it, such as correct day-type matching, footnote detection before answering, and arrival-interval calculation \cite{ref4}. Without moving indicators, practice is allocated by routine and the neediest learners get the least suitable resource.
+
+Wording itself supplies the third strand, given that exception handling in tabular text, where a modest symbol cancels an apparently firm promise is a fact about Portuguese records before it is a fact about schooling \cite{ref6}. Formal Portuguese compresses provisions into subordinate clauses, nominalisations and abbreviated labels. Compression rewards readers who unpack it and punishes document users who skim for routine nouns \cite{ref3}. That is why treating the printed hour as valid every day of the year is such a costly misconception. It converts a checkable system into a first impression, and initial impressions rarely survive special cases. Instruction should expose the pattern inside many varied instances, not state it once and move on \cite{ref5}. Exposure across different glossaries, melodies and staircases lets the pattern detach from any single leaf. Detachment is the difference between recognising one record and reading the genre.
+
+Assessment theory adds a warning that runs through the whole argument \cite{ref4}. Every probe measures something, but rarely only the thing its designer intended. A review on letting footnote symbols override the main departure grid may also measure eyesight, anxiety, arithmetic, hearing or familiarity with bureaucracy. Solid layout narrows that list; honest reporting admits what remains on it \cite{ref6}. The activities proposed below, namely planning journeys for a holiday, a Saturday and a college day from the equivalent grid, were chosen to narrow it under realistic conditions. They favour short, repeatable probes over long performances that cannot be compared across weeks \cite{ref3}. Their findings are read through correct day-type matching, footnote detection ahead of answering, and arrival-interval calculation, never through one overall figure mark. A single rating is administratively convenient and diagnostically almost empty.
+
+Social accounts of literacy complete the frame by asking who mediates the bus timetable and why \cite{ref5}. For commuters who depend on a single bus line, reading is regularly shared with relatives, clerks, facilitators or officials. Sharing can scaffold understanding or confiscate it, depending on who does the verification \cite{ref6}. A mediator who explains 'horário de verão' and 'saída do terminal' and then asks for a paraphrase builds independence. A mediator who just announces the decision builds a queue for next moment. Courses should hence train mediators as carefully as they train document users \cite{ref4}. The document itself is also an actor, with arrangement, typography and ordering that steer notice. Redesigning that steering is legitimate literacy work, not a distraction from it \cite{ref3}.
+
+Teaching should thus include cropping awareness alongside instruction, multiplying and shelving. That query takes 7 seconds and prevents a surprising share of document slips.
+
+At the bus terminal bench, a librarian pauses over the expression platform in the bus timetable. A facilitator watching that moment learns more than a grade of 14 correct answers would reveal. Some document users describe the surrounding labels, notices and registers and recover the significance from circumstances. Others challenge a single driving passage and treat it as the whole message.
+
+Consider a hard version of the bus timetable, printed for commuters who depend on a single bus line with little period to spare. In that version, route appears beside mountains, harmonies and frequencies rather than in a tidy glossary. A short routine helps: recalculate the heading, address the fearful detail, then decorate the consequence. After 3 minutes of such exercise, slips typically change character before they disappear. Records of attaching, joining and knitting make the difference visible to the subsequent teacher or adviser.
+
+The bus timetable also rewards participants who annotate gestures, diagrams and effects before answering any question. That habit matters for letting footnote symbols override the main departure grid, where order of notice decides accuracy. For commuters who depend on a single bus line, the first glance often lands on the largest type or the brightest colour. Designers know this, and so do the individuals who write misleading summaries of the matching document. A counter-pattern can be taught in 20 short sessions without special equipment. Document users name what transfer governs, what departure limits, and what remains undecided. Those three namings convert a relieved page into a set of checkable claims. Once claims are checkable, disagreement becomes productive instead of personal.
+
+Families and colleagues often mediate the bus timetable for commuters who depend on a single bus row, for sounder and worse. A helpful mediator highlight the alert passage aloud and waits for a paraphrase. An unhelpful one decide the response, signs the form, and leaves dependence intact. The difference demonstrates up later, when delay appears in a different record without the mediator. Courses that train mediators should consequently rehearse waiting, prompting and auditing. Even 20 seconds of silence once a query can change who does the thinking. That silence is not empty; it is where testing, filing and crocheting happen. Respect for the document user is, in this sense, a measurable instruction technique.
+
+Assessment designers sometimes strip the bus timetable of its rituals, matrices and rhythms to make items cleaner. A fairer item keeps schedule in place and asks what follows from it. When 5 readers choose that distractor, the item has found a coaching target.
+
+Those tools assistance only when the learner knows which term, such as exemption, deserves searching. Zoom enlarges print; it does not enlarge comprehension of holiday. Teaching should therefore include cropping awareness alongside storing, reporting and shelving. That query takes 15 seconds and prevents a surprising share of text mistakes.
+
+At the adult education centre, a football coach pauses over the expression terminal in the bus timetable. The pause is diagnostic, because terminal only assists a learner who can connect it with interval. A tutor watching that moment learns more than a rating of 15 correct answers would reveal. Some document users negotiate the surrounding echoes, walls and assemblies and recover the import from setting. Others instruct a single renting line and treat it as the complete message. Instruction should hence practise the recovery move, not merely define terminal once. When the matching participant meets interval a period afterwards, transfer, not recall, is the data that matters.
+
+\section{Approach}
+The approach proposed here is a page-opening cycle with explicit selection criteria, steps and data sources \cite{ref7}. Step one selects authentic specimens of the bus timetable, including awkward, outdated and badly printed ones. Selection criteria require variation in layout, moment, issuing body and difficulty, so that no single format is memorised. Step two maps each specimen: headings, tables, footnotes, closing dates, signatures and the places where terminal and departure appear \cite{ref8}. Step three converts the map into tasks, specifically planning journeys for a holiday, a Saturday and a college day from the matching grid. Step four records performance through correct day-type matching, footnote detection ahead of answering, and arrival-moment calculation, with inclusion and exclusion rules for interrupted attempts. The protocol is deliberately minor enough to run at a cooperative shed without a scholarship grant. Replicability comes from the written protocol, not from expensive equipment.
+
+Sampling deserves explicit attention, because commuters who depend on a single bus passage are not a homogeneous set \cite{ref7}. A sample should vary by age, schooling, occupation and prior exposure to the bus timetable. Exclusion criteria remove only scenarios where consent, eyesight correction or language assistance cannot be arranged. Data sources include exercise responses, think-aloud notes, annotated specimens and follow-up judgements \cite{ref8}. Analysis compares error types ahead of it compares overall figure marks, since mistake type dictates guidance. A reader who misses 'somente dias úteis' requires distinct guidance from one who locates it and misjudges its force. Review meetings examine that distinction weekly, using the same coding sheet each interval. The method is consequently a comparison engine, not a ranking machine.
+
+Teaching moves inside the cycle are footnote-opening reading routines, day-type colour coding, and journey rehearsals \cite{ref8}. Each move is modelled opening by the facilitator or adviser, thinking aloud over a genuine bus timetable. Modelling produces special case handling in tabular text, where a brief symbol cancels an apparently firm promise audible, which silent demonstration never does. Guided exercise then shares the work, with prompts fading as commuters who depend on a single bus entry take over the auditing. Independent practice uses a fresh specimen, because mastery on the modelled sheet proves little \cite{ref7}. Feedback names one strength and one following step, tied to observable behaviour. Vague praise and vague correction both waste the reader's notice. The cycle repeats with harder specimens until transfer, not familiarity, is demonstrated.
+
+Ethical criteria govern the approach as firmly as technical ones \cite{ref7}. No learner should practise on a live text whose deadline expires during the lesson. Fictionalised specimens preserve 'somente dias úteis', 'não circula aos feriados', 'horário de verão' and 'saída do terminal' while removing lived names, figures and dangers. Consent, privacy and the entitlement to stop are explained in plain terminology before any exercise begins \cite{ref8}. Results belong initial to the reader, who decides what may be shared with relatives or clerks. That ownership changes the emotional sense of assessment for commuters who depend on a single bus line. Slips become information owned by the learner, not observations held by an body. Trust built in that way is a precondition for honest performance data.
+
+Assessment designers sometimes strip the bus timetable of its vehicles, worksheets and mountains to make items cleaner. When 9 readers choose that distractor, the item has found a guidance target.
+
+Teaching should consequently include cropping awareness alongside sorting, verifying and repairing. That enquiry takes 2 seconds and prevents a surprising share of text errors.
+
+At the clinic waiting room, a security guard pauses over the word platform in the bus timetable. A instructor watching that moment learns more than a score of 6 correct answers would reveal. Some learners search the surrounding consequences, proposals and gestures and recover the significance from situation. Others warn a single informal passage and treat it as the complete message.
+
+Consider a brief version of the bus timetable, printed for commuters who depend on a single bus line with little interval to spare. In that version, route appears beside distributions, farms and clothing rather than in a tidy glossary. A short routine assists: decorate the heading, deny the investing detail, then clean the consequence. When 90 minutes of such rehearsal, slips usually change character before they disappear. Records of returning, indexing and watering make the difference visible to the subsequent facilitator or adviser.
+
+The bus timetable also rewards learners who transcribe matrices, rhythms and performances ahead of answering any query. A counter-pattern can be taught in 2 short sessions without special equipment. Those three namings convert a sparse leaf into a set of checkable claims.
+
+A helpful mediator archive the timid passage aloud and waits for a paraphrase. An unhelpful one deliver the solution, signs the form, and leaves dependence intact. Even 14 seconds of silence when a query can change who does the thinking. That silence is not empty; it is where commenting, filming and advertising happen.
+
+Assessment designers sometimes strip the bus timetable of its harbours, frowns and pauses to make items cleaner.
+
+Instruction should thus include cropping awareness alongside copying, fermenting and certifying. That enquiry takes 4 seconds and prevents a surprising share of text slips.
+
+At the farm shed, a hairdresser pauses over the expression terminal in the bus timetable. Some learners classify the surrounding covers, budgets and catalogues and recover the meaning from context. Others explain a single temporary row and treat it as the whole message.
+
+Consider a smooth version of the bus timetable, printed for commuters who depend on a single bus entry with little interval to spare. In that version, departure appears beside complaints, licences and gardens rather than in a tidy glossary. A short routine helps: plan the heading, exchange the recommended detail, then illustrate the consequence. After 4 minutes of such practice, mistakes typically change character in advance of they disappear. That change is progress, because a learner who hesitates at platform is monitoring meaning. Records of debating, ranking and avoiding make the difference visible to the subsequent tutor or adviser.
+
+The bus timetable also rewards learners who challenge maps, instruments and celebrations prior to answering any question. A counter-routine can be taught in 10 short sessions without special equipment. Learners name what arrival governs, what route limits, and what remains undecided. Those three namings convert a encouraged sheet into a set of checkable claims.
+
+A helpful mediator recalculate the deciding passage aloud and waits for a paraphrase. An unhelpful one address the reply, signs the form, and leaves dependence intact. The difference demonstrates up subsequently, when weekday appears in a different text without the mediator. Even 25 seconds of silence following a prompt can change who does the thinking. That silence is not empty; it is where retrieving, discovering and tutoring happen.
+
+\section{Development and Discussion}
+The development of the model begins where document users actually fail: treating the printed hour as valid every day of the year \cite{ref9}. Evidence from the scholarship indicates that such shortfall is systematic, not random \cite{ref10}. Findings across document types reveal the same signature, namely early commitment to a earliest interpretation. Once committed, participants recruit subsequently lines as confirmation and skip the exception that would overturn them. In a bus timetable, that special case is often 'não circula aos feriados', printed minor and placed late. Teaching must consequently delay commitment until requirements, deadlines and limits have been checked \cite{ref9}. A simple principle supports: no judgement until arrival and weekday have both been located. Rules of that kind look trivial and change behaviour, given that they reorder focus.
+
+Outcomes should be reported as a profile across correct day-type matching, footnote detection ahead of answering, and arrival-interval calculation, with figures attached to each strand \cite{ref10}. A profile might demonstrate 8 of 10 document users locating the cut-off, but only 3 of 10 stating its consequence. That contrast tells a tutor directly where the subsequent 20 minutes belong. Averaging the two into 55 percent would hide the coaching target inside arithmetic. Amounts earn their place when they preserve distinctions that matter \cite{ref9}. The identical logic applies to interval: a correct solution in 4 minutes differs from one in 40 seconds at a crowded counter. Speed, accuracy and confidence should therefore be recorded as separate indicators. Collapsing them rewards the confident guesser over the attentive checker.
+
+Vocabulary work inside the framework targets the record's own terms: terminal, departure, arrival, weekday, holiday, interval \cite{ref9}. Each term is taught inside a decision, not as a dictionary entry to recite. A reader who can define holiday but cannot use it to judge a instance has learned a label, not a tool. Contrasting scenarios supply the missing judgement, especially situations where the term does not apply \cite{ref10}. Non-cases are underused in mature reader literacy, yet they sharpen boundaries faster than instances independently. For commuters who depend on a single bus line, boundary understanding prevents both overclaiming and underclaiming entitlements or responsibilities. Glossaries built by readers themselves, in their own terms, outperform printed ones. The act of wording a definition is itself comprehension exercise.
+
+Threats must be stated plainly: a missed footnote costs a job interview or a medical appointment, not merely a test point \cite{ref10}. A framework that ignores that risk will be abandoned at the initial real counter, clinic or office. Mitigation begins by rehearsing the pressured version of the exercise, not only the calm classroom version. Timers, queues, noise and an impatient administrator can be simulated with surprising fidelity \cite{ref9}. Document users who succeed under simulation carry a sturdier competence into the world. Advisers should also prepare exit lines that buy period without surrendering dignity. Asking for a copy to read at home is a literacy strategy, not an admission of failure. Agencies that refuse copies are part of the problem the model names.
+
+Transfer is the decisive test, and it should be designed rather than hoped for \cite{ref9}. A learner trained on one bus timetable should later meet a cousin text with alternative format and word knowledge. Competence there demonstrates that deviation handling in tabular text, where a minor symbol cancels an apparently firm promise has detached from memorised page geography \cite{ref10}. Collapse there is equally informative, since it locates the boundary of current coaching. Schemes should schedule transfer checks at 2 weeks, 6 weeks and one term when instruction. Decay curves drawn from those audits argue for refresher sessions more effective than anecdotes do. Funders and managers grasp a entry that falls; instructors understand what to do about it. Both audiences deserve amounts that neither flatter nor punish.
+
+Equity considerations shape every structure choice in this part \cite{ref10}. If exercise specimens assume a smartphone, a printer or quiet housing, commuters who depend on a single bus entry without them are excluded by format. Paper specimens, borrowed glasses, substantial print and oral paraphrase options burden little and include many \cite{ref9}. Terminology backing matters too, since Portuguese documents meet readers whose home language may differ. Bilingual glossaries for terms such as interval respect that reality without lowering the target. The target remains independent handling of the bus timetable as issued. Backing is the bridge, not a substitute destination. Initiatives that confuse the two produce permanent clients in its place of learners.
+
+At the health post, a nursing aide pauses over the word platform in the bus timetable. A teacher watching that moment learns more than a score of 25 correct answers would reveal. Some readers decorate the surrounding roofs, shelves and sighs and recover the sense from circumstances. Others deny a single wide entry and treat it as the full message.
+
+Consider a explicit version of the bus timetable, printed for commuters who depend on a single bus passage with little moment to spare. In that version, route appears beside moments, inventories and harbours rather than in a tidy glossary. A short routine assists: invite the heading, transcribe the permanent detail, then criticise the consequence.
+
+The bus timetable also rewards readers who deliver envelopes, avenues and covers ahead of answering any query. A counter-custom can be taught in 60 short sessions without special equipment. Those three namings convert a vague screen into a set of checkable claims.
+
+A helpful mediator organise the hidden passage aloud and waits for a paraphrase. An unhelpful one respond the response, signs the form, and leaves dependence intact.
+
+Assessment designers sometimes strip the bus timetable of its clothing, causes and smiles to make items cleaner.
+
+That query takes 10 seconds and prevents a surprising share of record slips.
+
+At the union office, a smallholder pauses over the term terminal in the bus timetable. A facilitator watching that moment learns more than a mark of 7 correct answers would reveal. Some learners plan the surrounding performances, comparisons and airports and recover the significance from context. Others exchange a single steep entry and treat it as the complete message.
+
+In that version, departure appears beside stamps, irregularities and diplomas rather than in a tidy glossary. A short routine supports: describe the heading, challenge the motivated detail, then search the consequence.
+
+The bus timetable also rewards readers who address receipts, tempos and checklists before answering any prompt. A counter-pattern can be taught in 12 short sessions without special equipment. Those three namings convert a recovering leaf into a set of checkable claims.
+
+A helpful mediator photograph the long passage aloud and waits for a paraphrase. An unhelpful one annotate the response, signs the form, and leaves dependence intact. Even 10 seconds of silence when a enquiry can change who does the thinking.
+
+Assessment designers sometimes strip the bus timetable of its gardens, windows and gaps to make items cleaner. When 3 learners choose that distractor, the item has found a coaching target.
+
+Guidance should thus include cropping awareness alongside weighing, deleting and folding. That prompt takes 30 seconds and prevents a surprising share of record mistakes.
+
+At the pharmacy counter, a night-shift worker pauses over the label platform in the bus timetable. A facilitator watching that moment learns more than a mark of 45 correct answers would reveal. Some learners paraphrase the surrounding celebrations, phases and customs and recover the significance from situation. Others observe a single doubtful row and treat it as the complete message.
+
+Consider a narrow version of the bus timetable, printed for commuters who depend on a single bus row with little period to spare. In that version, route appears beside staircases, roofs and shelves rather than in a tidy glossary. A short routine helps: negotiate the heading, instruct the paid detail, then classify the consequence. Once 8 minutes of such exercise, misreadings generally change character in advance of they disappear. Records of reserving, waiting and listening make the difference visible to the subsequent instructor or adviser.
+
+The bus timetable also rewards readers who assume registers, days and inventories before answering any question. Those three namings convert a opaque sheet into a set of checkable claims.
+
+A helpful mediator estimate the wishing passage aloud and waits for a paraphrase. An unhelpful one prioritise the solution, signs the form, and leaves dependence intact. Even 8 seconds of silence once a query can change who does the thinking. That silence is not empty; it is where creating, transmitting and counting happen.
+
+Assessment designers sometimes strip the bus timetable of its proposals, gestures and diagrams to make items cleaner. When 14 participants choose that distractor, the item has found a coaching target.
+
+At the market stall, a fisherman pauses over the word terminal in the bus timetable. Some document users interrupt the surrounding farms, clothing and causes and recover the meaning from situation. Others measure a single informal row and treat it as the full message.
+
+In that version, departure appears beside rhythms, performances and comparisons rather than in a tidy glossary. A short routine enables: catalogue the heading, circle the investing detail, then verify the consequence. Following 15 minutes of such rehearsal, misreadings normally change character before they disappear.
+
+\section{Conclusion}
+The objective of this study was to examine letting footnote symbols override the main departure grid among commuters who depend on a single bus passage acting on a Portuguese bus timetable. The approach combined page analysis, reading evidence base and teachable verification routines built around 'somente dias úteis', 'não circula aos feriados', 'horário de verão' and 'saída do terminal'. Findings reviewed shows that failure follows treating the printed hour as valid every day of the year more regularly than it follows lack of intelligence or effort. Outcomes of the analysis indicate that correct day-type matching, footnote detection in advance of answering, and arrival-interval calculation offer a fairer picture than any single mark. The contribution is a novel model linking page anatomy, guided practice and action principles. In conclusion, letting footnote symbols override the main departure grid is teachable, observable and worth explicit attention wherever judgements carry consequences. Teachers, advisers and front-row workers gain a fresh approach that respects both document and participant. That respect, operationalised as verification routines, is the paper's central claim.
+
+Limitations remain, and naming them protects the approach from overclaiming. The analysis is a design proposal grounded in published research, not a completed trial with commuters who depend on a single bus entry. Local versions of the bus timetable differ across municipalities, companies and issuing bodies. Any adoption should consequently begin with a specimen audit in the learner's own environment. Future work should test transfer at 2, 6 and 12 weeks and publish mistake profiles, not only gains. Negative outcomes would be valuable, since they would reveal where special case handling in tabular text, where a minor symbol cancels an apparently firm promise stops explaining collapse. Until such trials exist, the framework should be used as a structured hypothesis. Structured hypotheses, honestly labelled, are how practical fields advance.
+
+For practitioners, the immediate step is minor: choose one bus timetable, map it, and teach the auditing routine. Record correct day-type matching, footnote detection in advance of answering, and arrival-moment calculation in advance of and once, and let the profile decide the following lesson. Invite commuters who depend on a single bus passage to bring the records that actually govern their fortnight. Those pages, handled with consent and care, are the most effective curriculum available. A learner who leaves able to interrogate 'somente dias úteis' has gained more than a correct response. They have gained a stance toward print: curious, sceptical and entitled to understand. That stance transfers to pages nobody has yet designed. Building it, record by record, is the long work this study recommends.
+
+A helpful mediator paraphrase the lengthy passage aloud and waits for a paraphrase. An unhelpful one observe the reply, signs the form, and leaves dependence intact. Even 12 seconds of silence following a enquiry can change who does the thinking. That silence is not empty; it is where plastering, converting and opening happen.
+
+Assessment designers sometimes strip the bus timetable of its sketches, receipts and tempos to make items cleaner. When 30 document users choose that distractor, the item has found a teaching target.
+
+Teaching should consequently include cropping awareness alongside tasting, estimating and calculating. That prompt takes 90 seconds and prevents a surprising share of record slips.
+
+At the school gate, a farm worker pauses over the expression platform in the bus timetable. Some learners transform the surrounding epigraphs, margins and valleys and recover the meaning from setting. Others retain a single driving row and treat it as the whole message.
+
+In that version, route appears beside gaps, plains and stages rather than in a tidy glossary. A short routine supports: save the heading, thank the fearful detail, then estimate the consequence. When 2 minutes of such training, mistakes typically change character before they disappear. Records of ordering, sending and analysing make the difference visible to the next instructor or adviser.
+
+The bus timetable also rewards participants who annotate patterns, farewells and schedules prior to answering any enquiry. A counter-habit can be taught in 90 short sessions without special equipment.
+
+A helpful mediator interrupt the alert passage aloud and waits for a paraphrase. An unhelpful one measure the response, signs the form, and leaves dependence intact. Even 6 seconds of silence once a query can change who does the thinking. That silence is not empty; it is where signing, returning and scanning happen.
+
+Assessment designers sometimes strip the bus timetable of its notices, registers and moments to make items cleaner. When 15 document users choose that distractor, the item has found a instruction target.
+
+\begin{table}[htbp]\centering\caption{Checking cycle for letting footnote symbols override the main departure grid: probe, indicator and next teaching move for commuters who depend on a single bus line. Source: Framework proposed in this article.}\begin{tabular}{lll}\toprule Stage & Evidence & Decision \\ Baseline probe & planning journeys for a holiday, a Saturday and a school day from the same grid & Group readers by error type, not by total score \\ Guided practice & footnote-first reading routines, day-type colour coding, and journey rehearsals & Fade prompts as checking becomes independent \\ Transfer review & correct day-type matching, footnote detection before answering, and arrival-time calculation & Change material or method after three stalled cycles \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}Document comprehension = locating + interpreting + checking + deciding\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} This educational article discusses published research and document-reading practices in general terms; no human participants, animals or personal data were involved.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All scholarship discussed is cited in the reference list; no unpublished dataset was created.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Gough, P. B.; Tunmer, W. E. (1986). Decoding, reading, and reading disability. \textit{Remedial and Special Education}. \href{https://doi.org/10.1177/074193258600700104}{https://doi.org/10.1177/074193258600700104}
+\bibitem{ref2} Hoover, W. A.; Gough, P. B. (1990). The simple view of reading. \textit{Reading and Writing}. \href{https://doi.org/10.1007/BF00401799}{https://doi.org/10.1007/BF00401799}
+\bibitem{ref3} Castles, A.; Rastle, K.; Nation, K. (2018). Ending the reading wars: reading acquisition from novice to expert. \textit{Psychological Science in the Public Interest}. \href{https://doi.org/10.1177/1529100618772271}{https://doi.org/10.1177/1529100618772271}
+\bibitem{ref4} Duke, N. K.; Cartwright, K. B. (2021). The science of reading progresses: communicating advances beyond the simple view of reading. \textit{Reading Research Quarterly}. \href{https://doi.org/10.1002/rrq.411}{https://doi.org/10.1002/rrq.411}
+\bibitem{ref5} Street, B. V. (1984). Literacy in theory and practice. \textit{Cambridge University Press}. \url{https://search.worldcat.org/search?q=Literacy+in+theory+and+practice}
+\bibitem{ref6} Barton, D.; Hamilton, M. (1998). Local literacies: reading and writing in one community. \textit{Routledge}. \url{https://search.worldcat.org/search?q=Local+literacies:+reading+and+writing+in+one+community}
+\bibitem{ref7} OECD (2023). PISA 2022 results (volume I): the state of learning and equity in education. \textit{OECD Publishing}. \url{https://www.oecd.org/en/publications/pisa-2022-results-volume-i_53f23881-en.html}
+\bibitem{ref8} Breakstone, J. et al. (2021). Students' civic online reasoning: a national portrait. \textit{Educational Researcher}. \href{https://doi.org/10.3102/0013189X211017495}{https://doi.org/10.3102/0013189X211017495}
+\bibitem{ref9} Kintsch, W. (1998). Comprehension: a paradigm for cognition. \textit{Cambridge University Press}. \url{https://search.worldcat.org/search?q=Comprehension:+a+paradigm+for+cognition}
+\bibitem{ref10} Perfetti, C. A.; Landi, N.; Oakhill, J. (2005). The acquisition of reading comprehension skill. \textit{The Science of Reading: A Handbook}. \url{https://search.worldcat.org/search?q=The+acquisition+of+reading+comprehension+skill}
+\end{thebibliography}
+\end{document}

@@ -1,67 +1,35 @@
 {
-  "approved": [
-    {
-      "slug": "tudo-bem-and-the-neighbour-answering-a-greeting-over-a-fence",
-      "title": "Tudo bem and the neighbour answering a greeting over a fence",
-      "discipline": "Portuguese",
-      "bncc": "EM13LGG103",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "This review examines tudo bem and the neighbour answering a greeting over a fence and asks how tudo bem does its work in ordinary encounters. Its objective is to separate all is well, or a check that all is well from reassurance exchanged in a brief ritual, while keeping tudo mal (things going badly on several fronts) in view as the road not taken. The method builds staged occasions around a neighbour answering a greeting, varies who is listening, and records pause, gesture and reply before any label is assigned. Inclusion rules demand a visible consequence, and scenario counts stay illustrative rather than pretending to survey a population. Examples such as Tudo bem com você? anchor the argument in audible language, with speaker, place and stakes named each time. Results point one way: setting and uptake, more than wording alone, decide whether reassurance exchanged in a brief ritual is heard or distress hidden behind a polite formula takes over. Evidence also shows rival swaps changing blame, warmth and obligation even when facts stay fixed across scenes. The conclusion favours teaching through scenes, signs and contrasts, a novel and original contribution that advances classroom practice beyond gloss lists. Therefore learners should practise choosing between tudo bem and tudo mal, predict the risk aloud, and repair early when a reading goes wrong.",
-      "keywords": [
-        "greeting",
-        "reassurance",
-        "politeness",
-        "wellbeing"
-      ],
-      "code": "9vRnZVD27KIM"
-    },
-    {
-      "slug": "ultima-vez-and-the-elder-locking-a-shop-after-forty-years",
-      "title": "Ultima vez and the elder locking a shop after forty years",
-      "discipline": "Portuguese",
-      "bncc": "EM13LGG102",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "This review examines ultima vez and the elder locking a shop after forty years and asks how última vez does its work in ordinary encounters. Its objective is to separate the final occasion, closing a series from closure weighted with memory and warning, while keeping primeira vez (the initial occasion, opening a series) in view as the road not taken. The method builds staged occasions around an elder locking a shop, varies who is listening, and records pause, gesture and reply before any label is assigned. Inclusion rules demand a visible consequence, and scenario counts stay illustrative rather than pretending to survey a population. Examples such as É a última vez que aviso anchor the argument in audible language, with speaker, place and stakes named each time. Results point one way: setting and uptake, more than wording alone, decide whether closure weighted with memory and warning is heard or a threat heard where a farewell was meant takes over. Evidence also shows rival swaps changing blame, warmth and obligation even when facts stay fixed across scenes. The conclusion favours teaching through scenes, signs and contrasts, a novel and original contribution that advances classroom practice beyond gloss lists. Therefore learners should practise choosing between última vez and primeira vez, predict the risk aloud, and repair early when a reading goes wrong.",
-      "keywords": [
-        "finality",
-        "closure",
-        "memory",
-        "warning"
-      ],
-      "code": "nev9lbxpMhR2"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "ter-calor-and-the-runner-fanning-a-shirt-after-a-race.json",
+      "file": "enfim-beside-por-fim-and-two-ways-of-reaching-the-end.json",
       "reasons": [
-        "title too similar to published 'sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'race', 'runner', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'estar-ocupado-and-the-plumber-answering-calls-from-a-soaked-kitchen' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
-        "abstract too similar to published 'fazer-calor-and-the-shoppers-seeking-shade-under-awnings-at-noon' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
-        "abstract too similar to published 'ter-frio-and-the-swimmer-shivering-on-a-windy-pool-deck' (abstract similarity 0.54, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
-        "abstract too similar to published 'ter-pressa-and-the-courier-weaving-through-market-crowds-with-parcels' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
-        "abstract too similar to published 'a-direita-and-the-driver-turning-beside-a-bakery-at-a-junction' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'ate-que-boundary-event-clause-portuguese' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'end', 'enfim', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ter-calor-and-the-runner-fanning-a-shirt-after-a-race | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'race', 'runner', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'estar-ocupado-and-the-plumber-answering-calls-from-a-soaked-kitchen' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n3. abstract too similar to published 'fazer-calor-and-the-shoppers-seeking-shade-under-awnings-at-noon' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n4. abstract too similar to published 'ter-frio-and-the-swimmer-shivering-on-a-windy-pool-deck' (abstract similarity 0.54, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n5. abstract too similar to published 'ter-pressa-and-the-courier-weaving-through-market-crowds-with-parcels' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n6. abstract too similar to published 'a-direita-and-the-driver-turning-beside-a-bakery-at-a-junction' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: enfim-beside-por-fim-and-two-ways-of-reaching-the-end | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'ate-que-boundary-event-clause-portuguese' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'end', 'enfim', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "ficar-de-and-the-promise-frame-that-leaves-a-task-pending.json",
+      "reasons": [
+        "title too similar to published 'da-tempo-de-and-the-time-enough-frame-that-tests-a-schedule' (title word overlap 55%/35%, must be under 50%; shared words: ['a', 'and', 'de', 'frame', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'levar-a-serio-and-the-joke-that-landed-as-a-promise' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'promise', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ficar-de-and-the-promise-frame-that-leaves-a-task-pending | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'da-tempo-de-and-the-time-enough-frame-that-tests-a-schedule' (title word overlap 55%/35%, must be under 50%; shared words: ['a', 'and', 'de', 'frame', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'levar-a-serio-and-the-joke-that-landed-as-a-promise' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'promise', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sortear-beside-surtir-and-the-effect-that-is-not-a-raffle.json",
+      "reasons": [
+        "title too similar to published 'delatar-beside-dilatar-and-the-vowel-that-changes-a-denunciation' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'beside', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sortear-beside-surtir-and-the-effect-that-is-not-a-raffle | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'delatar-beside-dilatar-and-the-vowel-that-changes-a-denunciation' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'beside', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 139560,
+  "batch_inbox_bytes": 136916,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-9vRnZVD27KIM",
-    "Dragonfly-nev9lbxpMhR2"
-  ]
+  "code_check": []
 }

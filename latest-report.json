@@ -1,8 +1,27 @@
 {
   "approved": [
     {
-      "slug": "chegar-plicare-fold-arrive-semantic-shift",
-      "title": "Chegar from Plicare: To Fold, to Approach, to Arrive",
+      "slug": "chess-commentary-portuguese-engine-lines",
+      "title": "Chess Notation and Portuguese Commentary: Moves, Blunders and Engine Evaluations",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:12:59Z",
+      "published_long": "21 December 2026, 17:12 UTC (GMT)",
+      "abstract": "This article, Chess Notation and Portuguese Commentary: Moves, Blunders and Engine Evaluations, examines how Portuguese chess commentary blends notation, blunder language and engine evaluations. Its objective is to give chess broadcasters and club players an evidence-based account of chess, notation and commentary grounded in observable Portuguese usage. The method combines corpus sampling, manual annotation and comparative evaluation around move notation, evaluation language and blunder grading, using examples such as “cavalo para f3” (knight to f3) and “foi um erro grave” (it was a serious blunder). Results show that viewer understanding of engine verdicts changes materially once genre, region, channel and audience background are separated, and that headline averages hide the failures that matter most in practice. The analysis also demonstrates that time pressure and opening names interact, so improving one while ignoring the other merely moves errors to a less visible place. The conclusion therefore recommends reporting viewer understanding of engine verdicts by stratum, publishing annotation decisions, and treating engine numbers replacing human explanation as a design constraint from the start. This novel contribution joins linguistic description with an auditable protocol that other teams can rerun, adapt and challenge on their own Portuguese material without specialised infrastructure.",
+      "keywords": [
+        "chess",
+        "notation",
+        "commentary",
+        "Portuguese"
+      ],
+      "code": "AvTXSBRRfQ3W"
+    },
+    {
+      "slug": "chess-scoresheet-notation-reconstruction",
+      "title": "Replaying the Game From Paper: Chess Notation Scoresheets",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
@@ -10,55 +29,48 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T15:00:00Z",
       "published_long": "21 December 2026, 15:00 UTC (GMT)",
-      "abstract": "This paper examines chegar from Plicare: To Fold, to Approach, to Arrive as a documented episode in the history of Portuguese. The objective is to explain how chegar, meaning to arrive, acquired its present form, spelling, and social value. The method combines dated attestations from Iberian roads, ports, and sail-handling practice, comparison with related forms, and explicit counterexamples. Evidence shows folding sails and approaching shore extending into general arrival at work across genres, institutions, and everyday speech. The approach grades every claim about chegar as documented, probable, or speculative instead of repeating inherited anecdotes. Results indicate that sound change, semantic shift, orthography, and prestige acted together on chegar rather than alone. The study rejects the claim that that chegar always meant arrive in its Latin ancestry and replaces it with a checkable documented sequence. A novel contribution is joining philological witness to social setting for chegar and neighbouring forms. Forms such as plicare and chegada anchor the argument in observable usage across centuries. The conclusion for chegar is practical: dictionaries, classrooms, and editions should mark uncertainty where records thin. Readers gain a reusable protocol for testing etymological stories like chegar against archives, maps, and chronology. Through chegar, Portuguese appears here as a language made by contact, institutions, and speakers under pressure.",
+      "abstract": "The objective of this article is to examine reconstructing a game move by move from algebraic notation among school chess club members who must act on a chess scoresheet written in Portuguese. The title states the problem plainly: replaying the game from paper: chess notation scoresheets. The approach combines document analysis of items such as 'Cf3', 'exd5', 'O-O' and check symbols in handwritten scoresheets, a review of reading research, and the design of teachable checking routines. The central mechanism is symbolic sequence reading, where each token updates a spatial state. Evidence from the literature shows that comprehension fails predictably when readers practise reading notation as vocabulary instead of as board transformations. Results of the proposed analysis indicate that performance should be judged through reconstruction accuracy, capture tracking, and error localisation, rather than through a single total score. The contribution is a novel framework linking document anatomy, guided practice and decision rules for school chess club members. In conclusion, reconstructing a game move by move from algebraic notation is teachable, observable and worth explicit attention wherever a chess scoresheet governs a real decision. Teachers, advisers and front-line workers therefore gain a new approach that respects both the document and the reader.",
       "keywords": [
-        "chegar",
-        "plicare",
-        "semantic change",
-        "verbs",
-        "romance"
+        "chess notation",
+        "scoresheets",
+        "Portuguese",
+        "symbolic reading",
+        "reconstruction"
       ],
-      "code": "Pm22wVu2Frzy"
+      "code": "KrmDf1ONnpjE"
+    },
+    {
+      "slug": "chico-bento-caipira-stereotype-children-media",
+      "title": "Chico Bento and the Caipira Stereotype in Brazilian Children Media",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-20T19:33:00Z",
+      "published_long": "20 December 2026, 19:33 UTC (GMT)",
+      "abstract": "This article examines chico Bento and the Caipira Stereotype in Brazilian Children Media in Brazilian comics, cartoons, and school libraries, where children who meet rural speech first as a comic character choose between eye-dialect spellings that mark caipira pronunciation and standard spelling for urban characters. The objective is to explain how that choice signals affectionate rural nostalgia for urban readers, despite the risk of rural children may see their home speech mocked in print. The approach combines close analysis of situated examples from comics, classrooms, and animated series with a review of sociolinguistic theory on variation, identity, registers, and language attitudes. The analysis shows that the contrast is orderly rather than careless: speakers monitor reader region and teacher mediation of the humour, and listeners read biography, rank, and belonging from very small forms. Evidence from contrasting examples such as \"Ocê viu o porco, Zé?\" and \"Voce viu o porco, Ze?\" demonstrates that meaning depends on audience, setting, and shared history. A counter-reading, that the character may dignify rural life despite dialect spelling, explains part but not all of the pattern. The conclusion therefore contributes a new framework for teaching and research: treat the repertoire as a resource, document attitudes before correcting forms, and judge competence by communicative range rather than by one prestige norm. This contribution extends variationist work and offers replicable criteria for comparable studies.",
+      "keywords": [
+        "Chico Bento",
+        "caipira stereotype",
+        "children media",
+        "dialect representation",
+        "humour"
+      ],
+      "code": "HUbs1j1onSW7"
     }
   ],
-  "rejected": [
-    {
-      "file": "chegar-a-versus-chegar-em-regency-portuguese.json",
-      "reasons": [
-        "title too similar to published 'adverbial-adjunct-position-focus-brazilian-portuguese' (title word overlap 50%/24%, must be under 50%; shared words: ['a', 'escola', 'na', 'of']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chegar-a-versus-chegar-em-regency-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'adverbial-adjunct-position-focus-brazilian-portuguese' (title word overlap 50%/24%, must be under 50%; shared words: ['a', 'escola', 'na', 'of']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "cheiro-odor-perfume-fedor-smell-field-portuguese.json",
-      "reasons": [
-        "abstract too similar to published 'azedo-amargo-picante-taste-field-portuguese' (abstract similarity 0.54, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cheiro-odor-perfume-fedor-smell-field-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'azedo-amargo-picante-taste-field-portuguese' (abstract similarity 0.54, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "chemical-suffixes-ato-ito-eto-portuguese-salts.json",
-      "reasons": [
-        "abstract too similar to published 'algia-patia-medical-compounds-portuguese' (abstract similarity 0.63, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemical-suffixes-ato-ito-eto-portuguese-salts | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'algia-patia-medical-compounds-portuguese' (abstract similarity 0.63, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "chemotherapy-protocol-prescricao-quimioterapia-portuguese.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref8' on page 5 undefined on input line 123.\n\n\nLaTeX Warning: Citation `ref7' on page 5 undefined on input line 125.\n\n\nLaTeX Warning: Citation `ref8' on page 5 undefined on input line 128.\n\n[5]\n\nLaTeX Warning: Citation `ref9' on page 6 undefined on input line 132.\n\n\nLaTeX Warning: Citation `ref10' on page 6 undefined on input line 136.\n\n[6]\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 140.\n\n\nLaTeX Warning: Cita; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemotherapy-protocol-prescricao-quimioterapia-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref8' on page 5 undefined on input line 123.\n\n\nLaTeX Warning: Citation `ref7' on page 5 undefined on input line 125.\n\n\nLaTeX Warning: Citation `ref8' on page 5 undefined on input line 128.\n\n[5]\n\nLaTeX Warning: Citation `ref9' on page 6 undefined on input line 132.\n\n\nLaTeX Warning: Citation `ref10' on page 6 undefined on input line 136.\n\n[6]\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 140.\n\n\nLaTeX Warning: Cita; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 229147,
+  "batch_inbox_bytes": 144860,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Pm22wVu2Frzy"
+    "Dragonfly-AvTXSBRRfQ3W",
+    "Dragonfly-KrmDf1ONnpjE",
+    "Dragonfly-HUbs1j1onSW7"
   ]
 }

@@ -1,50 +1,35 @@
 {
   "approved": [
     {
-      "slug": "cognate-facilitation-picture-naming-portuguese-bilinguals",
-      "title": "Friends Across Languages: Cognate Facilitation in Bilingual Picture Naming",
+      "slug": "bus-stop-poster-asking-passengers-to-keep-the-doorway-clear",
+      "title": "Bus stop poster asking passengers to keep the doorway clear",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:16:00Z",
-      "published_long": "21 December 2026, 16:16 UTC (GMT)",
-      "abstract": "This paper examines the naming advantage for words that resemble their translations among Portuguese-English bilingual mature speakers, a topic where confident advice commonly outruns the empirical results. The objective is to explain how cognates develops, varies and can be supported, without reducing it to a single cause. The method combines a structured synthesis of peer-reviewed investigation with analysis of six composite, glossed cases drawn from psycholinguistics laboratories with bilingual volunteers. Four processes organise the analysis: shared form activation, tongue-nonselective access, proficiency modulation, task dependence. Results show that these processes interact, that outcomes depend on degree of form overlap and word frequency in each tongue, and that three common misconceptions fail against the record. Empirical results also indicates that setting moderates every effect, so identical observable performance can carry different meanings in different settings. The conclusion is thus conditional: vocabulary teaching can exploit cognates deliberately while warning about deceptive pairs. This contribution is novel in joining mechanism, measurement and applied settings for cognates, and it should help researchers, teachers and families ask sharper questions. The discussion returns repeatedly to friends, across, languages, facilitation and picture.",
+      "published_at": "2026-12-26T07:00:00Z",
+      "published_long": "26 December 2026, 07:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a bus stop poster asking passengers to keep the doorway clear and to ask what such a poster must do when the bus arrives before the sentence ends and the queue itself blocks the door it describes. The method reviews research on cohesion, genre and public signage, then tests poster variants against a declared scene in which students, shoppers and a wheelchair user reach the stop at the same minute. The result is a four part standard: show where to stand before what to avoid, name the doorway as shared space, give the boarding order in three short moves, and place the poster where the queue begins. The review also distinguishes forbidding a place from picturing an alternative, a distinction that matters most where children, bags and mobility aids arrive together. The conclusion is that a clear doorway is a reading achievement, because passengers obey the arrangement they can picture while the bus is already braking.",
       "keywords": [
-        "cognates",
-        "picture naming",
-        "lexical access",
-        "bilinguals",
-        "Portuguese English"
+        "bus stop poster",
+        "doorway clear",
+        "passenger queue",
+        "thematic progression",
+        "public notice"
       ],
-      "code": "kN1MefUgYf7M"
+      "code": "bGqn00YDDbrl"
     }
   ],
-  "rejected": [
-    {
-      "file": "coffee-tasting-notes-vocabulary-brazilian-baristas.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xe7 in position 15824: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: coffee-tasting-notes-vocabulary-brazilian-baristas | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xe7 in position 15824: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "cognates-portuguese-spanish-reading-transfer.json",
-      "reasons": [
-        "title too similar to published 'embaracada-is-not-embarrassed-and-spanish-false-friends' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'false', 'friends', 'spanish']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cognates-portuguese-spanish-reading-transfer | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'embaracada-is-not-embarrassed-and-spanish-false-friends' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'false', 'friends', 'spanish']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 130379,
+  "batch_inbox_bytes": 47011,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-kN1MefUgYf7M"
+    "Dragonfly-bGqn00YDDbrl"
   ]
 }

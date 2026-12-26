@@ -1,94 +1,57 @@
 {
   "approved": [
     {
-      "slug": "choral-reading-fluency-anxious-readers-safety",
-      "title": "Safety in Numbers: Choral Reading for Anxious and Developing Readers",
+      "slug": "chronological-markers-historical-narrative-comprehension",
+      "title": "Before, Meanwhile, Decades Later: Chronology in Historical Narrative",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T13:54:00Z",
-      "published_long": "21 December 2026, 13:54 UTC (GMT)",
-      "abstract": "This article examines the choral reading session through the connected lenses of choral reading, anxiety and fluency in school literacy. The objective is to establish whether choral reading lowers performance risk while building phrasing, provided individual checks still occur elsewhere. The approach combines close analysis of classroom episodes, artefacts and wording such as a refrain read by the whole class in unison, with established research on choral reading and refrain. The analysis finds that benefit and risk arise together: every student practises fluent phrasing daily without solo exposure, while choral performance can be mistaken for individual mastery in records. Evidence from observable traces, student talk and subsequent unaided performance can separate genuine growth in tempo from mere compliance with routine. A further finding concerns equity, because prior familiarity with anxiety differs sharply among students entering the same classroom. The conclusion therefore recommends explicit teaching, transparent criteria and gradual withdrawal of support around the choral reading session, and the article contributes a practical vocabulary for noticing unison, fade and participation in everyday school texts. Keywords in the argument, choral reading, anxiety, fluency, are treated as connected practices rather than isolated techniques.",
+      "published_at": "2026-12-21T12:32:00Z",
+      "published_long": "21 December 2026, 12:32 UTC (GMT)",
+      "abstract": "This paper investigates how tracking chronology through temporal markers in historical narrative can be taught explicitly rather than left to tacit expectation. The aim is practical clarity for teachers who must prepare students for examinations without narrowing literacy. Methodologically, the article pairs theoretical distinctions with worked examples, safeguards, and a local trial protocol. Results are specified as staged evidence: unprompted strategy naming, artefact change in which summaries respect chronology and flag flashbacks with their narrative purpose, and transfer to new texts. The discussion treats workload, dosage, materials, register diversity, and digital variants as design variables. The article argues that marking temporal signals and rebuilding timelines separates narrative sequence from chronology. The problem is that students confuse the order of telling with the order of happening in historical narrative. The conclusion is that explicit teaching, feedback requiring revision, and unfakeable indicators make progress visible and fairer. Keywords for classroom use include chronology, historical narrative, temporal markers, each tied to observable student behaviour. Teachers can begin with one cycle, one indicator, and one moderation conversation with colleagues.",
       "keywords": [
-        "choral reading",
-        "anxiety",
-        "fluency",
-        "group reading",
-        "participation"
+        "chronology",
+        "historical narrative",
+        "temporal markers",
+        "comprehension",
+        "timeline"
       ],
-      "code": "Zcmz7OrmmoZg"
-    },
-    {
-      "slug": "choro-mandolin-repertoire-terminology-portuguese-musicology",
-      "title": "Choro Mandolin Repertoire Terminology: Portuguese Words for Ornament, Tempo and Roda",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:48:00Z",
-      "published_long": "21 December 2026, 17:48 UTC (GMT)",
-      "abstract": "This article examines choro mandolin repertoire terminology in Portuguese musicology, a problem situated in choro rodas, music schools and recording studios. Its objective is to explain how mandolin players, musicologists, translators and archivists can handle the repertoire glossary used in choro teaching so that one tension does not decide outcomes by default: a genre term can carry a century of playing practice. The method combines critical review of the literature with analysis of named cases, including 'bandolim', 'roda de choro' and 'baixaria'. Evidence from the cases shows that glossaries link terms to recordings and scores and that etiquette of the roda is taught with vocabulary. The findings also reveal a recurring failure in which scores are treated as fixed texts in an improvising tradition. A new framework is proposed in which ornament variants carry teacher and region labels, while translations explain baixaria instead of flattening it. The conclusion therefore contributes an original and testable account for mandolin players, musicologists, translators and archivists, linking 'chorão' and 'partitura do choro' to graded scrutiny, public criteria and dated revision.",
-      "keywords": [
-        "choro music",
-        "mandolin",
-        "Portuguese terminology",
-        "musicology",
-        "repertoire"
-      ],
-      "code": "T6eT19KgXHGu"
-    },
-    {
-      "slug": "chover-no-molhado-redundant-effort-portuguese",
-      "title": "Raining on the Wet: Chover no Molhado and Redundant Effort",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:58:00Z",
-      "published_long": "21 December 2026, 15:58 UTC (GMT)",
-      "abstract": "This essay examines “chover no molhado”, literally to rain on what is in advance wet, and its use to repeat something in advance known or done, adding nothing. The aim is to separate the contribution of the visualisation, rain falling on ground that is in advance soaked, from the contribution of the surrounding discourse. Our approach combines close analysis of constructed minimal pairs, a corpus setup for teaching, meetings, advice giving and political promises, and explicit decision rules stated before any counting begins. The central argument is that added water on saturated ground maps onto information or effort with zero marginal merit. That argument is tested against a rival model, namely that the idiomatic unit is a colourful synonym of repetir. Evidence from the worked examples demonstrates that neighbouring forms behave differently, since repetir names the act, ser redundante judges the text, and the rain visualisation judges the complete endeavour. The analysis therefore predicts that the idiomatic unit will be preferred when the audience in advance knows the content. The proposed measure is the selection across known and unknown audience conditions, coded independently by two annotators with disagreements resolved against written criteria. We conclude that “chover no molhado” is neither a decorative idiom nor a free metaphor, and therefore contribute a reusable template for studying Portuguese phraseology item by item. The contribution is novel in tying one formulation to one prediction, one rival and one communal coding scheme.",
-      "keywords": [
-        "chover no molhado",
-        "Portuguese phraseology",
-        "lexical semantics",
-        "figurative meaning",
-        "teaching"
-      ],
-      "code": "h9yolW8SUzXi"
+      "code": "Bx5cL0TaQMDT"
     }
   ],
   "rejected": [
     {
-      "file": "choir-vowel-matching-blending-portuguese.json",
+      "file": "chui-chuy-border-shop-signage-portuguese-spanish.json",
       "reasons": [
-        "title too similar to published 'appellate-decision-acordao-panel-portuguese' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'in', 'many', 'one', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "abstract too similar to published 'ananas-abacaxi-pineapple-lexicon-angola-mozambique-brazil' (abstract similarity 0.61, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: choir-vowel-matching-blending-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'appellate-decision-acordao-panel-portuguese' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'in', 'many', 'one', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chui-chuy-border-shop-signage-portuguese-spanish | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ananas-abacaxi-pineapple-lexicon-angola-mozambique-brazil' (abstract similarity 0.61, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "christening-godparent-address-terms-portuguese-families.json",
+      "file": "chutar-o-balde-quitting-metaphor-portuguese.json",
       "reasons": [
-        "title too similar to published 'bakery-queue-tickets-called-by-number-polite-address-portuguese' (title word overlap 50%/27%, must be under 50%; shared words: ['address', 'and', 'in', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'cashback-terms-small-print-portuguese' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'terms']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'cat-glossary-legal-portuguese-consistency' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'terms']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "abstract too similar to published 'cavalinho-da-chuva-abandoned-hope-portuguese' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: christening-godparent-address-terms-portuguese-families | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'bakery-queue-tickets-called-by-number-polite-address-portuguese' (title word overlap 50%/27%, must be under 50%; shared words: ['address', 'and', 'in', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'cashback-terms-small-print-portuguese' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'terms']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'cat-glossary-legal-portuguese-consistency' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'terms']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chutar-o-balde-quitting-metaphor-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'cavalinho-da-chuva-abandoned-hope-portuguese' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "ciber-prefixoid-ciberespaco-ciberataque-portuguese.json",
+      "reasons": [
+        "abstract too similar to published 'algia-patia-medical-compounds-portuguese' (abstract similarity 0.64, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ciber-prefixoid-ciberespaco-ciberataque-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'algia-patia-medical-compounds-portuguese' (abstract similarity 0.64, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 211852,
+  "batch_inbox_bytes": 176107,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Zcmz7OrmmoZg",
-    "Dragonfly-T6eT19KgXHGu",
-    "Dragonfly-h9yolW8SUzXi"
+    "Dragonfly-Bx5cL0TaQMDT"
   ]
 }

@@ -1,0 +1,215 @@
+{
+  "abstract": "This article examines “coletiva de imprensa” (a press conference) in Brazilian political and advertising discourse, through press conference and accountability. The objective is to explain how this wording distributes agency, credibility, cost and blame before explicit argument begins. The method combines close analysis of six composite Portuguese examples, three contrasted near-synonyms and a historical account of the expression. Each example is glossed in English and tested against a counter-reading, a boundary case and the institutional or commercial setting in which it circulates. The findings show a compact wording assigning roles to speaker, target and audience, with a counter-question available in every case to restore the missing participant. Evidence from the contrasts indicates that near-synonyms are not interchangeable, because each one redistributes sympathy, blame and the remedy that seems reasonable. The conclusion is that naming the mechanism gives citizens, teachers, journalists and consumers a practical test for the next speech, headline, post or price banner. The article contributes an original account of coletiva de imprensa to the study of Portuguese political language, advertising persuasion and democratic accountability in Brazil.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "EM13LP07",
+    "UNESCO Open Science",
+    "OECD Learning Compass 2030"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the comparison, constructed and coded the composite examples, tested counter-readings and wrote the argument.",
+    "conflict_of_interest": "The author reports no competing interest in the institutions, outlets, brands or platforms discussed.",
+    "data_availability": "All works discussed are cited in the reference list; the composite examples and coding categories are reproduced in the tables.",
+    "ethics": "No human participants or private data were involved; the Portuguese examples of coletiva de imprensa are composite illustrative utterances, not quotations from named persons.",
+    "funding": "No external funding supported this study.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "$\\text{label effect} = \\text{roles assigned} + \\text{evidence waived} - \\text{participants named}$"
+  ],
+  "keywords": [
+    "coletiva de imprensa",
+    "press conference",
+    "accountability",
+    "Brazil",
+    "journalism discourse"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-21T12:00:00Z",
+  "references": [
+    {
+      "authors": "McCombs, M.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Setting the Agenda: The Mass Media and Public Opinion",
+      "url": "https://www.routledge.com/",
+      "year": 2014
+    },
+    {
+      "authors": "Entman, R. M.",
+      "database": "wiley",
+      "doi": "10.1111/j.1460-2466.1993.tb01304.x",
+      "source": "Journal of Communication",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Framing: Toward Clarification of a Fractured Paradigm",
+      "year": 1993
+    },
+    {
+      "authors": "Chadwick, A.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Hybrid Media System: Politics and Power",
+      "url": "https://academic.oup.com/",
+      "year": 2017
+    },
+    {
+      "authors": "Couldry, N.",
+      "database": "polity",
+      "source": "Polity Press",
+      "source_site": "https://www.politybooks.com/",
+      "title": "Media, Society, World: Social Theory and Digital Media Practice",
+      "url": "https://www.politybooks.com/",
+      "year": 2012
+    },
+    {
+      "authors": "Klinger, U.; Svensson, J.",
+      "database": "sage",
+      "doi": "10.1177/1461444814522952",
+      "source": "New Media & Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The Emergence of Network Media Logic in Political Communication: A Theoretical Approach",
+      "year": 2015
+    },
+    {
+      "authors": "Norris, P.",
+      "database": "cambridge",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "A Virtuous Circle: Political Communications in Postindustrial Societies",
+      "url": "https://www.cambridge.org/",
+      "year": 2000
+    },
+    {
+      "authors": "Gomes, W.",
+      "database": "paulus",
+      "source": "Paulus Editora",
+      "source_site": "https://www.paulus.com.br/",
+      "title": "Transformações da Política na Era da Comunicação de Massa",
+      "url": "https://www.paulus.com.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Hepp, A.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Deep Mediatization",
+      "url": "https://www.routledge.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Cesarino, L.",
+      "database": "editora ubu",
+      "source": "Editora Ubu",
+      "source_site": "https://www.ubueditora.com.br/",
+      "title": "O Mundo do Avesso: Verdade e Política na Era Digital",
+      "url": "https://www.ubueditora.com.br/",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Imagine the following, repeated in cities across Brazil: a minister at a table of microphones, a press officer choosing questioners, and a live clock deciding which scandal gets asked. In that moment the expression “coletiva de imprensa”, literally a press conference, does more than decorate a position already taken. It tells listeners how to sort the participants, what kind of act they are witnessing and which questions would sound naïve, disloyal or beside the point. This article asks a precise problem: How does a press conference stage accountability while controlling its risks? The question matters because fluent speakers rarely inspect the labels that organize their political and commercial perception [1].\n\nThe central claim can be stated plainly. The coletiva promises questions in public. Choreography decides who asks, in what order, with follow-up or without. The table of microphones photographs openness before a single answer is tested. That claim is not that words magically determine votes, verdicts or purchases. It is that a successful label changes the burden of proof, so one side must explain itself while the other side's description passes as common sense [2]. Where the label is contested, the contest itself reveals the stakes: whether follow-up is allowed, whether questioners are chosen fairly, and whether answers enter the record.\n\nSelection is power. Friendly outlets can consume the clock, technical experts can drown a scandal, and the last question can be cut by schedule. Live transmission helps citizens see evasion as it happens. Readers who accept the wording therefore accept a small cast of characters and a preferred remedy before evidence is examined. Readers who resist it must do extra work, supplying the missing agent, the omitted cost or the alternative name that the first formulation made unnecessary. That asymmetry, repeated across speeches, headlines, feeds, shop windows and checkout pages, is the object of study here.\n\nThree kinds of material organize the argument. First, a historical sketch shows how “coletiva de imprensa” acquired its present charge. Second, six composite examples, each glossed and contrasted, display the expression at work in plausible Brazilian settings. Third, near-synonyms are compared so that the specific contribution of this wording is not confused with persuasive language in general. The contribution is a reusable diagnostic: name the agent, name the payer, name the opposite and ask what evidence would change the label.\n\nThe actors are not abstractions. They include ministers, press officers, reporters competing for the microphone, camera operators, fact-checkers and citizens watching live. Each actor hears the expression from a different position, and that position decides whether it sounds like description, accusation, joke, promise or threat. A minister, a reporter, a seller and a follower in a group chat do not receive the same sentence even when the words are identical. Keeping those positions visible prevents the analysis from treating public discourse as a single mind being manipulated.\n\nPosition matters because “coletiva de imprensa” does not land on a neutral ear. For ministers, the wording can sound like a practical tool for getting through the day. For citizens watching live, the same wording may arrive as a warning, a bill, a joke at their expense or a door quietly closing. That difference is not a matter of taste. It follows from who controls the microphone, the budget, the platform, the shelf or the timetable in the scene. An analysis that ignores position will therefore mistake the loudest hearing of “coletiva de imprensa” for the only hearing.\n\nThe stakes can be put as a question of visibility around “coletiva de imprensa”, where hidden participants rarely stay hidden for long. Visibility decides which facts journalists request, which costs families anticipate and which promises officials or sellers must later defend. When “coletiva de imprensa” hides a participant, that participant usually returns later as a surprise: an unpaid bill, an uncounted crowd, a rejected voter or an angry customer. The argument that follows treats those returns not as accidents but as evidence about the original wording."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Press conferences became central to democratic crisis management, from economic plans to epidemics. Remote formats later let press officers mute journalists with a click. History matters here because present users inherit earlier victories and defeats of the expression, often without knowing them. A phrase that once sounded technical can become an insult or a sales device, and a slogan can harden into the official name of a procedure. Tracking that movement explains why the same wording can be defended as neutral by one speaker and heard as a verdict by another [3].\n\nThe concept of agenda-setting clarifies the mechanism. It directs attention to the power of coverage to rank issues as urgent before any argument about them begins. Applied to “coletiva de imprensa”, it asks which participants are foregrounded, which are backgrounded and which inferences a competent listener is expected to supply. That is a stronger question than whether the speaker intended manipulation, since intentions are hard to prove and effects can outrun them [4]. It also avoids treating audiences as passive, because hearers can accept, ironize, reverse or refuse the roles a wording offers.\n\nThe concept of framing clarifies the mechanism. It directs attention to the selection of problem definition, causal story, moral judgement and remedy inside a report. For “coletiva de imprensa”, the test is concrete: list the named actors, then list the actors the sentence needs but never mentions. That is a stronger question than whether the speaker intended manipulation, since intentions are hard to prove and effects can outrun them [5]. Audiences remain agents in this account, able to repeat the label with belief, with irony or with open contempt for its framing.\n\nThe concept of gatekeeping and sourcing clarifies the mechanism. It directs attention to the routines deciding whose voice enters news and whose remains a reaction shot. With “coletiva de imprensa”, the analyst follows the inference a listener must supply to make the utterance feel complete and obvious. That is a stronger question than whether the speaker intended manipulation, since intentions are hard to prove and effects can outrun them [6]. That caution matters, since a wording can fail with one audience and triumph with another that was already waiting for it.\n\nTwo further concepts, mediatization and hybridity, connect the single expression to larger arrangements. The first concerns the adaptation of political conduct to media formats, deadlines and visual grammars. The second concerns the circulation of a claim among television, portals, messaging apps and street talk, changing at each hop. Together they explain why a short label can travel among a speech, a headline, a feed and a shop window without losing its charge [1][2]. They also warn against a purely lexical politics, in which renaming is mistaken for reform while budgets, rules, prices and coercive capacities remain untouched.\n\nA rival explanation deserves respect. A well-run coletiva can correct rumours quickly and put experts beside decision-makers. That counter-reading keeps the argument honest, because a label can summarize real coordination, real danger, real quality or a real saving. The task is therefore not to ban “coletiva de imprensa” from public language. It is to specify the evidence under which the label earns its keep and the point at which it becomes a substitute for evidence. Boundary cases are analytically precious for exactly that reason, and they return in the discussion below.\n\nA closer look at framing shows why the mechanism is durable. The issue is the selection of problem definition, causal story, moral judgement and remedy inside a report. In the case of “coletiva de imprensa” under framing, durability comes from repetition across settings that do not coordinate. Through framing, a speech, a headline, a caption and a conversation can each borrow the wording while reinforcing the same cast of roles. That is also why, under framing, a single correction rarely defeats “coletiva de imprensa”, since it must travel through the same settings carrying a longer sentence. For framing, length is not superficial, because short labels fit banners, chants, thumbnails and price tags where qualifications vanish first.\n\nA closer look at mediatization shows why the mechanism is durable. The issue is the adaptation of political conduct to media formats, deadlines and visual grammars. In the case of “coletiva de imprensa” under mediatization, durability comes from repetition across settings that do not coordinate. Through mediatization, a speech, a headline, a caption and a conversation can each borrow the wording while reinforcing the same cast of roles. That is also why, under mediatization, a single correction rarely defeats “coletiva de imprensa”, since it must travel through the same settings carrying a longer sentence. For mediatization, length is not superficial, because short labels fit banners, chants, thumbnails and price tags where qualifications vanish first.\n\nTranslation is part of the theory, not an afterthought. Rendering “coletiva de imprensa” as a press conference preserves denotation and loses social temperature. Portuguese hearers know whether the phrase is affectionate, bureaucratic, threatening or comic in a given mouth, and that knowledge guides their response. English glosses in this article therefore serve as maps, not replacements. The Portuguese wording remains the evidence. Comparative research should ask whether a press conference in other languages recruits the same opposite, the same payer and the same remedy.\n\nHistory also warns against treating “coletiva de imprensa” as a recent invention of consultants, platforms or copywriters. Older settings already rewarded short labels that sorted people quickly, whether at a market, a rally, a courtroom door or a shop counter. What changed is speed and scale. A label now travels from speech to clip to caption to conversation before a correction can find its shoes. That acceleration raises the value of the slow reading practised here, because “coletiva de imprensa” does its work in the first seconds of hearing."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is qualitative and comparative. Six composite examples were constructed to represent recurrent uses of “coletiva de imprensa” in Brazilian public talk. They are illustrative utterances, not quotations attributed to named persons, and each is presented with a literal English gloss. Composites were chosen over scraped posts for ethical and analytical reasons: no private citizen is exposed, and each example isolates one mechanism that real material usually mixes with several others [7]. The cost of that choice is clear. Frequencies in a corpus cannot be claimed from constructed examples, and the article makes no such claim.\n\nEach example was coded in four steps. First, the grammatical participants were listed, including agents deleted by passive, nominalization or metaphor. Second, the implied opposite was written out, because labels such as “coletiva de imprensa” often govern through an unnamed shadow figure. Third, a near-synonym was substituted and the sentence was re-read for changes in blame, sympathy, price and remedy. Fourth, a repair was attempted: a version of the sentence that a fair opponent, editor, judge or consumer could accept without surrendering the underlying claim.\n\nSelection criteria were explicit. Examples had to be plausible in at least one named setting, a speech, a headline, a hearing, a classroom, a feed or a shop. Inclusion required a visible mechanism, not merely a topic mention, and exclusion removed cases where the expression was only a proper name with no argumentative work. The sample therefore contains 6 examples, 3 contrasts and 1 boundary case, a small design built for mechanism discovery rather than prevalence estimation. Replication is straightforward: another researcher can substitute a dated corpus, keep the coding steps and test whether the same roles recur.\n\nComparison does the heavy lifting. The contrasts are coletiva against entrevista exclusiva, pergunta against réplica, and convocar a imprensa against fugir da imprensa. Each pair shares a referent closely enough to make substitution meaningful, yet differs in the moral, institutional or commercial story it tells. Where substitution changes nothing, the original label is probably ornamental. Where it changes who must apologize, pay, resign, refund or be believed, the label is doing political work. That substitution test is the article's main guard against over-reading a fashionable phrase.\n\nThree limits should be stated before results. Composite examples cannot show how often a mechanism occurs, nor how a particular audience responded. Portuguese glosses flatten register, humour and regional colour, so bilingual readers should trust the original wording over the translation. Finally, discourse analysis cannot by itself decide the underlying dispute, whether a budget, a removal, a vote, an arrest or a purchase was justified. What it can decide is narrower and still important: what a wording presupposes, whom it protects and what evidence it makes unnecessary.\n\nCoding reliability was protected by a simple discipline: every interpretive claim had to point to a grammatical feature, a presupposition or a substitution effect in the example itself. Claims about “coletiva de imprensa” that could not be tied to a verb, a noun, a pronoun, a number, a deadline or an omitted participant were discarded. That discipline matters because discourse analysis is easily accused of finding ideology wherever it looks. The substitution test answers the accusation in public, since any reader can replace the wording and feel the scene rearrange.\n\nEthics shaped the design as much as method. Composite examples protect private citizens, small sellers, local officials and voters who never consented to become data. They also prevent a famous user's scandal from swallowing the analysis of “coletiva de imprensa” itself. The trade-off is accepted openly: this article demonstrates mechanisms and supplies tests, while corpus studies must supply frequencies, dates and audience measurements. A mechanism demonstrated carefully is not a small result. It tells corpus researchers exactly which roles, opposites and repairs to count."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The findings follow the examples in order, because sequence shows the label moving from description to accusation to repair. Across the 6 cases, the same pattern recurs with local variation: a compact wording assigns roles, an audience is invited to occupy the flattering role and a counter-question restores the missing participant [8]. That pattern supports the thesis while also marking its limits, since 2 of the examples contain the resources for their own correction. Numbers here are modest by design. Six examples and 3 contrasts can demonstrate a mechanism; they cannot estimate its frequency in Brazilian discourse.\n\nExample 1 states: “O ministro convocou coletiva de imprensa.” In English, the minister called a press conference. Convocou displays initiative, although questions may still be controlled. Institutional setting decides the cost of resisting the label, since a deputy, a defendant, a seller and a follower do not risk the same thing by objecting. The example also shows why intention is the wrong first question: the sentence can do its work when repeated by a sincere speaker, a strategist or an algorithmically promoted clip.\n\nExample 2 states: “Ele não aceitou perguntas na coletiva.” In English, he accepted no questions at the press conference. The contradiction exposes the format's promise and its breach. The grammatical centre of the sentence is therefore not the event but the relationship the wording establishes between speaker, target and audience. For ministers and for the other actors named earlier, the practical question is whether this wording opens an inquiry or closes one [9].\n\nExample 3 states: “Pergunta combinada não é jornalismo.” In English, an arranged question is not journalism. Combination language accuses both sides of staging scrutiny. What looks like a summary is already an allocation of sympathy, and sympathy is a resource that campaigns, newsrooms and brands spend carefully. A sincere speaker can therefore reproduce the mechanism without cynicism, which is why auditing wording is fairer than accusing motives.\n\nExample 4 states: “A coletiva durou dez minutos.” In English, the press conference lasted ten minutes. Duration becomes evidence of how much accountability was rationed. A listener who repeats the sentence inherits that allocation, often without noticing that a contested judgement has been smuggled into a description. The sorting survives changes of speaker, and that survival is the empirical signature of a label rather than a personal style.\n\nExample 5 states: “Sem réplica, a resposta vira discurso.” In English, without follow-up, the answer becomes a speech. Follow-up is identified as the hinge between statement and examination. The repair is equally instructive, because it shows which participant had to be restored before the claim could be argued rather than merely recognized. For ministers, and equally for those who answer them, the test is whether the next sentence can still ask for evidence [9].\n\nExample 6 states: “O microfone cortou a jornalista.” In English, the microphone cut off the journalist. Equipment becomes the agent that ends an inconvenient question. Timing sharpens the effect: the first label to circulate sets the roles that later corrections must work against, even when the correction is accurate. Intent is again secondary here, because repetition by a believer, a consultant or a recommendation system produces the same sorting of roles.\n\nThe contrast between coletiva and entrevista exclusiva isolates the label's specific contribution: the coletiva faces many outlets, the exclusive rewards one with access. Substituting entrevista exclusiva for coletiva does not merely change tone. It changes which facts become relevant, which institution is expected to act and which person is imagined as needing protection. That is why style guides, court reports, campaign manuals and price banners fight over nouns that outsiders dismiss as semantics. A reader who can perform the substitution in both directions has learned the mechanism, whatever side of the underlying dispute that reader takes [8].\n\nThe contrast between pergunta and réplica isolates the label's specific contribution: the first question opens a topic, follow-up tests the answer. Replace pergunta with réplica and the scene rearranges itself: different evidence is requested, a different office must answer and a different victim or payer comes into focus. Hence the apparently pedantic battles in newsrooms, courtrooms and marketing teams over a noun, since the noun decides the story that follows. Performing the substitution aloud is a quick classroom test, because the voice itself hesitates where the moral story changes [8].\n\nThe contrast between convocar a imprensa and fugir da imprensa isolates the label's specific contribution: calling reporters signals openness, fleeing them signals fear of record. The convocar a imprensa to fugir da imprensa substitution is therefore a diagnostic, not a stylistic preference, because it moves the burden of explanation from one participant to another. Small wonder, then, that editors, lawyers and sellers contest labels word by word while audiences are told the dispute is only semantic. Editors and consumers can use the same test before publication or purchase, asking whether the chosen noun is the one the evidence, rather than the camp or the seller, would select [8].\n\nThe boundary case disciplines the whole account. A conference with pre-approved questions and no follow-up is an address wearing the costume of scrutiny. At the boundary, the label either earns its keep through evidence or collapses into habit, insult or salesmanship. That is why the counter-reading matters, because it marks the evidence that would rehabilitate the label. A mature public language does not abolish strong labels; it makes them answerable to the cases that strain them.\n\nThe practical application follows directly. Count questions, follow-ups, unanswered topics and who was never called. That single habit, repeated by teachers, journalists, officials and consumers, would change incentives for speakers who rely on unexamined labels. Campaigns would have to name payers, newsrooms would have to name sources, platforms would have to name targets and sellers would have to name totals. None of that guarantees agreement, and agreement is not the goal. The goal is a disagreement in which participants, costs and evidence are visible enough to argue about [9].\n\nReturn to example 1, “O ministro convocou coletiva de imprensa.”, and slow it down, because its earlier reading was that convocou displays initiative, although questions may still be controlled. In case 1, the sentence invites the audience to occupy the reasonable position and to view resistance as naïve, disloyal, stingy or uninformed. Substituting entrevista exclusiva in case 1 breaks that invitation, because a different participant must suddenly be named and defended. That break in example 1 is diagnostic, showing where description was carrying a judgement that had not been argued. A fair repair of example 1 would keep its factual core, name agent and cost, and let “coletiva de imprensa” appear only as a conclusion.\n\nReturn to example 2, “Ele não aceitou perguntas na coletiva.”, and slow it down, because its earlier reading was that the contradiction exposes the format's promise and its breach. In case 2, the sentence invites the audience to occupy the reasonable position and to view resistance as naïve, disloyal, stingy or uninformed. Substituting réplica in case 2 breaks that invitation, because a different participant must suddenly be named and defended. That break in example 2 is diagnostic, showing where description was carrying a judgement that had not been argued. A fair repair of example 2 would keep its factual core, name agent and cost, and let “coletiva de imprensa” appear only as a conclusion.\n\nReturn to example 3, “Pergunta combinada não é jornalismo.”, and slow it down, because its earlier reading was that combination language accuses both sides of staging scrutiny. In case 3, the sentence invites the audience to occupy the reasonable position and to view resistance as naïve, disloyal, stingy or uninformed. Substituting fugir da imprensa in case 3 breaks that invitation, because a different participant must suddenly be named and defended. That break in example 3 is diagnostic, showing where description was carrying a judgement that had not been argued. A fair repair of example 3 would keep its factual core, name agent and cost, and let “coletiva de imprensa” appear only as a conclusion.\n\nReturn to example 4, “A coletiva durou dez minutos.”, and slow it down, because its earlier reading was that duration becomes evidence of how much accountability was rationed. In case 4, the sentence invites the audience to occupy the reasonable position and to view resistance as naïve, disloyal, stingy or uninformed. Substituting entrevista exclusiva in case 4 breaks that invitation, because a different participant must suddenly be named and defended. That break in example 4 is diagnostic, showing where description was carrying a judgement that had not been argued. A fair repair of example 4 would keep its factual core, name agent and cost, and let “coletiva de imprensa” appear only as a conclusion.\n\nReturn to example 5, “Sem réplica, a resposta vira discurso.”, and slow it down, because its earlier reading was that follow-up is identified as the hinge between statement and examination. In case 5, the sentence invites the audience to occupy the reasonable position and to view resistance as naïve, disloyal, stingy or uninformed. Substituting réplica in case 5 breaks that invitation, because a different participant must suddenly be named and defended. That break in example 5 is diagnostic, showing where description was carrying a judgement that had not been argued. A fair repair of example 5 would keep its factual core, name agent and cost, and let “coletiva de imprensa” appear only as a conclusion.\n\nReturn to example 6, “O microfone cortou a jornalista.”, and slow it down, because its earlier reading was that equipment becomes the agent that ends an inconvenient question. In case 6, the sentence invites the audience to occupy the reasonable position and to view resistance as naïve, disloyal, stingy or uninformed. Substituting fugir da imprensa in case 6 breaks that invitation, because a different participant must suddenly be named and defended. That break in example 6 is diagnostic, showing where description was carrying a judgement that had not been argued. A fair repair of example 6 would keep its factual core, name agent and cost, and let “coletiva de imprensa” appear only as a conclusion.\n\nThe three contrasts together map the semantic neighbourhood of “coletiva de imprensa”. Each neighbour tells a different story about agency, desert and remedy. Speakers choose among neighbours under pressure from audience, law, market and habit, rarely announcing that a choice was made. Listeners who know the neighbourhood can hear the choice. That hearing is a civic and consumer skill, teachable in classrooms and newsrooms alike. It is also a protection against false novelty, since a supposedly new label for a press conference often turns out to be an old neighbour in fresh clothing.\n\nCosts decide whether the analysis of “coletiva de imprensa” matters outside language, beyond the pleasure of unmasking a phrase. Those costs are distributed unevenly, which is precisely why wording that hides distribution is politically and commercially useful. A distributional table, a dated price history, a named payer or a counted crowd would each weaken the spell of “coletiva de imprensa” in a different way. Demanding that evidence is therefore not pedantry. It is the point at which language criticism becomes accountability.\n\nThe counter-reading of “coletiva de imprensa” deserves a final hearing in the discussion, not only in theory. Granting that point strengthens rather than weakens the analysis, because it specifies the evidence that would make the label fair. Where that evidence exists, “coletiva de imprensa” can be defended openly. Where it does not, the label is borrowing authority it has not earned. Public argument improves when both sides can state, in advance, what would change their minds about a word.\n\nApplication is the test of whether analysis of “coletiva de imprensa” leaves the page and enters a decision. That habit costs little: one question, one substitution, one demand for a total, a date, a payer or a source. Its power lies in repetition across settings, so speakers learn that missing participants will be restored by listeners. A public that routinely restores participants will still disagree, often sharply. It will disagree about evidence and values, rather than about a label nobody examined.\n\nA last test concerns the opposite that “coletiva de imprensa” silently builds. Every strong label implies a shadow figure: the irresponsible, the disloyal, the uninformed, the stingy or the obsolete. Naming that shadow figure often embarrasses the label, because few speakers will defend in plain words what the wording implied in passing. Where the shadow figure can be named and defended with evidence, the argument has become honest, even if it remains contested. Where it cannot, the label was governing through an unnamed enemy, and the repair is to argue with real opponents instead of shadows."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to explain how “coletiva de imprensa” organizes perception before argument begins. The answer is that it assigns roles, presupposes a story and changes who must supply evidence [1]. The six examples show the mechanism at work, the three contrasts isolate its specific contribution, and the boundary case marks where the label stops earning its keep. That combination of demonstration, substitution and limit is the article's methodological contribution to the study of Portuguese public language.\n\nThe conclusion is practical rather than merely critical, and it begins wherever “coletiva de imprensa” is next heard or read. A citizen who asks that question is not refusing politics, news or commerce. That citizen is refusing to let a label do the work of proof. Where “coletiva de imprensa” survives the question, it may be used with confidence. Where it does not, the honest sentence is the longer one that names agent, payer, evidence and opposite [2].\n\nFuture research should test these mechanisms in dated corpora of speeches, headlines, posts and price pages, measuring frequency and audience response. Comparative work across Portuguese-speaking countries would show which parts of the mechanism travel and which depend on Brazilian institutions. Until then, the diagnostic offered here remains available to any reader who meets “coletiva de imprensa” in the wild: slow the sentence down, restore its missing participants and ask what evidence would change the label.\n\nFor teachers, “coletiva de imprensa” offers a compact lesson in reading power. Students can list participants, perform substitutions, write the opposite and draft a repair in one class period. For journalists and consumers, the same exercise fits the time between a headline, a banner and a decision. The exercise does not tell anyone how to vote or what to buy. It restores the information that a label removed before the decision began.\n\nThe wider lesson is that democratic and commercial language share a grammar of missing participants. Whether the missing figure is a payer, a voter, a worker, a rival or a future self, “coletiva de imprensa” shows how easily that figure can be edited out. Editing the figure back in is slow, unglamorous work. It is also the work by which citizens and consumers remain authors of their own decisions.\n\nNone of this requires suspicion of every speaker who says “coletiva de imprensa”. Sincerity and mechanism can coexist in the same sentence. Auditing wording is fairer than accusing motives, because wording is public, quotable and repairable by the speaker. The invitation of this article is therefore modest and demanding at once: keep the strong word if the evidence carries it, and write the longer sentence when it does not.\n\nReaders who remember only one sentence should remember the counter-question that “coletiva de imprensa” most fears. That question will differ by setting: who paid, who counted, who targeted, who profits, who is missing and what happens tomorrow. Asking it in public changes the incentives of the next speaker, who must prepare an answer instead of relying on the label. In that sense, criticism of wording is not a substitute for politics or consumer choice. It is maintenance work on the conditions under which choices are made.\n\nThe archive of “coletiva de imprensa” will keep growing in speeches, headlines, captions, banners and checkout pages. Each new use is a small referendum on whether audiences accept the roles prepared for them. This article has supplied a way to vote in that referendum with eyes open: restore participants, test substitutions and demand the evidence a label waived."
+    }
+  ],
+  "slug": "coletiva-imprensa-press-conference-questioning-brazil",
+  "tables": [
+    {
+      "caption": "Composite examples of coletiva de imprensa: wording, gloss and mechanism coded in this article.",
+      "rows": [
+        [
+          "Example",
+          "Portuguese wording",
+          "English gloss",
+          "Mechanism"
+        ],
+        [
+          "1",
+          "O ministro convocou coletiva de imprensa.",
+          "The minister called a press conference.",
+          "Convocou displays initiative, although questions may still be controlled."
+        ],
+        [
+          "2",
+          "Ele não aceitou perguntas na coletiva.",
+          "He accepted no questions at the press conference.",
+          "The contradiction exposes the format's promise and its breach."
+        ],
+        [
+          "3",
+          "Pergunta combinada não é jornalismo.",
+          "An arranged question is not journalism.",
+          "Combination language accuses both sides of staging scrutiny."
+        ],
+        [
+          "4",
+          "A coletiva durou dez minutos.",
+          "The press conference lasted ten minutes.",
+          "Duration becomes evidence of how much accountability was rationed."
+        ],
+        [
+          "5",
+          "Sem réplica, a resposta vira discurso.",
+          "Without follow-up, the answer becomes a speech.",
+          "Follow-up is identified as the hinge between statement and examination."
+        ],
+        [
+          "6",
+          "O microfone cortou a jornalista.",
+          "The microphone cut off the journalist.",
+          "Equipment becomes the agent that ends an inconvenient question."
+        ]
+      ],
+      "source": "Composite illustrative utterances constructed for this analysis; coding proposed by the author."
+    },
+    {
+      "caption": "Near-synonym contrasts for coletiva de imprensa and the story each wording tells.",
+      "rows": [
+        [
+          "Wording A",
+          "Wording B",
+          "What changes in substitution"
+        ],
+        [
+          "coletiva",
+          "entrevista exclusiva",
+          "the coletiva faces many outlets, the exclusive rewards one with access"
+        ],
+        [
+          "pergunta",
+          "réplica",
+          "the first question opens a topic, follow-up tests the answer"
+        ],
+        [
+          "convocar a imprensa",
+          "fugir da imprensa",
+          "calling reporters signals openness, fleeing them signals fear of record"
+        ]
+      ],
+      "source": "Substitution analysis proposed in this article; contrasts coded by the author."
+    }
+  ],
+  "title": "Questions in Public: Coletiva de Imprensa and the Choreography of Accountability"
+}

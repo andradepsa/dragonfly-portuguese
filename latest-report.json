@@ -1,71 +1,91 @@
 {
   "approved": [
     {
-      "slug": "cashback-terms-small-print-portuguese",
-      "title": "Cashback Terms in Portuguese: Percentages, Caps and the Real Value of Money Back",
+      "slug": "cat-glossary-legal-portuguese-consistency",
+      "title": "CAT Glossary Enforcement in Portuguese Legal Translation: Forbidden Terms and Deadline Pressure",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:18:00Z",
-      "published_long": "21 December 2026, 12:18 UTC (GMT)",
-      "abstract": "The cashback terms page linked from a banner is examined as an everyday genre whose wording shapes decisions in the shopping app checkout and the wallet screen, touching portuguese, percentages, caps, real. The objective is to identify the moves readers depend on, the risks that undermine them and the revisions that help most. The method combines genre analysis, comparison of current versions and evaluation against task completion by online shoppers comparing offers. The result shows that early, explicit treatment of headline percentage and maximum return per purchase separates usable versions from confusing ones. Evidence indicates that the headline percentage applying to a category nobody buys and caps revealed only after purchase are the failure modes readers meet most often in practice. The conclusion recommends that issuers show the cap beside the percentage in the banner and simulate the return before checkout before attempting larger redesign of the document. This contribution extends the study of institutional genres to a text read under pressure and rarely analysed. Therefore clarity in the cashback terms page linked from a banner should be treated as service quality, measured by whether readers can act, verify and appeal.",
+      "published_at": "2026-12-21T16:56:02Z",
+      "published_long": "21 December 2026, 16:56 UTC (GMT)",
+      "abstract": "This article, CAT Glossary Enforcement in Portuguese Legal Translation: Forbidden Terms and Deadline Pressure, examines how CAT glossary enforcement affects Portuguese legal translation under deadline pressure. Its objective is to give legal translators and project managers an evidence-based account of CAT tools, glossaries and legal translation grounded in observable Portuguese usage. The method combines corpus sampling, manual annotation and comparative evaluation around forbidden terms, glossary QA and deadline trade-offs, using examples such as “nos termos do contrato” (under the terms of the contract) and “a parte contrária alegou” (the opposing party argued). Results show that forbidden-term leakage in delivered files changes materially once genre, region, channel and audience background are separated, and that headline averages hide the failures that matter most in practice. The analysis also demonstrates that client preferences and term variants interact, so improving one while ignoring the other merely moves errors to a less visible place. The conclusion therefore recommends reporting forbidden-term leakage in delivered files by stratum, publishing annotation decisions, and treating consistency enforced where the law needs distinction as a design constraint from the start. This novel contribution joins linguistic description with an auditable protocol that other teams can rerun, adapt and challenge on their own Portuguese material without specialised infrastructure.",
       "keywords": [
-        "cashback",
-        "terms",
-        "genre analysis",
-        "plain language",
-        "brazilian portuguese"
+        "CAT tools",
+        "glossaries",
+        "legal translation",
+        "Portuguese"
       ],
-      "code": "N98N0meuyf10"
+      "code": "GEFUsBKTuVvW"
     },
     {
-      "slug": "caso-conditional-subjunctive-clause-portuguese",
-      "title": "Caso Chova, Ficaremos: Conditional Clauses with Caso",
+      "slug": "catalexis-missing-final-syllable-portuguese-verse",
+      "title": "The Missing Beat: Catalexis in Portuguese Verse Lines",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "This article examines conditional clauses introduced by caso with subjunctive mood, illustrated by 'Caso chova, ficaremos em casa' (if it rains, we will stay home). The aim is to show which factors condition the alternation and how strongly each factor weighs. Analysis proceeds through substitution, reordering and continuation tests applied to six core examples. Results reveal a stable ordering of factors, with mood outweighing mere frequency. Using the indicative after caso, by analogy with se chover patterns, marks the sentence as unedited in formal contexts. Notices, contracts and examination instructions prefer caso for contingencies, while conversation defaults to se. The analysis yields predictions about boundary cases that earlier lists left unexplained. The keywords conditional clause, caso, subjunctive, hypothesis summarise the territory that the diagnostics are designed to map. The article therefore contributes evidence and tools rather than another usage slogan. A second illustration, 'Caso precise de ajuda, ligue' (if you need help, call), confirms the same conditioning from another angle. The companion example 'Caso precise de ajuda, ligue' (if you need help, call) shows the rival variant in its preferred setting.",
+      "published_at": "2026-12-21T15:00:00Z",
+      "published_long": "21 December 2026, 15:00 UTC (GMT)",
+      "abstract": "This study aims to describe catalexis, the missing final syllable in a metrical line in Portuguese, using linha curta (short line) as an opening case for Catalexis in Portuguese Verse Lines. The approach pairs folk quatrains and song lyrics read and sung by the same performers with final vowel duration, pause length after the line, and listener judgements of completeness, stated inclusion criteria, and perception checks where the effect is audible. The analysis shows that the missing beat is filled by final lengthening in speech and by a held note in song. A telling instance is verso quebrado (broken verse), where the short line answers a long one and the wider set follows suit. A competing explanation — the lines are simply irregular and carry no metrical expectation — covers part of the data yet misses the ordering after controls. Findings are reported with effect sizes and uncertainty intervals, and the decision criteria support replication by another team. Therefore the phenomenon is best seen as gradient, systematic and socially tuned, and metrical theory should treat silence and lengthening as part of the line, not as absence. By isolating the effect from its confounds in a single design, the work makes a novel contribution to Portuguese phonetics.",
       "keywords": [
-        "conditional clause",
-        "caso",
-        "subjunctive",
-        "hypothesis"
+        "catalexis",
+        "metre",
+        "verse line",
+        "final lengthening",
+        "Portuguese verse"
       ],
-      "code": "ew5mJuwal0x7"
+      "code": "Qg7sMsuJTUPQ"
+    },
+    {
+      "slug": "categorical-perception-vot-continuum-portuguese",
+      "title": "Sharp Boundaries: Categorical Perception of a Portuguese VOT Continuum",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:24:00Z",
+      "published_long": "21 December 2026, 12:24 UTC (GMT)",
+      "abstract": "The objective of this study is to clarify the abrupt switch in labelling along a voicing continuum in Portuguese utterance. The method combines a critical modelling of available evidence with a fully specified experimental design. Composite examples such as a synthesised series from bato 'I hit' to pato 'duck' in slight chronometry steps anchor the discussion in familiar words. The core contrast examined here is labelling against discrimination performance on identical stimuli. Evidence from prior work signals that discrimination will peak where labelling flips, the signature of categorical recognition. The design therefore metrics identification juncture location, juncture slope and discrimination peaks and juncture slope and discrimination peaks under controlled settings. A major nuisance variable, namely that hearers may use burst or vowel cues when chronometry is ambiguous, is treated as a dimension rather than ignored. The verdict is that rigorous quantification can apart grammatical regularity from performance noise. This contribution provides a novel and portable scheme whose usefulness extends to diagnosing why trainees hear a foreign contrast as one type.",
+      "keywords": [
+        "categorical",
+        "perception",
+        "continuum",
+        "Portuguese phonetics",
+        "experimental design"
+      ],
+      "code": "1QrsP0v2VR8r"
     }
   ],
   "rejected": [
     {
-      "file": "caso-a-caso-distributive-reduplication-portuguese.json",
+      "file": "caso-contrario-anaphoric-condition-portuguese.json",
       "reasons": [
-        "abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.68, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.66, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: caso-a-caso-distributive-reduplication-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.68, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: caso-contrario-anaphoric-condition-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.66, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "caso-conditional-case-noun-portuguese.json",
+      "file": "castanheira-brazil-nut-lexicon-portuguese-forest-communities.json",
       "reasons": [
-        "abstract too similar to published 'apenas-only-formal-portuguese' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
-        "abstract too similar to published 'bem-cansado-intensifier-well-portuguese' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'araucaria-pine-nut-lexicon-portuguese-southern-forests' (title word overlap 54%/35%, must be under 50%; shared words: ['and', 'for', 'in', 'lexicon', 'nut', 'portuguese', 'season']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: caso-conditional-case-noun-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'apenas-only-formal-portuguese' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n2. abstract too similar to published 'bem-cansado-intensifier-well-portuguese' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: castanheira-brazil-nut-lexicon-portuguese-forest-communities | discipline: Portuguese | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'araucaria-pine-nut-lexicon-portuguese-southern-forests' (title word overlap 54%/35%, must be under 50%; shared words: ['and', 'for', 'in', 'lexicon', 'nut', 'portuguese', 'season']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 167154,
+  "batch_inbox_bytes": 220278,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-N98N0meuyf10",
-    "Dragonfly-ew5mJuwal0x7"
+    "Dragonfly-GEFUsBKTuVvW",
+    "Dragonfly-Qg7sMsuJTUPQ",
+    "Dragonfly-1QrsP0v2VR8r"
   ]
 }

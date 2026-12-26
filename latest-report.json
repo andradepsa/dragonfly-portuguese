@@ -1,64 +1,35 @@
 {
   "approved": [
     {
-      "slug": "condominium-residents-debating-elderly-dogs-shared-courtyard",
-      "title": "Condominium residents debating whether elderly dogs may cross the shared courtyard",
+      "slug": "sports-headline-score-before-team-name-rain-delayed-final",
+      "title": "Sports headline placing the score before the team name after a rain delayed final",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:23:00Z",
-      "published_long": "26 December 2026, 02:23 UTC (GMT)",
-      "abstract": "The objective of this review is to examine condominium residents debating whether elderly dogs may cross the shared courtyard and to ask how argument, refutation and negotiation operate when the opponents share a staircase and a water tank. The method reviews research on argumentation, genre and literacy, then compares debate variants against a declared scene in which a fourteen year old dog can no longer manage the service stairs. The result is a four part standard: state the concrete case before the general rule, answer the strongest objection rather than the weakest, propose a trial period with review, and record the agreement where everyone can read it. Debates that begin with abstract rules about animals fail the residents even when the rules are legal, because the neighbour with the old dog hears a verdict about her life, not a policy. The conclusion is that negotiation succeeds when refutation respects the relationship that must survive the vote. Therefore the article contributes a protocol for meetings, classrooms and residents who must keep living beside the people they persuade.",
+      "published_at": "2026-12-26T02:24:00Z",
+      "published_long": "26 December 2026, 02:24 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a sports headline placing the score before the team name after a rain delayed final and to ask how word order, coordination and agreement guide readers who meet the result before the actors. The method reviews research on genre, syntax and textual production, then compares headline variants against a declared scene in which supporters wake to a final that ended after midnight in the rain. The result is a four part standard: keep the score adjacent to the verb it completes, name the team before any subordinate clause begins, preserve agreement when numbers lead, and let the rain delay explain rather than confuse the order. Headlines that front the score for drama but strand the team name after two clauses fail readers even when every word is grammatical, because working memory spends itself before the winner arrives. The conclusion is that headline syntax is a courtesy to tired readers, and inversion must pay for the attention it borrows. Therefore the article contributes a protocol for school newspapers, local reporters and readers who parse results at dawn.",
       "keywords": [
-        "condominium debate",
-        "elderly dogs",
-        "shared courtyard",
-        "argumentation",
-        "refutation"
+        "sports headline",
+        "word order",
+        "score first",
+        "rain delayed final",
+        "syntax"
       ],
-      "code": "Vxhx7N5WAJsT"
-    },
-    {
-      "slug": "sisters-captioning-faded-ferry-photograph-tea-caddy",
-      "title": "Sisters captioning a faded ferry photograph found inside a tea caddy",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:21:00Z",
-      "published_long": "26 December 2026, 02:21 UTC (GMT)",
-      "abstract": "The objective of this review is to examine sisters captioning a faded ferry photograph found inside a tea caddy and to ask how a caption written today negotiates with an image produced decades ago under different conditions. The method reviews research on genre, literacy and textual production, then compares caption variants against a declared scene in which two sisters disagree about the year, the river crossing and the uncle standing at the rail. The result is a three part standard: date the caption as well as the photograph, mark uncertain names as uncertain, and record who is remembering rather than presenting memory as archive. Captions that settle every dispute in one confident sentence fail the family even when they read beautifully, because the next cousin inherits a certainty nobody actually possessed. The conclusion is that a good caption is a small contract between past image and present writers, preserving disagreement where evidence runs out. Therefore the article contributes a protocol for families, teachers and local archives that caption photographs without flattening the voices that remember them.",
-      "keywords": [
-        "photo caption",
-        "family memory",
-        "ferry photograph",
-        "production conditions",
-        "sisters"
-      ],
-      "code": "iXplsFisd2oh"
+      "code": "RMfhbeETXhoO"
     }
   ],
-  "rejected": [
-    {
-      "file": "film-club-review-defending-slow-western-final-duel.json",
-      "reasons": [
-        "title too similar to published 'film-review-thesis-evidence-conclusion-without-plot-retelling-review' (title word overlap 50%/30%, must be under 50%; shared words: ['a', 'film', 'its', 'retelling', 'review', 'without']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: film-club-review-defending-slow-western-final-duel | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'film-review-thesis-evidence-conclusion-without-plot-retelling-review' (title word overlap 50%/30%, must be under 50%; shared words: ['a', 'film', 'its', 'retelling', 'review', 'without']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 142341,
+  "batch_inbox_bytes": 48180,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Vxhx7N5WAJsT",
-    "Dragonfly-iXplsFisd2oh"
+    "Dragonfly-RMfhbeETXhoO"
   ]
 }

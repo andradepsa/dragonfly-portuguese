@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "bus-stop-poster-asking-passengers-to-keep-the-doorway-clear",
-      "title": "Bus stop poster asking passengers to keep the doorway clear",
+      "slug": "chalkboard-outside-a-barber-shop-listing-waiting-names-in-order",
+      "title": "Chalkboard outside a barber shop listing waiting names in order",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
@@ -10,26 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T07:00:00Z",
       "published_long": "26 December 2026, 07:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a bus stop poster asking passengers to keep the doorway clear and to ask what such a poster must do when the bus arrives before the sentence ends and the queue itself blocks the door it describes. The method reviews research on cohesion, genre and public signage, then tests poster variants against a declared scene in which students, shoppers and a wheelchair user reach the stop at the same minute. The result is a four part standard: show where to stand before what to avoid, name the doorway as shared space, give the boarding order in three short moves, and place the poster where the queue begins. The review also distinguishes forbidding a place from picturing an alternative, a distinction that matters most where children, bags and mobility aids arrive together. The conclusion is that a clear doorway is a reading achievement, because passengers obey the arrangement they can picture while the bus is already braking.",
+      "abstract": "The objective of this review is to examine a chalkboard outside a barber shop listing waiting names in order and to ask what a list must do when fairness depends on chalk that anyone could erase. The method reviews research on syntax, genre and public writing, then tests board variants against a declared scene in which Saturday customers arrive, leave for coffee and return to check their place. The result is a four part standard: number every name, mark who is in the chair, cross out finished cuts without erasing them, and write the expected wait beside the last name. The review also distinguishes remembering an order from proving it, a distinction that matters most when customers leave, return and compare the board with their expectations. The conclusion is that a waiting list is a small constitution, because the order of names is trusted only while every change remains visible to the street.",
       "keywords": [
-        "bus stop poster",
-        "doorway clear",
-        "passenger queue",
-        "thematic progression",
-        "public notice"
+        "barber chalkboard",
+        "waiting names",
+        "list order",
+        "public syntax",
+        "queue fairness"
       ],
-      "code": "bGqn00YDDbrl"
+      "code": "wfQcAEJjVGNr"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47011,
+  "batch_inbox_bytes": 46068,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-bGqn00YDDbrl"
+    "Dragonfly-wfQcAEJjVGNr"
   ]
 }

@@ -1,98 +1,20 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "exam-candidates-phone-silence-rule-dawn-public-library",
-      "title": "Exam candidates reading a phone silence rule at dawn in a public library",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T15:35:00Z",
-      "published_long": "25 December 2026, 15:35 UTC (GMT)",
-      "abstract": "The objective of this review is to examine exam candidates reading a phone silence rule at dawn in a public library and to ask how wording, timing and social position shape the experience of exam candidates in the early reading room in a public library reading room just after dawn. The method reviews research on genre, literacy, discourse and visual design, then applies four practical tests named force, reason, exception and placement to a declared illustrative scene. Failure and success examples are compared in detail, including a queue forming before the library doors opened and the spoken judgement that it is necessary to silence your phone. The result shows that clarity is relational, because a text can look polished to its author while shifting confusion, delay or embarrassment onto the exam candidate arriving at dawn. Evidence from the scene demonstrates that early presence, credited knowledge, careful sequence and dignified remedy change outcomes more than decorative redesign. The conclusion therefore contributes a compact audit for practitioners, with concrete recommendations to state obligation and shared reason in two lines and to name the corridor for urgent family calls. Applied before publication, the four tests protect a tired candidate who needs silence and also needs family messages and respect the knowledge of exam candidates in the early reading room at the moment of need.",
-      "keywords": [
-        "phone silence rule",
-        "exam candidates",
-        "public library",
-        "modalization",
-        "dawn reading"
+      "file": "cedilla-sibilant-spelling-caca-cidade-acucar.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nThis is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)\n restricted \\write18 enabled.\nentering extended mode\n(/home/runner/work/dragonfly-portuguese/dragonfly-portuguese/articles/cedilla-sibilant-spelling-caca-cidade-acucar/article.tex\nLaTeX2e <2026-11-01>\nL3 programming layer <2026-12-08>\n(/home/runner/compilador/.TinyTeX/texmf-dist/tex/latex/base/article.cls\nDocument Class: article 2026-06-04 v1.4n Standard LaTeX docum; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
       ],
-      "code": "0JHa3x4XPiWM"
-    },
-    {
-      "slug": "fasting-instructions-softened-elderly-patients-blood-examination",
-      "title": "Fasting instructions softened for elderly patients arriving before a blood examination",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T17:49:00Z",
-      "published_long": "25 December 2026, 17:49 UTC (GMT)",
-      "abstract": "The objective of this review is to examine fasting instructions softened for elderly patients arriving before a blood examination and to ask how wording, timing and social position shape the experience of elderly patients waiting for a blood examination in a clinic waiting room before the first appointments. The method reviews research on genre, literacy, discourse and visual design, then applies four practical tests named clarity, calm, medicine and arrival to a declared illustrative scene. Failure and success examples are compared in detail, including a patient holding an examination request inside a plastic folder and the spoken judgement that please arrive with an empty stomach. The result shows that clarity is relational, because a text can look polished to its author while shifting confusion, delay or embarrassment onto the elderly patient arriving before sunrise. Evidence from the scene demonstrates that early presence, credited knowledge, careful sequence and dignified remedy change outcomes more than decorative redesign. The conclusion therefore contributes a compact audit for practitioners, with concrete recommendations to print fasting hours in large numbers beside a clock and to separate food, water and medicine into three lines. Applied before publication, the four tests protect an older patient who fears both hunger and bad news and respect the knowledge of elderly patients waiting for a blood examination at the moment of need.",
-      "keywords": [
-        "fasting instructions",
-        "elderly patients",
-        "blood examination",
-        "softened wording",
-        "health literacy"
-      ],
-      "code": "N2LViQ3rnpFN"
-    },
-    {
-      "slug": "grandfather-granddaughter-assembling-corner-shelf-numbered-panels",
-      "title": "Grandfather and granddaughter assembling a corner shelf from numbered panels",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T13:21:00Z",
-      "published_long": "25 December 2026, 13:21 UTC (GMT)",
-      "abstract": "The objective of this review is to examine grandfather and granddaughter assembling a corner shelf from numbered panels and to ask how wording, timing and social position shape the experience of a grandfather and granddaughter reading together in a living room corner cleared for the new shelf. The method reviews research on genre, literacy, discourse and visual design, then applies four practical tests named order, reference, picture and check to a declared illustrative scene. Failure and success examples are compared in detail, including panel three leaning against the sofa arm and the spoken judgement that panel three goes against the wall. The result shows that clarity is relational, because a text can look polished to its author while shifting confusion, delay or embarrassment onto the grandfather holding panel three. Evidence from the scene demonstrates that early presence, credited knowledge, careful sequence and dignified remedy change outcomes more than decorative redesign. The conclusion therefore contributes a compact audit for practitioners, with concrete recommendations to repeat the panel number at every step opening and to keep diagram orientation identical to the room corner. Applied before publication, the four tests protect a family member who trusts pictures more than paragraphs and respect the knowledge of a grandfather and granddaughter reading together at the moment of need.",
-      "keywords": [
-        "shelf assembly",
-        "numbered panels",
-        "instruction reading",
-        "family literacy",
-        "reference chains"
-      ],
-      "code": "r7XiQS1k6fSw"
-    },
-    {
-      "slug": "night-market-vendors-saturday-library-hours-bus-terminal",
-      "title": "Night market vendors arguing for Saturday library hours near the bus terminal",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T11:07:00Z",
-      "published_long": "25 December 2026, 11:07 UTC (GMT)",
-      "abstract": "The objective of this review is to examine night market vendors arguing for Saturday library hours near the bus terminal and to ask how wording, timing and social position shape the experience of night market vendors in the market stalls beside the bus terminal. The method reviews research on genre, literacy, discourse and visual design, then applies four practical tests named claim, evidence, reply and proposal to a declared illustrative scene. Failure and success examples are compared in detail, including a stallholder keeping a library card inside the money apron and the spoken judgement that we sell while the library is open. The result shows that clarity is relational, because a text can look polished to its author while shifting confusion, delay or embarrassment onto the night market vendor. Evidence from the scene demonstrates that early presence, credited knowledge, careful sequence and dignified remedy change outcomes more than decorative redesign. The conclusion therefore contributes a compact audit for practitioners, with concrete recommendations to open with the Saturday request in one sentence and to count excluded readers instead of estimating them aloud. Applied before publication, the four tests protect a councillor who uses the library only on weekday mornings and respect the knowledge of night market vendors at the moment of need.",
-      "keywords": [
-        "saturday library hours",
-        "night market vendors",
-        "public argument",
-        "bus terminal",
-        "reading access"
-      ],
-      "code": "zI50fh1JS042"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cedilla-sibilant-spelling-caca-cidade-acucar | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nThis is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)\n restricted \\write18 enabled.\nentering extended mode\n(/home/runner/work/dragonfly-portuguese/dragonfly-portuguese/articles/cedilla-sibilant-spelling-caca-cidade-acucar/article.tex\nLaTeX2e <2026-11-01>\nL3 programming layer <2026-12-08>\n(/home/runner/compilador/.TinyTeX/texmf-dist/tex/latex/base/article.cls\nDocument Class: article 2026-06-04 v1.4n Standard LaTeX docum; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 176750,
+  "batch_inbox_bytes": 42429,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-0JHa3x4XPiWM",
-    "Dragonfly-N2LViQ3rnpFN",
-    "Dragonfly-r7XiQS1k6fSw",
-    "Dragonfly-zI50fh1JS042"
-  ]
+  "code_check": []
 }

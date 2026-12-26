@@ -1,84 +1,64 @@
 {
   "approved": [
     {
-      "slug": "chatbot-complaints-portuguese-refunds-apologies",
-      "title": "Portuguese Chatbot Answers to Consumer Complaints: Refunds, Deadlines and Apology Formulas",
+      "slug": "chegar-plicare-fold-arrive-semantic-shift",
+      "title": "Chegar from Plicare: To Fold, to Approach, to Arrive",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:53:03Z",
-      "published_long": "21 December 2026, 16:53 UTC (GMT)",
-      "abstract": "This article, Portuguese Chatbot Answers to Consumer Complaints: Refunds, Deadlines and Apology Formulas, examines how Portuguese consumer-service chatbots phrase refunds, deadlines and apologies under complaint pressure. Its objective is to give consumer brands and support teams an evidence-based account of chatbots, complaints and refunds grounded in observable Portuguese usage. The method combines corpus sampling, manual annotation and comparative evaluation around apology formulas, refund eligibility and deadline clarity, using examples such as “quero o reembolso total” (I want a full refund) and “o prazo já passou” (the deadline has already passed). Results show that complaint resolution without human escalation changes materially once genre, region, channel and audience background are separated, and that headline averages hide the failures that matter most in practice. The analysis also demonstrates that escalation paths and tone matching interact, so improving one while ignoring the other merely moves errors to a less visible place. The conclusion therefore recommends reporting complaint resolution without human escalation by stratum, publishing annotation decisions, and treating apologies that promise refunds the policy forbids as a design constraint from the start. This novel contribution joins linguistic description with an auditable protocol that other teams can rerun, adapt and challenge on their own Portuguese material without specialised infrastructure.",
-      "keywords": [
-        "chatbots",
-        "complaints",
-        "refunds",
-        "Portuguese"
-      ],
-      "code": "mJ7B2ssZZxkp"
-    },
-    {
-      "slug": "chave-clavis-key-lock-metaphor-portuguese",
-      "title": "Chave from Clavis: Keys, Locks and the Key to the Problem",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:00:00Z",
-      "published_long": "21 December 2026, 18:00 UTC (GMT)",
-      "abstract": "How did chave, meaning key, reach its present shape and value? This study answers with documents, not anecdotes. Its objective is to trace chave from Clavis: Keys, Locks and the Key to the Problem through doors, chests, churches, and examination rooms and the speakers who carried it. The approach scores rival derivations of chave for sound, sense, chronology, and contact, with counterexamples kept visible. Evidence shows a Latin key word extending to solutions, codes, and musical clefs linking households, institutions, and markets across several centuries. Findings separate documented steps for chave from probable ones and reject inherited stories that fail dated tests. In particular, the claim that that chave in the sense of solution is a recent English calque does not survive comparison with clavis and chaveiro. Results indicate prestige and frequency decided among variants of chave as much as phonology did. The original contribution extends etymology into social history for chave and its neighbours. A four-step protocol makes the chave analysis replicable for other words and other archives. The conclusion follows for chave: contact explains survival better than purity or single invention. Teachers, editors, and lexicographers gain a graded account of chave they can cite without overstating certainty. Small forms like chave, handled carefully, carry large and checkable history.",
-      "keywords": [
-        "chave",
-        "key",
-        "clavis",
-        "metaphor",
-        "latin inheritance"
-      ],
-      "code": "TuZiX5ybvP7g"
-    },
-    {
-      "slug": "cheese-market-ripeness-terms-serra-vendors",
-      "title": "Ripeness Terms and Touch at Serra Cheese Markets",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T15:00:00Z",
       "published_long": "21 December 2026, 15:00 UTC (GMT)",
-      "abstract": "This article examines cheese ripeness terms in mountain markets where wheels are cut, pressed and smelled in public, where vendors, shepherd families, chefs, tourists and health inspectors must coordinate action through brief, recognisable formulas. Its objective is to explain how wording, timing and permission organise trust, belonging and risk. The method compares six public or composite formulas, their literal glosses, their place in sequence and their social effects, drawing on sociolinguistic literature and on market signage, protected designation rules and vendor interviews. The result shows a dual mechanism: formulas coordinate bodies and decisions quickly, while also sorting insiders from newcomers who hear only local colour. Evidence from repair, laughter, correction and hesitation supports that finding across the contrast between date on label and touch and smell. The analysis therefore argues that ripeness words let buyers judge time through body and landscape. It also weighs the danger that romantic pasture talk can obscure hygiene and storage conditions against the benefit that shared terms reduce waste by matching cheese to use. The conclusion contributes an original, practical account of Portuguese variation and recommends that training, signage and assessment begin from the spoken repertoire people already use under pressure.",
+      "abstract": "This paper examines chegar from Plicare: To Fold, to Approach, to Arrive as a documented episode in the history of Portuguese. The objective is to explain how chegar, meaning to arrive, acquired its present form, spelling, and social value. The method combines dated attestations from Iberian roads, ports, and sail-handling practice, comparison with related forms, and explicit counterexamples. Evidence shows folding sails and approaching shore extending into general arrival at work across genres, institutions, and everyday speech. The approach grades every claim about chegar as documented, probable, or speculative instead of repeating inherited anecdotes. Results indicate that sound change, semantic shift, orthography, and prestige acted together on chegar rather than alone. The study rejects the claim that that chegar always meant arrive in its Latin ancestry and replaces it with a checkable documented sequence. A novel contribution is joining philological witness to social setting for chegar and neighbouring forms. Forms such as plicare and chegada anchor the argument in observable usage across centuries. The conclusion for chegar is practical: dictionaries, classrooms, and editions should mark uncertainty where records thin. Readers gain a reusable protocol for testing etymological stories like chegar against archives, maps, and chronology. Through chegar, Portuguese appears here as a language made by contact, institutions, and speakers under pressure.",
       "keywords": [
-        "cheese",
-        "ripeness",
-        "markets",
-        "sensory language",
-        "craft"
+        "chegar",
+        "plicare",
+        "semantic change",
+        "verbs",
+        "romance"
       ],
-      "code": "lOsmaIWzKyvU"
+      "code": "Pm22wVu2Frzy"
     }
   ],
   "rejected": [
     {
-      "file": "chega-de-cessative-exclamative-portuguese.json",
+      "file": "chegar-a-versus-chegar-em-regency-portuguese.json",
       "reasons": [
-        "abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.68, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'adverbial-adjunct-position-focus-brazilian-portuguese' (title word overlap 50%/24%, must be under 50%; shared words: ['a', 'escola', 'na', 'of']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chega-de-cessative-exclamative-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.68, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chegar-a-versus-chegar-em-regency-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'adverbial-adjunct-position-focus-brazilian-portuguese' (title word overlap 50%/24%, must be under 50%; shared words: ['a', 'escola', 'na', 'of']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "cheiro-odor-perfume-fedor-smell-field-portuguese.json",
+      "reasons": [
+        "abstract too similar to published 'azedo-amargo-picante-taste-field-portuguese' (abstract similarity 0.54, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cheiro-odor-perfume-fedor-smell-field-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'azedo-amargo-picante-taste-field-portuguese' (abstract similarity 0.54, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemical-suffixes-ato-ito-eto-portuguese-salts.json",
+      "reasons": [
+        "abstract too similar to published 'algia-patia-medical-compounds-portuguese' (abstract similarity 0.63, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemical-suffixes-ato-ito-eto-portuguese-salts | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'algia-patia-medical-compounds-portuguese' (abstract similarity 0.63, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemotherapy-protocol-prescricao-quimioterapia-portuguese.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref8' on page 5 undefined on input line 123.\n\n\nLaTeX Warning: Citation `ref7' on page 5 undefined on input line 125.\n\n\nLaTeX Warning: Citation `ref8' on page 5 undefined on input line 128.\n\n[5]\n\nLaTeX Warning: Citation `ref9' on page 6 undefined on input line 132.\n\n\nLaTeX Warning: Citation `ref10' on page 6 undefined on input line 136.\n\n[6]\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 140.\n\n\nLaTeX Warning: Cita; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemotherapy-protocol-prescricao-quimioterapia-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref8' on page 5 undefined on input line 123.\n\n\nLaTeX Warning: Citation `ref7' on page 5 undefined on input line 125.\n\n\nLaTeX Warning: Citation `ref8' on page 5 undefined on input line 128.\n\n[5]\n\nLaTeX Warning: Citation `ref9' on page 6 undefined on input line 132.\n\n\nLaTeX Warning: Citation `ref10' on page 6 undefined on input line 136.\n\n[6]\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 140.\n\n\nLaTeX Warning: Cita; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 183256,
+  "batch_inbox_bytes": 229147,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-mJ7B2ssZZxkp",
-    "Dragonfly-TuZiX5ybvP7g",
-    "Dragonfly-lOsmaIWzKyvU"
+    "Dragonfly-Pm22wVu2Frzy"
   ]
 }

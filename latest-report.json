@@ -1,8 +1,28 @@
 {
   "approved": [
     {
-      "slug": "coat-held-departure-talk-portuguese",
-      "title": "Holding the Coat: Departure Talk at the Door in Brazil",
+      "slug": "cochin-portuguese-creole-malabar-extinct-vernacular",
+      "title": "Cochin Portuguese Creole: An Extinct Vernacular of the Malabar Coast",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:09:00Z",
+      "published_long": "21 December 2026, 16:09 UTC (GMT)",
+      "abstract": "This article examines cochin portuguese creole, an extinct vernacular of the malabar coast, through the speech of descendants of Indo-Portuguese families in Fort Kochi and the old Cochin settlements of Kerala. The objective is to explain how the extinct Cochin Portuguese creole developed from the early sixteenth century to the twentieth century and why it remains socially consequential. The method combines documented examples, institutional records and comparative sociolinguistic analysis of contact with Malayalam. Evidence from the name Indo-Portuguese used by community members and songs preserved by the Cochin cultural associations shows conditioned variation rather than decay or random mixture. The findings demonstrate that networks, schooling, media and gatekeeping jointly shape which forms survive, spread or become emblems. Speakers calibrate repertoire for kin, officials, teachers, employers and peers, so competence cannot be measured by one prestige variety alone. The central tension is how historians should weigh songs and surnames against the absence of fluent speakers, a question with direct consequences for assessment, archives and public recognition. Therefore the conclusion argues that extinction is a process with a long documentary tail, with speaker authority guiding documentation and teaching. The contribution extends variation, contact and heritage research by linking form, ideology, network and institutional power in one synthesis. Results also warn against romanticising mixture while ignoring coercion, stigma and unequal access to credentials.",
+      "keywords": [
+        "Cochin creole",
+        "Malabar Coast",
+        "Indo-Portuguese",
+        "language extinction",
+        "Kerala"
+      ],
+      "code": "VdbV4kpDHo58"
+    },
+    {
+      "slug": "cochlear-implant-vowel-perception-portuguese",
+      "title": "Vowels Through an Implant: Perception With Cochlear Devices",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,34 +30,84 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T12:00:00Z",
       "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine holding the coat and to explain how coat or jacket held while farewell talk continues works as social action in Brazilian Portuguese. The approach is comparative sequence analysis of routines in a doorway where goodbye has already been said twice, contrasting embodied conduct with closing the door after the first goodbye, which cuts off new business and coding preparation, peak, uptake and repair. Examples such as “então tá, qualquer coisa me liga” show how departing guests and hosts who keep adding one last topic coordinate voice, gaze, posture, objects and timing. The findings show that success depends less on the size of a movement than on its placement relative to speech and to the other person's displayed understanding. Evidence from failure and repair, especially when a serious request is introduced when nobody can sit down again, reveals the norms that smooth performance hides. The conclusion is that coat or jacket held while farewell talk continues belongs inside the description of Portuguese, not outside it as decoration. Therefore the article contributes a novel four-move framework for teachers, designers and researchers of oral and multimodal interaction, with attention to region, generation, accessibility and the unequal distribution of monitoring work in everyday encounters across Brazil today.",
+      "abstract": "This study sets out, with the goal of describing perception with cochlear devices, treating vowel identification by Portuguese-speaking implant users as systematic variation rather than error. The findings point to gradient conditioning by tempo, position, frequency and social setting alike. The approach compares citation forms with connected speech and weighs production data against listener judgements. The neighbouring alternative, normal-hearing perception of the same contrasts, is treated as a partner in variation, not as the sole correct form. Numbers from the literature, though small in milliseconds or hertz, are large enough for listeners to use. In audiology clinics and rehabilitation, listeners use the pattern to judge origin, stance, formality and belonging. Learners deserve to know which form to produce, which to recognise and what each choice signals. Attention to avó ou avô (grandmother or grandfather) reveals timing and melody details that spelling leaves entirely unspecified. The conclusion is that flexible control of the repertoire, not imitation of one prestige form, should guide practice. Readers leave with criteria for separating robust findings from anecdote, caricature and spelling-based intuition.",
       "keywords": [
-        "conversation analysis",
-        "multimodality",
-        "Brazilian Portuguese",
-        "oral interaction",
-        "coat folded over the forearm"
+        "cochlear implant vowel",
+        "Portuguese phonetics",
+        "phonology and perception",
+        "speech production",
+        "Brazilian Portuguese"
       ],
-      "code": "62eIbKoe1AYl"
+      "code": "agTTpUJQp3rf"
+    },
+    {
+      "slug": "coda-acquisition-order-portuguese-children",
+      "title": "Closing Syllables Late: The Acquisition Order of Portuguese Codas in Children",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:41:00Z",
+      "published_long": "21 December 2026, 16:41 UTC (GMT)",
+      "abstract": "The objective of this article is to examine coda acquisition and child phonology in Portuguese speech. It asks how syllable structure and developmental order shape meaning in everyday communication. The method combines structured example analysis, acoustic measurement and perception evidence from published research. Examples such as pasta sem o s (pasta without the sibilant coda) and sol com l vocalizado (sun with a vocalised lateral) anchor the analysis. The findings show that rate, focus, phrasing and frequency condition the pattern in predictable directions. Evidence from picture naming assessments and story retelling indicates that listeners integrate several cues rather than trusting one signal. Speakers plan prosody in advance, and that planning leaves measurable traces in timing and pitch. Cues including accuracy by coda type and deletion versus substitution rates help listeners judge meaning, stance and naturalness. The contrast between an early nasalised coda and a late rhotic coda summarises the empirical picture. Therefore the conclusion is that the pattern is systematic, gradient and socially evaluated rather than accidental. The article contributes a novel framework with practical guidance for teaching, clinical assessment and voice technology. Attention to coda acquisition in Portuguese connects theory with classrooms, clinics, studios and everyday conversation.",
+      "keywords": [
+        "coda acquisition",
+        "child phonology",
+        "syllable structure",
+        "developmental order",
+        "Portuguese phonetics"
+      ],
+      "code": "2cqMqSB6bXAW"
+    },
+    {
+      "slug": "coda-l-vocalisation-portuguese-reading-spelling",
+      "title": "Final l That Sounds Like u: Reading and Spelling in Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T08:40:00Z",
+      "published_long": "21 December 2026, 08:40 UTC (GMT)",
+      "abstract": "The objective of this article is to examine reconciling written final l with its vocalised pronunciation among third graders. Its title names the problem directly: final l that sounds like u: reading and spelling in portuguese. The approach combines analysis of sal, papel, Brasil, animal and futebol, beside spellings pupils produce such as sau and papeu with classroom assessment design and a review of reading research. The central mechanism is phonology-orthography mismatch, where the spoken form hides the written consonant. Evidence reviewed here shows that small, well-targeted observations can separate genuine understanding from memorised performance. Results from the proposed tasks would be read through reading accuracy, spelling of l endings, and use of plural forms as evidence for the written l. The contribution is a novel, practical framework that links diagnosis, teaching moves and decision rules in one cycle. In conclusion, teachers should treat reconciling written final l with its vocalised pronunciation as teachable, measurable and worth explicit attention. The article therefore offers a new approach for third graders, their teachers and the specialists who support them. It also warns against one common misreading of the evidence, discussed in detail below.",
+      "keywords": [
+        "coda l",
+        "vocalisation",
+        "spelling",
+        "Portuguese",
+        "orthography"
+      ],
+      "code": "bb92JPfdUsoY"
     }
   ],
   "rejected": [
     {
-      "file": "cobrador-portuguese-salvador-bus-fare-calls.json",
+      "file": "cobrar-divida-gentle-reminder-messages-portuguese.json",
       "reasons": [
-        "abstract too similar to published 'argentine-spanish-portuguese-foz-taxi-drivers' (abstract similarity 0.61, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "abstract too similar to published 'leilao-de-gado-auctioneer-chant-rhythm-portuguese' (abstract similarity 0.83, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cobrador-portuguese-salvador-bus-fare-calls | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'argentine-spanish-portuguese-foz-taxi-drivers' (abstract similarity 0.61, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cobrar-divida-gentle-reminder-messages-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'leilao-de-gado-auctioneer-chant-rhythm-portuguese' (abstract similarity 0.83, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "coda-l-vocalisation-alto-bolsa-before-consonants.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nThis is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)\n restricted \\write18 enabled.\nentering extended mode\n(/home/runner/work/dragonfly-portuguese/dragonfly-portuguese/articles/coda-l-vocalisation-alto-bolsa-before-consonants/article.tex\nLaTeX2e <2026-11-01>\nL3 programming layer <2026-12-08>\n(/home/runner/compilador/.TinyTeX/texmf-dist/tex/latex/base/article.cls\nDocument Class: article 2026-06-04 v1.4n Standard LaTeX d; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: coda-l-vocalisation-alto-bolsa-before-consonants | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nThis is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)\n restricted \\write18 enabled.\nentering extended mode\n(/home/runner/work/dragonfly-portuguese/dragonfly-portuguese/articles/coda-l-vocalisation-alto-bolsa-before-consonants/article.tex\nLaTeX2e <2026-11-01>\nL3 programming layer <2026-12-08>\n(/home/runner/compilador/.TinyTeX/texmf-dist/tex/latex/base/article.cls\nDocument Class: article 2026-06-04 v1.4n Standard LaTeX d; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 88478,
+  "batch_inbox_bytes": 254576,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-62eIbKoe1AYl"
+    "Dragonfly-VdbV4kpDHo58",
+    "Dragonfly-agTTpUJQp3rf",
+    "Dragonfly-2cqMqSB6bXAW",
+    "Dragonfly-bb92JPfdUsoY"
   ]
 }

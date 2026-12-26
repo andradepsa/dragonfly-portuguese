@@ -1,35 +1,85 @@
 {
   "approved": [
     {
-      "slug": "school-canteen-menu-board-abbreviations-soup-day",
-      "title": "School canteen menu board abbreviations for the soup of the day",
+      "slug": "climate-terminology-ipcc-portuguese-glossary",
+      "title": "Climate Terminology in Portuguese: Translating IPCC Concepts without Losing Uncertainty",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:12:00Z",
-      "published_long": "26 December 2026, 03:12 UTC (GMT)",
-      "abstract": "The objective of this review is to examine school canteen menu board abbreviations for the soup of the day and to ask what such abbreviations must do when a queue, a chalkboard and twenty minutes for lunch meet a soup nobody can identify. The method reviews research on genre, syntax and literacy, then compares board variants against a declared scene in which pupils decide between two soups while the line presses behind them. The result is a four part standard: write the main ingredient in full, abbreviate only what the queue already knows, place allergens beside the dish they belong to, and erase yesterday board before writing today menu. Boards that abbreviate every word fail pupils even when the cook is famous, because a guessed soup is a wasted lunch. The conclusion is that the menu board is a decision genre, and abbreviation is a promise that the reader already knows. Therefore the article contributes a checkable protocol for canteen staff and teachers of public syntax.",
+      "published_at": "2026-12-21T15:00:00Z",
+      "published_long": "21 December 2026, 15:00 UTC (GMT)",
+      "abstract": "This article examines the Portuguese terminology of climate assessment reports and glossaries, a problem situated in climate policy, journalism and education in Portuguese-speaking countries. Its objective is to explain how terminologists, climate scientists and translators can handle assessment summaries, glossaries and policy briefs so that calibrated uncertainty language collapses when translated as ordinary hedging. The method combines critical review of the literature with analysis of named cases, including 'aquecimento global' and 'mudança do clima'. Keywords guiding the analysis are climate terminology, IPCC, Portuguese, each treated as a practical commitment rather than a label. Results show that failure follows recognisable patterns, notably when confidence and likelihood interchanged. Evidence from comparable practice indicates that quality improves once calibrated terms keep their defined ranges. The study therefore proposes explicit criteria, an audit routine and teaching points that small teams can adopt. Findings also demonstrate that glossaries are versioned with each report, while undocumented judgement repeatedly produces avoidable error. The conclusion is that the Portuguese terminology of climate assessment reports and glossaries deserves the same documented rigour as any safety-critical craft. This contribution should help practitioners defend decisions, help auditors test them and help teachers explain them.",
       "keywords": [
-        "menu board",
-        "abbreviations",
-        "school canteen",
-        "soup of the day",
-        "public syntax"
+        "climate terminology",
+        "IPCC",
+        "Portuguese",
+        "terminology",
+        "uncertainty"
       ],
-      "code": "XGiLkZH6LCie"
+      "code": "zyJZLLxbFjcB"
+    },
+    {
+      "slug": "clinic-appointment-reminder-message-portuguese",
+      "title": "Clinic Appointment Reminders in Portuguese: Confirmation, Preparation and No-Show Prevention",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:04:00Z",
+      "published_long": "21 December 2026, 12:04 UTC (GMT)",
+      "abstract": "The clinic appointment reminder message is examined as an everyday genre whose wording shapes decisions in the phone lock screen the day before a consultation, touching reminders, portuguese, confirmation, preparation. The objective is to identify the moves readers depend on, the risks that undermine them and the revisions that help most. The method combines genre analysis, comparison of current versions and evaluation against task completion by patients with scheduled consultations and examinations. The result shows that early, explicit treatment of patient name and clinic identity and date, hour and address separates usable versions from confusing ones. Evidence indicates that the preparation instruction buried after the address and a confirmation keyword that patients guess wrongly are the failure modes readers meet most often in practice. The conclusion recommends that issuers lead with date and preparation and accept several reply words as confirmation before attempting larger redesign of the document. This contribution extends the study of institutional genres to a text read under pressure and rarely analysed. Therefore clarity in the clinic appointment reminder message should be treated as service quality, measured by whether readers can act, verify and appeal.",
+      "keywords": [
+        "clinic",
+        "appointment",
+        "genre analysis",
+        "plain language",
+        "brazilian portuguese"
+      ],
+      "code": "CPCrxsf7o84f"
+    },
+    {
+      "slug": "clinical-anamnesis-anamnese-history-portuguese",
+      "title": "The Story Before the Test: Anamnese and the Eliciting of Symptoms in Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:10:00Z",
+      "published_long": "21 December 2026, 16:10 UTC (GMT)",
+      "abstract": "The objective of this article is to examine the anamnese as a professional genre of Brazilian Portuguese, produced in a consulting room where the diagnosis begins as a narrated story. The method is a structured move analysis of composite specimens, coding six recurrent moves, four failure patterns and the checks that the same clinician, referrals and future readers can apply before acting. Attention falls on how the clinician interviewing the patient uses formulaic openings, dated facts, named responsibilities and closing formulas to settle which hypotheses deserve examination and testing. The main result is that the anamnese succeeds or fails at its joints: identification, evidence, deadline, responsibility and signature carry consequences that elegant prose cannot repair. Examples such as “queixa principal: dor no peito há dois dias” and “tabagista, 20 maços-ano; trabalha como motorista” show how small wording choices allocate risk between the parties. The conclusion is that professional literacy in Portuguese means reading this genre against the grain, verifying each move against the decision it must support. The contribution is a reusable audit protocol for chief complaint, history and hypothesis, transferable to teaching, supervision and document redesign. Keywords mark the terrain: chief complaint, history, hypothesis, medication.",
+      "keywords": [
+        "anamnese",
+        "chief complaint",
+        "history",
+        "hypothesis",
+        "medication"
+      ],
+      "code": "2BqJXB1zAIV9"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "cleft-presupposition-foi-ana-que-portuguese.json",
+      "reasons": [
+        "title too similar to published 'cleft-sentences-e-que-focus-brazilian-portuguese' (title word overlap 67%/42%, must be under 50%; shared words: ['and', 'cleft', 'in', 'it', 'portuguese', 'sentences', 'was', 'who']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cleft-presupposition-foi-ana-que-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'cleft-sentences-e-que-focus-brazilian-portuguese' (title word overlap 67%/42%, must be under 50%; shared words: ['and', 'cleft', 'in', 'it', 'portuguese', 'sentences', 'was', 'who']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46269,
+  "batch_inbox_bytes": 172556,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-XGiLkZH6LCie"
+    "Dragonfly-zyJZLLxbFjcB",
+    "Dragonfly-CPCrxsf7o84f",
+    "Dragonfly-2BqJXB1zAIV9"
   ]
 }

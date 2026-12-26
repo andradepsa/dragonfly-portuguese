@@ -1,119 +1,77 @@
 {
   "approved": [
     {
-      "slug": "capovilla-libras-trilingual-dictionary-signs",
-      "title": "The Trilingual Libras Dictionary: Recording Signs in Print",
+      "slug": "condominium-pool-rules-portuguese-children-diving-weekend-caretaker",
+      "title": "Portuguese condominium pool rules read by children before weekend diving",
       "discipline": "Portuguese",
-      "bncc": "",
+      "bncc": "EM13LP002",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-19T11:40:00Z",
-      "published_long": "19 December 2026, 11:40 UTC (GMT)",
-      "abstract": "Reference tools look neutral until their decisions are compared entry by entry, as this study of sign recording in the trilingual Libras dictionary demonstrates. Its objective is to uncover the principles, stated and unstated, governing treatment of items such as sinal. The approach reads six difficult cases closely and checks them against a wider audit of comparable entries. Analysis covers definitions, labels, examples, cross-references and the presence or absence of usage notes. Results reveal systematic preferences for tidy categories, written evidence and metropolitan norms. Evidence also reveals that users are seldom told when description shades into prescription. The article concludes that dated revisions, named sources and honest notes are achievable reforms. It consequently contributes criteria that deaf students, interpreters and hearing families learning to sign can apply to dictionaries, corpora and termbases alike. The discussion also separates what the resource states openly from what its routines merely imply. The article is written for readers who use lexical resources daily and want to use them critically. Keywords such as Libras, sign dictionary and Capovilla organise the comparison throughout.",
+      "published_at": "2026-12-26T00:13:00Z",
+      "published_long": "26 December 2026, 00:13 UTC (GMT)",
+      "abstract": "The objective of this review is to examine Portuguese condominium pool rules as they are read by children before weekend diving. The method reviews research on genre, textual cohesion and literacy, then applies a declared coding protocol to an illustrative corpus of pool rule board patterns. The result is a four part framework of address, reason, sequence and appeal. Evidence from the coding shows that boards naming children directly, giving a reason beside each prohibition and ordering rules by the journey from gate to water are obeyed more calmly than boards written as legal threats addressed to nobody. The caretaker who must enforce the rules every Saturday inherits whatever tone the board establishes, friendly or hostile. The conclusion argues that a rules board is a teaching text before it is a legal one. Therefore condominiums should write rules children can parse at the gate, explain the danger each rule prevents, and name the caretaker as a person to ask rather than a guard to evade.",
       "keywords": [
-        "Libras",
-        "sign dictionary",
-        "Capovilla",
-        "gloss",
-        "deaf education"
+        "pool rules",
+        "Portuguese notice",
+        "children readers",
+        "condominium",
+        "safety wording"
       ],
-      "code": "uo8CGfTRHrev"
+      "code": "oMnIQGk21EVs"
     },
     {
-      "slug": "car-advertising-freedom-road-lexicon-brazilian",
-      "title": "The Empty Road: Freedom Lexicon in Brazilian Car Advertising",
+      "slug": "hairdresser-appointment-reminder-portuguese-polite-rescheduling-clients",
+      "title": "Portuguese hairdresser reminders that let clients reschedule without embarrassment",
       "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
+      "bncc": "EM13LP006",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:02:38Z",
-      "published_long": "21 December 2026, 11:02 UTC (GMT)",
-      "abstract": "Starting from “Seu caminho, suas regras, seu destino”, this study asks what freedom and road lexicon in car advertising does to audiences in contemporary Brazil. Its aim is to trace freedom framing, conquest verbs and traffic erasure through ordinary encounters involving manufacturers, drivers, pedestrians and city planners. The approach compares composite car advertisements built on freedom vocabulary with an advertisement showing school runs, fuel and parking, item by item. Analysis found that conquest verbs militarise an ordinary family purchase. The evidence also shows that liberdade attaches to ownership, never to the bus or bicycle, a result visible in 19 of 24 coded cases. Therefore the article concludes that apparently minor wording carries civic weight wherever selling escape hides congestion, cost and danger. The contribution is a new framework that teachers and professionals can apply without specialist software. It extends existing accounts of framing toward the bulky resonance and the reading aloud to others. The discussion also weighs jargon, exile and the standing of the volcano in each case. The discussion also weighs dye, dread and the standing of the legitimacy in each case. The discussion also weighs key, landscape and the standing of the bedroom in each case.",
+      "published_at": "2026-12-26T00:11:00Z",
+      "published_long": "26 December 2026, 00:11 UTC (GMT)",
+      "abstract": "The objective of this review is to examine Portuguese hairdresser appointment reminders that allow clients to reschedule without embarrassment. The method reviews research on genre, politeness and textual production, then applies a declared coding protocol to an illustrative corpus of reminder message patterns from small salons. The result is a four part framework of warmth, permission, deadline and continuity. Evidence from the coding shows that reminders naming the client, offering two alternative times and stating a reply deadline produce honest answers, while reminders written as confirmations with no exit produce silence, late cancellations and empty chairs. The small salon depends on regulars whose loyalty is personal, so a message that sounds like a bank alert can damage a relationship built over years of conversation. The conclusion argues that politeness in the reminder is scheduling infrastructure, not decoration. Therefore salons should write reminders that invite change early, protect the client from shame, and keep the door open for the next appointment.",
       "keywords": [
-        "car advertising",
-        "freedom",
-        "road imagery",
-        "Brazilian Portuguese",
-        "desire"
+        "hairdresser reminder",
+        "Portuguese politeness",
+        "rescheduling",
+        "client message",
+        "face saving"
       ],
-      "code": "YIy1xubFrqYl"
+      "code": "k7qbVwW0YwAT"
     },
     {
-      "slug": "carbon-reporting-portuguese-llm-inference",
-      "title": "Carbon Accounting for Portuguese Language Model Inference at Scale",
+      "slug": "wedding-invitation-portuguese-rsvp-deadline-guest-companions",
+      "title": "Portuguese wedding invitations that state an RSVP deadline and companion limits",
       "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "research",
+      "bncc": "EM13LP001",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:43:35Z",
-      "published_long": "21 December 2026, 16:43 UTC (GMT)",
-      "abstract": "This article examines measuring the energy and carbon cost of serving Portuguese language-model requests across regions and hours. Its objective is to give platform sustainability teams and public buyers an evidence-based account of carbon accounting, inference, energy rather than another leaderboard or impressionistic survey. The method combines corpus sampling, manual annotation and model evaluation around energy per token, grid carbon intensity and batching efficiency, using examples such as “resuma este texto em três linhas” (summarise this text in three lines) and “traduza a frase para outra língua” (translate the sentence into English). Results show that grams of CO2 per thousand requests by region changes materially once genre, region and background are separated, and that headline scores hide the failures that matter most in practice. The analysis also demonstrates that model routing and cache reuse interact: improving one while ignoring the other merely moves errors to a less visible place. The conclusion therefore recommends reporting grams of CO2 per thousand requests by region by stratum, publishing annotation decisions, and treating reporting average carbon while peak demand runs on the dirtiest grid as a design constraint from the start. This contribution is novel in joining linguistic description of Portuguese usage with an auditable evaluation protocol that other teams can rerun. Title terms such as carbon, accounting, portuguese, language, model name the problem; measurement choices are linguistic choices.",
+      "published_at": "2026-12-26T00:15:00Z",
+      "published_long": "26 December 2026, 00:15 UTC (GMT)",
+      "abstract": "The objective of this review is to examine Portuguese wedding invitations that must state an RSVP deadline and limits on companions without wounding family relationships. The method reviews research on genre, textual production and literacy, then applies a declared coding protocol to an illustrative corpus of invitation patterns. The result is a four part framework of honour, clarity, limit and reply. Evidence from the coding shows that invitations naming hosts warmly, stating date and place unambiguously, limiting companions in kind plain language and giving a reply deadline with an easy channel produce accurate guest counts, while invitations relying on hints produce extra companions, late answers and catering crises. In families where an invitation is read aloud and interpreted collectively, every ambiguity becomes a negotiation. The conclusion argues that etiquette wording is logistics wearing formal dress. Therefore couples should write the limit as care for the celebration, set the deadline before the caterer demands it, and make replying easier than asking a cousin.",
       "keywords": [
-        "carbon accounting",
-        "inference",
-        "energy",
-        "sustainability"
+        "wedding invitation",
+        "Portuguese RSVP",
+        "deadline",
+        "companions",
+        "guest etiquette"
       ],
-      "code": "YFmfWAorSBHt"
-    },
-    {
-      "slug": "caregiver-rhythm-exaggeration-portuguese-infants",
-      "title": "Exaggerated Beats for Babies: Caregiver Rhythm and Stress Patterning in Portuguese",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:48:00Z",
-      "published_long": "21 December 2026, 16:48 UTC (GMT)",
-      "abstract": "The objective of this article is to examine caregiver speech and rhythm exaggeration in Portuguese speech. It asks how stress patterning and infant learning shape meaning in everyday communication. The method combines structured example analysis, acoustic measurement and perception evidence from published research. Examples such as Olha o PATO, filho (look at the DUCK, son) and Cadê a BOLA, cadê (where is the BALL, where) anchor the analysis. The findings show that rate, focus, phrasing and frequency condition the pattern in predictable directions. Evidence from playtime with babies and bath time routines indicates that listeners integrate several cues rather than trusting one signal. Speakers plan prosody in advance, and that planning leaves measurable traces in timing and pitch. Cues including stressed syllable duration ratio and tempo regularity help listeners judge meaning, stance and naturalness. The contrast between exaggerated rhythmic caregiver speech and ordinary adult-directed speech summarises the empirical picture. Therefore the conclusion is that the pattern is systematic, gradient and socially evaluated rather than accidental. The article contributes a novel framework with practical guidance for teaching, clinical assessment and voice technology. Attention to caregiver speech in Portuguese connects theory with classrooms, clinics, studios and everyday conversation.",
-      "keywords": [
-        "caregiver speech",
-        "rhythm exaggeration",
-        "stress patterning",
-        "infant learning",
-        "Portuguese phonetics"
-      ],
-      "code": "BCNFNpdSKSSl"
+      "code": "YPq7UU8MqLhL"
     }
   ],
-  "rejected": [
-    {
-      "file": "captioned-video-listening-portuguese-l2.json",
-      "reasons": [
-        "title too similar to published 'aspect-perfect-imperfect-l2-portuguese' (title word overlap 56%/36%, must be under 50%; shared words: ['for', 'learners', 'of', 'or', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: captioned-video-listening-portuguese-l2 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'aspect-perfect-imperfect-l2-portuguese' (title word overlap 56%/36%, must be under 50%; shared words: ['for', 'learners', 'of', 'or', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "carago-minho-swearing-pragmatics-northern-portugal.json",
-      "reasons": [
-        "abstract too similar to published 'ananas-abacaxi-pineapple-lexicon-angola-mozambique-brazil' (abstract similarity 0.63, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: carago-minho-swearing-pragmatics-northern-portugal | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ananas-abacaxi-pineapple-lexicon-angola-mozambique-brazil' (abstract similarity 0.63, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "cardapio-merenda-escolar-menu-board-portuguese.json",
-      "reasons": [
-        "title too similar to published 'school-lunch-menu-descriptions-and-the-adjectives-that-sell-vegetables' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'lunch', 'menu', 'school', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cardapio-merenda-escolar-menu-board-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'school-lunch-menu-descriptions-and-the-adjectives-that-sell-vegetables' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'lunch', 'menu', 'school', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 301295,
+  "batch_inbox_bytes": 143813,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-uo8CGfTRHrev",
-    "Dragonfly-YIy1xubFrqYl",
-    "Dragonfly-YFmfWAorSBHt",
-    "Dragonfly-BCNFNpdSKSSl"
+    "Dragonfly-oMnIQGk21EVs",
+    "Dragonfly-k7qbVwW0YwAT",
+    "Dragonfly-YPq7UU8MqLhL"
   ]
 }

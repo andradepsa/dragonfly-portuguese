@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "cemetery-flower-seller-price-tags-all-souls-visitors",
-      "title": "Cemetery flower seller price tags written for All Souls visitors",
+      "slug": "funeral-wreath-ribbons-short-farewell-phrases",
+      "title": "Funeral wreath ribbons carrying short farewell phrases",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:06:00Z",
-      "published_long": "26 December 2026, 03:06 UTC (GMT)",
-      "abstract": "The objective of this review is to examine cemetery flower seller price tags written for All Souls visitors and to ask what such tags must do when grief, heat, crowds and cash meet at a cemetery gate. The method reviews research on genre, literacy and textual production, then compares tag variants against a declared scene in which families choose bouquets while a queue presses behind them. The result is a four part standard: state the price in numerals large enough for wet eyes, name the flower beside its cost, separate the price of the bouquet from the price of the vase, and repeat the same figure on the wrapping paper. Tags that hide prices until the seller is asked fail visitors even when the flowers are fresh, because asking aloud turns mourning into bargaining. The conclusion is that the price tag at the cemetery gate is a dignity genre, and clarity there is a form of respect. Therefore the article contributes a checkable protocol for vendors, municipalities and teachers of public writing.",
+      "published_at": "2026-12-26T03:08:00Z",
+      "published_long": "26 December 2026, 03:08 UTC (GMT)",
+      "abstract": "The objective of this review is to examine funeral wreath ribbons carrying short farewell phrases and to ask what such phrases must do when a family, a florist and a printing deadline compose grief in a dozen words. The method reviews research on genre, expressive language and literacy, then compares ribbon variants against a declared scene in which relatives dictate a phrase by telephone an hour before the service. The result is a four part standard: name the relationship before the sentiment, keep the verb in a tense the family can bear, print the senders where mourners can find them, and leave white space around every word. Ribbons crowded with borrowed poetry fail the family even when they are beautiful, because nobody at the graveside can tell who sent the flowers. The conclusion is that the ribbon phrase is a signature genre, and its brevity must carry identity before emotion. Therefore the article contributes a checkable protocol for florists, funeral homes and teachers of expressive writing.",
       "keywords": [
-        "price tags",
-        "flower seller",
-        "cemetery gate",
-        "all souls",
-        "public writing"
+        "wreath ribbons",
+        "farewell phrases",
+        "funeral writing",
+        "expressive choices",
+        "mourning"
       ],
-      "code": "unJGyiShgEYN"
+      "code": "SbHinsw64ue1"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45687,
+  "batch_inbox_bytes": 46573,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-unJGyiShgEYN"
+    "Dragonfly-SbHinsw64ue1"
   ]
 }

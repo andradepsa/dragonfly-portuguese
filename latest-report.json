@@ -1,90 +1,85 @@
 {
   "approved": [
     {
-      "slug": "clinical-discharge-deidentification-portuguese-notes",
-      "title": "De-Identifying Portuguese Clinical Discharge Summaries Without Destroying Meaning",
+      "slug": "clitic-climbing-vou-te-dizer-portuguese",
+      "title": "Clitic Climbing in Vou Te Dizer and Auxiliary Constructions",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:16:33Z",
-      "published_long": "21 December 2026, 17:16 UTC (GMT)",
-      "abstract": "This article examines how to remove identifiers from Portuguese discharge summaries while preserving diagnoses, dosages and temporal sequence. Its objective is to give hospital data stewards and clinical researchers an evidence-based account of de-identification, clinical notes, privacy rather than another leaderboard or impressionistic survey. The method combines corpus sampling, manual annotation and model evaluation around direct identifiers, quasi-identifiers and rare disease leakage, using examples such as “paciente de sessenta e dois anos” (a sixty-two-year-old patient) and “alta hospitalar com retorno em sete dias” (hospital discharge with return in seven days). Results show that identifier recall and clinical utility retention changes materially once genre, region and background are separated, and that headline scores hide the failures that matter most in practice. The analysis also demonstrates that date shifting and surrogate replacement interact: improving one while ignoring the other merely moves errors to a less visible place. The conclusion therefore recommends reporting identifier recall and clinical utility retention by stratum, publishing annotation decisions, and treating publishing a rare case whose story identifies the patient anyway as a design constraint from the start. This contribution is novel in joining linguistic description of Portuguese usage with an auditable evaluation protocol that other teams can rerun. Title terms such as de-identifying, portuguese, clinical, discharge, summaries name the problem; measurement choices are linguistic choices.",
-      "keywords": [
-        "de-identification",
-        "clinical notes",
-        "privacy",
-        "discharge summaries"
-      ],
-      "code": "UAc0hjnZVA1t"
-    },
-    {
-      "slug": "clitic-allomorphs-lo-la-after-r-s-z-faze-lo",
-      "title": "Fazê-lo, Fi-lo, Dizê-la, Amá-lo: Clitic Allomorphs lo and la After r, s and z",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "This article examines clitic allomorphs lo and la after verb endings, through forms such as fazê-lo (to do it), fi-lo (I did it) and dizê-la (to say it). Its purpose is to connect clitics to the genres where speakers actually deploy it. The approach pairs 12 exemplars with three controlled contrasts and explicit productivity tests. The analysis found analogy extending the pattern while established rivals block many coinages. Genre comparison shows the same form shifting from neutral label to stance marker. Central pô-lo and peripheral dá-lo bracket the variation the article explains. Children's overapplications and adults' jokes both reveal the productivity speakers perceive. The journey from amá-lo to dá-lo maps centre, periphery and the paths between them. Findings reveal central members behaving predictably while peripheral members lean on memory and context. The purpose is a description of clitics that learners, editors and theorists can each put to work. Regional preferences and age grading show the pattern still moving under speakers' feet. Forms such as pô-lo (to put it) and dá-lo (to give it) illustrate the central and peripheral zones of the pattern. Therefore this study contributes diagnostics that make the pattern visible to non-specialists.",
-      "keywords": [
-        "clitics",
-        "allomorphy",
-        "phonology",
-        "orthography",
-        "formal register"
-      ],
-      "code": "33Yy34MMKAJd"
-    },
-    {
-      "slug": "clitic-climbing-quero-ve-lo-portuguese",
-      "title": "Quero Vê-lo: Clitic Placement in Verb Periphrases",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T14:15:20Z",
-      "published_long": "21 December 2026, 14:15 UTC (GMT)",
-      "abstract": "This article examines clitic placement inside modal and aspectual verb periphrases in Brazilian Portuguese and asks why closely related clauses receive different judgements. Its objective is to explain the clitic attached to the infinitive against placement before the whole periphrasis through structure, meaning and register. The method compares minimal pairs such as 'Quero vê-lo amanhã' and 'Quero o ver amanhã' across conversation, writing, teaching and editing. The results show that restructuring verbs can form a single predicate domain with their infinitive, while social evaluation explains why one variant is corrected more often than the other. Evidence from borderline examples also reveals where the pattern stops and a neighbouring construction begins. The conclusion is that the alternation is systematic rather than careless. That conclusion contributes a practical framework for teachers, editors and examiners who must judge real usage. Keywords in the title, including quero and vê-lo and clitic, name the exact site where grammar and social meaning meet. The analysis further connects semantic interpretation with register choice in everyday clause production. The analysis further connects agreement control with register choice in everyday clause production.",
+      "published_at": "2026-12-21T17:46:00Z",
+      "published_long": "21 December 2026, 17:46 UTC (GMT)",
+      "abstract": "This article examines clitic climbing dizer auxiliary constructions through the lens of clitic climbing from an infinitive to a preceding auxiliary or modal verb. The objective is to explain how the construction works in spoken Brazilian Portuguese, messaging, and informal narration and why it matters for journalists on deadline. The method combines attested examples, minimal-pair comparison with enclisis on the infinitive, as in vou dizer-te, in formal European style, and a repeatable diagnostic procedure. Analysis shows the pattern operating as a restructuring effect in which auxiliary and infinitive behave as one verbal complex, with effects on climbing, auxiliary and restructuring. Evidence from “Ela quer me ajudar na mudança” (she wants to help me with the move) demonstrates that small formal choices carry clear interpretive consequences. Results also challenge the misconception that insisting the clitic belongs only to the verb that semantically selects it, replacing it with a genre-sensitive account. The study contributes a novel, classroom-ready description linking clause structure, discourse context and register choice. Therefore teachers, editors and learners gain a practical tool for reading and revising Portuguese sentences with confidence.",
       "keywords": [
         "clitic climbing",
-        "periphrasis",
-        "pronoun placement",
-        "restructuring"
+        "auxiliary verb",
+        "object pronoun",
+        "spoken syntax",
+        "infinitive"
       ],
-      "code": "qckNtbQBNvLB"
+      "code": "jkPQsCyGVu3w"
+    },
+    {
+      "slug": "clitic-placement-school-writing",
+      "title": "Me Diga or Diga-me: Clitic Placement Between Speech and School Writing",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:12:00Z",
+      "published_long": "21 December 2026, 17:12 UTC (GMT)",
+      "abstract": "This article examines clitic pronoun placement in school writing in pronoun teaching in Brazilian classrooms, where students write as they speak and meet a rule described for another variety. Its objective is to distinguish proclisis typical of Brazilian speech from enclisis prescribed in conservative formal prose and to explain the consequences for learners and teachers. The approach combines literature review, artefact audit and a bounded classroom pilot design centred on rewriting dialogues for a formal report and a chat message. The example “me entrega o caderno, por favor” (hand me the notebook, please) anchors the analysis whenever abstraction threatens to drift from practice. Findings from the reviewed evidence show that hidden criteria, not learner effort alone, drive many avoidable errors. The study therefore proposes register-aware correction instead of blanket penalties as a check on whether scores and corrections mean what institutions claim. Results are interpreted through validity, equity, workload and transfer rather than through score gains alone. The contribution is an original, feasible framework that departments can pilot without exotic technology or extra staffing. In conclusion, treating clitic pronoun placement in school writing as a design problem contributes to fairer teaching, clearer feedback and more defensible assessment.",
+      "keywords": [
+        "clitic pronoun placement in school writing",
+        "school grammar",
+        "language variation",
+        "formal writing",
+        "pronoun teaching"
+      ],
+      "code": "NFsz0QaCwlbZ"
+    },
+    {
+      "slug": "clitic-pronouns-l2-portuguese-placement",
+      "title": "Me Dá, Dá-Me, Para Mim: Clitic Placement for Learners of Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T14:40:00Z",
+      "published_long": "21 December 2026, 14:40 UTC (GMT)",
+      "abstract": "How should support for clitic pronouns be designed for learners moving between Brazilian and European Portuguese? That practical question drives this article, whose objective is to connect evidence about object clitic placement and alternatives to decisions in courses, exchanges and reading across Atlantic varieties. The method is a structured synthesis of empirical studies, complemented by close reading of six glossed composite examples. Analysis through variety norms, register layering and processing load yields a consistent finding, meaningful interaction inside supportive relationships outperforms isolated drill or correction. A second finding rejects the notion that one placement is correct Portuguese and the other is error. One concrete implication is that listening tasks that make weak clitics audible through transcripts, a step illustrated by the example “Vi ele ontem, na fala brasileira” (I saw him yesterday, in Brazilian speech), where tonic ele replaces o clitic in vernacular usage. In conclusion, the article contributes assessment and teaching principles, plus priorities for future research on clitic pronouns in Portuguese-speaking settings. The discussion closes with research priorities and a practical agenda for supporting clitic pronouns without stigma or waste, grounded in observable behaviour in courses, exchanges and reading across Atlantic varieties.",
+      "keywords": [
+        "clitic pronouns",
+        "word order",
+        "Brazilian Portuguese",
+        "European Portuguese",
+        "Portuguese L2"
+      ],
+      "code": "rKZ3ud46JD7d"
     }
   ],
   "rejected": [
     {
-      "file": "clinical-nlp-portuguese-negation-medical-notes.json",
+      "file": "clitic-prosodization-me-te-se-brazilian-portuguese.json",
       "reasons": [
-        "title too similar to published 'modalization-uncertainty-portuguese-weather-forecasts' (title word overlap 57%/40%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'uncertainty']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xca in position 13226: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: clinical-nlp-portuguese-negation-medical-notes | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'modalization-uncertainty-portuguese-weather-forecasts' (title word overlap 57%/40%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'uncertainty']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "clipboard-wind-streetlight-signatures-pavement.json",
-      "reasons": [
-        "abstract too similar to published 'anote-protocolo-ouvidoria-digits-existence' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: clipboard-wind-streetlight-signatures-pavement | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'anote-protocolo-ouvidoria-digits-existence' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: clitic-prosodization-me-te-se-brazilian-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xca in position 13226: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 221192,
+  "batch_inbox_bytes": 179777,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-UAc0hjnZVA1t",
-    "Dragonfly-33Yy34MMKAJd",
-    "Dragonfly-qckNtbQBNvLB"
+    "Dragonfly-jkPQsCyGVu3w",
+    "Dragonfly-NFsz0QaCwlbZ",
+    "Dragonfly-rKZ3ud46JD7d"
   ]
 }

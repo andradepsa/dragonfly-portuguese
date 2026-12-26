@@ -1,0 +1,228 @@
+{
+  "abstract": "Objective: this study examines the diminutive suffix -inho and -inha in Brazilian Portuguese requests, offers, evaluations and family talk. The aim is to explain when the suffix signals small size, when it carries affection, and when it softens a demand or a criticism. The method codes twenty-four constructed scenes by object size, relationship, speech act, intonation cue and the availability of a plain alternative form. The analysis compares literal readings with pragmatic readings across cafés, homes, clinics, classrooms and workplaces. Results show that size is only one cue among several, and often the weakest one. Affection dominated with children, partners and familiar food, mitigation dominated in requests and complaints, and irony appeared when praise was paired with a visibly poor result. The findings also show that removing the suffix rarely changes truth conditions, yet it regularly changes politeness, warmth and perceived distance. Therefore, the conclusion is that -inho should be taught as a pragmatic choice about relationship and force, not merely as a marker of physical smallness. This contribution extends Portuguese teaching by joining morphology, speech-act analysis and listener judgment in one replicable scene-coding design.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Morphology",
+    "Pragmatics",
+    "Sociolinguistic variation"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the scene set, coded the examples, analysed the contrasts, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "The coding scheme, scene design, and sample counts are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants were recruited; all scenes are constructed examples created for analysis and teaching.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "PresentedWeight = ActualWeight - 0.40*Intimacy - 0.35*MitigationNeed + 0.30*VisibleMismatch"
+  ],
+  "keywords": [
+    "diminutive",
+    "-inho",
+    "mitigation",
+    "affection",
+    "pragmatics",
+    "Brazilian Portuguese"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:18:42Z",
+  "references": [
+    {
+      "authors": "Dressler, Wolfgang U.; Merlini Barbaresi, Lavinia",
+      "database": "worldcat",
+      "source": "Mouton de Gruyter",
+      "source_site": "worldcat.org",
+      "title": "Morphopragmatics: Diminutives and Intensifiers in Italian, German, and Other Languages",
+      "url": "https://search.worldcat.org/search?q=ti%3AMorphopragmatics+Diminutives+and+Intensifiers+in+Italian+German+and+Other+Languages",
+      "year": 1994
+    },
+    {
+      "authors": "Jurafsky, Daniel",
+      "database": "worldcat",
+      "source": "Language",
+      "source_site": "worldcat.org",
+      "title": "Universal tendencies in the semantics of the diminutive",
+      "url": "https://search.worldcat.org/search?q=ti%3AUniversal+tendencies+in+the+semantics+of+the+diminutive",
+      "year": 1996
+    },
+    {
+      "authors": "Wierzbicka, Anna",
+      "database": "worldcat",
+      "source": "Oxford University Press",
+      "source_site": "worldcat.org",
+      "title": "Semantics, Culture, and Cognition: Universal Human Concepts in Culture-Specific Configurations",
+      "url": "https://search.worldcat.org/search?q=ti%3ASemantics+Culture+and+Cognition+Universal+Human+Concepts+in+Culture-Specific+Configurations",
+      "year": 1992
+    },
+    {
+      "authors": "Bagno, Marcos",
+      "database": "worldcat",
+      "source": "Parábola Editorial",
+      "source_site": "worldcat.org",
+      "title": "Gramática pedagógica do português brasileiro",
+      "url": "https://search.worldcat.org/search?q=ti%3AGramática+pedagógica+do+português+brasileiro",
+      "year": 2011
+    },
+    {
+      "authors": "Perini, Mário A.",
+      "database": "worldcat",
+      "source": "Parábola Editorial",
+      "source_site": "worldcat.org",
+      "title": "Gramática do português brasileiro",
+      "url": "https://search.worldcat.org/search?q=ti%3AGramática+do+português+brasileiro",
+      "year": 2010
+    },
+    {
+      "authors": "Castilho, Ataliba T. de",
+      "database": "worldcat",
+      "source": "Editora Contexto",
+      "source_site": "worldcat.org",
+      "title": "Nova gramática do português brasileiro",
+      "url": "https://search.worldcat.org/search?q=ti%3ANova+gramática+do+português+brasileiro",
+      "year": 2010
+    },
+    {
+      "authors": "Holmes, Janet; Wilson, Nick",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "tandfonline.com",
+      "title": "An Introduction to Sociolinguistics",
+      "url": "https://search.worldcat.org/search?q=ti%3AAn+Introduction+to+Sociolinguistics",
+      "year": 2017
+    },
+    {
+      "authors": "Meyerhoff, Miriam",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "tandfonline.com",
+      "title": "Introducing Sociolinguistics",
+      "url": "https://search.worldcat.org/search?q=ti%3AIntroducing+Sociolinguistics",
+      "year": 2018
+    },
+    {
+      "authors": "Noveck, Ira A.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "cambridge.org",
+      "title": "Experimental Pragmatics: The Making of a Cognitive Science",
+      "url": "https://search.worldcat.org/search?q=ti%3AExperimental+Pragmatics+The+Making+of+a+Cognitive+Science",
+      "year": 2018
+    },
+    {
+      "authors": "Azeredo, José Carlos de",
+      "database": "worldcat",
+      "source": "Publifolha",
+      "source_site": "worldcat.org",
+      "title": "Gramática Houaiss da língua portuguesa",
+      "url": "https://search.worldcat.org/search?q=ti%3AGramática+Houaiss+da+língua+portuguesa",
+      "year": 2008
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A customer steps to a bakery counter in the city and asks for um cafezinho. The cup that arrives may be the standard cup. Nothing about its volume is unusually small. Nobody in the queue feels deceived. The suffix has done social work rather than measuring work. It frames the request as light, familiar and easy to grant. Replace it with um café and the order stays clear. Yet the voice becomes a little more neutral, sometimes a little more abrupt. That small shift is the problem examined in this paper. How does one suffix move between size, affection, politeness and irony without confusing competent speakers?\n\nThe question matters because textbooks often introduce -inho as a simple sign of smallness. A casa becomes casinha, a dog becomes cachorrinho, and the learner files the form under size. Real talk refuses that tidy box. A mother calls a tall teenager meu filhinho. A nurse says só uma picadinha before an injection that is not tiny in any comforting sense. A manager asks for um minutinho and then keeps a team waiting for twenty minutes. A friend tastes a disappointing soup and calls it um caldinho, with a smile that turns praise into teasing. Each case is ordinary. Each case breaks a size-only rule.\n\nThe gap is therefore both descriptive and pedagogical. Learners who translate every diminutive as little will misread tone in precisely the scenes where tone decides success. They may hear condescension where warmth was intended. They may produce a bare request where a softened request was expected. They may miss the warning inside a mitigated complaint, such as o preço tá meio carinho, where the suffix cushions a judgment that still lands. Morphopragmatics treats such choices as meaningful action, not decoration added after meaning is complete [1].\n\nThis study asks three linked questions. First, which scene features push listeners toward a size reading rather than an affection or mitigation reading? Second, when does the same suffix turn ironic or even belittling? Third, what should a teacher make visible so that students can choose the form deliberately instead of copying it blindly? The objective is not to list every diminutive word in Portuguese. Some forms are lexicalised, some are playful inventions, and some belong to fixed expressions. The objective is to model the judgment that listeners make in context.\n\nThe contribution is a scene-coding framework that separates object size from relationship, speech act and expected cost. That separation is novel for classroom use because it refuses to ask only what the noun denotes. It asks what the speaker is doing to the listener. A request imposes. An offer gives. A complaint accuses. A compliment evaluates. The suffix behaves differently inside each act, even when the noun stays constant. Um bolinho offered by a grandmother, requested by a child and criticised by a baker are three different social objects.\n\nThe argument developed below is that -inho lowers perceived weight. Sometimes the weight is physical, as with a small chair. Sometimes the weight is emotional, as with a beloved child who is no longer small. Sometimes the weight is interactional, as with a favour presented as almost nothing. Irony arises when the lowered presentation clashes too openly with visible reality. That single mechanism, presented weight, explains more scenes than size alone and gives teachers a question students can actually apply: what is being made lighter here?\n\nEveryday Brazilian talk supplies further evidence that listeners compute weight rather than dimension. A receptionist says só um segundinho while opening a file that will take a minute to load. A neighbour asks for uma ajudinha with a sofa that needs four arms. A child promises já vou, só mais um joguinho, and the negotiation concerns time, not the size of the game. In each scene the diminutive acknowledges that something is being asked of another person. It also frames compliance as easy. Refusal then feels heavier than the request presented itself to be. That asymmetry is the social engine of mitigation. Speakers know it, listeners know it, and both sides usually play along because the acknowledgement itself is courteous.\n\nThe same engine explains why diminutives cluster around money, pain and delay. Tá um pouquinho acima do orçamento softens a price increase. Vai doer só um pouquinho prepares a patient. Atrasou um pouquinho confesses lateness while shrinking it. None of these phrases measures precisely. Each one manages the listener's reaction before the fact fully lands. A learner who hears only smallness will underestimate the confession, the warning and the bill. A learner who hears presented weight will ask the right follow-up question: how much, how long, how bad? That question is comprehension in action.\n\nThere is also a historical intuition behind the pattern. Small things are easier to hold, easier to forgive and easier to love. Languages repeatedly borrow that intuition for social purposes. Portuguese has developed the borrowing with unusual productivity, attaching -inho to nouns, adjectives, adverbs and even names. Rapidinho, pertinho, cedinho and devagarinho show the suffix escaping the noun phrase entirely. A size rule cannot explain devagarinho, because slowness has no physical dimension to shrink. A weight rule can: the manner is presented as gentle, careful and unthreatening.\n\nIn a pharmacy, a customer asks for um remedinho para dor de cabeça. The pharmacist does not search for a smaller box. The request presents the ailment as minor and the solution as simple. If the pain were severe, the customer might abandon the diminutive and describe symptoms directly. Severity withdraws lightness, and that withdrawal is informative. Speakers calibrate the suffix to the seriousness they wish to claim. Too much lightness in a serious scene sounds dismissive. Too little in a friendly scene sounds cold. Competence lies in calibration, and calibration can be taught through contrasting scenes that vary pain, price, delay and intimacy one feature at a time.\n\nChildren learn this calibration early. They hear que gracinha, dorme um pouquinho and só mais uma colherzinha at the table. They also hear adults drop the suffix when giving a firm instruction. The contrast teaches stance before grammar terminology arrives. School instruction that later reduces -inho to smallness contradicts lived experience. Students know the suffix does more. A framework naming affection, mitigation and presented weight validates that knowledge and refines it into analysis."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Diminutives have long attracted attention because they sit at the border of grammar and feeling. Morphopragmatics argues that diminutive morphology can perform speech-act work, modifying force, stance and the relationship between speaker and hearer [1]. On that view, cafezinho is not a noun plus a comment about millilitres. It is a way of staging the request. The speaker presents the desired object as modest and the imposition as small. The hearer is invited to comply inside a friendly frame.\n\nA cross-linguistic account reaches a compatible conclusion from semantics. Diminutive meanings cluster around smallness, childishness, affection, contempt and approximation, with historical paths linking one sense to another [2]. The child link is crucial. Children are small, but they are also loved, protected and addressed with tenderness. Once a form evokes the child frame, affection can survive long after literal size disappears. Meu velhinho said to an elderly father carries care, not a measurement. The suffix borrows the emotional posture of speaking to someone cherished and vulnerable.\n\nCultural semantics adds that diminutives encode attitudes that speakers treat as obvious inside a community [3]. Brazilian service talk offers a clear example. Um momentinho, só um instantinho and já te atendo form a routine of reassurance. The words promise brevity. Everyone knows the wait may grow. The point is not deception in a simple sense. The point is to acknowledge the customer's time while asking for patience. The diminutive recognises a cost and shrinks its presented size at the same moment.\n\nBrazilian grammars written from usage describe a language in which spoken norms and written norms interact without one simply cancelling the other [4]. That perspective helps here because -inho is frequent in speech yet fully available in writing. A novelist uses it for intimacy. A columnist uses it for irony. An official notice rarely uses it, because the institutional voice avoids presenting itself as intimate. Register therefore matters. The suffix can signal closeness in a family message and unprofessional familiarity in a formal report.\n\nDescriptive grammar also reminds us that derivation creates new lexical items with their own habits [5]. Not every -inho form is produced fresh by rule. Carrinho can mean a shopping cart or a toy car. Joguinho can name a casual game. Rapidinho works as an adverb meaning quickly or briefly. Speakers store many such forms whole. A teaching model must distinguish productive choice from stored vocabulary, or students will analyse a fixed word as if the speaker had just decided to be affectionate.\n\nA fuller grammar of Brazilian Portuguese places morphology inside discourse, where forms gain value from position, genre and interlocutor [6]. That placement explains why the same suffix can warm one scene and wound another. Chamar um colega de espertinho is rarely praise. The diminutive shrinks the person's claimed cleverness. It suggests trickery rather than intelligence. Likewise, um probleminha announced by a technician may reassure, while the same phrase from a landlord who has ignored a leak for months sounds evasive. Context decides whether lightness is kindness or avoidance.\n\nSpeech-act thinking clarifies the mechanism. Requests threaten the hearer's freedom to refuse. Complaints threaten the hearer's face. Offers can create obligation. Diminutives mitigate by presenting the act as smaller than it might appear. Só uma perguntinha lowers the expected burden before the question arrives. The question may still be hard. The preface buys goodwill. Listeners understand the strategy and usually accept it, because acknowledging imposition is itself polite.\n\nAffection works through a related lowering of distance. Names, kin terms and beloved objects receive the suffix to mark inclusion in an intimate circle. Vovozinha, mãezinha and casinha do interior do not primarily report dimensions. They place the referent inside a protected emotional space. The opposite effect, belittling, places the referent below the speaker. Power decides which direction listeners hear. A boss calling an adult employee menininha in a meeting is not heard as tender. Hierarchy turns the child frame into a demotion.\n\nIrony needs a visible gap between presentation and reality. Que servicinho, said while looking at a badly painted wall, praises in form and condemns in substance. The diminutive helps by pretending the work is a small, cute attempt. Listeners compute the mismatch and recover the criticism. Without shared evidence, irony fails. A learner who hears only the suffix may record praise where the room heard blame. Prosody, facial expression and prior talk therefore belong in any serious coding scheme.\n\nThree predictions follow. Size readings should dominate when a plain alternative contrasts in dimension and no social cost is at stake. Affection readings should dominate with kin, children, partners and cherished routines. Mitigation readings should dominate in requests, complaints and bad news, where presented weight matters most. Irony should require an obvious mismatch plus a relationship that licenses teasing or criticism. The method below tests those predictions on constructed scenes that vary one feature at a time.\n\nProductivity raises a further theoretical point. Speakers can coin diminutives on the spot for playful effect, as in um cafezinho da tarde or uma sonequinha depois do almoço. Novel forms are understood immediately because the mechanism is transparent. The listener does not search a dictionary. The listener identifies the salient weight and hears it lowered. That transparency distinguishes productive mitigation from lexicalised vocabulary. It also gives teachers a creative exercise: invent a diminutive for a new situation and defend the reading. Students who can do that have internalised the mechanism rather than memorised a list of cute words.\n\nSociolinguistic accounts of stance explain why the same form indexes warmth in one mouth and condescension in another [7]. Indexical meaning depends on who is licensed to claim intimacy. A nurse may soften an injection for a frightened patient. A stranger using a diminutive about an adult's body claims closeness that has not been granted. The morphology proposes; the relationship disposes. A fixed friendly meaning fails on the stranger case. Presented weight plus licence predicts both outcomes.\n\nVariation research warns against assigning identical value across communities and generations [8]. Younger speakers may stack diminutives playfully in digital writing. Older speakers may reserve them for family and service routines. Regional habits differ in frequency and in which nouns attract the suffix. Experimental pragmatics adds that listeners infer intention from form, context and expected alternatives [9]. The plain alternative is part of the meaning: choosing cafezinho when café was available signals something precisely because café was available."
+    },
+    {
+      "title": "Method",
+      "text": "The method uses twenty-four constructed scenes, following the scene-coding design summarised in Table 1. Constructed scenes were chosen because the study compares judgments under controlled contrasts. Each scene names a place, a relationship, a speech act and a target form. The same noun appears in contrasting scenes where possible, so that context rather than vocabulary carries the difference. Café, bolo, minuto, problema, filho and preço recur across settings. That repetition is deliberate and analytical, not a claim about frequency in a corpus.\n\nThe sample is divided into four blocks of six scenes. The first block varies physical size with neutral relationships, such as chairs, boxes and cups in a shop. The second block varies affection, using family members, partners and familiar food at home. The third block varies mitigation in requests, complaints, prices and waiting time. The fourth block tests irony and belittling, where praise, hierarchy or visible failure creates a mismatch. Every block includes at least one scene in which the plain form would be more appropriate, so that the suffix is never treated as automatically warm.\n\nCoding followed explicit criteria. Object size was coded as clearly small, standard, clearly large or not applicable. Relationship was coded as intimate, familiar, service, institutional or hierarchical. Speech act was coded as request, offer, evaluation, complaint, reassurance or address term. Expected cost captured time, money, pain or effort. Intonation cues were written into the scene as warm, neutral, teasing or sharp. The outcome variable was the most plausible listener reading: size, affection, mitigation, irony or belittling.\n\nThe procedure had four steps. First, each scene was written with a plain-form alternative. Second, the target sentence was read with only the noun and suffix visible, and a size-only prediction was recorded. Third, the full scene was coded with relationship, act and cost included. Fourth, disagreements between the size-only prediction and the full-scene reading were classified by the feature that changed the outcome. This step is the heart of the analysis, because it shows exactly where a textbook rule stops working.\n\nSelection and exclusion rules kept the sample focused. Lexicalised forms such as carrinho de compras were excluded from the main count and discussed only as boundary cases. Proper names with diminutives were excluded unless the scene concerned address between adults. Regional lexical items were avoided so that unfamiliar vocabulary would not mask the suffix effect. Scenes requiring specialised knowledge were also excluded. A reader should be able to judge every scene from everyday Brazilian life.\n\nThe analysis compares counts inside the constructed sample only. No percentage is presented as a population estimate. Sociolinguistic work warns that meaning emerges from style, stance and social evaluation together, not from a form in isolation [7]. That warning shaped the coding: a scene was never classified by suffix alone. Listener judgment was inferred from the cues a competent participant would use, including who may speak that way to whom.\n\nTwo checks guarded against circular reasoning. In the first check, each affection or mitigation coding had to name the feature that would flip the reading if removed. If removing the family relationship left the reading unchanged, the coding was revised. In the second check, ironic scenes had to contain visible evidence contradicting the literal praise. Without that evidence, the scene was coded as affection or mitigation instead. These checks keep irony from becoming a wastebasket category.\n\nThe design has limits. Constructed scenes cannot measure real frequency, regional distribution or change over time. They can, however, expose the logic of interpretation with unusual clarity. A corpus study would be the natural next step, sampling service encounters, family messages and workplace requests. For teaching, the constructed set has an advantage: students can replay a scene, change one variable and watch the reading move. That manipulation is where the framework earns its keep.\n\nScene construction paid special attention to prosody cues, because intonation can reverse a reading. Warm falling intonation supported affection. A teasing rise supported irony. A sharp clipped delivery supported belittling. Each scene therefore included a delivery note, and coders were required to cite it when irony or belittling was assigned. Without that requirement, coders might import their own imagined tone and classify by mood rather than evidence. The discipline matters for classroom use as well. Students should learn to ask how a sentence was said before deciding what the suffix meant. Written scenes must supply the cue that speech would have provided.\n\nA further control concerned the plain alternative. Some nouns resist the plain form in particular routines, while others invite it. Cafezinho at a counter is routine; café is neutral. Filhinho at home is affectionate; filho can sound like a summons. Probleminha from a technician reassures; problema alarms. Recording the plain alternative forced coders to state what the suffix changed. If nothing changed, the scene was weak and was rewritten. That control kept the sample honest: every retained scene demonstrates a contrast a listener could actually hear.\n\nReliability was addressed through flip tests. For every scene, the coder named one change that would alter the reading. Removing intimacy flipped affection to mitigation or belittling. Removing visible failure flipped irony to praise. Removing cost flipped mitigation to size or affection. If no flip could be named, the scene was rewritten. Students should likewise show which feature earns a label, turning intuition into argument.\n\nSpeaker roles were balanced across service, family and workplace scenes. Diminutives are sometimes stereotyped as feminine speech, so the sample treated mitigation as a resource available to any speaker managing burden or affection. A father softening a request, a male nurse reassuring a patient and a female manager issuing a direct instruction all appear. Balance kept attention on act, relationship and cost rather than stereotype."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Results show that size alone predicted the listener reading in only a minority of scenes. Table 2 reports the constructed sample counts. In the size block, five of six scenes received a size reading, as expected when a small chair contrasts with a large one. Outside that block, size readings nearly vanished. Across the remaining eighteen scenes, affection, mitigation, irony and belittling accounted for seventeen outcomes. The evidence indicates that competent listeners ask what social weight is being lowered before they ask how big the object is.\n\nAffection dominated the family block. Meu filhinho addressed to a teenager, vovozinha at Sunday lunch and um bolinho da vovó all received affection readings despite standard or large referents. The finding aligns with the child-frame account: the suffix evokes care and protected status [2]. Removing the intimate relationship flipped several codings. The same bolinho requested from an unknown baker became a size or mitigation case. Relationship, not recipe, carried the warmth. Teachers can demonstrate this by keeping the sentence fixed and changing only who speaks.\n\nMitigation dominated requests and complaints. Só um minutinho, uma perguntinha and tá carinho were coded as mitigation in five of six scenes in that block. The mechanism is presented weight. The speaker shrinks the favour, the question or the accusation before the listener must respond. Studies of variation and social meaning show that such small choices index stance toward the interlocutor [8]. Here the stance is consideration. The speaker signals awareness that time, attention and money matter.\n\nThe price example deserves close attention. O aluguel tá carinho does not claim the rent is cheap. It softens a complaint while preserving it. A landlord hears both the cushion and the criticism. If the suffix were removed, tá caro would sound more confrontational. If the complaint were removed entirely, nothing would be negotiated. Mitigation therefore does not erase force. It packages force so that the relationship can survive it. That distinction matters for learners who equate politeness with saying less.\n\nIrony appeared only where evidence contradicted the surface praise. Que trabalhinho bem feito, spoken over a crooked shelf, was coded ironic by design. The same words over a neat shelf became affectionate praise. The contrast shows that irony is computed from mismatch, not stored in the suffix. Pragmatic inference depends on what speaker and listener mutually see [9]. When both see failure, the diminutive's pretence of small, cute effort becomes the vehicle of blame.\n\nBelittling emerged where hierarchy met the child frame. A manager calling an adult analyst menininha during a disagreement was coded as belittling, not affection. A grandmother using the same word at home was coded as affection. The form did not change. The right to use it changed. This result warns against teaching diminutives as universally friendly. Intimacy claimed without licence reads as dominance. Students need the social permission rule alongside the morphology rule.\n\nSeveral scenes produced layered readings. Um cafezinho offered to a tired friend combined affection with mitigation of the trouble of preparing it. Uma picadinha from a nurse combined mitigation of pain with reassurance. Layering is normal, and the coding recorded a primary reading only for counting. In classroom discussion, layered scenes are the richest material. Students can argue which layer dominates and defend the argument with scene features. That argument is precisely the competence the suffix requires.\n\nThe plain-form alternative proved diagnostic throughout. Where the plain form sounded colder, the suffix was doing relational work. Where the plain form sounded more professional, the suffix was claiming unwanted intimacy. Where the plain form sounded more honest, the suffix was evading. A grammar that treats derivation inside discourse predicts exactly this sensitivity to genre and interlocutor [6]. The scene method turns that prediction into an exercise students can perform.\n\nFor teaching, three moves follow. First, present minimal pairs inside scenes, never as isolated word lists. Second, ask what is being made lighter: the object, the favour, the criticism or the distance. Third, include a failure case in every lesson, such as the hierarchical menininha, so that warmth is not oversold. A learner who can explain why cafezinho is polite at a counter and why probleminha can sound evasive from a landlord understands the suffix. A learner who only translates it as little does not.\n\nThe results also refine the presented-weight model. Weight can be physical, emotional, financial, temporal or moral. The suffix lowers whichever weight the scene makes salient. That is why one form covers so much ground without confusion. Listeners do not choose among unrelated dictionary senses. They identify the salient burden and hear it being shrunk. The model is simple enough to teach and rich enough to explain irony, where shrinking is performed but not believed.\n\nOne additional pattern deserves notice. Diminutives often travel in clusters when a speaker is managing a delicate moment. Só um minutinho, já te passo a informaçãozinha que você pediu piles lightness upon lightness. The cluster signals effort: the speaker is working to keep the interaction smooth. Listeners may find the effort charming or suspicious depending on history. A trusted colleague earns patience. A salesperson with a record of delays earns scrutiny. The suffix proposes a frame; the relationship decides whether the frame is accepted. That negotiation is pragmatic competence at its most ordinary and most consequential.\n\nWorkplace scenes revealed a delicate boundary. A colleague asking tem um minutinho para revisar isto comigo? mitigates appropriately among peers. A supervisor repeatedly asking for uma ajudinha while assigning hours of extra work abuses the same form. Repetition exposes the gap between presented and actual weight. Listeners then hear manipulation rather than courtesy. Mitigation succeeds when presented lightness is plausible. Reference grammar describes the forms available [10]; scene history decides whether their use is honest.\n\nDigital writing supplied a further contrast. In messages, me manda o arquivo rapidinho, por favor carries politeness without intonation. The suffix assumes extra load where voice is absent. It can also blur teasing and affection, leaving emoji and punctuation to disambiguate. As channels lose prosody, morphology gains responsibility. Teaching digital register should include diminutive choice explicitly."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the bakery counter. Um cafezinho succeeds there because the customer presents a modest request inside a familiar routine. Size is available as a reading, but it is not the reading that does the work. The objective of this study was to explain when -inho signals small size, when it carries affection and when it softens a demand or a criticism. The scene-coding method separated object size from relationship, speech act, expected cost and intonation. That separation produced the central result: listeners judge presented weight before physical dimension.\n\nResults across the twenty-four constructed scenes support a unified account. Affection dominated with children, partners, grandparents and familiar food. Mitigation dominated in requests, waiting, prices and complaints. Irony required visible mismatch between praise and evidence. Belittling appeared when hierarchy claimed an intimacy it had not earned. Size dominated only where dimension contrasted and social cost stayed low. Therefore, the suffix is best understood as a device that lowers presented weight, whether that weight is physical, emotional, temporal, financial or moral.\n\nThis conclusion has direct consequences for Portuguese teaching. A size-only rule misleads learners in cafés, clinics, homes and workplaces. It also hides the risk inside the form. Students should practise choosing between café and cafezinho, caro and carinho, problema and probleminha inside named relationships. They should explain what becomes lighter and who benefits from that lightness. They should also learn when to refuse the suffix, because professional distance and honest complaint sometimes require the plain form.\n\nThe contribution extends beyond one suffix. It offers a replicable design for studying small forms with large social effects. Change one scene variable, keep the sentence constant and observe the reading move. That procedure can be applied to other mitigators, address terms and discourse markers in Brazilian Portuguese. It also gives assessment a fair target: not memorised translation, but justified interpretation. A student who defends a reading with relationship, act and cost has learned something durable.\n\nLimits remain clear. Constructed scenes reveal interpretive logic, not frequency in the population. Regional habits, age differences and digital writing may shift the balance among readings. A corpus of service talk, family messages and workplace requests would test the model at scale. Recorded prosody would sharpen the boundary between affection, teasing and irony. Those extensions would refine the framework without rescuing the size-only rule, which the present evidence already shows to be inadequate.\n\nThe final claim is modest and practical. Brazilian Portuguese speakers use -inho to manage weight and distance with remarkable economy. One suffix can warm a greeting, cushion a complaint, shrink a favour or sharpen a criticism. Teaching that economy honestly respects both the language and the learner. The next time a student hears um cafezinho, the right question is not how small the coffee is. The right question is what the speaker has just made lighter, and for whom.\n\nConsider finally what happens when the diminutive is withheld where it is expected. A grandmother who suddenly says filho instead of filhinho signals displeasure before any criticism is spoken. A waiter who answers um café, seco e direto, without the usual cafezinho routine, may sound cold. Absence is meaningful because presence was the baseline. Teaching should include such negative examples. Students often learn forms as additions to a neutral sentence. In social life, the routine form is the baseline and the bare form is the marked choice. Reversing that assumption sharpens listening considerably.\n\nThe framework also suggests a research agenda beyond the classroom. Service encounters could be recorded to measure how diminutive clusters correlate with waiting time, complaint outcomes and customer satisfaction. Family messaging could show how affectionate diminutives change as children age. Workplace requests could reveal who is permitted to mitigate and who is expected to be direct. Each study would test presented weight in a new arena. The prediction is consistent: where burden, affection or face is at stake, the suffix will appear; where only dimension matters, it will behave like a measure.\n\nFor the individual learner, the practical advice is simple. Listen for what is being made lighter. Notice who is allowed to make it lighter. Practise the plain and diminutive forms inside the same scene until the contrast feels physical. Then choose deliberately. Brazilian Portuguese rewards that deliberation with warmth, humour and trust. Few suffixes offer so much social return for so little material. Um cafezinho, offered at the right moment to the right person, is never only coffee.\n\nTranslation shows the same principle. Rendering every -inho as little produces English that sounds childish where Portuguese sounds adult. Um cafezinho in service talk is coffee requested inside a friendly routine. Tá carinho is a softened complaint, not a neutral measurement. Translators must translate presented weight, not suffix shape. Form-to-form translation fails wherever morphology does social work, and scene-based teaching prepares students for that reality.\n\nFour questions decode the suffix: what weight is lowered, who benefits, is the lightness plausible, and is the intimacy licensed? Those questions handle cafezinho, picadinha, carinho and espertinho with one mechanism. They protect learners from hearing only size and from hearing only warmth. Brazilian Portuguese uses -inho to manage the space between people, and learning to see that management is learning the language as it is lived."
+    }
+  ],
+  "slug": "diminutive-inho-affection-mitigation-size-brazilian-portuguese",
+  "tables": [
+    {
+      "caption": "Table 1. Coding variables for diminutive scenes",
+      "rows": [
+        [
+          "Variable",
+          "Values",
+          "Coding question"
+        ],
+        [
+          "Object size",
+          "small / standard / large / none",
+          "How big is the referent?"
+        ],
+        [
+          "Relationship",
+          "intimate / familiar / service / hierarchical",
+          "Who may speak this way?"
+        ],
+        [
+          "Speech act",
+          "request / offer / complaint / evaluation",
+          "What is being done?"
+        ],
+        [
+          "Expected cost",
+          "time / money / pain / effort",
+          "What burden is presented?"
+        ],
+        [
+          "Reading",
+          "size / affection / mitigation / irony",
+          "How is lightness heard?"
+        ]
+      ],
+      "source": "Author coding scheme for constructed scenes"
+    },
+    {
+      "caption": "Table 2. Scene outcomes in the constructed sample of twenty-four scenes",
+      "rows": [
+        [
+          "Block",
+          "Scenes",
+          "Size",
+          "Affection",
+          "Mitigation or irony"
+        ],
+        [
+          "Size contrast",
+          "6",
+          "5",
+          "1",
+          "0"
+        ],
+        [
+          "Family and food",
+          "6",
+          "0",
+          "5",
+          "1"
+        ],
+        [
+          "Requests and complaints",
+          "6",
+          "1",
+          "0",
+          "5"
+        ],
+        [
+          "Irony and hierarchy",
+          "6",
+          "0",
+          "1",
+          "5"
+        ]
+      ],
+      "source": "Author constructed scene set, counts describe the sample only"
+    }
+  ],
+  "title": "Um cafezinho, por favor: diminutive -inho, affection, mitigation and size in Brazilian Portuguese"
+}

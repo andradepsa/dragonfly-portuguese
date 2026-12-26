@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "neighbourhood-watch-whistle-codes-gate-notice",
-      "title": "Neighbourhood watch whistle codes explained on a gate notice",
+      "slug": "school-canteen-menu-board-abbreviations-soup-day",
+      "title": "School canteen menu board abbreviations for the soup of the day",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:10:00Z",
-      "published_long": "26 December 2026, 03:10 UTC (GMT)",
-      "abstract": "The objective of this review is to examine neighbourhood watch whistle codes explained on a gate notice and to ask what such a notice must do when fear, darkness and a borrowed whistle meet a code nobody practised. The method reviews research on genre, cohesion and literacy, then compares notice variants against a declared scene in which residents hear two blasts at night and must decide what to do. The result is a four part standard: list each code beside the action it demands, keep the whole system inside three signals, rehearse the codes at a street meeting, and print the notice where the whistle hangs. Notices that explain the history of the watch fail residents even when they are inspiring, because nobody reads history while a whistle is blowing. The conclusion is that the gate notice is an alarm genre, and cohesion there means one signal, one action, no interpretation. Therefore the article contributes a checkable protocol for residents associations and teachers of textual cohesion.",
+      "published_at": "2026-12-26T03:12:00Z",
+      "published_long": "26 December 2026, 03:12 UTC (GMT)",
+      "abstract": "The objective of this review is to examine school canteen menu board abbreviations for the soup of the day and to ask what such abbreviations must do when a queue, a chalkboard and twenty minutes for lunch meet a soup nobody can identify. The method reviews research on genre, syntax and literacy, then compares board variants against a declared scene in which pupils decide between two soups while the line presses behind them. The result is a four part standard: write the main ingredient in full, abbreviate only what the queue already knows, place allergens beside the dish they belong to, and erase yesterday board before writing today menu. Boards that abbreviate every word fail pupils even when the cook is famous, because a guessed soup is a wasted lunch. The conclusion is that the menu board is a decision genre, and abbreviation is a promise that the reader already knows. Therefore the article contributes a checkable protocol for canteen staff and teachers of public syntax.",
       "keywords": [
-        "whistle codes",
-        "neighbourhood watch",
-        "gate notice",
-        "cohesion",
-        "public safety"
+        "menu board",
+        "abbreviations",
+        "school canteen",
+        "soup of the day",
+        "public syntax"
       ],
-      "code": "oqNxtATpLnTb"
+      "code": "XGiLkZH6LCie"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45775,
+  "batch_inbox_bytes": 46269,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-oqNxtATpLnTb"
+    "Dragonfly-XGiLkZH6LCie"
   ]
 }

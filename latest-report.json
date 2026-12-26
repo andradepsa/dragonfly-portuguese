@@ -1,35 +1,52 @@
 {
   "approved": [
     {
-      "slug": "lost-dog-poster-portuguese-pronouns-description-neighbourhood-search",
-      "title": "Pronouns on a lost dog poster in Portuguese guiding a neighbourhood search",
+      "slug": "dentist-note-portuguese-possible-sensitivity-after-treatment",
+      "title": "A dentist note in Portuguese about possible sensitivity after treatment",
       "discipline": "Portuguese",
-      "bncc": "EM13LP002",
+      "bncc": "EM13LP007",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:43:00Z",
-      "published_long": "25 December 2026, 23:43 UTC (GMT)",
-      "abstract": "The objective of this review is to examine pronouns on a lost dog poster in Portuguese guiding a neighbourhood search, where small words carry the identity of a missing animal. The method reviews research on cohesion, genre and everyday literacy, then applies a declared coding protocol to an illustrative corpus of poster patterns. The result is a four part framework of reference, recognition, contact and urgency. Evidence from the coding shows that pronoun reference and recognisable detail matter more than emotional adjectives, because strangers must match words to a living dog in the street. A line saying he is gentle and he fears thunder helps only when colour, collar and last seen corner stay attached to the same animal. The conclusion argues that cohesion on the poster is a search technology, not a school exercise. Therefore writers should anchor every pronoun, repeat the dog name beside key traits, and protect contact details that invite a safe call. This contribution extends cohesion research toward the lamppost, the bakery window and the bus stop.",
+      "published_at": "2026-12-25T23:51:00Z",
+      "published_long": "25 December 2026, 23:51 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a dentist note in Portuguese about possible sensitivity after treatment, where modal verbs balance reassurance against warning. The method reviews research on modality, genre and health communication, then applies a declared coding protocol to an illustrative corpus of aftercare note patterns. The result is a four part framework of possibility, duration, warning and contact. Evidence from the coding shows that may feel sensitivity for two days reassures more than absolute promises, because patients compare wording with sensations at midnight. A note saying some discomfort is normal succeeds only when duration, warning signs and contact routes follow. The conclusion argues that modality in the note is clinical care in grammatical form. Therefore clinics should calibrate possibility, state duration plainly, separate normal sensation from warning signs and print a reachable contact. This contribution extends modality research toward the paper patients carry home in a pocket.",
       "keywords": [
-        "lost dog poster",
-        "Portuguese pronouns",
-        "cohesion",
-        "neighbourhood search",
-        "everyday writing"
+        "dentist note",
+        "Portuguese modality",
+        "possible sensitivity",
+        "health communication",
+        "patient guidance"
       ],
-      "code": "vmwVtJNKXY7b"
+      "code": "6prl46u7nCTP"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "fishmonger-handwritten-price-list-dawn-market-portuguese.json",
+      "reasons": [
+        "title too similar to published 'handwritten-price-tags-corner-shop-window-fading-sun' (title word overlap 50%/26%, must be under 50%; shared words: ['a', 'handwritten', 'in', 'portuguese', 'price']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'price-calls-portuguese-open-air-market-rhymes-shoppers-remember' (title word overlap 50%/26%, must be under 50%; shared words: ['at', 'in', 'market', 'portuguese', 'price']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fishmonger-handwritten-price-list-dawn-market-portuguese | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'handwritten-price-tags-corner-shop-window-fading-sun' (title word overlap 50%/26%, must be under 50%; shared words: ['a', 'handwritten', 'in', 'portuguese', 'price']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'price-calls-portuguese-open-air-market-rhymes-shoppers-remember' (title word overlap 50%/26%, must be under 50%; shared words: ['at', 'in', 'market', 'portuguese', 'price']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "students-petition-shaded-benches-schoolyard-portuguese-arguments.json",
+      "reasons": [
+        "title too similar to published 'passport-application-form-agendamento-police-portuguese' (title word overlap 50%/26%, must be under 50%; shared words: ['a', 'for', 'in', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'parents-arguing-shade-trees-schoolyard-municipal-hearing' (title word overlap 60%/35%, must be under 50%; shared words: ['a', 'for', 'in', 'portuguese', 'schoolyard', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: students-petition-shaded-benches-schoolyard-portuguese-arguments | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'passport-application-form-agendamento-police-portuguese' (title word overlap 50%/26%, must be under 50%; shared words: ['a', 'for', 'in', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'parents-arguing-shade-trees-schoolyard-municipal-hearing' (title word overlap 60%/35%, must be under 50%; shared words: ['a', 'for', 'in', 'portuguese', 'schoolyard', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46547,
+  "batch_inbox_bytes": 143884,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-vmwVtJNKXY7b"
+    "Dragonfly-6prl46u7nCTP"
   ]
 }

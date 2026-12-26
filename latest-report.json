@@ -1,78 +1,72 @@
 {
   "approved": [
     {
-      "slug": "chain-of-thought-portuguese-maths-language-switching",
-      "title": "Chain-of-Thought Language Switching in Portuguese Maths Word Problems",
+      "slug": "chapter-title-prediction-revision-reading",
+      "title": "Predicting from Chapter Titles, Then Revising",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:36:35Z",
-      "published_long": "21 December 2026, 16:36 UTC (GMT)",
-      "abstract": "This article examines whether reasoning in English then answering in Portuguese helps or harms accuracy on school maths word problems. Its objective is to give tutoring product teams and maths educators an evidence-based account of chain of thought, maths problems, language switching rather than another leaderboard or impressionistic survey. The method combines corpus sampling, manual annotation and model evaluation around reasoning language, translation of quantities and unit words, using examples such as “uma caixa tem vinte e quatro lápis” (a box has twenty-four pencils) and “divididos igualmente entre seis alunos” (divided equally among six students). Results show that accuracy by reasoning language and problem type changes materially once genre, region and background are separated, and that headline scores hide the failures that matter most in practice. The analysis also demonstrates that step verification and answer formatting interact: improving one while ignoring the other merely moves errors to a less visible place. The conclusion therefore recommends reporting accuracy by reasoning language and problem type by stratum, publishing annotation decisions, and treating optimising benchmark scores while explanations become unreadable to pupils as a design constraint from the start. This contribution is novel in joining linguistic description of Portuguese usage with an auditable evaluation protocol that other teams can rerun. Title terms such as chain-of-thought, language, switching, portuguese, maths name the problem; measurement choices are linguistic choices.",
+      "published_at": "2026-12-21T13:25:00Z",
+      "published_long": "21 December 2026, 13:25 UTC (GMT)",
+      "abstract": "This article examines chapter-title prediction and revision in Brazilian school and academic literacy, starting from a narrative whose chapter titles hint without summarising. Its objective is to turn an often invisible habit into a teachable sequence for examination candidates. The method combines analysis of examples such as ‘O retorno’ with a four-step classroom protocol and observable criteria. Results show that the routine works because titles create expectations whose confirmation or frustration is part of how narrative meaning is made. Evidence is gathered through a prediction record showing expectation, turning point, and revised reading, which lets teachers distinguish strategy use from guesswork. The study also identifies characteristic traps, including guessing plot as a contest, and shows how feedback can address them. Its contribution is a modest, transferable protocol aimed at short stories, serialised fiction, and textbook units. The conclusion argues that explicit, repeatable moves deserve central place in Portuguese teaching, since they support independence, fairer assessment, and durable reading and writing habits across subjects and examination settings. Careful modelling precedes independent practice.",
       "keywords": [
-        "chain of thought",
-        "maths problems",
-        "language switching",
-        "reasoning"
+        "chapter-title prediction and revision",
+        "Portuguese literacy",
+        "reading and writing instruction",
+        "school assessment",
+        "study strategies"
       ],
-      "code": "HvVsZPAGSuqF"
+      "code": "jLTKn3jCYerg"
     },
     {
-      "slug": "chair-scrape-preclosing-visit-portuguese",
-      "title": "The Scraping Chair: Pre-Closing a Visit in Brazilian Homes",
+      "slug": "character-motivation-inference-short-chronicles",
+      "title": "Inferring Why Characters Act in Short Portuguese Chronicles",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine the scraping chair and to explain how chair movement that announces a visit is ending works as social action in Brazilian Portuguese. The approach is comparative sequence analysis of routines in a living room after coffee, cake and a second round of stories, contrasting embodied conduct with standing abruptly, which can make hospitality feel rejected and coding preparation, peak, uptake and repair. Examples such as “bom, a gente já vai indo, viu?” show how hosts and guests negotiating departure without abruptness coordinate voice, gaze, posture, objects and timing. The findings show that success depends less on the size of a movement than on its placement relative to speech and to the other person's displayed understanding. Evidence from failure and repair, especially when the host offers more food and the departure sequence must restart, reveals the norms that smooth performance hides. The conclusion is that chair movement that announces a visit is ending belongs inside the description of Portuguese, not outside it as decoration. Therefore the article contributes a novel four-move framework for teachers, designers and researchers of oral and multimodal interaction, with attention to region, generation, accessibility and the unequal distribution of monitoring work in everyday encounters across Brazil today.",
+      "published_at": "2026-12-21T09:32:00Z",
+      "published_long": "21 December 2026, 09:32 UTC (GMT)",
+      "abstract": "The objective of this article is to examine inferring character motivation from actions, dialogue and small telling details among seventh and eighth graders. Its title names the problem directly: inferring why characters act in short portuguese chronicles. The approach combines analysis of brief chronicles where a motive is never stated but can be assembled from three clues with classroom assessment design and a review of reading research. The central mechanism is evidence-based inference, where a motive hypothesis must answer to textual details. Evidence reviewed here shows that small, well-targeted observations can separate genuine understanding from memorised performance. Results from the proposed tasks would be read through quality of cited evidence, plausibility of alternatives considered, and revision after rereading. The contribution is a novel, practical framework that links diagnosis, teaching moves and decision rules in one cycle. In conclusion, teachers should treat inferring character motivation from actions, dialogue and small telling details as teachable, measurable and worth explicit attention. The article therefore offers a new approach for seventh and eighth graders, their teachers and the specialists who support them. It also warns against one common misreading of the evidence, discussed in detail below.",
       "keywords": [
-        "conversation analysis",
-        "multimodality",
-        "Brazilian Portuguese",
-        "oral interaction",
-        "chair pushed back a few centimetres"
+        "inference",
+        "character motivation",
+        "chronicle",
+        "Portuguese",
+        "comprehension"
       ],
-      "code": "iZft1ncYUAm4"
+      "code": "pNGysFzr1GUa"
     }
   ],
   "rejected": [
     {
-      "file": "cha-tea-portuguese-maritime-route-word.json",
+      "file": "changana-portuguese-maputo-market-bargaining.json",
       "reasons": [
-        "abstract too similar to published 'alferes-al-faris-arabic-military-title' (abstract similarity 0.63, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'boa-vista-roraimense-multilingual-accent-market-bargaining' (title word overlap 57%/29%, must be under 50%; shared words: ['and', 'bargaining', 'in', 'market']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'market-stall-banners-price-before-product-word-order' (title word overlap 57%/25%, must be under 50%; shared words: ['and', 'in', 'market', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cha-tea-portuguese-maritime-route-word | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'alferes-al-faris-arabic-military-title' (abstract similarity 0.63, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: changana-portuguese-maputo-market-bargaining | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'boa-vista-roraimense-multilingual-accent-market-bargaining' (title word overlap 57%/29%, must be under 50%; shared words: ['and', 'bargaining', 'in', 'market']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'market-stall-banners-price-before-product-word-order' (title word overlap 57%/25%, must be under 50%; shared words: ['and', 'in', 'market', 'portuguese']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "chain-shift-pretonic-vowel-raising-portuguese.json",
+      "file": "chapa-minibus-lexicon-maputo-mozambican-portuguese-transport.json",
       "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nThis is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)\n restricted \\write18 enabled.\nentering extended mode\n(/home/runner/work/dragonfly-portuguese/dragonfly-portuguese/articles/chain-shift-pretonic-vowel-raising-portuguese/article.tex\nLaTeX2e <2026-11-01>\nL3 programming layer <2026-12-08>\n(/home/runner/compilador/.TinyTeX/texmf-dist/tex/latex/base/article.cls\nDocument Class: article 2026-06-04 v1.4n Standard LaTeX docu; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+        "abstract too similar to published 'ananas-abacaxi-pineapple-lexicon-angola-mozambique-brazil' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chain-shift-pretonic-vowel-raising-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nThis is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)\n restricted \\write18 enabled.\nentering extended mode\n(/home/runner/work/dragonfly-portuguese/dragonfly-portuguese/articles/chain-shift-pretonic-vowel-raising-portuguese/article.tex\nLaTeX2e <2026-11-01>\nL3 programming layer <2026-12-08>\n(/home/runner/compilador/.TinyTeX/texmf-dist/tex/latex/base/article.cls\nDocument Class: article 2026-06-04 v1.4n Standard LaTeX docu; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "chama-no-direct-sales-conversation-opacity-portuguese.json",
-      "reasons": [
-        "abstract too similar to published 'ajuste-fiscal-austerity-euphemism-brazilian-budget-talk' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
-        "title too similar to published 'handwritten-price-tags-corner-shop-window-fading-sun' (title word overlap 58%/37%, must be under 50%; shared words: ['a', 'and', 'in', 'price', 'shop', 'the', 'window']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chama-no-direct-sales-conversation-opacity-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ajuste-fiscal-austerity-euphemism-brazilian-budget-talk' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n2. title too similar to published 'handwritten-price-tags-corner-shop-window-fading-sun' (title word overlap 58%/37%, must be under 50%; shared words: ['a', 'and', 'in', 'price', 'shop', 'the', 'window']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chapa-minibus-lexicon-maputo-mozambican-portuguese-transport | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ananas-abacaxi-pineapple-lexicon-angola-mozambique-brazil' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 227495,
+  "batch_inbox_bytes": 181427,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-HvVsZPAGSuqF",
-    "Dragonfly-iZft1ncYUAm4"
+    "Dragonfly-jLTKn3jCYerg",
+    "Dragonfly-pNGysFzr1GUa"
   ]
 }

@@ -1,35 +1,103 @@
 {
   "approved": [
     {
-      "slug": "sports-headline-score-before-team-name-rain-delayed-final",
-      "title": "Sports headline placing the score before the team name after a rain delayed final",
+      "slug": "census-form-household-questions-respondents",
+      "title": "Who Counts as Household? Census Form Reading at the Door",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:24:00Z",
-      "published_long": "26 December 2026, 02:24 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a sports headline placing the score before the team name after a rain delayed final and to ask how word order, coordination and agreement guide readers who meet the result before the actors. The method reviews research on genre, syntax and textual production, then compares headline variants against a declared scene in which supporters wake to a final that ended after midnight in the rain. The result is a four part standard: keep the score adjacent to the verb it completes, name the team before any subordinate clause begins, preserve agreement when numbers lead, and let the rain delay explain rather than confuse the order. Headlines that front the score for drama but strand the team name after two clauses fail readers even when every word is grammatical, because working memory spends itself before the winner arrives. The conclusion is that headline syntax is a courtesy to tired readers, and inversion must pay for the attention it borrows. Therefore the article contributes a protocol for school newspapers, local reporters and readers who parse results at dawn.",
+      "published_at": "2026-12-21T15:00:00Z",
+      "published_long": "21 December 2026, 15:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine applying household and residence definitions to real living arrangements among census respondents and enumerators who must act on a census questionnaire written in Portuguese. The title states the problem plainly: who counts as household? census form reading at the door. The approach combines document analysis of items such as 'morador habitual', 'chefe do domicílio' and reference-date instructions, a review of reading research, and the design of teachable checking routines. The central mechanism is definition-application reading, where everyday words carry technical meanings. Evidence from the literature shows that comprehension fails predictably when readers practise answering by intuition when the form defines its terms. Results of the proposed analysis indicate that performance should be judged through definition application, scenario accuracy, and omission detection, rather than through a single total score. The contribution is a novel framework linking document anatomy, guided practice and decision rules for census respondents and enumerators. In conclusion, applying household and residence definitions to real living arrangements is teachable, observable and worth explicit attention wherever a census questionnaire governs a real decision. Teachers, advisers and front-line workers therefore gain a new approach that respects both the document and the reader.",
       "keywords": [
-        "sports headline",
-        "word order",
-        "score first",
-        "rain delayed final",
-        "syntax"
+        "census forms",
+        "definitions",
+        "Portuguese",
+        "civic literacy",
+        "questionnaires"
       ],
-      "code": "RMfhbeETXhoO"
+      "code": "Uj9VpaUprS4q"
+    },
+    {
+      "slug": "cer-verbs-nascer-conhecer-cedilla-present",
+      "title": "Nasço, Conheço, Cresço, Mereço: Verbs in -cer and the Cedilla of the First Person",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This article examines first-person forms of verbs in -cer, through forms such as nascer (to be born), nasço (I am born) and conhecer (to know or meet). Its aim is to show what verb inflection contributes beyond denotation, in stance, identity and precision. The method is comparative: 12 forms, three oppositions and rival paraphrases held in constant view. The results show a layered system where schema, stored items and social conventions jointly determine each choice. Children's overapplications and adults' jokes both reveal the productivity speakers perceive. Forms such as cresço (I grow) and merecer (to deserve) illustrate the central and peripheral zones of the pattern. Translation difficulties confirm that glosses flatten stance, scale and institutional meaning. Exemplars cresço and merecer recur throughout as touchstones for the analysis. Findings confirm three cooperating layers: a schema, a lexicon of stored forms and genre conventions. The aim is an account of verb inflection that predicts new coinages and explains rejected ones. Dictionary labels disagree exactly where usage is changing fastest, a finding in itself. Central cresço and peripheral merecer bracket the variation the article explains. The conclusion advances a teachable new framework grounded in contrast rather than lists.",
+      "keywords": [
+        "verb inflection",
+        "orthography",
+        "stem alternation",
+        "conjugation",
+        "phonology"
+      ],
+      "code": "JoZh5ZdImmm3"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "cedilla-ss-c-spelling-portuguese-sibilants.json",
+      "reasons": [
+        "title too similar to published 'amazonian-portuguese-nheengatu-legacy-river-words' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'bank-statement-extrato-bancario-fees-portuguese' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'car-insurance-policy-apolice-seguro-franquia-portuguese' (title word overlap 50%/22%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'comment-sorting-relevance-visibility-portuguese-platforms' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'informed-consent-tcle-research-ethics-portuguese' (title word overlap 50%/20%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'invoice-nota-fiscal-tax-proof-consumer-portuguese' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'laboratory-report-laudo-exame-reference-values-portuguese' (title word overlap 50%/22%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'deaf-students-written-portuguese-libras-influence' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'alphabet-kwy-2009-portuguese-letters-return' (abstract similarity 0.58, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "title too similar to published 'shoeshine-stand-portuguese-address-forms-regulars-morning-newspaper' (title word overlap 50%/22%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'canonical-babbling-portuguese-prosody-infants' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'cashback-terms-small-print-portuguese' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cedilla-ss-c-spelling-portuguese-sibilants | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'amazonian-portuguese-nheengatu-legacy-river-words' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'bank-statement-extrato-bancario-fees-portuguese' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'car-insurance-policy-apolice-seguro-franquia-portuguese' (title word overlap 50%/22%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n4. title too similar to published 'comment-sorting-relevance-visibility-portuguese-platforms' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n5. title too similar to published 'informed-consent-tcle-research-ethics-portuguese' (title word overlap 50%/20%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n6. title too similar to published 'invoice-nota-fiscal-tax-proof-consumer-portuguese' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n7. title too similar to published 'laboratory-report-laudo-exame-reference-values-portuguese' (title word overlap 50%/22%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n8. title too similar to published 'deaf-students-written-portuguese-libras-influence' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n9. abstract too similar to published 'alphabet-kwy-2009-portuguese-letters-return' (abstract similarity 0.58, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n10. title too similar to published 'shoeshine-stand-portuguese-address-forms-regulars-morning-newspaper' (title word overlap 50%/22%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n11. title too similar to published 'canonical-babbling-portuguese-prosody-infants' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n12. title too similar to published 'cashback-terms-small-print-portuguese' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'of', 'portuguese', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "cegalla-dictionary-language-difficulties.json",
+      "reasons": [
+        "title too similar to published 'unknown-word-budget-three-guesses-dictionary-portuguese' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'dictionary', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cegalla-dictionary-language-difficulties | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'unknown-word-budget-three-guesses-dictionary-portuguese' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'dictionary', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "celso-cunha-lindley-cintra-grammar-norm-variation.json",
+      "reasons": [
+        "PDF missing title: expected text \"Cunha and Cintra's Grammar: Norm and Variation in One Reference Work\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: celso-cunha-lindley-cintra-grammar-norm-variation | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Cunha and Cintra's Grammar: Norm and Variation in One Reference Work\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "cepstral-peak-prominence-portuguese-voice-quality.json",
+      "reasons": [
+        "title too similar to published 'two-voice-reading-dialogue-punctuation-portuguese' (title word overlap 50%/29%, must be under 50%; shared words: ['for', 'in', 'portuguese', 'voice']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cepstral-peak-prominence-portuguese-voice-quality | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'two-voice-reading-dialogue-punctuation-portuguese' (title word overlap 50%/29%, must be under 50%; shared words: ['for', 'in', 'portuguese', 'voice']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "ceramics-glaze-terminology-caldas-portuguese.json",
+      "reasons": [
+        "abstract too similar to published 'almadrava-tuna-trap-terminology-algarve-portuguese' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ceramics-glaze-terminology-caldas-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'almadrava-tuna-trap-terminology-algarve-portuguese' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48180,
+  "batch_inbox_bytes": 308624,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-RMfhbeETXhoO"
+    "Dragonfly-Uj9VpaUprS4q",
+    "Dragonfly-JoZh5ZdImmm3"
   ]
 }

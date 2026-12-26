@@ -1,56 +1,38 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "neighbourhood-raffle-poster-hamper-drawn-saturday",
-      "title": "Neighbourhood raffle poster promises a hamper drawn on Saturday",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T10:15:00Z",
-      "published_long": "26 December 2026, 10:15 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a neighbourhood raffle poster promising a hamper drawn on Saturday and to ask what promise wording must do when a community hall roof, a donated hamper and two hundred ticket buyers depend on one sheet in a shop window. The method reviews research on modalisation, genre and community fundraising, then tests poster variants against a declared scene in which the hamper is photographed before donation, the draw moves if rain closes the hall, and last year winner still lives two streets away. The result is a four part standard: state prize and draw time together, say where proceeds go, name what happens if weather intervenes, and print where results will be posted. The review also distinguishes a promise that organises trust from excitement that borrows against it, a distinction that matters most where the same neighbours will be asked again next year. The conclusion is that a raffle poster succeeds when its boldest promise is the easiest to check, because a hamper is small and a street reputation is not.",
-      "keywords": [
-        "raffle poster",
-        "hamper prize",
-        "promise wording",
-        "modalisation",
-        "neighbourhood trust"
+      "file": "portuguese-enunciation-coherence-rural-communities-design-and-evaluation-129.json",
+      "reasons": [
+        "title too similar to published 'portuguese-accentuation-argumentation-rural-communities-methods-and-evidence-69' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'communities', 'in', 'rural']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'coherence', 'design', 'evaluation', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "vbIkycBUp9z1"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-enunciation-coherence-rural-communities-design-and-evaluation-129 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'portuguese-accentuation-argumentation-rural-communities-methods-and-evidence-69' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'communities', 'in', 'rural']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'coherence', 'design', 'evaluation', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "school-choir-programme-thanks-pianist-footnote",
-      "title": "School choir programme thanks the pianist in a footnote",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T10:15:00Z",
-      "published_long": "26 December 2026, 10:15 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a school choir programme thanking the pianist in a footnote and to ask what small print must do when gratitude competes with song titles, soloists and a hall full of proud families. The method reviews research on genre, paratext and school literacy, then tests programme variants against a declared scene in which the pianist rehearsed every Thursday, turned pages for nervous singers and is named only below the final chorus. The result is a four part standard: name the pianist beside the choir, say what the accompaniment actually carried, thank rehearsal labour as well as concert night, and keep the footnote for details nobody must miss. The review also distinguishes credit displayed from credit felt, a distinction that matters most where volunteers decide whether to return next term. The conclusion is that a programme succeeds when its smallest type does not carry its largest debt, because a footnote can record thanks while quietly ranking the thanked.",
-      "keywords": [
-        "choir programme",
-        "pianist footnote",
-        "gratitude",
-        "text circulation",
-        "school concert"
+      "file": "portuguese-intertextuality-coherence-independent-study-design-and-evaluation-128.json",
+      "reasons": [
+        "title too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'coherence', 'design', 'evaluation', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "uKRX2lIXRlhj"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-intertextuality-coherence-independent-study-design-and-evaluation-128 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'coherence', 'design', 'evaluation', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-irony-coherence-evening-classes-design-and-evaluation-127.json",
+      "reasons": [
+        "title too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'coherence', 'design', 'evaluation', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-irony-coherence-evening-classes-design-and-evaluation-127 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'coherence', 'design', 'evaluation', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94594,
+  "batch_inbox_bytes": 144554,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-vbIkycBUp9z1",
-    "Dragonfly-uKRX2lIXRlhj"
-  ]
+  "code_check": []
 }

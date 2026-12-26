@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "portuguese-neighbour-note-dripping-tap-ceiling-stain-apology",
-      "title": "Portuguese neighbour notes apologising for a dripping tap and ceiling stain",
+      "slug": "portuguese-hairdresser-price-list-keratin-treatment-promises",
+      "title": "Portuguese hairdresser price lists and keratin treatment promises to clients",
       "discipline": "Portuguese",
-      "bncc": "EM13LP007",
+      "bncc": "EM13LP005",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:26:00Z",
-      "published_long": "25 December 2026, 21:26 UTC (GMT)",
-      "abstract": "The objective of this review is to examine Portuguese neighbour notes apologising for a dripping tap that has stained the ceiling below. The method reviews research on genre, modalization and politeness, then applies a declared coding protocol to an illustrative corpus of note patterns. The result is a four part framework of apology, evidence, repair and tone. Evidence from the coding shows that notes naming the stain, accepting responsibility and proposing a repair date calm conflict, while notes hedging with perhaps and maybe leave the downstairs neighbour reading evasion. A phone number and an invitation to inspect the damage together matter as much as the apology itself. The conclusion argues that modal words carry moral weight between neighbours. Therefore writers should separate uncertainty about causes from certainty about responsibility and next steps. The framework also protects the writer, because a clear note prevents a small leak from becoming a formal dispute between flats.",
+      "published_at": "2026-12-25T21:54:00Z",
+      "published_long": "25 December 2026, 21:54 UTC (GMT)",
+      "abstract": "The objective of this review is to examine Portuguese hairdresser price lists and the keratin treatment promises they make to clients. The method reviews research on genre, argumentation and advertising discourse, then applies a declared coding protocol to an illustrative corpus of price list patterns. The result is a four part framework of promise, condition, price and proof. Evidence from the coding shows that lists promising mirror shine for months persuade quickly, while lists stating hair length conditions, maintenance costs and realistic duration build slower but sturdier trust. Before and after photographs argue powerfully when lighting and styling are comparable, and weakly when they are not. The conclusion argues that a price list is an argument, not a menu. Therefore salons should attach conditions and total costs to every promise, so clients can consent with open eyes. The framework also protects honest salons, because clients who understand conditions and maintenance return with realistic expectations rather than grievances about fading shine.",
       "keywords": [
-        "neighbour note",
-        "Portuguese apology",
-        "dripping tap",
-        "ceiling stain",
-        "modalization"
+        "hairdresser price list",
+        "Portuguese persuasion",
+        "keratin treatment",
+        "salon promises",
+        "argumentation"
       ],
-      "code": "aa1pEqui0upZ"
-    },
-    {
-      "slug": "portuguese-taxi-driver-voice-message-airport-pickup-terminal",
-      "title": "Portuguese taxi driver voice messages arranging an airport pickup terminal",
-      "discipline": "Portuguese",
-      "bncc": "EM13LP002",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:40:00Z",
-      "published_long": "25 December 2026, 21:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine Portuguese taxi driver voice messages arranging an airport pickup at a named terminal. The method reviews research on genre, cohesion and spoken discourse, then applies a declared coding protocol to an illustrative corpus of voice message patterns. The result is a four part framework of anchor, sequence, confirmation and fallback. Evidence from the coding shows that messages anchoring terminal, exit, flight time and a visible landmark prevent the circling phone calls that follow vague promises. Repetition of the meeting point at the end, often dismissed as redundancy, functions as confirmation for a tired traveller with luggage. Fallback instructions for delays or a dead phone complete the plan. The conclusion argues that spoken cohesion is hospitality in motion. Therefore drivers should anchor, sequence, confirm and provide a fallback in every pickup message. The framework also protects drivers, because confirmed meeting points reduce circling, waiting fines and disputes about extra charges after delayed flights land late.",
-      "keywords": [
-        "taxi voice message",
-        "Portuguese cohesion",
-        "airport pickup",
-        "terminal directions",
-        "spoken text"
-      ],
-      "code": "V7uNtJ2UMs4H"
+      "code": "5BH5ViE6YYvN"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 97864,
+  "batch_inbox_bytes": 49312,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-aa1pEqui0upZ",
-    "Dragonfly-V7uNtJ2UMs4H"
+    "Dragonfly-5BH5ViE6YYvN"
   ]
 }

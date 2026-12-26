@@ -1,8 +1,28 @@
 {
   "approved": [
     {
-      "slug": "civil-inquiry-inquerito-civil-portuguese",
-      "title": "Before the Lawsuit: The Inquérito Civil as Investigative Writing",
+      "slug": "claim-scope-boundaries-portuguese-academic-essays",
+      "title": "How Wide Is the Claim? Scope Boundaries in Portuguese Academic Essays",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T10:00:00Z",
+      "published_long": "21 December 2026, 10:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine the distance between a sweeping claim and a narrow evidence base in Portuguese academic classrooms and to offer a usable framework for claim scope. The discussion connects wide, claim, scope, boundaries, portuguese as parts of one practical problem rather than separate techniques. Its method is a conceptual analysis and review of research on academic writing, organised around five linked concerns: population boundary, place and period, strength of verb, exclusion clause, evidence fit. Composite classroom examples, drawn from ordinary teaching situations rather than identifiable students, show how each concern appears in practice and where it fails. The central finding is that a claim becomes academic when its population, place, period and strength are bounded before evidence is chosen. Evidence from the cited literature indicates that explicit teaching of these moves outperforms exhortation, imitation and correction after the fact [1]. The article therefore proposes a sequence in which population boundary and place and period are established before exclusion clause is demanded of learners. A classroom task is described in which students shrink an inflated thesis in three passes and then delete any paragraph that no longer fits inside the new boundary, making progress observable within a single teaching cycle. The conclusion is that claim scope improves when criteria become visible, practicable and open to discussion, and this framework should contribute to fairer teaching of qualification.",
+      "keywords": [
+        "claim scope",
+        "academic essay",
+        "thesis boundaries",
+        "Portuguese writing",
+        "qualification"
+      ],
+      "code": "qg9LR1V9Ebht"
+    },
+    {
+      "slug": "classroom-reverberation-speech-intelligibility-portuguese",
+      "title": "Echoing Classrooms: Reverberation and Speech Intelligibility",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,55 +30,35 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T12:00:00Z",
       "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine the Inquérito Civil as Investigative Writing, centred on the inquérito civil as written in prosecution offices investigating collective harm. The method is structured move analysis of composite specimens, coding six recurrent moves, four failure patterns and the checks that investigated parties, witnesses and future courts can apply before acting on whether facts justify a collective claim, agreement or archiving. Attention falls on how the prosecutor opening and conducting the inquiry uses dated facts, named responsibilities, quantities and closing formulas, including “Instaurar inquérito civil para apurar descarte irregular” and “Promoção de arquivamento por ausência de dano coletivo”. The main result is that the inquérito civil succeeds or fails at its joints, where identification, evidence, deadline and signature carry consequences that fluent prose cannot repair, because an inquiry that never ends punishes reputation without judgment. Evidence from the specimens shows small wording choices allocating risk among writer, reader and the person named. The conclusion contributes a reusable audit protocol for instaurar, diligências and quesitos, transferable to teaching, supervision and document redesign in Brazilian Portuguese professional practice.",
+      "abstract": "Our objective is to explain reverberation and speech intelligibility without reducing effects of room acoustics on understanding the teacher to a single prestige norm. Particular weight falls on school architecture and learning outcomes, where the pattern carries practical and social consequences for speakers and listeners. Numbers from the literature, though small in milliseconds or hertz, are large enough for listeners to use. Examples such as prestem atenção (pay attention) and abram o livro (open the book) show how reflections smearing consonant cues across syllables shapes ordinary words. The approach compares citation forms with connected speech and weighs production data against listener judgements. The findings matter for pronunciation teaching, clinical assessment, speech technology and fair evaluation of regional voices. Evidence converges on systematic variation: predictable in distribution, flexible in individual performance. The analysis contrasts the target pattern with treated rooms with short reverberation times, which remains available as a stylistic alternative. The discussion concludes by reframing a familiar sound pattern as systematic, perceptible and socially meaningful. By joining mechanism to meaning, the article contributes a model that other pronunciation patterns can reuse.",
       "keywords": [
-        "inquérito civil",
-        "instaurar",
-        "diligências",
-        "professional genre",
+        "classroom reverberation speech",
+        "Portuguese phonetics",
+        "phonology and perception",
+        "regional variation",
         "Brazilian Portuguese"
       ],
-      "code": "JNyYy6C02mPD"
-    },
-    {
-      "slug": "claim-evidence-two-column-notebook",
-      "title": "Two Columns: Claims on the Left, Evidence on the Right",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T13:32:00Z",
-      "published_long": "21 December 2026, 13:32 UTC (GMT)",
-      "abstract": "This article examines two-column claim and evidence notes in Brazilian school and academic literacy, starting from a debate preparation lesson built from one article. Its objective is to turn an often invisible habit into a teachable sequence for ninth-grade students. The method combines analysis of examples such as ‘evidência’ with a four-step classroom protocol and observable criteria. Results show that the routine works because separating claim from support makes unsupported assertions visible at a glance. Evidence is gathered through a notebook page with no orphan claims left unmarked, which lets teachers distinguish strategy use from guesswork. The study also identifies characteristic traps, including copying quotations without claims, and shows how feedback can address them. Its contribution is a modest, transferable protocol aimed at essays, debates, science reports, and source-based examinations. The conclusion argues that explicit, repeatable moves deserve central place in Portuguese teaching, since they support independence, fairer assessment, and durable reading and writing habits across subjects and examination settings. Careful modelling precedes independent practice. Guided attempts receive prompt, specific feedback.",
-      "keywords": [
-        "two-column claim and evidence notes",
-        "Portuguese literacy",
-        "reading and writing instruction",
-        "school assessment",
-        "study strategies"
-      ],
-      "code": "iF67jJsShC0t"
+      "code": "N6M1hH5TyCV2"
     }
   ],
   "rejected": [
     {
-      "file": "civil-defence-weather-alert-sms-portuguese.json",
+      "file": "class-diary-diario-de-classe-teacher-record-writing.json",
       "reasons": [
-        "title too similar to published 'modalization-uncertainty-portuguese-weather-forecasts' (title word overlap 57%/25%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'weather']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xe1 in position 15775: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: civil-defence-weather-alert-sms-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'modalization-uncertainty-portuguese-weather-forecasts' (title word overlap 57%/25%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'weather']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: class-diary-diario-de-classe-teacher-record-writing | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xe1 in position 15775: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 127039,
+  "batch_inbox_bytes": 128713,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-JNyYy6C02mPD",
-    "Dragonfly-iF67jJsShC0t"
+    "Dragonfly-qg9LR1V9Ebht",
+    "Dragonfly-N6M1hH5TyCV2"
   ]
 }

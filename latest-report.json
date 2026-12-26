@@ -1,30 +1,65 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "cristao-novo-inquisition-testimony-speech-records.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'alferes-al-faris-arabic-military-title' (abstract similarity 0.61, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "double-participles-pago-pagado-auxiliary-choice-brazilian-portuguese",
+      "title": "Double participles in Brazilian Portuguese: pago, pagado, and the auxiliary that chooses the form",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:31:00Z",
+      "published_long": "26 December 2026, 16:31 UTC (GMT)",
+      "abstract": "Objective: this review examines double participles in Brazilian Portuguese, where one verb offers a long regular form such as pagado and a short form such as pago. The method compares grammatical description, historical research, and variation studies on auxiliary choice, agreement, and the spread of short forms into compound tenses. Results show that the textbook split, long form with ter and short form with ser or estar, describes formal writing better than everyday speech. High-frequency verbs such as pagar, ganhar, gastar, and pegar now prefer the short form even after ter, while other verbs keep the split more firmly. New short forms also appear by analogy, which shows that the pattern remains productive rather than frozen. Conclusion: the auxiliary still matters, but verb frequency and register decide how strongly it matters. Therefore teaching should present the prescriptive split together with the Brazilian drift toward short participles, naming the register in which each choice is expected and the verbs that resist the change most strongly in careful formal prose today.",
+      "keywords": [
+        "double participles",
+        "abundant verbs",
+        "auxiliary choice",
+        "Brazilian Portuguese",
+        "morphological variation"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cristao-novo-inquisition-testimony-speech-records | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'alferes-al-faris-arabic-military-title' (abstract similarity 0.61, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "pHzJWh9JzBLE"
     },
     {
-      "file": "criterial-freezing-topic-focus-portuguese.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "abstract too similar to published 'across-the-board-extraction-coordination-portuguese' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "theme already published or too similar to published 'contrastive-topic-hat-contour-portuguese' title 'The Hat Contour of Contrastive Topics in Portuguese' (title word overlap 40%/20%, must be under 40%; shared words: ['portuguese', 'topics']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      "slug": "nonada-neologisms-word-creation-grande-sertao-guimaraes-rosa",
+      "title": "Nonada and beyond: neologism, word creation and sertão speech in Guimarães Rosa",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:21:00Z",
+      "published_long": "26 December 2026, 16:21 UTC (GMT)",
+      "abstract": "Objective: this study examines neologism and word creation in the fiction of Guimarães Rosa, from nonada in Grande sertão: veredas to the title spelling of Primeiras estórias. The problem is whether invented words are ornament, regional colour, or structural meaning. Method: sixty lexical formations from three books were coded across fusion, derivation, archaic revival, regional lexicon, and syntactic coinage. Each item received decomposition, paraphrase, and substitution tests, with coding for transparency, compression, voice marking, and paraphrase loss. Results: fusions showed the highest compression and loss, carrying ambiguity and narrator stance. Derivations carried the widest emotional range through diminutives and augmentatives. Archaisms created epic register, regional lexicon documented place, and syntactic coinages enacted transformation. Conclusion: Rosa's neologisms perform narrative work that standard paraphrase destroys. A functional typology and reading procedure are proposed for teaching, close reading, and translating Portuguese literature in Brazilian schools, universities, translation workshops, and publishing houses working with classic national literature today.",
+      "keywords": [
+        "neologism",
+        "word creation",
+        "Guimarães Rosa",
+        "sertão speech",
+        "Portuguese literature"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: criterial-freezing-topic-focus-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'across-the-board-extraction-coordination-portuguese' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. theme already published or too similar to published 'contrastive-topic-hat-contour-portuguese' title 'The Hat Contour of Contrastive Topics in Portuguese' (title word overlap 40%/20%, must be under 40%; shared words: ['portuguese', 'topics']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "IBck8cesdlqi"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "para-fazermos-inflected-infinitive-subject-agreement-portuguese.json",
+      "reasons": [
+        "theme already published or too similar to published 'inflected-infinitive-para-fazermos-review' title 'The inflected infinitive in para fazermos and who the ending points to' (title word overlap 57%/36%, must be under 40%; shared words: ['fazermos', 'infinitive', 'inflected', 'para']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'the-personal-infinitive-in-para-eu-fazer-and-an-infinitive-that-carries-its-subject' title 'The personal infinitive in para eu fazer and an infinitive that carries its subject' (title word overlap 50%/31%, must be under 40%; shared words: ['fazer', 'infinitive', 'para', 'subject']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: para-fazermos-inflected-infinitive-subject-agreement-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'inflected-infinitive-para-fazermos-review' title 'The inflected infinitive in para fazermos and who the ending points to' (title word overlap 57%/36%, must be under 40%; shared words: ['fazermos', 'infinitive', 'inflected', 'para']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'the-personal-infinitive-in-para-eu-fazer-and-an-infinitive-that-carries-its-subject' title 'The personal infinitive in para eu fazer and an infinitive that carries its subject' (title word overlap 50%/31%, must be under 40%; shared words: ['fazer', 'infinitive', 'para', 'subject']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 89792,
+  "batch_inbox_bytes": 133939,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-pHzJWh9JzBLE",
+    "Dragonfly-IBck8cesdlqi"
+  ]
 }

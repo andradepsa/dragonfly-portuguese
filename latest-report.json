@@ -1,28 +1,8 @@
 {
   "approved": [
     {
-      "slug": "claim-scope-boundaries-portuguese-academic-essays",
-      "title": "How Wide Is the Claim? Scope Boundaries in Portuguese Academic Essays",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T10:00:00Z",
-      "published_long": "21 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine the distance between a sweeping claim and a narrow evidence base in Portuguese academic classrooms and to offer a usable framework for claim scope. The discussion connects wide, claim, scope, boundaries, portuguese as parts of one practical problem rather than separate techniques. Its method is a conceptual analysis and review of research on academic writing, organised around five linked concerns: population boundary, place and period, strength of verb, exclusion clause, evidence fit. Composite classroom examples, drawn from ordinary teaching situations rather than identifiable students, show how each concern appears in practice and where it fails. The central finding is that a claim becomes academic when its population, place, period and strength are bounded before evidence is chosen. Evidence from the cited literature indicates that explicit teaching of these moves outperforms exhortation, imitation and correction after the fact [1]. The article therefore proposes a sequence in which population boundary and place and period are established before exclusion clause is demanded of learners. A classroom task is described in which students shrink an inflated thesis in three passes and then delete any paragraph that no longer fits inside the new boundary, making progress observable within a single teaching cycle. The conclusion is that claim scope improves when criteria become visible, practicable and open to discussion, and this framework should contribute to fairer teaching of qualification.",
-      "keywords": [
-        "claim scope",
-        "academic essay",
-        "thesis boundaries",
-        "Portuguese writing",
-        "qualification"
-      ],
-      "code": "qg9LR1V9Ebht"
-    },
-    {
-      "slug": "classroom-reverberation-speech-intelligibility-portuguese",
-      "title": "Echoing Classrooms: Reverberation and Speech Intelligibility",
+      "slug": "clause-initial-como-causal-manner-portuguese",
+      "title": "Como Estava Chovendo, Ficamos: Clause-Initial Como as Cause",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
@@ -30,35 +10,103 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T12:00:00Z",
       "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Our objective is to explain reverberation and speech intelligibility without reducing effects of room acoustics on understanding the teacher to a single prestige norm. Particular weight falls on school architecture and learning outcomes, where the pattern carries practical and social consequences for speakers and listeners. Numbers from the literature, though small in milliseconds or hertz, are large enough for listeners to use. Examples such as prestem atenção (pay attention) and abram o livro (open the book) show how reflections smearing consonant cues across syllables shapes ordinary words. The approach compares citation forms with connected speech and weighs production data against listener judgements. The findings matter for pronunciation teaching, clinical assessment, speech technology and fair evaluation of regional voices. Evidence converges on systematic variation: predictable in distribution, flexible in individual performance. The analysis contrasts the target pattern with treated rooms with short reverberation times, which remains available as a stylistic alternative. The discussion concludes by reframing a familiar sound pattern as systematic, perceptible and socially meaningful. By joining mechanism to meaning, the article contributes a model that other pronunciation patterns can reuse.",
+      "abstract": "This article examines causal readings of clause-initial como and their contrast with manner como, illustrated by 'Como estava chovendo, ficamos em casa' (as it was raining, we stayed home). The aim is to show which factors condition the alternation and how strongly each factor weighs. The approach combines constructed minimal pairs with diagnostics drawn from published descriptions. Findings indicate that argumentation interacts with register to produce the observed distribution. Moving a causal como clause to the end can flip it into a manner comparison and confuse argumentative essays. Formal argumentation fronts causal como to concede a premise, while instructions keep manner como after the verb it modifies. Readers gain a procedure for deciding, with reasons, between the rival variants. The keywords causal clause, como, clause position, subordination summarise the territory that the diagnostics are designed to map. The contribution, therefore, is a modest framework that extends earlier descriptions with explicit conditions. A second illustration, 'Ele fez como a mãe ensinou' (he did as his mother taught), confirms the same conditioning from another angle.",
       "keywords": [
-        "classroom reverberation speech",
+        "causal clause",
+        "como",
+        "clause position",
+        "subordination"
+      ],
+      "code": "BRwwE9fVwVKe"
+    },
+    {
+      "slug": "clear-lateral-formants-onset-portuguese",
+      "title": "The Clear Lateral: Formant Structure of Onset /l/ in Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:05:00Z",
+      "published_long": "21 December 2026, 12:05 UTC (GMT)",
+      "abstract": "The objective of this study is to clarify the resonant configuration of the lateral when it starts a syllable in Portuguese spoken language. The method combines a critical evaluation of reported evidence with a fully specified experimental design. Composite examples such as lua 'moon', lata 'tin', leme 'rudder' and lima 'file' against coda laterals in alto 'tall' anchor the discussion in routine words. The main contrast examined here is onset laterals against vocalised coda laterals and against the palatal lateral. Evidence from prior work suggests that onset laterals will preserve a greater next formant than dark or vocalised codas. The design therefore quantities next and next formant frequencies, lateral duration and the depth of the antiformant notch and lateral duration and the depth of the antiformant notch under controlled circumstances. A major confounding factor, namely that the following vowel pulls formants, so vowel setting must be modelled rather than averaged away, is treated as a quantity rather than ignored. The inference is that rigorous quantification can independent grammatical profile from performance noise. This contribution presents a novel and repeatable scheme whose worth extends to forensic participant comparison where lateral character is a regular trait.",
+      "keywords": [
+        "clear",
+        "lateral",
+        "formants",
         "Portuguese phonetics",
-        "phonology and perception",
-        "regional variation",
+        "experimental design"
+      ],
+      "code": "8jsCdaI5yufm"
+    },
+    {
+      "slug": "clear-speech-hyperarticulation-listener-needs",
+      "title": "Speaking Clearly on Purpose: Hyperarticulation for Listeners",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This study sets out, with the goal of describing hyperarticulation for listeners, treating expanded vowel space and slower rate in clear speech as systematic variation rather than error. Considering telephone calls and instructions to strangers prevents an overly mechanical account of what speakers are doing. The findings matter for pronunciation teaching, clinical assessment, speech technology and fair evaluation of regional voices. The analysis contrasts the target pattern with casual reduction among familiar interlocutors, which remains available as a stylistic alternative. An evidence-led approach is adopted, with regional, generational and register differences treated as data throughout. The discussion follows o nome é Ana (the name is Ana), soletrando devagar (spelling slowly) and related items through careful and casual delivery. Production data, perception experiments and matched-guise findings each illuminate a different facet of the pattern. What the data show is neither chaos nor a rigid rule, but a learnable pattern with social meaning. Therefore the article recommends honest description of variants in teaching, testing and technology alike. The article contributes recommendations that follow directly from the evidence rather than from taste.",
+      "keywords": [
+        "clear speech hyperarticulation",
+        "Portuguese phonetics",
+        "prosody and pronunciation",
+        "speech production",
         "Brazilian Portuguese"
       ],
-      "code": "N6M1hH5TyCV2"
+      "code": "cUKeB2EjxDtN"
+    },
+    {
+      "slug": "cleft-focus-foi-que-prosody-portuguese",
+      "title": "Foi o João Que: Prosody Inside Portuguese Clefts",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The purpose of the discussion is to clarify prosody inside Portuguese clefts for readers who teach, assess or model Portuguese speech. This analysis reviews the relevant literature, extracts convergent findings and flags where studies genuinely disagree. The findings point to gradient conditioning by tempo, position, frequency and social setting alike. Minimal comparisons around é isso que eu quero (that is what I want) separate the target pattern from neighbouring pronunciations. Teachers, clinicians and system designers all gain from describing the variation instead of hiding it. The setting of explanation and contrast in interviews shows why small pronunciation differences can matter far beyond the laboratory. Against plain sentences with final focus, the target forms emerge as one pole of a repertoire speakers actively control. Evidence from timing, melody, voice quality and listener judgement converges on the same interpretation of the variation. The conclusion is that flexible control of the repertoire, not imitation of one prestige form, should guide practice. This contribution therefore reframes a familiar sound pattern as systematic, perceptible and socially meaningful evidence. Regional, generational and register differences are treated throughout as data about the system, not as noise around it.",
+      "keywords": [
+        "cleft focus foi",
+        "Portuguese phonetics",
+        "prosody and pronunciation",
+        "speech production",
+        "Brazilian Portuguese"
+      ],
+      "code": "sAyEzthpTVly"
     }
   ],
   "rejected": [
     {
-      "file": "class-diary-diario-de-classe-teacher-record-writing.json",
+      "file": "classroom-teacher-voice-fatigue-portuguese-schools.json",
       "reasons": [
-        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xe1 in position 15775: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 156.\n\n[7]\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 165.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 167.\n\n[8]\n\nLaTeX Warning: Citation `ref1' on page 9 undefined on input line 169.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: class-diary-diario-de-classe-teacher-record-writing | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xe1 in position 15775: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: classroom-teacher-voice-fatigue-portuguese-schools | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 156.\n\n[7]\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 165.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 167.\n\n[8]\n\nLaTeX Warning: Citation `ref1' on page 9 undefined on input line 169.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "clausula-barreira-party-threshold-survival-brazil.json",
+      "reasons": [
+        "abstract too similar to published 'ajuste-fiscal-austerity-euphemism-brazilian-budget-talk' (abstract similarity 0.54, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: clausula-barreira-party-threshold-survival-brazil | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ajuste-fiscal-austerity-euphemism-brazilian-budget-talk' (abstract similarity 0.54, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 128713,
+  "batch_inbox_bytes": 253397,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-qg9LR1V9Ebht",
-    "Dragonfly-N6M1hH5TyCV2"
+    "Dragonfly-BRwwE9fVwVKe",
+    "Dragonfly-8jsCdaI5yufm",
+    "Dragonfly-cUKeB2EjxDtN",
+    "Dragonfly-sAyEzthpTVly"
   ]
 }

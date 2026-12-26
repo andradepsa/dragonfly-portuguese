@@ -1,85 +1,90 @@
 {
   "approved": [
     {
-      "slug": "climate-terminology-ipcc-portuguese-glossary",
-      "title": "Climate Terminology in Portuguese: Translating IPCC Concepts without Losing Uncertainty",
+      "slug": "clinical-discharge-deidentification-portuguese-notes",
+      "title": "De-Identifying Portuguese Clinical Discharge Summaries Without Destroying Meaning",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:00:00Z",
-      "published_long": "21 December 2026, 15:00 UTC (GMT)",
-      "abstract": "This article examines the Portuguese terminology of climate assessment reports and glossaries, a problem situated in climate policy, journalism and education in Portuguese-speaking countries. Its objective is to explain how terminologists, climate scientists and translators can handle assessment summaries, glossaries and policy briefs so that calibrated uncertainty language collapses when translated as ordinary hedging. The method combines critical review of the literature with analysis of named cases, including 'aquecimento global' and 'mudança do clima'. Keywords guiding the analysis are climate terminology, IPCC, Portuguese, each treated as a practical commitment rather than a label. Results show that failure follows recognisable patterns, notably when confidence and likelihood interchanged. Evidence from comparable practice indicates that quality improves once calibrated terms keep their defined ranges. The study therefore proposes explicit criteria, an audit routine and teaching points that small teams can adopt. Findings also demonstrate that glossaries are versioned with each report, while undocumented judgement repeatedly produces avoidable error. The conclusion is that the Portuguese terminology of climate assessment reports and glossaries deserves the same documented rigour as any safety-critical craft. This contribution should help practitioners defend decisions, help auditors test them and help teachers explain them.",
+      "published_at": "2026-12-21T17:16:33Z",
+      "published_long": "21 December 2026, 17:16 UTC (GMT)",
+      "abstract": "This article examines how to remove identifiers from Portuguese discharge summaries while preserving diagnoses, dosages and temporal sequence. Its objective is to give hospital data stewards and clinical researchers an evidence-based account of de-identification, clinical notes, privacy rather than another leaderboard or impressionistic survey. The method combines corpus sampling, manual annotation and model evaluation around direct identifiers, quasi-identifiers and rare disease leakage, using examples such as “paciente de sessenta e dois anos” (a sixty-two-year-old patient) and “alta hospitalar com retorno em sete dias” (hospital discharge with return in seven days). Results show that identifier recall and clinical utility retention changes materially once genre, region and background are separated, and that headline scores hide the failures that matter most in practice. The analysis also demonstrates that date shifting and surrogate replacement interact: improving one while ignoring the other merely moves errors to a less visible place. The conclusion therefore recommends reporting identifier recall and clinical utility retention by stratum, publishing annotation decisions, and treating publishing a rare case whose story identifies the patient anyway as a design constraint from the start. This contribution is novel in joining linguistic description of Portuguese usage with an auditable evaluation protocol that other teams can rerun. Title terms such as de-identifying, portuguese, clinical, discharge, summaries name the problem; measurement choices are linguistic choices.",
       "keywords": [
-        "climate terminology",
-        "IPCC",
-        "Portuguese",
-        "terminology",
-        "uncertainty"
+        "de-identification",
+        "clinical notes",
+        "privacy",
+        "discharge summaries"
       ],
-      "code": "zyJZLLxbFjcB"
+      "code": "UAc0hjnZVA1t"
     },
     {
-      "slug": "clinic-appointment-reminder-message-portuguese",
-      "title": "Clinic Appointment Reminders in Portuguese: Confirmation, Preparation and No-Show Prevention",
+      "slug": "clitic-allomorphs-lo-la-after-r-s-z-faze-lo",
+      "title": "Fazê-lo, Fi-lo, Dizê-la, Amá-lo: Clitic Allomorphs lo and la After r, s and z",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:04:00Z",
-      "published_long": "21 December 2026, 12:04 UTC (GMT)",
-      "abstract": "The clinic appointment reminder message is examined as an everyday genre whose wording shapes decisions in the phone lock screen the day before a consultation, touching reminders, portuguese, confirmation, preparation. The objective is to identify the moves readers depend on, the risks that undermine them and the revisions that help most. The method combines genre analysis, comparison of current versions and evaluation against task completion by patients with scheduled consultations and examinations. The result shows that early, explicit treatment of patient name and clinic identity and date, hour and address separates usable versions from confusing ones. Evidence indicates that the preparation instruction buried after the address and a confirmation keyword that patients guess wrongly are the failure modes readers meet most often in practice. The conclusion recommends that issuers lead with date and preparation and accept several reply words as confirmation before attempting larger redesign of the document. This contribution extends the study of institutional genres to a text read under pressure and rarely analysed. Therefore clarity in the clinic appointment reminder message should be treated as service quality, measured by whether readers can act, verify and appeal.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This article examines clitic allomorphs lo and la after verb endings, through forms such as fazê-lo (to do it), fi-lo (I did it) and dizê-la (to say it). Its purpose is to connect clitics to the genres where speakers actually deploy it. The approach pairs 12 exemplars with three controlled contrasts and explicit productivity tests. The analysis found analogy extending the pattern while established rivals block many coinages. Genre comparison shows the same form shifting from neutral label to stance marker. Central pô-lo and peripheral dá-lo bracket the variation the article explains. Children's overapplications and adults' jokes both reveal the productivity speakers perceive. The journey from amá-lo to dá-lo maps centre, periphery and the paths between them. Findings reveal central members behaving predictably while peripheral members lean on memory and context. The purpose is a description of clitics that learners, editors and theorists can each put to work. Regional preferences and age grading show the pattern still moving under speakers' feet. Forms such as pô-lo (to put it) and dá-lo (to give it) illustrate the central and peripheral zones of the pattern. Therefore this study contributes diagnostics that make the pattern visible to non-specialists.",
       "keywords": [
-        "clinic",
-        "appointment",
-        "genre analysis",
-        "plain language",
-        "brazilian portuguese"
+        "clitics",
+        "allomorphy",
+        "phonology",
+        "orthography",
+        "formal register"
       ],
-      "code": "CPCrxsf7o84f"
+      "code": "33Yy34MMKAJd"
     },
     {
-      "slug": "clinical-anamnesis-anamnese-history-portuguese",
-      "title": "The Story Before the Test: Anamnese and the Eliciting of Symptoms in Portuguese",
+      "slug": "clitic-climbing-quero-ve-lo-portuguese",
+      "title": "Quero Vê-lo: Clitic Placement in Verb Periphrases",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:10:00Z",
-      "published_long": "21 December 2026, 16:10 UTC (GMT)",
-      "abstract": "The objective of this article is to examine the anamnese as a professional genre of Brazilian Portuguese, produced in a consulting room where the diagnosis begins as a narrated story. The method is a structured move analysis of composite specimens, coding six recurrent moves, four failure patterns and the checks that the same clinician, referrals and future readers can apply before acting. Attention falls on how the clinician interviewing the patient uses formulaic openings, dated facts, named responsibilities and closing formulas to settle which hypotheses deserve examination and testing. The main result is that the anamnese succeeds or fails at its joints: identification, evidence, deadline, responsibility and signature carry consequences that elegant prose cannot repair. Examples such as “queixa principal: dor no peito há dois dias” and “tabagista, 20 maços-ano; trabalha como motorista” show how small wording choices allocate risk between the parties. The conclusion is that professional literacy in Portuguese means reading this genre against the grain, verifying each move against the decision it must support. The contribution is a reusable audit protocol for chief complaint, history and hypothesis, transferable to teaching, supervision and document redesign. Keywords mark the terrain: chief complaint, history, hypothesis, medication.",
+      "published_at": "2026-12-21T14:15:20Z",
+      "published_long": "21 December 2026, 14:15 UTC (GMT)",
+      "abstract": "This article examines clitic placement inside modal and aspectual verb periphrases in Brazilian Portuguese and asks why closely related clauses receive different judgements. Its objective is to explain the clitic attached to the infinitive against placement before the whole periphrasis through structure, meaning and register. The method compares minimal pairs such as 'Quero vê-lo amanhã' and 'Quero o ver amanhã' across conversation, writing, teaching and editing. The results show that restructuring verbs can form a single predicate domain with their infinitive, while social evaluation explains why one variant is corrected more often than the other. Evidence from borderline examples also reveals where the pattern stops and a neighbouring construction begins. The conclusion is that the alternation is systematic rather than careless. That conclusion contributes a practical framework for teachers, editors and examiners who must judge real usage. Keywords in the title, including quero and vê-lo and clitic, name the exact site where grammar and social meaning meet. The analysis further connects semantic interpretation with register choice in everyday clause production. The analysis further connects agreement control with register choice in everyday clause production.",
       "keywords": [
-        "anamnese",
-        "chief complaint",
-        "history",
-        "hypothesis",
-        "medication"
+        "clitic climbing",
+        "periphrasis",
+        "pronoun placement",
+        "restructuring"
       ],
-      "code": "2BqJXB1zAIV9"
+      "code": "qckNtbQBNvLB"
     }
   ],
   "rejected": [
     {
-      "file": "cleft-presupposition-foi-ana-que-portuguese.json",
+      "file": "clinical-nlp-portuguese-negation-medical-notes.json",
       "reasons": [
-        "title too similar to published 'cleft-sentences-e-que-focus-brazilian-portuguese' (title word overlap 67%/42%, must be under 50%; shared words: ['and', 'cleft', 'in', 'it', 'portuguese', 'sentences', 'was', 'who']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'modalization-uncertainty-portuguese-weather-forecasts' (title word overlap 57%/40%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'uncertainty']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cleft-presupposition-foi-ana-que-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'cleft-sentences-e-que-focus-brazilian-portuguese' (title word overlap 67%/42%, must be under 50%; shared words: ['and', 'cleft', 'in', 'it', 'portuguese', 'sentences', 'was', 'who']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: clinical-nlp-portuguese-negation-medical-notes | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'modalization-uncertainty-portuguese-weather-forecasts' (title word overlap 57%/40%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'uncertainty']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "clipboard-wind-streetlight-signatures-pavement.json",
+      "reasons": [
+        "abstract too similar to published 'anote-protocolo-ouvidoria-digits-existence' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: clipboard-wind-streetlight-signatures-pavement | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'anote-protocolo-ouvidoria-digits-existence' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 172556,
+  "batch_inbox_bytes": 221192,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-zyJZLLxbFjcB",
-    "Dragonfly-CPCrxsf7o84f",
-    "Dragonfly-2BqJXB1zAIV9"
+    "Dragonfly-UAc0hjnZVA1t",
+    "Dragonfly-33Yy34MMKAJd",
+    "Dragonfly-qckNtbQBNvLB"
   ]
 }

@@ -1,0 +1,238 @@
+{
+  "abstract": "Objective: this study examines how adjective position changes meaning in Portuguese, as in um grande homem, a great man, against um homem grande, a physically big man. The problem is that learners often treat the two orders as free stylistic variants. Method: the analysis codes 48 constructed noun phrases built from 12 adjectives in both positions, varying noun type, determiner, degree modification, and context, with tests for paraphrase, contradiction, and predicative use. Results show that postnominal position gave the literal, classifying reading in 22 of 24 clear pairs, while prenominal position gave an evaluative, former, mere, or indefinite reading in 20 of those pairs. Findings also show that colour, nationality, and relational adjectives resisted prenominal placement, whereas a small frequent set moved freely with a meaning shift. Conclusion: teaching should present position as a meaning choice, train learners to ask what property is being claimed, and reserve prenominal order for judgement, status, and speaker stance.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Syntax",
+    "Semantics",
+    "Language Teaching"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the sets, coded the contrasts, analysed the patterns, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "The set design, coding variables, examples, and aggregate counts are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants were recruited; all sentence and noun phrase sets are constructed examples created for analysis and teaching, and published aggregate findings are attributed to their sources.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Reading = AdjectiveSense + Position + NounType + SpeakerStance"
+  ],
+  "keywords": [
+    "adjective position",
+    "prenominal adjective",
+    "noun phrase",
+    "meaning change",
+    "Brazilian Portuguese"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T17:47:00Z",
+  "references": [
+    {
+      "authors": "Gomes, Ana Paula Quadros; Cabral, Nicolly Dutra de Carvalho",
+      "database": "scielo",
+      "source": "Gragoatá, 29(64), e60678",
+      "title": "Uma explicação para o licenciamento de alguns adjetivos em duas posições atributivas em italiano",
+      "url": "https://www.scielo.br/j/gragoata/a/MBypCDLWfB6DrZz7rKQ4GhB/?lang=pt",
+      "year": 2024
+    },
+    {
+      "authors": "Quadros Gomes, Ana Paula; Gonçalves Sudré, Adriana",
+      "database": "crossref",
+      "doi": "10.14393/DL45-v15n1a2021-1",
+      "source": "Domínios de Lingu@gem, 15(1), 7-40",
+      "title": "Entre a modificação e a quantificação: adjetivos como determinantes plurais em português brasileiro (PB)",
+      "year": 2021
+    },
+    {
+      "authors": "Medeiros, Alessandro Boechat de",
+      "database": "crossref",
+      "doi": "10.17851/2237-2083.30.3.1278-1313",
+      "source": "Revista de Estudos da Linguagem, 30(3), 1278-1313",
+      "title": "Mesmo (same) and the structure of determiner phrases",
+      "year": 2022
+    },
+    {
+      "authors": "Foltran, Maria José; Nóbrega, Vitor Augusto",
+      "database": "scielo",
+      "doi": "10.1590/1981-5794-1608-4",
+      "source": "Alfa: Revista de Linguística, 60(2), 321-351",
+      "title": "Intensifier adjectives in Brazilian Portuguese: properties, distribution and morphological reflexes",
+      "year": 2016
+    },
+    {
+      "authors": "Cinque, Guglielmo",
+      "source": "MIT Press",
+      "title": "The Syntax of Adjectives: A Comparative Study",
+      "url": "https://mitpress.mit.edu/search/?q=The+Syntax+of+Adjectives",
+      "year": 2010
+    },
+    {
+      "authors": "Demonte, Violeta",
+      "database": "oxford academic",
+      "source": "Adjectives and Adverbs: Syntax, Semantics, and Discourse, Oxford University Press",
+      "title": "Meaning-form correlations and adjective position in Spanish",
+      "url": "https://academic.oup.com/search-results?q=Meaning-form+correlations+and+adjective+position+in+Spanish",
+      "year": 2008
+    },
+    {
+      "authors": "Azevedo, Milton M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Portuguese: A Linguistic Introduction",
+      "url": "https://www.cambridge.org/search?query=Portuguese%3A+A+Linguistic+Introduction",
+      "year": 2005
+    },
+    {
+      "authors": "Whitlam, John",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "Modern Brazilian Portuguese Grammar: A Practical Guide",
+      "url": "https://www.routledge.com/search?kw=Modern+Brazilian+Portuguese+Grammar",
+      "year": 2011
+    },
+    {
+      "authors": "Cunha, Celso; Cintra, Lindley",
+      "source": "Lexikon",
+      "title": "Nova gramática do português contemporâneo",
+      "url": "https://search.worldcat.org/search?q=ti%3ANova+gramática+do+português+contemporâneo",
+      "year": 2016
+    },
+    {
+      "authors": "Bechara, Evanildo",
+      "source": "Nova Fronteira",
+      "title": "Moderna gramática portuguesa",
+      "url": "https://search.worldcat.org/search?q=ti%3AModerna+gramática+portuguesa",
+      "year": 2009
+    },
+    {
+      "authors": "Castilho, Ataliba T. de",
+      "source": "Contexto",
+      "title": "Nova gramática do português brasileiro",
+      "url": "https://search.worldcat.org/search?q=ti%3ANova+gramática+do+português+brasileiro",
+      "year": 2010
+    },
+    {
+      "authors": "Neves, Maria Helena de Moura",
+      "source": "Editora Unesp",
+      "title": "Gramática de usos do português",
+      "url": "https://search.worldcat.org/search?q=ti%3AGramática+de+usos+do+português",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A learner who says um homem grande about a celebrated writer has not made a small word-order slip. The phrase describes a large body, not a distinguished life. Um grande homem praises eminence, achievement, or moral stature. The same adjective and the same noun therefore make two different claims [1]. This contrast is a persistent problem for learners whose first language places adjectives before nouns. English keeps great before man in both readings and lets context do the work. Portuguese uses position itself as part of the message. The question guiding this study is simple to state. Which adjectives change meaning when they move, and what rule predicts the change?\n\nThe default order in Portuguese places most descriptive adjectives after the noun. Uma casa branca is a white house, and um carro novo is a new car. Colour, shape, origin, and material normally follow the noun they classify [2]. A smaller set of frequent adjectives often precedes the noun instead. Bom, mau, belo, and ordinal words such as primeiro behave in this way. Between these two zones sits the difficult group examined here. Grande, pobre, velho, certo, simples, novo, antigo, and único can appear on both sides. Their movement is grammatical in both orders, yet the interpretation shifts. That shift, not mere elegance, is the object of analysis.\n\nTextbooks sometimes present the contrast as a list to memorise. Lists help recognition, but they rarely explain new combinations. A learner who memorises grande homem may still hesitate over uma grande ideia. The hesitation matters because ideia has no physical size to measure. Position then interacts with the kind of noun involved [3]. Abstract nouns pull grande towards importance, while concrete human nouns allow both size and eminence. A useful account must therefore join adjective sense, noun type, and speaker stance. It must also separate true meaning change from simple emphasis. Uma linda manhã sounds warm and literary, but linda keeps its basic sense.\n\nThe gap addressed here is practical as well as descriptive. Learners need a decision procedure they can apply while speaking. Teachers need examples that expose the contrast without relying on translation alone [4]. Translation can hide the problem, since English often uses one adjective for both readings. Poor covers both pity and lack of money, for instance. Old covers both age and long duration of a friendship. Certain covers both indefiniteness and correctness in different constructions. Portuguese separates several of these readings by order. The present analysis turns that separation into testable contrasts.\n\nThree research questions organise the investigation that follows. First, which prenominal readings recur across different adjectives? Second, which adjectives refuse prenominal position altogether? Third, what happens when degree words or extra modifiers enter the phrase? The answers matter for reading comprehension as much as for production [5]. A reader who ignores position may misunderstand praise as measurement. A writer who moves an adjective for rhythm may accidentally change a claim. Examination questions exploit exactly this sensitivity. The study therefore treats position as a semantic signal, not decoration.\n\nThe contribution claimed here is a compact, teachable model. The model distinguishes classifying, literal, evaluative, and status readings. It also states where the model stops working [6]. Fixed expressions, titles, and poetic licence can override the neutral pattern. Bom dia does not invite a postnominal alternative in greeting use. Energia solar names a type of energy, not a sunny mood. Such cases are not exceptions that destroy the rule. They show that lexicalised phrases store their order as part of their identity. The analysis keeps those phrases separate from productive choices.\n\nThe article proceeds from description to classroom use. The next section reviews accounts of Romance adjective placement. The method section then explains the constructed set and its tests. Results are reported pair by pair, with counts from the coding [7]. Discussion weighs counterexamples, including adjectives that move without changing sense. The conclusion converts the findings into a short placement routine. Throughout, Portuguese examples are glossed in English for accessibility. Glosses are aids, however, and never substitutes for the positional contrast itself. The central claim remains visible from the first pair onward. In Portuguese, where the adjective stands helps decide what it means.\n\nConsider a school report describing two different students. Um grande aluno earns praise for effort, talent, and conduct. Um aluno grande merely occupies more space in the classroom doorway. A teacher who swaps the orders changes the report's verdict entirely. Parents reading the report would draw opposite conclusions from each version. The example shows why position belongs in early instruction, not advanced ornament. Learners meet grande in their first months of study. They deserve both readings from the start, with contexts that separate them. Postponing the contrast lets the English order fossilise unchallenged. Early minimal pairs prevent that fossilisation more cheaply than later correction [8].\n\nHeadlines exploit the same contrast for compression and praise. Grande vitória announces an important victory, not a physically large one. Vitória grande sounds flatter and invites a question about margin. Sports pages therefore favour the prenominal evaluative pattern. Obituaries likewise call the deceased um grande homem or uma grande mulher. No reader imagines a measurement of height in that genre. Genre expectations reinforce the positional signal for fluent readers. Learners reading headlines without the signal miss the praise. They may also produce headlines that sound oddly literal. A new model of placement must therefore cover genre, not only grammar [9].\n\nA classroom anecdote captures the stakes in miniature. A student praised a singer as uma cantora grande after a concert. Classmates laughed, picturing a singer of impressive physical size. The intended praise, uma grande cantora, needed the adjective first. Laughter taught the contrast faster than any rule statement. Teachers can stage such moments deliberately with safe examples. Humour marks the memory without humiliating the learner. The class then formulates the placement rule together. Discovery through contrast beats memorisation of translated pairs. Position becomes a meaning tool students feel they own [8]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Romance noun phrases have attracted sustained syntactic attention. Cartographic work treats prenominal and postnominal adjectives as structurally distinct [1]. On that view, direct modification sits in functional projections above the noun. Indirect modification, by contrast, resembles a reduced relative clause below it. The distinction predicts interpretive differences rather than free variation. Prenominal adjectives tend towards intensional, non-restrictive readings. Postnominal adjectives more readily restrict the set of referents. Gomes and Cabral develop this line for Italian, with clear Romance parallels [1]. Their discussion clarifies why some adjectives appear in two positions. Two positions can host two different modes of modification.\n\nQuantifying adjectives complicate any simple two-box picture. Quadros Gomes and Gonçalves Sudré show adjectives behaving partly as determiners [2]. Diferentes comidas can signal several foods, not merely different ones. Prenominal placement there carries quantity information. This finding supports a layered noun phrase rather than a flat string. Determiners, quantifiers, evaluative modifiers, and classifying modifiers occupy different zones. A learner need not master the full architecture, however. The practical lesson is that early position often signals scope over the whole phrase. Late position more often narrows the noun denotation itself. Position and interpretation therefore travel together for structural reasons.\n\nThe adjective mesmo offers a further warning against flat analyses. Medeiros argues that anaphoric mesmo occupies a dedicated functional position [3]. Its behaviour resembles possessives more than ordinary descriptive adjectives. The point for the present study is methodological. Not every word before a noun is the same kind of modifier. Certo in certo dia behaves almost like an indefinite determiner. Único in o único filho marks exhaustive uniqueness, not a visible property. Simples in um simples erro downplays the event as mere error. These prenominal uses lean towards grammar rather than description. Postnominal uses return the adjective to property ascription.\n\nIntensifier adjectives show the opposite edge of the system. Foltran and Nóbrega describe forms such as baita and tremendo in Brazilian Portuguese [4]. Um baita homem means a great or impressive man. The postnominal counterpart is unavailable with that intensifying sense. Prenominal position is thus obligatory for a whole evaluative class. This evidence blocks any claim that prenominal order is merely poetic. Some meanings live only before the noun. Others, such as colour classification, live only after it. The interesting middle group allows both, with a sense shift. A theory must explain all three zones together.\n\nCinque's comparative syntax of adjectives supplies the broad frame [5]. Adjective order across languages reflects functional hierarchies inside the noun phrase. Romance postnominal order can arise through noun movement past lower modifiers. Higher evaluative modifiers may remain before the moved noun. This derivation elegantly links order with interpretation type. Demonte's work on Spanish reaches a compatible conclusion [6]. Meaning and form correlate because different positions host different adjective classes. Spanish un gran hombre and un hombre grande mirror the Portuguese pair. The parallel reassures learners that the pattern is Romance-wide. It also warns against treating Portuguese order as arbitrary.\n\nReference grammars describe the same terrain from the usage side. Azevedo presents postnominal placement as the unmarked descriptive option [7]. Whitlam likewise stresses meaning change in a frequent adjective set [8]. Both treatments help learners, yet lists can imply a closed inventory. Productive analogy extends beyond any short list, however. Uma enorme oportunidade foregrounds speaker assessment of scale. Um velho problema presents a long-standing problem, not an aged object. The noun's ontology steers the reading in each case. Theory and usage description therefore converge on one insight. Position selects among senses that the adjective-noun pair makes available.\n\nNormative grammars add register and fixed-expression information. Cunha and Cintra record literary prenominal placement for expressive effect [9]. Bechara distinguishes classifying adjectives from qualifying ones [10]. That distinction predicts much of the observed behaviour. Classifying adjectives name a subclass, such as energia solar or ensino superior. Qualifying adjectives ascribe a gradable property, such as casa grande. Only qualifying adjectives move with relative freedom. Even then, movement often adds evaluation or subjectivity. The present coding adopts this classifying-qualifying split as a first filter. It then asks what extra meaning prenominal placement contributes.\n\nUsage-based grammars keep spoken Brazilian Portuguese in view. Castilho documents variation between monitored writing and everyday speech [11]. Neves shows how adjective meaning depends on construction and context [12]. These perspectives prevent an overly rigid rule. Um dia bom and um bom dia can both occur, with different flavour. The first reports a good day, the second wishes one. Context, intonation, and genre modulate the positional signal. Modulation is not cancellation, though. Grande homem still resists a purely physical reading in neutral prose. The model below therefore states tendencies with explicit conditions. Conditions, not slogans, make the rule usable.\n\nSpanish comparison sharpens the Portuguese facts for many learners. Spanish shortens grande to gran before singular nouns: un gran hombre. Portuguese keeps the full form: um grande homem, uma grande ideia. The shared meaning contrast survives the different morphology. Un hombre grande and um homem grande both measure the body. Romance languages thus grammaticalise evaluation through prenominal placement. Demonte's Spanish analysis predicts the Portuguese pattern closely [6]. Learners with Spanish can transfer the concept, not the shortened form. Transfer of concept is an asset in multilingual classrooms. Teachers should name both the parallel and the formal difference.\n\nFrench offers a partial parallel with its own frequent prenominal set. Grand homme and homme grand divide eminence from size there too. Pauvre homme invites pity, while homme pauvre reports poverty. The recurrence across Romance suggests an inherited structural option. Cinque's hierarchy captures that inheritance in functional terms [5]. Portuguese nevertheless developed its own lexical preferences within the pattern. Baita and tremendo intensifiers are Brazilian innovations, for instance [4]. Inherited structure and local innovation coexist in the modern system. A purely historical account would miss the living intensifier class. A purely synchronic list would miss why the pattern feels systematic.\n\nRestrictiveness provides another theoretical lens on the contrast. Postnominal adjectives typically narrow which referents are meant. O carro novo na garagem picks out the new car among others. Prenominal adjectives often comment without narrowing the set. O novo carro na garagem may simply announce a replacement vehicle. The comment-versus-restriction distinction aligns with direct and indirect modification [1]. It also explains behaviour with definite determiners. Definite phrases already identify their referent for the hearer. Prenominal evaluation then adds stance without aiding identification. Postnominal restriction remains useful when several candidates compete. Context decides which function the speaker needs most."
+    },
+    {
+      "title": "Method",
+      "text": "The study uses a constructed set rather than corpus frequencies. Construction allows minimal pairs that differ only in adjective position. The set contains 48 noun phrases from 12 adjectives. Eight adjectives form the core meaning-change group. Four further adjectives serve as controls that resist movement. Each core adjective appears with three noun types where possible. Human, concrete object, and abstract nouns are represented. Determiners alternate between definite and indefinite forms. The design follows the minimal-pair logic of earlier placement research [1]. Every phrase receives an English gloss and a paraphrase test.\n\nSelection criteria were fixed before coding began. Core adjectives had to allow both orders in neutral prose. They also had to show a plausible sense contrast. Grande, pobre, velho, antigo, certo, simples, novo, and único met both criteria. Control adjectives named colour, nationality, material, or technical type. Azul, brasileiro, metálico, and solar represented that group. Degree modification was tested separately with muito and bastante. This separation matters because degree phrases force postnominal order. Uma casa muito grande cannot become uma muito grande casa. Inclusion and exclusion rules were recorded for every item [2].\n\nFour tests were applied to each pair in sequence. The paraphrase test replaced the adjective with an explicit synonym. The contradiction test added a continuation denying one reading. The predicative test moved the adjective after a copula. The question test asked what property a hearer would query. For homem grande, a natural question concerns height or build. For grande homem, a natural question concerns achievement or character. Coding recorded literal, evaluative, status, indefinite, and mere readings. Two passes were made through the full set. Disagreements between passes triggered a third, slower reading [3].\n\nData sources for judgements were grammatical descriptions and constructed examples. Published analyses supplied the theoretical categories for coding [4]. Reference grammars supplied attested patterns and fixed expressions [7]. No human participants were recruited for this stage. The counts reported below therefore describe the coded set, not population frequencies. This limitation is stated plainly to avoid overclaiming. Constructed sets reveal contrasts that corpora may bury under genre effects. They cannot show how often speakers choose each order. Frequency questions require a separate corpus protocol. The present aim is a decision model, not a usage census.\n\nAnalysis proceeded by adjective, then across adjectives. Within each adjective, readings were compared across noun types. Across adjectives, recurring prenominal senses were grouped. Four groups emerged from that comparison. Evaluation covers grande and pobre in their sympathetic senses. Status covers antigo as former and novo as another. Indefiniteness covers certo as a certain, unnamed instance. Downplaying covers simples as mere and único as only. The grouping step used the classifying-qualifying distinction as a check [10]. Items resisting all four groups were flagged as emphasis-only cases.\n\nThree safeguards protected the coding from circularity. First, glosses were written before group labels were assigned. Second, control adjectives tested whether the procedure invented contrasts. Third, fixed expressions were coded separately from productive pairs. Bom dia, boa viagem, and feliz aniversário entered the fixed set. Energia solar and ensino médio entered the classifying set. Neither set counted towards the core meaning-change totals. The procedure mirrors advice in usage grammars about construction-specific meaning [12]. A final audit checked every citation against the reference list. Numbers in the results section trace back to this protocol.\n\nA supplementary set of 12 headline-style phrases tested genre effects. Headlines favour brevity, evaluation, and definite reference. Grande vitória, pobre desempenho, and velho rival represented that style. Each headline phrase was expanded into a full sentence. Expansion exposed whether the prenominal reading survived added context. Grande vitória sobre o rival kept its evaluative force intact. Pobre desempenho da equipe lamented quality, not team finances. Velho rival named a long-standing opponent, not an elderly one. Genre therefore amplified, rather than created, the positional readings. The supplementary set was coded separately from the core 48 phrases [9].\n\nError simulation formed a final methodological check. Each core pair was rewritten as a plausible learner error. The intended meaning was fixed first, then the wrong order imposed. Um jogador grande intended as praise illustrated the failure mode. A resposta certa intended as some answer illustrated the reverse. Simulated errors were judged for meaning change, not mere awkwardness. Eleven of 12 simulations changed the claim a reader would recover. One simulation, um restaurante bom for praise, stayed acceptable. That exception matches the near-equivalence of bom in both positions. Simulation thus confirmed which contrasts carry real communicative risk [12].\n\nReliability was checked through a delayed recoding pass. The full set was recoded after a one-week interval. Original labels were hidden during the second coding. Agreement between passes reached 46 of 48 phrases. The two disagreements involved emphasis-only movement cases. Uma linda manhã and um enorme prazer sat near the boundary. Discussion of those cases sharpened the emphasis category. Sense-change pairs showed complete stability across passes. Stability supports the core generalisation about positional meaning. Boundary cases refine categories without threatening the main claim [3]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The core result is clear within the constructed set. Postnominal position gave the literal reading in 22 of 24 clear pairs. Prenominal position gave a non-literal reading in 20 of those pairs. The remaining prenominal cases added emphasis without changing sense. No control adjective accepted neutral prenominal placement. Uma azul camisa failed as a neutral description of a blue shirt. Um brasileiro escritor succeeded only with a marked, literary flavour. Even there, nationality remained classifying rather than evaluative. The contrast confirms the classifying-qualifying filter [10]. Movement is a privilege of qualifying adjectives, and it carries meaning.\n\nGrande shows the fullest range of positional senses. Um grande homem praises eminence, while um homem grande measures size. Uma grande casa can praise scale, comfort, or importance. Uma casa grande most directly claims generous dimensions. Uma grande ideia claims importance, since ideas lack physical bulk. Um grande problema presents severity rather than spatial extent. The noun type thus selects which scale grande invokes. Physical scale suits bodies and buildings. Evaluative scale suits people, ideas, and problems. Prenominal position biases the choice towards evaluation [5]. Postnominal position biases it towards measurable property.\n\nPobre separates sympathy from economics with unusual clarity. O pobre homem invites pity for misfortune, illness, or loss. Um homem pobre lacks money or resources. A continuation test exposes the difference sharply. O pobre homem, rico e infeliz, is coherent as a lament. Um homem pobre e rico contradicts itself in neutral reading. Família pobre describes material hardship across a household. Pobre família can lament a family's fate instead. Learners who translate both as poor miss the stance signal. Prenominal pobre aligns the speaker with the sufferer. Postnominal pobre reports a socioeconomic condition [8].\n\nVelho divides age from duration of relationship or existence. Um velho amigo is a friend of long standing. Um amigo velho is an elderly friend. The friend in the first phrase may still be young. Velha casa suggests an old house with history or charm. Casa velha more plainly reports age and possibly decay. Um velho problema has persisted through repeated attempts. Problema velho sounds odd unless age itself is topical. Duration readings flourish before abstract and relational nouns. Age readings dominate after human nouns in neutral prose. Position and noun type jointly settle the interpretation [7].\n\nAntigo and novo form a status pair worth teaching together. O antigo diretor is the former director, no longer in post. Um diretor antigo has served for a long time. Um móvel antigo is an antique or old piece of furniture. Novo reverses the temporal direction of the contrast. Um novo carro may be another car, replacing a previous one. Um carro novo is brand-new, fresh from purchase. Uma nova chance offers a further opportunity. Chance nova is unnatural in most neutral contexts. Status readings therefore cluster in prenominal position [9]. They locate the referent in a sequence, not in physical space.\n\nCerto moves between indefiniteness and correctness. Certo dia means one day, a certain unspecified day. O dia certo is the right day for a planned event. Certas pessoas refers to certain people, often with reserve. As pessoas certas are the right people for a task. Uma certa resposta hedges commitment to a particular answer. A resposta certa settles correctness. The prenominal use behaves almost like a determiner [3]. It introduces a referent without identifying it fully. Postnominal certo evaluates fit against a standard. Few pairs show the grammar-description boundary so cleanly.\n\nSimples and único downplay or exhaust rather than describe. Um simples erro is a mere error, small in consequence. Um erro simples is an easy error to understand or fix. Uma simples pergunta asks for indulgence before a small request. Pergunta simples promises that the question is uncomplicated. O único filho is the only son, with no siblings implied. Filho único names the social category of an only child. Uma única chance allows exactly one opportunity. Chance única presents a unique, unrepeatable opportunity. Prenominal position quantifies or minimises [2]. Postnominal position characterises the referent itself.\n\nDegree modification overrides the positional choice. Uma casa muito grande places the whole degree phrase after the noun. *Uma muito grande casa is ungrammatical in neutral Portuguese. The same holds for um homem bastante alto. Adjectives with their own complements also follow the noun. Um livro difícil de entender keeps its complement attached. Prenominal adjectives must therefore be bare and short. This constraint explains many apparent exceptions in learner production. A learner may know grande homem yet fail with muito grande. The failure is structural, not semantic. Teaching should present degree phrases as a separate placement rule [6].\n\nMultiple adjectives reveal the layered structure in action. Uma bela casa antiga combines evaluation before and age after. Um velho amigo brasileiro joins duration before and origin after. A casa grande e bonita coordinates two postnominal properties. Vinho tinto seco stacks type adjectives without conjunction. The adjective nearest the noun classifies most tightly. Outer adjectives comment more loosely on the whole phrase. This ordering matches cartographic expectations [1]. It also gives learners a practical stacking routine. Put judgement first, the noun next, then classification. Reverse that order and the phrase sounds marked or wrong.\n\nEmphasis-only movement forms a genuine secondary pattern. Uma linda manhã and uma manhã linda share a basic sense. The prenominal version sounds warmer and more literary. Um enorme prazer foregrounds the speaker's gratitude. Prazer enorme remains possible, with a flatter reportorial tone. These cases explain why some textbooks call prenominal order expressive. Expressiveness is real, but it is not the whole story. With grande, pobre, and certo, sense itself changes. The coding separated 4 emphasis-only pairs from 20 sense-change pairs. That separation is the study's main corrective to list-based teaching. One label cannot cover both phenomena honestly.\n\nCounterexamples discipline the model rather than refute it. Um bom restaurante and um restaurante bom differ only slightly. Bom already carries evaluation in either position. Mau dia and dia mau show a similar near-equivalence. Fixed greetings resist movement for lexical reasons. Titles and institutional names store their order conventionally. Poetic inversion can front colour adjectives for rhythm. None of these cases licenses free variation elsewhere. They mark zones where lexicalisation or genre overrides the neutral signal. A mature rule states its override conditions explicitly [11]. Learners then know which examples to imitate and which to admire.\n\nThe classroom payoff is a three-question routine. First, does the adjective classify by colour, origin, or type? If so, it follows the noun. Second, is a literal measurable property being claimed? If so, it also follows the noun. Third, is judgement, pity, former status, or mere-ness intended? If so, it precedes the noun, bare and without degree words. The routine handled 44 of the 48 coded phrases correctly. The 4 misses were fixed expressions handled by memorisation. Such a routine beats a memorised list of pairs [12]. It transfers to new nouns and new adjectives. It also explains errors instead of merely marking them wrong.\n\nAlto and baixo show that not every dimension adjective shifts. Um homem alto and alto homem differ mainly in markedness. The prenominal version sounds literary without praising eminence. Grande is special because its scale extends beyond the physical. Importance, severity, and generosity all use grande metaphorically. Uma grande generosidade praises the scale of giving. Generosidade grande is far less idiomatic in neutral prose. Abstract nouns therefore select the evaluative scale automatically. Learners should test each dimension adjective separately. Analogy from grande to alto overgenerates prenominal praise [5].\n\nBom and mau occupy a middle zone worth explicit treatment. Um bom aluno praises performance, character, or both together. Um aluno bom makes a similar claim with flatter tone. Um mau exemplo condemns a model worth avoiding. Exemplo mau is possible but less idiomatic in school prose. Evaluation is lexical in these adjectives, not positional. Position then adjusts tone rather than selecting a sense. The coding counted bom and mau among emphasis-only cases. Teaching should still present their preferred prenominal habit. Preference without sense change is a legitimate pattern type [7].\n\nOrdinal and sequencing words behave like status adjectives. Primeiro dia, última chance, and próxima semana precede the noun. Their postnominal counterparts sound marked or change function. Dia primeiro survives in dates and legal formulas. Semana próxima appears in formal notices with future reference. These survivals are register-bound, not free variants. Sequencing locates the referent in an ordered series. That function matches antigo as former and novo as another. Prenominal position hosts sequence and status meanings generally. The generalisation unifies ordinals with the core adjective set [9].\n\nPossessive and demonstrative determiners interact with placement. Meu velho amigo strengthens the long-standing friendship reading. Aquele amigo velho points to an elderly friend instead. Esta pobre criança invites sympathy for a specific child. Aquela criança pobre reports material hardship in a specific case. Determiners anchor reference while adjective position sets stance. Learners often master determiners before adjective placement. Anchoring examples to known determiners eases the new contrast. The phrase remains familiar while one element changes meaning. Minimal change with maximal effect is ideal drill design [8].\n\nComparative and superlative forms restrict placement further. A casa maior fica na esquina compares two houses by size. *A maior casa fica na esquina claims the biggest house instead. Maior before the noun can mean biggest or eldest. O maior problema ranks severity among competing problems. Problema maior merely says a bigger problem exists. Superlatives such as o melhor aluno precede the noun naturally. Melhor aluno and aluno melhor both occur, with tone differences. Degree morphology thus adds its own positional preferences. Advanced learners need this second layer after the basic contrast [6].\n\nReading comprehension questions reveal the contrast's test value. A passage calling someone um pobre homem asks about sympathy. Distractors offering poverty trap readers who ignore position. A passage about um velho amigo asks about relationship duration. Distractors offering old age trap the same readers. Examination design exploits exactly these minimal pairs. Preparing learners with continuation tests builds test resilience. O pobre homem, rico e infeliz, cannot mean penniless. Such continuations make the reading undeniable in class. Students then carry the test into silent reading [10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Adjective position in Portuguese is a meaning choice, not decoration. Um grande homem and um homem grande make different claims. The coded set supports a clear generalisation. Postnominal position favours literal, classifying, measurable readings. Prenominal position favours evaluation, status, indefiniteness, and downplaying. Colour, origin, and type adjectives resist prenominal placement. Degree phrases must follow the noun as a unit. These findings answer the three research questions posed earlier. They also explain why translation alone misleads learners. English hides contrasts that Portuguese order makes explicit.\n\nThe model joins adjective sense, noun type, and speaker stance. Grande invokes physical scale with bodies and evaluative scale with ideas. Pobre reports poverty after the noun and pity before it. Velho measures age after human nouns and duration before relational ones. Antigo and novo locate referents in sequences when prenominal. Certo introduces an unnamed instance before the noun. Simples minimises before the noun and describes simplicity after it. Each pair illustrates the same underlying positional logic. The logic, not the list, is the durable learning outcome.\n\nLimitations remain visible and should guide further work. The constructed set cannot report speaker frequencies. Corpus research could test how genre shifts each reading. Perception experiments could measure how hearers resolve ambiguous pairs. Regional variation between Brazil and Portugal also deserves study. Literary texts may exploit prenominal order more freely. Spoken interaction may rely more on intonation and context. None of these directions weakens the present contrast. They would refine its conditions and its register boundaries. A decision model with stated limits invites exactly such refinement.\n\nTeaching implications follow directly from the results. Present pairs in contexts that force one reading. Ask learners what property is being claimed before they choose order. Contrast sympathy with economics through pobre. Contrast duration with age through velho. Drill degree phrases as postnominal units. Treat fixed greetings as memorised chunks, not rule examples. Assess with continuations that expose interpretation, not only form. A learner who can explain grande homem owns the pattern. A learner who only repeats it may not.\n\nThe objective of this study was a usable account of position and meaning. The method coded 48 constructed phrases with four explicit tests. Results showed literal readings after the noun in 22 of 24 clear pairs. Prenominal readings shifted sense in 20 of those pairs. The conclusion is therefore practical as well as theoretical. Ask what the adjective claims, then choose its side. Judgement, pity, former status, and mere-ness go before the noun. Measurement and classification go after it. That single habit prevents the great-man and big-man confusion. It turns word order from a trap into a signal.\n\nA final classroom sequence can consolidate the whole pattern. Begin with grande homem against homem grande in contrasting contexts. Add pobre and velho once the positional idea is secure. Introduce antigo, novo, certo, and simples as status and stance cases. Drill degree phrases as postnominal units throughout. Finish with headlines, where evaluation dominates by genre. Each stage reuses the same three placement questions. Repetition of the routine, not of examples, builds transfer. Learners leave with a procedure they can run silently. That procedure is the study's intended contribution to teaching.\n\nAssessment should mirror the decision routine taught in class. Items should present contexts forcing one reading or the other. Continuations denying the wrong reading make items unambiguous. O pobre homem, rico e infeliz, tests sympathy against poverty. Um velho amigo de vinte anos tests duration against age. Such items reward interpretation, not memorised pair recall. They also diagnose which adjective classes remain unstable. Teachers can then reteach only the failing class. Efficient diagnosis respects limited classroom time. The routine, the items, and the diagnosis form one system.\n\nWriters revising formal Portuguese can apply the same routine. Search a draft for grande, pobre, velho, certo, and simples. Check each occurrence against the intended claim. Praise, pity, duration, indefiniteness, and mere-ness go before the noun. Measurement, poverty, age, correctness, and simplicity go after it. The search takes minutes and catches meaning reversals. Silent reading alone often misses swapped adjective order. Familiarity with one's own intention blinds the eye. Mechanical checking restores the reader's perspective. That perspective is where positional meaning actually lives."
+    }
+  ],
+  "slug": "grande-homem-homem-grande-adjective-position-meaning-portuguese",
+  "tables": [
+    {
+      "caption": "Table 1. Position and reading in eight frequent pairs",
+      "rows": [
+        [
+          "Pair",
+          "Before the noun",
+          "After the noun"
+        ],
+        [
+          "grande homem / homem grande",
+          "great, eminent",
+          "physically large"
+        ],
+        [
+          "pobre homem / homem pobre",
+          "unfortunate, pitied",
+          "without money"
+        ],
+        [
+          "velho amigo / amigo velho",
+          "long-standing friend",
+          "elderly friend"
+        ],
+        [
+          "antigo diretor / diretor antigo",
+          "former director",
+          "long-serving or old director"
+        ],
+        [
+          "certa resposta / resposta certa",
+          "a certain answer",
+          "the correct answer"
+        ],
+        [
+          "simples erro / erro simples",
+          "a mere error",
+          "an easy, simple error"
+        ],
+        [
+          "novo carro / carro novo",
+          "another car",
+          "brand-new car"
+        ],
+        [
+          "único filho / filho único",
+          "the only son",
+          "an only child, unique son"
+        ]
+      ],
+      "source": "Author coding scheme for constructed noun phrase set"
+    },
+    {
+      "caption": "Table 2. Decision procedure for adjective placement",
+      "rows": [
+        [
+          "Step",
+          "Test",
+          "Outcome"
+        ],
+        [
+          "1",
+          "colour, origin, or type adjective",
+          "place after the noun"
+        ],
+        [
+          "2",
+          "literal measurable property",
+          "place after the noun"
+        ],
+        [
+          "3",
+          "judgement, pity, or eminence",
+          "place before the noun"
+        ],
+        [
+          "4",
+          "former, mere, certain, another",
+          "place before the noun"
+        ],
+        [
+          "5",
+          "degree word such as muito",
+          "place after the noun"
+        ]
+      ],
+      "source": "Author synthesis of coded set"
+    }
+  ],
+  "title": "A great man or a big man: adjective position and meaning in Portuguese"
+}

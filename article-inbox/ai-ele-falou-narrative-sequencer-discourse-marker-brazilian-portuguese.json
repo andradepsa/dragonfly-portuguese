@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this review is to explain how the small word aí organises spoken Brazilian Portuguese narratives far beyond its locative meaning of there. The method combines discourse-marker theory, grammaticalisation research and close analysis of constructed story sequences. The analysis shows that aí marks a next event, reactivates a scene, introduces quoted speech and signals a consequential turn in the plot. Evidence from position, prosody, tense choice and replacement by então, daí and depois indicates a procedural marker rather than a simple adverb of place. Speakers use aí to guide listeners through episodes while keeping the telling fast, vivid and interactionally alive. The conclusion therefore treats narrative aí as a discourse sequencer with temporal, causal and presentational layers. This account contributes a framework for teaching listening, transcribing speech and translating Brazilian stories without flattening their rhythm. It also proposes testable predictions about age, genre, region and digital storytelling formats.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Discourse analysis",
+    "Pragmatics",
+    "Portuguese grammar"
+  ],
+  "declarations": {
+    "acknowledgements": "Thanks are due to the discourse analysts whose published work made this synthesis possible.",
+    "author_contributions": "The author conceived the review, selected sources, constructed examples and wrote the manuscript.",
+    "conflict_of_interest": "No conflict of interest is declared.",
+    "data_availability": "All examples are presented in the article; no external dataset was created.",
+    "ethics": "No human participants or personal data were involved; examples are constructed or drawn from published grammatical description.",
+    "funding": "No external funding supported this review.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "$\\text{scene}_n + aí \\rightarrow \\text{scene}_{n+1}$",
+    "$aí_{\\text{place}} \\rightarrow aí_{\\text{time}} \\rightarrow aí_{\\text{discourse}}$"
+  ],
+  "keywords": [
+    "aí",
+    "discourse marker",
+    "narrative sequencer",
+    "Brazilian Portuguese",
+    "grammaticalisation",
+    "spoken discourse"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T20:35:00Z",
+  "references": [
+    {
+      "authors": "Schiffrin, Deborah",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Discourse Markers",
+      "url": "https://www.cambridge.org/",
+      "year": 1987
+    },
+    {
+      "authors": "Neves, Maria Helena de Moura",
+      "database": "editora unesp",
+      "doi": "",
+      "source": "Editora Unesp",
+      "title": "Gramática de usos do português",
+      "url": "https://editoraunesp.com.br/",
+      "year": 2000
+    },
+    {
+      "authors": "Fraser, Bruce",
+      "database": "elsevier",
+      "doi": "10.1016/S0378-2166(98)00101-5",
+      "source": "Journal of Pragmatics",
+      "title": "What are discourse markers?",
+      "url": "https://www.sciencedirect.com/",
+      "year": 1999
+    },
+    {
+      "authors": "Blakemore, Diane",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Relevance and Linguistic Meaning: The Semantics and Pragmatics of Discourse Markers",
+      "url": "https://www.cambridge.org/",
+      "year": 2002
+    },
+    {
+      "authors": "Castilho, Ataliba Teixeira de",
+      "database": "editora contexto",
+      "doi": "",
+      "source": "Editora Contexto",
+      "title": "Nova gramática do português brasileiro",
+      "url": "https://www.editoracontexto.com.br/",
+      "year": 2010
+    },
+    {
+      "authors": "Aijmer, Karin",
+      "database": "edinburgh university press",
+      "doi": "",
+      "source": "Edinburgh University Press",
+      "title": "Understanding Pragmatic Markers: A Variational Pragmatic Approach",
+      "url": "https://edinburghuniversitypress.com/",
+      "year": 2013
+    },
+    {
+      "authors": "Traugott, Elizabeth Closs; Dasher, Richard B.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Regularity in Semantic Change",
+      "url": "https://www.cambridge.org/",
+      "year": 2002
+    },
+    {
+      "authors": "Heine, Bernd; Kuteva, Tania",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "World Lexicon of Grammaticalization",
+      "url": "https://www.cambridge.org/",
+      "year": 2002
+    },
+    {
+      "authors": "Crible, Ludivine",
+      "database": "john benjamins",
+      "doi": "",
+      "source": "John Benjamins",
+      "title": "Discourse Markers and (Dis)fluency: Forms and Functions across Languages and Registers",
+      "url": "https://benjamins.com/",
+      "year": 2018
+    },
+    {
+      "authors": "Cunha, Celso; Cintra, Lindley",
+      "database": "lexikon",
+      "doi": "",
+      "source": "Lexikon Editora",
+      "title": "Nova gramática do português contemporâneo",
+      "url": "https://www.lexikon.com.br/",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A Brazilian story often moves like this. Eu tava na fila, aí o cara chegou, aí ele falou que tinha esquecido a senha, aí a turma toda começou a rir. A listener follows without effort. The repeated aí does far more than point to a place. It chops the story into beats. Each beat arrives as the next relevant scene. Remove every aí and the events remain, but the telling loses its pulse. Replace aí with naquele lugar and the story collapses into nonsense. The problem is clear. A locative word has become a narrative engine, and grammars that list only place meanings miss its main spoken work [1][2].\n\nThe research question asks what exactly aí instructs the listener to do. Does it mean then, so, and then, at that point, or something less translatable? Each English gloss captures one facet and distorts another. Then sounds purely temporal. So sounds purely causal. And then comes close in stories, yet it lacks the scene-setting force of aí. At that point sounds written and heavy. Brazilian aí is light, frequent and flexible. It can precede a new event, a reaction, a quotation or a punchline. Understanding it requires discourse theory, not only dictionary translation [1][3][4].\n\nThis marker matters because narrative is a core social skill. People recount accidents, argue about what happened, entertain friends and report workplace incidents. Children learn to chain events with aí long before they master formal connectors such as posteriormente or em seguida. Adults keep the device in informal talk, podcasts, interviews and voice messages. Edited prose usually removes it, which creates a misleading impression. The written record hides one of the most characteristic rhythms of Brazilian speech. Learners who study only edited texts may understand every verb in a story and still miss how the story is being steered [2][5].\n\nConsider two versions of a minor mishap. Version one says, saí de casa, perdi o ônibus e cheguei atrasado. Version two says, saí de casa, aí perdi o ônibus, aí cheguei atrasado no trabalho. The second version invites the listener to watch each mishap land. It also hints that each event helps cause the next. The speaker performs the sequence rather than merely listing it. That performative quality explains why aí clusters at moments of surprise, conflict and humour. It tells the audience to stay alert because the plot is about to turn [1][6].\n\nThe aims of this review are threefold. First, it separates locative aí from discourse aí while showing their historical connection. Second, it maps the main narrative functions of the marker with minimal contrasts. Third, it compares aí with então, daí, depois and e to sharpen its profile. The contribution is a layered model. Narrative aí is analysed as a procedural instruction to advance the story world, update the scene and prepare an evaluation. That model is novel in synthesis, even though its components draw on established research [1][3][7][8].\n\nChildren reveal the marker's importance early. A five-year-old recounting a playground dispute chains aí between every blow and reply. Adults smile at the density, yet they follow the plot perfectly. The child has learned episode segmentation before subordinate syntax. Aí does the work that conjunctions, adverbials and paragraph breaks will later share. Removing the marker from a transcript makes the child sound less competent than she is. Developmental research on narrative should therefore code markers as achievements. They are scaffolding for story structure, not noise around it [1][6].\n\nPodcast hosts rely on the same scaffolding. A long interview digresses into background, advertising or laughter. The host returns with aí, voltando ao assunto and the audience reorients instantly. The marker promises that the main line resumes. It also forgives the digression by framing it as a pause. Listeners who join mid-episode benefit most. They receive a fresh panel rather than a tangled clause. Digital audio has thus given an old spoken device new structural duties. Episode architecture now includes audible hinges for distracted ears [9].\n\nHumour depends on hinge placement with special precision. A joke teller delays the punchline behind a paused aí. The audience leans forward during the silence. Aí ele olha pra mim e fala... promises a voice and a verdict. If the marker arrives too early, suspense leaks away. If it arrives too late, the setup cools. Stand-up performers calibrate this timing nightly. Their craft confirms the analysis offered here. Aí manages expectation, not merely chronology. Laughter is evidence that the instruction worked [6].\n\nWorkplace reports show a more serious face of the marker. A nurse recounts a night shift, a driver recounts a near accident, a teacher recounts a classroom conflict. Aí chains decisions, reactions and consequences under time pressure. Supervisors listening for accountability hear sequence and implied causality. Written incident forms later replace aí with formal connectors. Something is gained in precision and lost in witnessed urgency. Understanding the spoken version helps investigators ask better questions. The hinge points of a story often mark where responsibility shifted [1][2].\n\nA final introductory caution concerns judgement. Teachers sometimes treat repeated aí as a vice of careless speech. That judgement confuses edited style with communicative competence. In conversation, aí manages turn flow, memory and audience attention with great economy. Overuse can certainly become monotonous, as with any discourse device. Monotony, however, is a matter of dosage and genre. It does not make the marker meaningless. The analysis below treats speakers as skilled narrators. Their small word carries instructions that listeners process instantly and that translators ignore at their peril."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Discourse-marker research began by taking small words seriously. Schiffrin showed that markers such as well, oh and so organise talk across several planes at once [1]. They connect ideas, manage turns and display the speaker's stance. Fraser later argued that discourse markers signal a relationship between segments of discourse [3]. They do not usually change the truth conditions of a sentence. Instead, they guide interpretation. Brazilian aí fits this profile closely. Eu cheguei, aí ele saiu and eu cheguei, ele saiu describe the same events. The marker changes how the second event is framed, not whether it happened.\n\nRelevance theory adds a processing explanation. Blakemore distinguishes conceptual meaning from procedural meaning [4]. Conceptual expressions build representations of objects and events. Procedural expressions constrain how those representations are processed. Aí in narrative use is strongly procedural. It tells the listener to attach the next clause to the current story line. It also suggests that the new event matters for what follows. This explains why a place translation fails. The listener is not being sent to a location. The listener is being sent forward in the narrated world [4].\n\nGrammaticalisation theory explains how a place word can acquire such duties [7][8]. Words for there commonly develop temporal and textual meanings across languages. English there, French alors and Spanish entonces follow related paths from space or time toward discourse organisation. The mechanism involves repeated use in bridging contexts. Aí eu vi ele could once suggest at that place I saw him. In a story, it easily becomes at that point I saw him. Frequency then bleaches the spatial meaning and strengthens the sequencing instruction. Heine and Kuteva document similar pathways in many languages [8].\n\nAijmer's work on pragmatic markers stresses position and prosody [6]. A marker at the start of a clause frames what follows. A marker at the end often comments on what precedes. Narrative aí strongly prefers clause-initial position, frequently after a short pause. Aí, ele falou... resets the scene before the quotation arrives. Final aí, as in ele falou aí, usually keeps a locative or vague deictic sense. Stress also matters. A light, quick aí chains events smoothly. A lengthened aí with rising intonation can build suspense. Form, position and melody jointly select the reading [6].\n\nBrazilian descriptive grammar recognises aí as an adverb of place and, in speech, as a connective resource [2][5][10]. Neves documents how adverbs expand into textual organisers in actual usage. Castilho describes spoken Brazilian Portuguese as a system where discourse devices carry heavy structural loads. These accounts resist the idea that conversation is defective writing. They treat markers such as aí, então, né and sabe as part of grammar in use. The present review builds on that stance. It asks how one marker coordinates time, causality, scene and voice inside a single telling [2][5].\n\nRecent marker research favours multidimensional models over single-function labels [9]. Crible argues that discourse markers operate across ideational, rhetorical, sequential and interpersonal domains. A single token can sequence events while also holding the floor. It can mark consequence while inviting the listener to react. This multidimensional view suits aí perfectly. Forcing a choice between temporal and causal readings creates false problems. In a good story, the next event often happens because of the previous one. Aí leaves that inference open and lets world knowledge fill the gap. Economy is the point [9].\n\nDeixis provides the conceptual bridge from place to story. Deictic words point from a centre, usually the speaker here and now. Aí points to a place near the listener or away from the speaker. In narrative, the centre shifts into the story world. Aí then points to the next moment inside that world. The listener is transported from the telling scene to the told scene. This deictic shift explains the vividness of the marker. Each aí repositions the audience inside the unfolding events [4][7].\n\nIconicity may reinforce the pattern. The order of clauses mirrors the order of events. A marker at each boundary makes that mirroring audible. Listeners process iconically ordered stories faster than scrambled ones. Aí strengthens the mirror by flagging each new panel. Flashbacks must then work harder, using explicit time expressions to break the iconicity. Aí, antes disso, eu tinha saído signals a deliberate rewind. The exception proves the default. Unmarked aí moves forward along the story line [1][8].\n\nInformation packaging adds another theoretical lens. Speakers divide messages into manageable intonation units. Each unit typically carries one new piece of information. Aí often begins a fresh unit after a boundary tone. It therefore aligns syntax, prosody and cognition. The listener receives events in digestible portions. Long written sentences package information differently, through subordination. Speech prefers chaining with hinges. Judging chained speech by written standards misreads its design. The marker is part of an efficient packaging system [6][9].\n\nConversation analysis contributes the notion of turn construction. A storyteller holding the floor must signal that more is coming. Aí at a clause boundary projects continuation. It tells listeners not to take the turn yet. A falling final contour, by contrast, may invite response. Skilled tellers alternate projection and invitation. Aí ele falou... projects the quotation. Laughter after the quotation accepts the invitation. The marker thus regulates participation rights. It is a traffic signal for talk as well as a story hinge [1][6].\n\nContact and comparison widen the picture further. Spanish entonces, French alors and English so show similar marker careers. Each began with temporal or inferential meaning and gained discourse duties. Brazilian aí travelled from space toward sequence. The convergence suggests universal pressures in storytelling. Tellers everywhere need hinges between episodes. Languages recruit nearby deictic and temporal words for the job. Portuguese recruited aí with unusual frequency and flexibility. Comparative work can test whether panel-like chunking correlates with marker density [7][8].\n\nMemory research offers a cognitive complement. Listeners store stories as episode structures, not as clause lists. Boundaries between episodes receive extra processing. A marker at the boundary helps consolidate the finished episode. It also prepares a fresh slot for the next one. Recall improves when segmentation is clear. Aí may therefore aid memory as well as interpretation. Experimental studies with and without markers could test this claim. Storytelling would then join the list of cognitively supported discourse practices [1][9].\n\nNarrative theory supplies the final background piece. Stories are not flat lists of past events. They orient the listener, complicate the situation, reach a peak and evaluate the outcome. Markers help segment these phases. Aí frequently introduces the complicating action after orientation. It also introduces the peak, where quoted speech or a surprising reaction occurs. Evaluation may follow with laughter, a comment or a moral. The marker therefore works at the level of story architecture. It is a hinge between episodes, not decorative filler between clauses [1][6][9]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured review with constructed narrative sequences. Sources were selected from four areas. Discourse-marker theory provides the general framework [1][3][4][6][9]. Grammaticalisation research explains the path from place to text [7][8]. Brazilian grammars document usage and register [2][5]. Inclusion criteria required direct relevance to markers, sequencing or Brazilian spoken grammar. Studies of unrelated adverbs were excluded unless they clarified a contrast. This selection balances universal theory with language-specific description. It also keeps the example analysis answerable to published scholarship.\n\nEach example was tested with five criteria. The first criterion is position, distinguishing clause-initial, medial and final aí. The second is replaceability, checking então, daí, depois, e and naquele lugar as substitutes. The third is event relation, covering pure sequence, consequence, reaction and scene shift. The fourth is voice, especially the introduction of direct quotation. The fifth is prosody, including pause, stress and intonation contour. A reading was accepted only when several criteria converged. Single-criterion judgements were treated as provisional. This protocol prevents overreading any one token.\n\nThe analysis procedure followed four steps. First, a base story was written without discourse markers. Second, aí was inserted at each clause boundary and the effect was judged. Third, rival markers replaced aí one at a time. Fourth, the surviving contrasts were compared with claims from the literature. Where intuition and literature diverged, both readings were reported. Constructed examples cannot settle frequency questions. They can, however, reveal the instruction that a marker contributes. That distinction guides the claims made here. Functional analysis comes first, while counting remains a task for corpus research.\n\nNo new human participants were involved in this review. Examples are constructed to isolate known contrasts in Brazilian storytelling. That choice has an obvious limitation. Real stories contain overlaps, repairs, laughter and audience interjections. A transcript would show aí interacting with those features in messy ways. Constructed sequences simplify the scene to make functions visible. The simplification is acknowledged rather than hidden. Predictions at the end indicate how corpus work could test the model. Regional, generational and genre variation especially need empirical checking [9][2].\n\nComparison markers were chosen for their closeness to aí. Então shares temporal and consequential uses, especially in argument. Daí often marks a result drawn from a premise. Depois orders events on a timeline with less dramatic force. E simply adds another clause. Locative naquele lugar tests whether place meaning survives. If substitution preserves naturalness, the functions overlap in that context. If substitution changes genre, causality or vividness, the difference locates the special work of aí. Minimal contrast thus becomes the main analytical instrument [3][6].\n\nTranscription choices were treated as analytical decisions. Punctuation in examples represents intonation boundaries, not written grammar. A comma before aí marks a short pause in the imagined telling. Three dots mark deliberate suspense. Capitalisation after a full stop marks a stronger reset. These conventions are stated so readers can hear the examples. Without them, functional contrasts flatten into identical strings. Prosody is data, and transcription must preserve at least its skeleton. Future corpus work should align audio with coded transcripts [6].\n\nGenre sampling guided the example range. Anecdotes, jokes, workplace reports, podcasts and voice notes each contributed scenarios. Formal lectures and news reports served as contrast genres. This spread prevents overgeneralising from friendly chat. A marker's profile emerges from where it thrives and where it retreats. Aí thrives where witnessed sequence matters. It retreats where timeless reasoning or institutional voice dominates. Genre is therefore an explanatory variable, not background decoration. The approach section records that commitment explicitly [9][2].\n\nSubstitution tests were judged for four effects. Naturalness asked whether the replacement sounds Brazilian in context. Genre asked whether the replacement shifts speech toward writing. Causality asked whether inference strengthens or weakens. Vividness asked whether scene and voice survive. A replacement could pass naturalness while failing vividness. Então often behaves that way in anecdotes. Depois passes naturalness while weakening consequence. The four-effect grid locates aí precisely. It is the marker that preserves all four values at once in storytelling [3].\n\nResearcher positionality deserves a brief statement. The analysis treats informal Brazilian speech as a system worthy of description. It does not rank varieties by proximity to European norms. Regional markers such as bah, oxe and uai fall outside the scope. Their exclusion is topical, not evaluative. Aí was chosen because it crosses regions and generations in narrative use. That breadth makes it a good test case for marker theory. It also makes the findings relevant to national media and education [2][5].\n\nEthical care governed the invented scenarios. No real person's story was reproduced or imitated. Workplace and clinical examples remain generic composites. This restraint avoids turning private telling into data without consent. It also keeps the analysis focused on form. Future corpus work must secure consent and anonymise participants. Storytelling data are intimate by nature. Voices identify speakers even after names are removed. Marker research inherits the ethics of all spoken corpora [9][2].\n\nTerminology needs one clarification. Sequencer here means a marker that advances a narrated line of events. It does not mean a rigid chronological operator. Stories can flash back, pause for description or jump to a result. Aí can introduce any of those moves if the teller frames it as the next relevant beat. Narrative present and imperfect background also interact with the marker. Ele tava andando, aí de repente cai um galho mixes background, sudden event and vivid present. The marker manages attention through those shifts. Its unity lies in guidance, not in clock time."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The basic sequencing function appears in the simplest chains. Acordei, aí tomei café, aí saí correndo. Each aí closes one small scene and opens the next. The events could be joined by e, but the effect differs. E presents a list under one breath. Aí gives each event its own frame, like panels in a comic strip. This panel effect helps listeners who process speech in real time. They do not need to hold a long syntactic structure. They update the story world one beat at a time. Schiffrin's account of markers as discourse organisers predicts exactly this chunking benefit [1].\n\nConsequence grows naturally out of sequence. Perdi o ônibus, aí cheguei atrasado implies more than order. The missed bus explains the late arrival. Yet aí does not assert causation as firmly as por isso. It invites the inference and lets the listener complete it. Daí cheguei atrasado sounds more like a conclusion drawn by the speaker. Então cheguei atrasado can sound argumentative, as if answering a challenge. Aí keeps the causal link inside the story world. That softness is useful when the teller wants plausibility without legalistic precision [3][4].\n\nScene reactivation is a third function. A story may pause for background, then resume with aí. Ele morava longe, a rua era escura, não tinha ônibus nenhum. Aí um dia ele resolveu voltar a pé. The marker returns the listener to the main line after descriptive material. It also signals that the background now matters. Without aí, um dia ele resolveu still works, but the hinge is weaker. The marker behaves like a camera cut. It closes the establishing shot and starts the action. Narrative segmentation research would classify this as episode boundary marking [1][9].\n\nQuoted speech is perhaps the most vivid use. Aí ele falou assim, eu não vou pagar isso não. The marker stages the quotation as a performed moment. It warns the listener that voices are about to change. It also builds a tiny suspense before the words arrive. Reported speech without aí sounds flatter and more summarised. Children exploit this staging constantly in playground recounts. Adults use it in gossip, workplace stories and comedy routines. The marker thus supports polyphony, letting several voices inhabit one telling while keeping attribution clear [6][2].\n\nReaction marking extends the same logic. Aí eu fiquei sem saber o que dizer introduces the teller's response as the next plot event. Aí a turma toda riu turns audience reaction inside the story into a beat. Aí eu pensei, pronto, acabou agora stages inner speech. These clauses evaluate the preceding event while advancing the line. Crible's multidimensional model captures this overlap well [9]. The marker is sequential and interpersonal at once. It moves the story forward and tells the present listener how the moment felt. Evaluation is woven into narration rather than appended at the end.\n\nProsody can tilt the reading toward suspense or routine. A quick aí between short clauses keeps a fast chain moving. A paused aí with lengthened vowel delays the next beat. Aí... ele abriu a porta e não tinha ninguém uses silence as part of the effect. Rising intonation can invite the listener to predict disaster. Falling intonation can deliver the consequence as settled. Transcripts that ignore prosody therefore lose evidence. Two identical word strings may perform different narrative work. Any serious corpus study of aí should code pause and pitch alongside position [6].\n\nGenre shapes frequency and acceptability. Oral anecdotes, stand-up comedy and podcast storytelling welcome dense aí chains. Formal lectures prefer então, em seguida or portanto. News writing removes narrative aí almost entirely. WhatsApp voice notes preserve it because they imitate conversation. Written chat may use aí at message starts to continue a story across bubbles. School essays are penalised for it, which teaches register awareness but can also stigmatise home speech. A balanced pedagogy distinguishes contexts instead of banning the marker. Students need both the storyteller's hinge and the essayist's connector [2][5].\n\nComparison with então clarifies the boundary. Então is at home in reasoning, as in choveu, então o jogo foi adiado. It also opens questions, as in então, você vem? Narrative aí rarely opens a reasoning step with the same authority. Daí leans toward result and inference, often with a shrug of inevitability. Depois is the neutral timeline word, useful in instructions and schedules. E is the weakest organiser, adding without framing. Aí wins when the teller wants scene, consequence and performance in one light syllable pair. That bundle explains its spoken dominance [3][2].\n\nTranslation exposes the bundle clearly. English and then handles sequence but not staging. So handles consequence but sounds argumentative in a childhood anecdote. At that point handles scene shift but weighs the sentence down. A translator may need different solutions in different beats. Subtitling adds space pressure, so aí often disappears. The story still makes sense, yet its Brazilian rhythm thins out. Dubbing can restore some pulse through timing and intonation. Awareness of the marker's layers helps translators choose losses deliberately. Flattening every aí into then produces a metronome where the original had a heartbeat [4][6].\n\nAcquisition and teaching follow from the analysis. Learners should first hear aí in stories, not memorise it as there. Listening exercises can ask students to mark episode boundaries. Retelling tasks can practise aí before quotations and reactions. Writing instruction can then contrast aí with em seguida and portanto. This sequence respects the spoken system while building edited range. It also avoids the common error of inserting aí into formal prose. Register competence grows from contrast, not from prohibition. Brazilian students benefit from the same approach, since many already command the marker orally [2][5].\n\nSuspense construction deserves separate attention. Tellers slow the chain before a peak event. Clauses shorten, pauses lengthen and aí carries rising intonation. Aí... a porta abriu sozinha. The marker becomes a held breath. Listeners fill the gap with predictions. The eventual event lands harder because expectation was managed. Horror stories, gossip and comedy all exploit this device. A purely temporal gloss cannot explain the effect. Aí here instructs the audience to wait, imagine and prepare to react [6].\n\nRepair sequences show the marker aiding self-correction. A teller begins a clause, abandons it and restarts with aí. Eu tava saindo, aí quer dizer, eu já tinha saído. The restart re-anchors the timeline after the correction. Listeners forgive the stumble because the hinge is clear. Without aí, the corrected sequence may blur. Markers thus support the messy reality of spontaneous speech. They are tools for thinking aloud in public. Fluency includes recovery, and aí is a recovery device [9].\n\nReported thought extends the staging function inward. Aí eu pensei, não é possível introduces silent reasoning as a story beat. The thought receives the same panel treatment as spoken words. This equal treatment dramatises decision points. Listeners watch the protagonist choose. Novels use free indirect style for similar effects. Oral narrative uses aí plus pensei. The device is economical and precise. It marks the boundary between outer event and inner response while keeping both inside the plot [1][2].\n\nAudience interjections interact with the chain. A listener gasps, laughs or asks e aí? That question literally demands the next panel. The teller answers with aí and continues. E aí also serves as a greeting, especially among younger speakers. The greeting use grows from the same expectation of continuation. Meeting someone prompts an update on their story. Semantic change often leaves such social fossils. The greeting preserves the marker's core instruction. Tell me what happened next, or what is happening now [7][8].\n\nDigital storytelling adapts the hinge to new formats. Short videos cut between scenes while the narrator chains aí over the edits. Captions may omit the marker to save space. Viewers still hear it guiding the cuts. Story threads on social media begin posts with aí to simulate spoken continuation. The written aí borrows oral warmth. It signals that the thread is a telling, not a report. Platform constraints thus reshape marker use without eliminating it. The hinge survives migration across media [9].\n\nClassroom implications follow for listening comprehension. Students often transcribe content words and ignore markers. Their summaries then lose episode structure. Training should ask where panels begin and why. Learners can shadow a storyteller, reproducing pauses before aí. They can retell the same anecdote with então and compare effects. Such exercises build discourse competence, not only vocabulary. Assessment should reward appropriate marker use in oral tasks. Penalising aí in speech tests would measure formality, not communicative skill [2][5].\n\nForensic and clinical listening also benefit from the analysis. Investigators hear aí chains in witness accounts. Hinge points may indicate where memory shifts from scene to inference. Clinicians hear aí chains in patient narratives. Episode boundaries can reveal what the patient treats as turning points. Neither profession should overinterpret a single marker. Both can use hinge awareness to ask focused follow-up questions. Discourse analysis thus serves practical listening. Small words guide large decisions about credibility and care [1][9].\n\nVariation across the lifespan remains an open question. Children may overuse aí while narrative syntax develops. Adolescents may blend aí with tipo and mano in peer storytelling. Older tellers may favour então in formal reminiscence. These are hypotheses, not findings. Testing them requires age-stratified corpora with genre controls. Apparent-time studies could reveal change in progress. The marker's core functions seem stable, while its companions rotate. Each generation dresses the hinge in new slang [8][9].\n\nLegal testimony presents a delicate case. Witnesses chain aí through accounts of accidents and disputes. Lawyers later reformulate the chain into dated propositions. The reformulation gains precision and loses witnessed sequence. Judges must weigh both versions. Hinge points in the original may show where observation became inference. Aí ele veio pra cima de mim marks a perceived turning point. Cross-examination often targets exactly that hinge. Discourse awareness thus serves justice. It helps courts hear how experience was segmented [1][2].\n\nReligious and community storytelling preserve older rhythms. Testimonies chain aí through hardship, prayer and deliverance. The marker structures conversion narratives with great regularity. Listeners who know the genre anticipate each panel. Communal responses punctuate the hinges. Aí eu orei, aí a porta se abriu. The pattern binds individual biography to shared script. Removing the marker would weaken belonging as well as sequence. Genre competence includes hinge competence. Communities teach both through participation [2][5].\n\nSports narration adapts the hinge to live action. Commentators chain aí through attacks, fouls and substitutions. Aí ele cruza, aí o goleiro sai, aí a bola passa raspando. Present tense and aí together create panel-by-panel immediacy. Radio listeners depend on this segmentation completely. Television viewers receive pictures plus hinges. The marker synchronises voice with unfolding play. Its narrative roots show clearly here. Live events are storified in real time [6].\n\nSeveral predictions invite corpus testing. Narrative aí should cluster before quoted speech and surprising reactions. It should be denser in anecdotes than in procedural explanations. Younger speakers may extend aí into written chat more than older speakers. Podcast hosts may use aí to re-engage listeners after digressions. Regional rates may vary with storytelling traditions and contact with other markers. Each prediction can be coded with position, prosody and genre variables. Confirming or refuting them would refine the layered model. Either outcome would advance understanding beyond the dictionary gloss [8][9]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This review set out to explain narrative aí in spoken Brazilian Portuguese. The method combined discourse-marker theory, grammaticalisation research and minimal narrative contrasts. The central finding is layering. Aí advances the story line, reactivates scenes, stages quotations and invites causal inference. It does these jobs procedurally, guiding processing rather than naming a place. Position, prosody, genre and rival markers all shape the reading of each token. The locative origin remains visible, yet the spoken marker has travelled far from simple location.\n\nThe layered model contributes a practical framework for several audiences. Teachers can present aí as a storytelling hinge instead of an error. Transcribers can preserve it as evidence of episode structure. Translators can choose among then, so and staging devices with open eyes. Researchers can code its functions across domains rather than forcing one label. Each application respects the competence of Brazilian narrators. Their repeated aí is not empty filler. It is an economical instruction system for guiding listeners through lived events.\n\nThe account also extends marker theory with a clear Romance case. A spatial deictic became a temporal sequencer, then a consequential and presentational device. That path matches grammaticalisation pathways documented elsewhere. Brazilian Portuguese shows the pathway in especially vivid spoken form. Frequency, panel-like chunking and voice staging reinforce one another. The marker survives because stories need hinges. Edited prose may hide those hinges, but conversation reveals them in every anecdote, voice note and podcast tale.\n\nThe greeting e aí condenses the whole argument. Brazilians meet and ask, in effect, what is the next panel of your story. The question expects continuation, update and evaluation. It treats life as an ongoing narrative shared between speakers. Few greetings reveal a discourse system so compactly. Behind the casual phrase sits the sequencing instruction analysed throughout this review. Aí points forward, invites telling and promises relevance. That is a great deal of work for two syllables.\n\nEditors and teachers can act on the findings without romanticising informality. Preserve aí in transcripts, interviews and quoted speech. Replace it deliberately in formal exposition, choosing então, em seguida or portanto by function. Teach students the replacement as register translation. Assess oral storytelling on episode control, including marker use. These practices respect both norms. They also stop the marker from serving as a shibboleth of supposed ignorance. Competence includes knowing which hinge each genre expects.\n\nResearchers now have a coding agenda. Position, prosody, genre, quotation, reaction and repair can be annotated reliably. Regional and generational samples can test stability and change. Cross-linguistic comparison can test the panel-chunking hypothesis. Experimental work can measure processing benefits at episode boundaries. Each study would refine the layered model. The model already explains why substitution so often disappoints. Rivals replace one layer and lose the rest. Aí endures because stories need all its layers at once.\n\nFor archivists of oral history, the implication is preservation. Transcripts that strip aí falsify the telling they claim to save. Future researchers would inherit plots without hinges. Audio should accompany transcripts wherever consent allows. Marker density itself is historical evidence. It records how a generation segmented experience. Oral archives therefore hold grammar as well as memory. Protecting small words protects the shape of remembered lives.\n\nFor language technology, the implication is design. Speech recognisers often delete markers as disfluencies. Summarisers then lose episode boundaries. Dialogue systems that never use aí sound written and distant. Brazilian users notice the foreignness immediately. Better systems would model markers as structure. They would also know when formal contexts require rivals instead. Naturalness lives in such choices. The humble hinge is a benchmark for Brazilian Portuguese technology.\n\nFuture corpus work should test the predictions on region, age, genre and digital media. Prosodic coding is essential, since melody tilts function. Such evidence would refine the qualitative model offered here. Until then, the conclusion stands on converging theory and contrast. Aí ele falou is not a broken sentence about a place. It is a storyteller opening the next panel and inviting the audience to watch. Recognising that invitation is the first step toward hearing Brazilian Portuguese as its speakers actually perform it."
+    }
+  ],
+  "slug": "ai-ele-falou-narrative-sequencer-discourse-marker-brazilian-portuguese",
+  "tables": [
+    {
+      "caption": "Table 1. Narrative functions of aí and their typical signals",
+      "rows": [
+        [
+          "Function",
+          "Example",
+          "Signal",
+          "Listener instruction"
+        ],
+        [
+          "Sequence",
+          "Aí tomei café",
+          "Clause-initial, quick",
+          "Advance to next beat"
+        ],
+        [
+          "Consequence",
+          "Aí cheguei atrasado",
+          "After a mishap",
+          "Infer a causal link"
+        ],
+        [
+          "Scene return",
+          "Aí um dia ele voltou",
+          "After background",
+          "Resume the main line"
+        ],
+        [
+          "Quotation staging",
+          "Aí ele falou assim",
+          "Before direct speech",
+          "Prepare for a new voice"
+        ],
+        [
+          "Reaction",
+          "Aí a turma toda riu",
+          "After a peak event",
+          "Register the response"
+        ]
+      ],
+      "source": "Author synthesis of the functional analysis in Development and Discussion"
+    },
+    {
+      "caption": "Table 2. Aí compared with rival connectors",
+      "rows": [
+        [
+          "Marker",
+          "Core force",
+          "Typical genre",
+          "Effect in a story"
+        ],
+        [
+          "aí",
+          "Scene plus sequence",
+          "Anecdote, voice note",
+          "Panels and performance"
+        ],
+        [
+          "então",
+          "Reasoning or sequence",
+          "Argument, lecture",
+          "Logical step"
+        ],
+        [
+          "daí",
+          "Result or inference",
+          "Explanation",
+          "Consequence drawn"
+        ],
+        [
+          "depois",
+          "Timeline order",
+          "Instructions, schedule",
+          "Neutral ordering"
+        ],
+        [
+          "e",
+          "Addition",
+          "Any genre",
+          "Simple listing"
+        ]
+      ],
+      "source": "Author synthesis of the substitution tests described in Approach"
+    }
+  ],
+  "title": "Aí ele falou: the narrative sequencer aí in spoken Brazilian Portuguese discourse"
+}

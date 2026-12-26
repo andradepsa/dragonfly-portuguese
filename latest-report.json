@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "funeral-wreath-ribbons-short-farewell-phrases",
-      "title": "Funeral wreath ribbons carrying short farewell phrases",
+      "slug": "neighbourhood-watch-whistle-codes-gate-notice",
+      "title": "Neighbourhood watch whistle codes explained on a gate notice",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:08:00Z",
-      "published_long": "26 December 2026, 03:08 UTC (GMT)",
-      "abstract": "The objective of this review is to examine funeral wreath ribbons carrying short farewell phrases and to ask what such phrases must do when a family, a florist and a printing deadline compose grief in a dozen words. The method reviews research on genre, expressive language and literacy, then compares ribbon variants against a declared scene in which relatives dictate a phrase by telephone an hour before the service. The result is a four part standard: name the relationship before the sentiment, keep the verb in a tense the family can bear, print the senders where mourners can find them, and leave white space around every word. Ribbons crowded with borrowed poetry fail the family even when they are beautiful, because nobody at the graveside can tell who sent the flowers. The conclusion is that the ribbon phrase is a signature genre, and its brevity must carry identity before emotion. Therefore the article contributes a checkable protocol for florists, funeral homes and teachers of expressive writing.",
+      "published_at": "2026-12-26T03:10:00Z",
+      "published_long": "26 December 2026, 03:10 UTC (GMT)",
+      "abstract": "The objective of this review is to examine neighbourhood watch whistle codes explained on a gate notice and to ask what such a notice must do when fear, darkness and a borrowed whistle meet a code nobody practised. The method reviews research on genre, cohesion and literacy, then compares notice variants against a declared scene in which residents hear two blasts at night and must decide what to do. The result is a four part standard: list each code beside the action it demands, keep the whole system inside three signals, rehearse the codes at a street meeting, and print the notice where the whistle hangs. Notices that explain the history of the watch fail residents even when they are inspiring, because nobody reads history while a whistle is blowing. The conclusion is that the gate notice is an alarm genre, and cohesion there means one signal, one action, no interpretation. Therefore the article contributes a checkable protocol for residents associations and teachers of textual cohesion.",
       "keywords": [
-        "wreath ribbons",
-        "farewell phrases",
-        "funeral writing",
-        "expressive choices",
-        "mourning"
+        "whistle codes",
+        "neighbourhood watch",
+        "gate notice",
+        "cohesion",
+        "public safety"
       ],
-      "code": "SbHinsw64ue1"
+      "code": "oqNxtATpLnTb"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46573,
+  "batch_inbox_bytes": 45775,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-SbHinsw64ue1"
+    "Dragonfly-oqNxtATpLnTb"
   ]
 }

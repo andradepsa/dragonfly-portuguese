@@ -1,85 +1,106 @@
 {
   "approved": [
     {
-      "slug": "clitic-climbing-vou-te-dizer-portuguese",
-      "title": "Clitic Climbing in Vou Te Dizer and Auxiliary Constructions",
+      "slug": "cloze-deletion-ratio-readability-classroom-texts",
+      "title": "Cloze Deletion Ratios and Text Difficulty: Calibrating Reading Passages for the Classroom",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:46:00Z",
-      "published_long": "21 December 2026, 17:46 UTC (GMT)",
-      "abstract": "This article examines clitic climbing dizer auxiliary constructions through the lens of clitic climbing from an infinitive to a preceding auxiliary or modal verb. The objective is to explain how the construction works in spoken Brazilian Portuguese, messaging, and informal narration and why it matters for journalists on deadline. The method combines attested examples, minimal-pair comparison with enclisis on the infinitive, as in vou dizer-te, in formal European style, and a repeatable diagnostic procedure. Analysis shows the pattern operating as a restructuring effect in which auxiliary and infinitive behave as one verbal complex, with effects on climbing, auxiliary and restructuring. Evidence from “Ela quer me ajudar na mudança” (she wants to help me with the move) demonstrates that small formal choices carry clear interpretive consequences. Results also challenge the misconception that insisting the clitic belongs only to the verb that semantically selects it, replacing it with a genre-sensitive account. The study contributes a novel, classroom-ready description linking clause structure, discourse context and register choice. Therefore teachers, editors and learners gain a practical tool for reading and revising Portuguese sentences with confidence.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This article examines cloze deletion ratios for calibrating classroom reading passages, with attention to cloze test, readability and text selection. The objective is to explain how fixed-ratio deletion and rational deletion of content words shape outcomes for teachers choosing texts between frustration and boredom. The approach is a structured review and classroom design analysis, comparing research evidence with artefacts such as a passage with every seventh word blanked for a class trial. Worked examples, including every fifth word removed from a news report, show where ordinary routines succeed and where they quietly mislead. Results of the analysis indicate that small design decisions move mean acceptable-word score by ratio more than exhortation or extra drilling. Findings also show that the belief that one cloze score fits every genre survives mainly where evidence is never collected. A practical sequence is proposed in which teachers pilot passages on a small volunteer group and then verify change with observable indicators. The conclusion is that cloze deletion ratios for calibrating classroom reading passages should be taught explicitly, assessed fairly and revisited across the term. Therefore the article contributes a novel, evidence-aware framework that other teachers can adapt, test and extend in their own classrooms.",
       "keywords": [
-        "clitic climbing",
-        "auxiliary verb",
-        "object pronoun",
-        "spoken syntax",
-        "infinitive"
+        "cloze test",
+        "readability",
+        "text selection",
+        "reading assessment",
+        "deletion ratio"
       ],
-      "code": "jkPQsCyGVu3w"
+      "code": "cuxiqE8zW3Q7"
     },
     {
-      "slug": "clitic-placement-school-writing",
-      "title": "Me Diga or Diga-me: Clitic Placement Between Speech and School Writing",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:12:00Z",
-      "published_long": "21 December 2026, 17:12 UTC (GMT)",
-      "abstract": "This article examines clitic pronoun placement in school writing in pronoun teaching in Brazilian classrooms, where students write as they speak and meet a rule described for another variety. Its objective is to distinguish proclisis typical of Brazilian speech from enclisis prescribed in conservative formal prose and to explain the consequences for learners and teachers. The approach combines literature review, artefact audit and a bounded classroom pilot design centred on rewriting dialogues for a formal report and a chat message. The example “me entrega o caderno, por favor” (hand me the notebook, please) anchors the analysis whenever abstraction threatens to drift from practice. Findings from the reviewed evidence show that hidden criteria, not learner effort alone, drive many avoidable errors. The study therefore proposes register-aware correction instead of blanket penalties as a check on whether scores and corrections mean what institutions claim. Results are interpreted through validity, equity, workload and transfer rather than through score gains alone. The contribution is an original, feasible framework that departments can pilot without exotic technology or extra staffing. In conclusion, treating clitic pronoun placement in school writing as a design problem contributes to fairer teaching, clearer feedback and more defensible assessment.",
-      "keywords": [
-        "clitic pronoun placement in school writing",
-        "school grammar",
-        "language variation",
-        "formal writing",
-        "pronoun teaching"
-      ],
-      "code": "NFsz0QaCwlbZ"
-    },
-    {
-      "slug": "clitic-pronouns-l2-portuguese-placement",
-      "title": "Me Dá, Dá-Me, Para Mim: Clitic Placement for Learners of Portuguese",
+      "slug": "cloze-procedure-reading-assessment-portuguese",
+      "title": "Filling the Missing Word: The Cloze Procedure as Portuguese Reading Assessment",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T14:40:00Z",
-      "published_long": "21 December 2026, 14:40 UTC (GMT)",
-      "abstract": "How should support for clitic pronouns be designed for learners moving between Brazilian and European Portuguese? That practical question drives this article, whose objective is to connect evidence about object clitic placement and alternatives to decisions in courses, exchanges and reading across Atlantic varieties. The method is a structured synthesis of empirical studies, complemented by close reading of six glossed composite examples. Analysis through variety norms, register layering and processing load yields a consistent finding, meaningful interaction inside supportive relationships outperforms isolated drill or correction. A second finding rejects the notion that one placement is correct Portuguese and the other is error. One concrete implication is that listening tasks that make weak clitics audible through transcripts, a step illustrated by the example “Vi ele ontem, na fala brasileira” (I saw him yesterday, in Brazilian speech), where tonic ele replaces o clitic in vernacular usage. In conclusion, the article contributes assessment and teaching principles, plus priorities for future research on clitic pronouns in Portuguese-speaking settings. The discussion closes with research priorities and a practical agenda for supporting clitic pronouns without stigma or waste, grounded in observable behaviour in courses, exchanges and reading across Atlantic varieties.",
+      "published_at": "2026-12-21T15:00:00Z",
+      "published_long": "21 December 2026, 15:00 UTC (GMT)",
+      "abstract": "The objective of this article is to specify how the cloze procedure can serve students reading grade-level passages in reading comprehension screening without overstating what one probe proves The discussion of filling missing word cloze procedure portuguese keeps Portuguese examples, learner profiles and classroom constraints in the same frame. The method combines item design, standardised administration, error coding and profile interpretation around passages with systematic word deletions Examples including «O menino ___ para a escola»; «A água ___ no copo» show how behaviour at item level changes the teaching decision that follows Results from the assessment literature indicate that syntax surviving where semantics fails, while global scores conceal that pattern The analysis therefore separates accuracy, fluency, knowledge and opportunity to learn before any inference is drawn A central finding is that cloze scores read as pure comprehension whenever administration, scoring or interpretation rules remain tacit The article contributes a replicable protocol, decision rules and cautions for moderation among teachers In conclusion, the cloze procedure is defensible as formative evidence when exact and semantically acceptable completions is reported with examples and a next step",
       "keywords": [
-        "clitic pronouns",
-        "word order",
-        "Brazilian Portuguese",
-        "European Portuguese",
-        "Portuguese L2"
+        "cloze procedure",
+        "Portuguese literacy",
+        "writing assessment",
+        "formative assessment",
+        "Brazilian education"
       ],
-      "code": "rKZ3ud46JD7d"
+      "code": "oP5JhwhF0g4q"
+    },
+    {
+      "slug": "cluster-rhotic-duration-portuguese-onset-clusters",
+      "title": "Two Consonants, One Onset: Rhotic Timing in Portuguese Clusters",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:49:00Z",
+      "published_long": "21 December 2026, 12:49 UTC (GMT)",
+      "abstract": "The objective of this study is to clarify the compressed sequencing of the tap inside obstruent-rhotic clusters in Portuguese spoken language. The method combines a critical modelling of available evidence with a fully specified experimental design. Composite examples such as prato 'plate', brasa 'ember', trem 'train', drama 'drama', cravo 'carnation' and grama 'grass' anchor the discussion in familiar words. The main contrast examined here is clusters against singleton onsets and against heterosyllabic sequences. Evidence from preceding work suggests that the tap will shorten or vocalise inside clusters while total onset duration increases less than additively. The design therefore quantities cluster duration, tap contact presence and vowel onset sequencing and tap contact presence and vowel onset sequencing under controlled circumstances. A major confounding factor, namely that spoken language pace deletes cluster rhotics in casual registers, is treated as a factor rather than ignored. The inference is that rigorous recording can independent grammatical profile from performance noise. This contribution provides a novel and reproducible model whose worth extends to syllable-configuration theoretical account and pronunciation teaching.",
+      "keywords": [
+        "cluster",
+        "rhotic",
+        "duration",
+        "Portuguese phonetics",
+        "experimental design"
+      ],
+      "code": "rWiw4mDGAzTP"
+    },
+    {
+      "slug": "cluttering-rapid-irregular-speech-portuguese-fluency",
+      "title": "Too Fast to Follow: Cluttering and Irregular Rate in Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:46:00Z",
+      "published_long": "21 December 2026, 12:46 UTC (GMT)",
+      "abstract": "The objective of this study is to clarify the bursts of rapid, collapsed spoken language that reduce intelligibility in Portuguese spoken language. The method combines a critical examination of reported evidence with a fully specified experimental design. Composite examples such as narratives from talkers who clutter against matched typical talkers anchor the discussion in everyday words. The main contrast examined here is cluttered spoken language against swift but typical spoken language. Evidence from prior work suggests that irregularity of speed, not mean speed singly, will forecast intelligibility loss. The design therefore indices articulation speed variability, syllable collapse counts and intelligibility scores and syllable collapse counts and intelligibility scores under controlled contexts. A major confounding factor, namely that cluttering often co-occurs with other fluency and idiom difficulties, is treated as a dimension rather than ignored. The inference is that disciplined recording can distinct grammatical configuration from performance noise. This contribution presents a novel and reproducible structure whose usefulness extends to differential diagnosis in spoken language-idiom clinics.",
+      "keywords": [
+        "cluttering",
+        "rapid",
+        "irregular",
+        "Portuguese phonetics",
+        "experimental design"
+      ],
+      "code": "h6EnE2boK5Sl"
     }
   ],
   "rejected": [
     {
-      "file": "clitic-prosodization-me-te-se-brazilian-portuguese.json",
+      "file": "closing-arguments-alegacoes-finais-portuguese.json",
       "reasons": [
-        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xca in position 13226: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+        "title too similar to published 'market-stall-banners-price-before-product-word-order' (title word overlap 50%/28%, must be under 50%; shared words: ['before', 'in', 'portuguese', 'the', 'word']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: clitic-prosodization-me-te-se-brazilian-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xca in position 13226: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: closing-arguments-alegacoes-finais-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'market-stall-banners-price-before-product-word-order' (title word overlap 50%/28%, must be under 50%; shared words: ['before', 'in', 'portuguese', 'the', 'word']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 179777,
+  "batch_inbox_bytes": 221856,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-jkPQsCyGVu3w",
-    "Dragonfly-NFsz0QaCwlbZ",
-    "Dragonfly-rKZ3ud46JD7d"
+    "Dragonfly-cuxiqE8zW3Q7",
+    "Dragonfly-oP5JhwhF0g4q",
+    "Dragonfly-rWiw4mDGAzTP",
+    "Dragonfly-h6EnE2boK5Sl"
   ]
 }

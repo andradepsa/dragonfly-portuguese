@@ -1,0 +1,230 @@
+{
+  "abstract": "Objective: this study examines clitic pronoun placement in Brazilian Portuguese, contrasting proclisis in speech, enclisis in formal writing and mesoclisis in future and conditional forms. The aim is to explain why me liga sounds ordinary, ligue-me sounds institutional, and dir-lhe-ei sounds ceremonial or archaic to many readers. The method codes twenty-four constructed scenes by genre, verb form, trigger word, relationship and the availability of a periphrastic alternative with ir plus infinitive. The analysis compares grammatical correctness with register judgment across messages, school essays, contracts, speeches and news reports. Results show that placement signals voice before it signals correctness. Proclisis dominated intimate and everyday scenes, enclisis marked formal written authority, and mesoclisis survived mainly as a recognised emblem of elevated style rather than a living choice. The findings also show that avoiding the future tense is itself a placement strategy, because vou te dizer removes the slot where mesoclisis would be required. Therefore, the conclusion is that clitic placement should be taught as register management across spoken and written norms. This contribution extends grammar teaching by joining syntax, genre analysis and reader judgment in one replicable scene-coding design.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Syntax",
+    "Register variation",
+    "Grammar teaching"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the scene set, coded the examples, analysed the contrasts, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "The coding scheme, scene design, and sample counts are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants were recruited; all scenes are constructed examples created for analysis and teaching.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "RegisterFit = 0.45*GenreMatch + 0.30*TriggerCompliance + 0.25*RelationshipMatch - 0.35*VoiceMismatch"
+  ],
+  "keywords": [
+    "clitic placement",
+    "mesoclisis",
+    "enclisis",
+    "proclisis",
+    "register",
+    "Brazilian Portuguese"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:18:42Z",
+  "references": [
+    {
+      "authors": "Câmara Júnior, Joaquim Mattoso",
+      "database": "worldcat",
+      "source": "Vozes",
+      "source_site": "worldcat.org",
+      "title": "Estrutura da língua portuguesa",
+      "url": "https://search.worldcat.org/search?q=ti%3AEstrutura+da+língua+portuguesa",
+      "year": 1970
+    },
+    {
+      "authors": "Perini, Mário A.",
+      "database": "worldcat",
+      "source": "Parábola Editorial",
+      "source_site": "worldcat.org",
+      "title": "Gramática do português brasileiro",
+      "url": "https://search.worldcat.org/search?q=ti%3AGramática+do+português+brasileiro",
+      "year": 2010
+    },
+    {
+      "authors": "Castilho, Ataliba T. de",
+      "database": "worldcat",
+      "source": "Editora Contexto",
+      "source_site": "worldcat.org",
+      "title": "Nova gramática do português brasileiro",
+      "url": "https://search.worldcat.org/search?q=ti%3ANova+gramática+do+português+brasileiro",
+      "year": 2010
+    },
+    {
+      "authors": "Mateus, Maria Helena Mira; Brito, Ana Maria; Duarte, Inês; Faria, Isabel Hub",
+      "database": "worldcat",
+      "source": "Caminho",
+      "source_site": "worldcat.org",
+      "title": "Gramática da língua portuguesa",
+      "url": "https://search.worldcat.org/search?q=ti%3AGramática+da+língua+portuguesa",
+      "year": 2003
+    },
+    {
+      "authors": "Bagno, Marcos",
+      "database": "worldcat",
+      "source": "Parábola Editorial",
+      "source_site": "worldcat.org",
+      "title": "Gramática pedagógica do português brasileiro",
+      "url": "https://search.worldcat.org/search?q=ti%3AGramática+pedagógica+do+português+brasileiro",
+      "year": 2011
+    },
+    {
+      "authors": "Azeredo, José Carlos de",
+      "database": "worldcat",
+      "source": "Publifolha",
+      "source_site": "worldcat.org",
+      "title": "Gramática Houaiss da língua portuguesa",
+      "url": "https://search.worldcat.org/search?q=ti%3AGramática+Houaiss+da+língua+portuguesa",
+      "year": 2008
+    },
+    {
+      "authors": "Holmes, Janet; Wilson, Nick",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "tandfonline.com",
+      "title": "An Introduction to Sociolinguistics",
+      "url": "https://search.worldcat.org/search?q=ti%3AAn+Introduction+to+Sociolinguistics",
+      "year": 2017
+    },
+    {
+      "authors": "Meyerhoff, Miriam",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "tandfonline.com",
+      "title": "Introducing Sociolinguistics",
+      "url": "https://search.worldcat.org/search?q=ti%3AIntroducing+Sociolinguistics",
+      "year": 2018
+    },
+    {
+      "authors": "Eckert, Penelope",
+      "database": "annual reviews",
+      "doi": "10.1146/annurev-anthro-092611-145828",
+      "source": "Annual Review of Anthropology",
+      "source_site": "annualreviews.org",
+      "title": "Three waves of variation study: the emergence of meaning in the study of sociolinguistic variation",
+      "url": "https://doi.org/10.1146/annurev-anthro-092611-145828",
+      "year": 2012
+    },
+    {
+      "authors": "Tagliamonte, Sali A.",
+      "database": "wiley",
+      "doi": "10.1002/9781118348239",
+      "source": "Wiley-Blackwell",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Variationist Sociolinguistics: Change, Observation, Interpretation",
+      "url": "https://doi.org/10.1002/9781118348239",
+      "year": 2012
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A teenager sends a message that says me liga quando chegar. A bank notice instructs the client with ligue-nos em caso de dúvida. A ceremonial speech promises dir-lhe-ei a verdade. All three sentences place a small pronoun near a verb. All three are recognisably Portuguese. Yet they do not belong to the same voice. The first sounds like a person. The second sounds like an institution. The third sounds like a monument. That difference is the problem examined in this paper. How does pronoun placement carry so much social information in so little material?\n\nThe question is practical because students meet contradictory advice. One teacher corrects me liga at the start of a sentence and demands ligue-me. The same student then hears every adult at home begin sentences with me, te and se. Another teacher presents mesoclisis as a required form of the future, as in far-se-á and dir-lhe-ei. The student leaves school able to recognise the form and unable to imagine using it. A third voice, often from social media, declares the formal placements dead. Each claim captures part of the truth and distorts the rest.\n\nThe gap is a missing register model. Traditional description explains where clitics may go under normative rules. It less often explains what a reader infers when a writer chooses one placement over another. Yet inference is where placement lives in contemporary Brazil. Proclisis can signal closeness or simply unmarked speech. Enclisis can signal care, authority or stiffness. Mesoclisis can signal learning, ceremony, irony or distance from ordinary readers. A student who knows only the rule cannot predict the inference.\n\nThis study asks three questions. First, which scene features make proclisis the expected choice rather than an error? Second, where does enclisis still do useful formal work? Third, what is the status of mesoclisis when speakers can avoid the synthetic future altogether? The objective is not to declare one placement correct for all Portuguese. The objective is to map placement to genre, verb form and relationship so that choices become deliberate.\n\nThe contribution is a scene-coding framework that treats avoidance as data. Vou te dizer is not a failure to produce dir-te-ei. It is a competing construction that reorganises the pronoun problem. Brazilian Portuguese frequently prefers periphrastic futures in speech and much writing. Once that preference is admitted, mesoclisis stops looking like a neglected obligation and starts looking like a marked stylistic resource. That reframing is novel for many classrooms, where the synthetic future is presented first and the living alternative second.\n\nThe argument is that clitic placement indexes voice. Syntax supplies the possible positions. Genre and relationship select among them. Readers then judge the writer's stance toward the audience. Teaching should therefore begin with scenes and voices, introduce the normative placements inside those scenes, and only then drill forms. A student who can explain why me liga fits a message, ligue-me fits a notice and dir-lhe-ei fits a ceremony understands more grammar than a student who merely transforms sentences on command.\n\nThe stakes are visible in ordinary documents. A school sends parents a note beginning informamos que a reunião será remarcada, and no pronoun placement issue arises. The same school writes favor comparecer à secretaria e apresentar-se ao atendente, and enclisis carries the institutional voice. A student replies me avisa se mudar, and proclisis carries the conversational voice. Nobody involved is confused. Each writer has selected a register, mostly without thinking. Education should make that selection conscious, because examinations, employers and courts reward writers who can shift voice on purpose.\n\nMesoclisis adds a historical layer to the same choice. The synthetic future descends from an infinitive joined to a form of haver, and the pronoun historically sat between those pieces. Dir-lhe-ei preserves that architecture like a fossil in living rock. Fossils are valuable evidence. They are not, however, the animal. Presenting mesoclisis as the normal future confuses evidence with usage. Presenting it as a ceremonial survival honours both history and the reader who must decide whether to use it.\n\nThere is also a democratic argument. Students arrive at school already commanding proclisis in speech. If instruction treats that command as error, it wastes a foundation and insults the home language. If instruction builds from that foundation toward formal enclisis and recognised mesoclisis, it adds registers instead of replacing identity. The goal is a wider repertoire. A speaker who can message a friend, write to an institution and recognise a ceremonial speech owns more Portuguese than a speaker who fears every pronoun.\n\nStructural description gives the starting point [1]. Clitics lean on the verb, and position is constrained by clause structure and verb form. Within those constraints, Brazilian speakers choose voices. Me espera aí asks a friend to wait. Espere-me aqui instructs a client to wait. Propositional content barely moves; the relationship moves a great deal. An account recording only correctness misses the movement speakers actually monitor.\n\nExaminations intensify the problem. A test may demand enclisis in a formal letter and accept proclisis in dialogue. Students taught one placement as correct experience contradiction. Students taught register selection experience two audiences. The difference is instruction, not talent. Teaching by audience aligns assessment with competence students practise outside school, then extends it toward formal genres.\n\nParents meet the same contrast in school communication. A note saying pedimos que nos avisem sobre faltas sounds cooperative. A regulation saying os responsáveis deverão apresentar-se à secretaria sounds binding. Both are appropriate because their acts differ. One invites information; the other imposes a duty. Placement helps mark that difference before content is fully processed. Students who read school documents with placement in mind learn how institutions modulate authority. That reading skill transfers to contracts, medical instructions and public notices, where voice signals obligation, permission and appeal.\n\nThe point is not that proclisis is warm and enclisis is cold in every instance. A furious message can use proclisis, and a kind formal letter can use enclisis. Placement is one cue among vocabulary, punctuation and content. Its value lies in combination. Teaching should therefore avoid replacing one simplification with another. Register is a bundle, and pronoun position is a visible thread in that bundle."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Classic structural description of Portuguese treats the clitic as an unstressed pronoun bound to the verb, with position governed by the clause and the verb form [1]. That starting point remains useful. Clitics are not independent words that wander freely. They lean on a host. The question is which side of the host they lean on, and in the future and conditional, whether they can be inserted inside the host itself. Mesoclisis is possible because those verb forms historically contain an infinitive plus an auxiliary element.\n\nA usage-based grammar of Brazilian Portuguese describes proclisis as the dominant pattern in speech, including sentence-initial position that older normative teaching condemned [2]. Me disseram que... is ordinary Brazilian talk. It is not a slip awaiting correction. At the same time, formal writing retains enclisis in many environments, especially with infinitives, gerunds and affirmative imperatives. The coexistence is not chaos. It is a division of labour between voices that speakers navigate daily.\n\nA comprehensive grammar places pronoun placement inside the larger organisation of the clause, where negation, adverbs, subordinate conjunctions and interrogative words attract the clitic before the verb [3]. Não me diga, quando te vi and quem se lembra show triggers that even formal norms accept. Proclisis is therefore not merely informal. In triggered environments it is the prescribed choice. Any teaching that equates proclisis with error collapses on these examples. The real contrast is narrower: untriggered proclisis in speech versus enclisis in formal prose.\n\nEuropean Portuguese grammars describe a system in which enclisis remains the unmarked pattern in many declarative clauses [4]. The comparison matters because Brazilian students sometimes meet Portuguese from Portugal in books, exams and media. Diga-me in Lisbon can be neutral where diga-me in the city sounds formal. Neither variety is a failed copy of the other. They distribute the same historical material differently. A register model must name the variety before judging the placement.\n\nPedagogical grammar written for Brazilian classrooms argues for teaching the written norm without treating spoken Brazilian Portuguese as defective [5]. That position fits clitic placement exactly. Students need access to formal enclisis for exams, contracts and academic prose. They also need permission to recognise their own proclisis as systematic. Shame is a poor syntax teacher. Contrast is better: here is the voice of the message, here is the voice of the notice, and here is what changes when you move the pronoun.\n\nReference grammar of the Houaiss tradition codifies the normative placements, including mesoclisis with future and conditional forms when no proclisis trigger is present [6]. Far-se-á, dir-lhe-ei and entregar-te-ia exemplify the pattern. Codification, however, is not the same as vitality. A form can be correct, recognisable and socially marked all at once. Readers may admire mesoclisis in a solemn text and distrust it in a customer email. The norm tells writers what is permitted. Register tells them what it will cost.\n\nSociolinguistics explains why such costs exist. Linguistic forms index identities and stances beyond their referential content [7]. Enclisis indexes care and institutional distance. Sentence-initial proclisis indexes conversational ease. Mesoclisis indexes schooling and ceremony, sometimes proudly and sometimes as parody. Brazilians joke with dir-lhe-ei precisely because the form is recognisable as elevated. Humour is evidence of indexical meaning. Nobody parodies a form that carries no social signal.\n\nVariationist method adds that competing forms must be studied in their contexts of use, with attention to genre and speaker [8]. Counting mesoclisis in conversation and declaring it dead would miss its written emblematic life. Counting it in legal boilerplate and declaring it healthy would miss its spoken absence. The scene method below follows the variationist warning in miniature: every placement is judged inside a named genre and relationship.\n\nThree predictions follow. Proclisis should dominate intimate, spoken and triggered scenes. Enclisis should dominate formal written scenes with infinitives, imperatives and institutional voice. Mesoclisis should appear as a marked choice, admired or mocked, while periphrastic futures quietly remove most occasions for it. If those predictions hold, placement teaching should be reorganised around voice selection rather than error hunting.\n\nThe Brazilian reorganisation also interacts with pronoun choice itself. Object pronouns such as o and a are retreating in speech, replaced by ele and ela or by omission, while me, te and se remain vigorous. Placement teaching that ignores which pronouns survive will drill positions for forms students rarely produce. A register model can be honest about frequency: master me, te, se and nos placement across voices, recognise o and a in formal writing, and treat lhe with care because its use varies by region and construction. Honesty about the living system is not lowering the standard. It is aiming instruction at the forms where judgment actually occurs.\n\nPlacement forms index stance toward the audience [9]. Enclisis can index institutional care, proclisis solidarity, and mesoclisis ceremony or irony. Variationist analysis insists competing forms be compared inside comparable contexts [10]. A message was therefore never compared directly with a contract as if both were neutral containers. Each placement was judged against the voice its genre promised. Without that control, counts merely rediscover that contracts are not text messages.\n\nHistorical change ties the system together. As periphrastic futures expanded, mesoclisis lost its everyday habitat. As spoken proclisis generalised, enclisis retreated toward formal writing. Neither change is decay; both redistribute labour among constructions and registers. The pedagogical error is freezing one historical distribution and calling it the language. A register map shows where each form now lives.\n\nRegional and generational tuning further complicates any single rule. Some formal writers retain enclisis more consistently than others. Some younger writers import conversational proclisis into semi-formal digital genres, creating a middle voice that older norms did not anticipate. Email, messaging applications and social platforms have multiplied intermediate genres. Placement choices in those genres are still being negotiated. A register map can accommodate negotiation; a binary correct-versus-error rule cannot.\n\nThat negotiation is evidence of a living system. Speakers test how much formality a new genre requires by adjusting small forms, including clitics. Readers respond with approval, amusement or correction. Over time, conventions settle. Grammar teaching should prepare students to participate in that settling consciously, especially in professional digital writing where first impressions form quickly."
+    },
+    {
+      "title": "Method",
+      "text": "The method uses twenty-four constructed scenes, summarised in Table 1. Each scene specifies genre, relationship, verb form and a target sentence with a clitic pronoun. Competing placements were written for every scene where grammar permits them. A message scene therefore contrasts me liga with ligue-me. A future scene contrasts dir-lhe-ei with vou te dizer and with the proclitic te direi. The outcome is the placement a competent participant would expect, plus the judgment attached to the alternatives.\n\nThe sample has four blocks of six scenes. The first block covers everyday speech and messaging, where proclisis is expected. The second covers formal writing, including notices, contracts, school essays and news reports. The third covers triggered proclisis under negation, subordination and questions. The fourth covers future and conditional forms, where mesoclisis competes with periphrasis. Each block includes a scene in which the apparently formal choice damages the voice, so that formality is never treated as automatically better.\n\nCoding criteria were fixed before outcomes were assigned. Genre was coded as message, conversation, school writing, institutional writing, journalism or ceremony. Verb form was coded as present, imperative, infinitive, gerund, future or conditional. Trigger presence recorded negation, adverb, conjunction or interrogative word. Relationship captured intimacy, service, institutional authority or public address. The judgment variable recorded whether an alternative sounded ordinary, formal, stiff, archaic, intimate or incorrect in that scene.\n\nThe procedure had four steps. First, the target sentence was placed in its scene without alternatives. Second, each competing placement was substituted and read as the same speaker addressing the same audience. Third, the expected placement and the social judgment of each alternative were coded. Fourth, scenes were rechecked for variety confusion, so that a European Portuguese neutral pattern was not misread as Brazilian formality. This step protects the analysis from judging one system by another system's defaults.\n\nSelection rules excluded ambiguous pronouns whose reference could not be recovered from the scene. Reflexive se in impersonal constructions such as vende-se was excluded from the main count, because its syntax and meaning differ from personal clitics. Fixed expressions were also excluded. The aim was placement choice, not a catalogue of every pronoun in Portuguese. Scenes requiring legal expertise were simplified to ordinary notices that any reader could judge.\n\nThe analysis compares counts inside the constructed sample only. No claim is made about national frequency. Variationist research insists that forms be interpreted within their social and linguistic contexts [8], and the scene design honours that insistence at small scale. A corpus extension would sample messages, essays, contracts and speeches separately rather than pooling them into a meaningless average.\n\nTwo checks guarded the coding. In the first, every mesoclisis scene had to include the periphrastic alternative, because avoidance is a real competitor. If vou te dizer sounded impossible in the scene, the scene was rewritten. In the second, every enclisis scene was tested with proclisis to see whether the result sounded incorrect or merely informal. That distinction separates grammar from register. Many supposed errors turned out to be voice mismatches, which is precisely the finding teachers need.\n\nScene writing required attention to audience knowledge. A contract scene assumed readers who expect institutional distance. A family message assumed readers who would find that distance comic or hostile. Without named audiences, placement judgments float free and coders default to their own schooling. Naming the audience forced every judgment to answer a concrete question: who receives this sentence, and what will they infer about the writer? That question is the one professional writers ask. It is also the question examinations implicitly ask when they specify a genre. Making it explicit aligns classroom practice with real evaluation.\n\nA further control concerned verb frequency. High-frequency verbs such as dizer, fazer and entregar carry the mesoclisis examples in textbooks. Rare verbs would make mesoclisis look stranger than it already is. Scenes therefore used common verbs so that markedness came from placement and genre, not vocabulary. Similarly, enclisis scenes used ordinary infinitives and imperatives from notices and instructions. The aim was to isolate voice. When a common verb in a common scene still sounds ceremonial, placement alone deserves the credit.\n\nAudience naming clarified borderline cases. A teacher writing to parents may use enclisis in an instruction yet begin a reminder with nos avisem em caso de falta. Mixed placement inside one document is voice management across speech acts, not inconsistency. Instruction sounds institutional; a request for cooperation sounds approachable. Students should learn to read mixtures rather than flatten them, because professional writing blends voices on purpose.\n\nSpoken transcription was separated from written composition. Novel dialogue may use sentence-initial proclisis to represent Brazilian speech, while narration uses formal enclisis. Judging dialogue by the narrator's norm destroys characterisation. Genre operates inside a single text at the level of voice. Placement helps authors build persons, not only sentences, and literature teaching can use that fact.\n\nCoding also recorded sentence position. Sentence-initial proclisis is the most stigmatised pattern in traditional teaching and the most ordinary in Brazilian speech. Medial proclisis after a subject, as in eu te aviso, attracts less comment. Enclisis after infinitives attracts least comment in formal prose. Position therefore interacts with placement in judgment. Scenes varied position deliberately so that stigma could be located precisely. The finding for teaching is sharp: correct the stigma, not the sentence, when dialogue or message genre makes initial proclisis expected.\n\nInterrogative and negative scenes served as anchors. They show where choice ends and syntax commands. Anchoring the variable zones between categorical zones gives students a map with borders. Inside trigger clauses, proclisis is required. Inside ceremony, mesoclisis is marked. Between those poles, voice selection operates. Maps with borders are easier to use than lists without terrain."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Results show that placement predicted voice more reliably than correctness. Table 2 reports the constructed sample. In everyday scenes, proclisis was expected in all six cases, including sentence-initial me liga and te mando depois. Enclisis in those scenes was not judged ungrammatical. It was judged distant, annoyed or jokingly formal. A friend who writes ligue-me in a casual message sounds like a bank. The evidence indicates that listeners hear stance before they consult a rule book.\n\nFormal writing reversed the pattern. Enclisis was expected in five of six institutional and school scenes, especially with infinitives and imperatives such as favor enviar-me o documento and dirija-se à secretaria. Proclisis there sounded spoken rather than wrong. That distinction matters for feedback. Telling a student a sentence is incorrect when it is merely informal teaches a falsehood. Telling the student which voice the genre expects teaches control. Research on social meaning shows that such indexical judgments guide real evaluation [9].\n\nTriggered proclisis was categorical in the sample. Não me diga, quando te encontrar and quem se lembra all required the pronoun before the verb. Enclisis in those scenes sounded genuinely incorrect, not formal. This block exposes the flaw in equating proclisis with carelessness. The formal norm itself demands proclisis under triggers [3]. A teacher who drills enclisis as the polite default will produce errors in exactly the clauses where the norm is strictest.\n\nFuture and conditional scenes produced the most revealing result. Mesoclisis was the expected choice in only one ceremonial scene. In the remaining five, speakers avoided the synthetic future or used proclisis with it. Vou te dizer, vou te entregar and te aviso amanhã removed the mesoclisis slot entirely. Where the synthetic form appeared in ordinary writing, te direi was judged more natural than dir-te-ei by the scene logic. Mesoclisis survived as an emblem: recognised, codified and socially loud.\n\nThat emblematic status explains both admiration and parody. A graduation speech can carry dir-lhe-ei as solemnity. A meme can carry the same form as mockery of pompous speech. The form's meaning now includes its rarity. Teaching it as an everyday obligation misrepresents the language. Teaching it as a marked resource respects both the norm and the reader. Students should recognise mesoclisis, produce it when ceremony demands, and know why they usually will not.\n\nPeriphrasis deserves emphasis as a grammatical strategy, not a shortcut. Ir plus infinitive reorganises time reference and pronoun placement together. It also allows aspectual nuance and conversational rhythm that the synthetic future lacks. Once periphrasis is admitted as a first-class option, the placement system looks less like decay and more like reorganisation. Brazilian Portuguese has not lost the ability to promise. It promises with vou te dizer and reserves dir-te-ei for costume.\n\nFor teaching, three moves follow. First, sort scenes by voice before drilling forms. Second, teach triggers as non-negotiable syntax and untriggered placement as register choice. Third, present mesoclisis honestly as codified, recognisable and marked, with periphrasis as the living competitor. Assessment should ask students to rewrite one message for three audiences and justify each placement. That task measures the competence readers actually use.\n\nThe results also clarify feedback language. Incorrect should be reserved for trigger violations and impossible placements. Informal, institutional, ceremonial and stiff describe register mismatches. Precise feedback protects student confidence and improves revision. A learner told that me liga is wrong learns to distrust both teacher and home speech. A learner told that me liga is conversational and ligue-me is institutional learns to choose. Choice is the goal of grammar teaching in a literate society.\n\nLimits are clear. Constructed scenes cannot measure how often each placement occurs in Brazil. Regional, age and schooling differences may shift judgments, especially for enclisis in writing. A corpus study separating genres would test the model at scale. Even without that extension, the scene evidence refutes two simplifications: that proclisis is error, and that mesoclisis is an ordinary duty. Both simplifications harm students. The register model replaces them with a map they can use.\n\nOne more pattern emerged from the future scenes. Speakers who avoided mesoclisis did not merely substitute a form; they often changed the time expression as well. Te aviso amanhã replaces a synthetic future with present plus adverb. Vou te entregar na sexta anchors the promise to a day. Brazilian Portuguese has several ways to project future action, and pronoun placement rides along with the choice. Teaching the future as a single tense with a pronoun rule misses that ecology. Teaching future reference as a set of constructions, each with its placement habits, matches how speakers actually plan sentences.\n\nJournalism supplied an instructive middle ground. Reports favour enclisis in narration, as in o ministro dirigiu-se ao plenário. Quoted speech preserves proclisis, as in me disseram que a votação seria hoje. The contrast marks reporter voice against source voice, and readers navigate it without instruction. Students who notice the boundary gain a tool for reading stance and credibility [9].\n\nSchool essays showed overcorrection. Students taught that enclisis is correct may produce não diga-me under negation or quando encontrar-te in subordinate clauses. Those forms violate trigger syntax while trying to sound formal. Overcorrection evidences rule teaching without structure. The remedy is better grammar: triggers as hard constraints, placement elsewhere as voice choice, and periphrasis as a legitimate future.\n\nCustomer communication illustrates the commercial value of placement. A company writing dirija-se ao nosso canal de atendimento sounds procedural. The same company writing me chama no chat, in a brand voice built on informality, sounds accessible. Neither is universally better. Each promises a kind of relationship. Customers judge whether the promise matches the service received. Placement thus participates in trust. Businesses that copy formal templates into friendly channels, or friendly slang into legal notices, create voice mismatch that readers feel before they can name it.\n\nPublic health messages face a sharper version of the same choice. Instructions must be authoritative enough to follow and approachable enough to read. Dirija-se à unidade de saúde carries official weight. Se cuida e me procura se piorar carries personal care. Campaigns may need both voices in sequence. Placement training for health communicators is therefore practical, not decorative."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the three voices. Me liga belongs to a person speaking to a person. Ligue-me belongs to an institution addressing a client. Dir-lhe-ei belongs to ceremony, quotation or parody. The objective of this study was to explain clitic placement as register management rather than a single correctness rule. The method coded twenty-four constructed scenes by genre, verb form, trigger, relationship and periphrastic alternative. That design separated grammatical possibility from social expectation.\n\nResults support the register account. Proclisis dominated everyday and triggered scenes. Enclisis marked formal written authority with infinitives and imperatives. Mesoclisis appeared as a codified emblem rather than a living default, while vou te dizer removed most occasions for it. Therefore, placement should be taught as voice selection across spoken and written norms. Students need the trigger rules as syntax, enclisis as formal resource, proclisis as systematic Brazilian usage and mesoclisis as marked ceremony.\n\nThis conclusion changes classroom feedback. Incorrect is the right word for não diga-me under negation. Informal is the right word for me liga in a contract. Stiff is the right word for ligue-me between friends. Archaic or ceremonial is the right word for dir-lhe-ei in a customer email. Precise labels teach revision. Vague correction teaches fear. A grammar course that distinguishes these judgments gives students control over audiences they will actually face.\n\nThe contribution extends beyond pronouns. It offers a replicable scene method for any form whose correctness and appropriateness diverge. Keep the content constant, change the audience, and watch the expected form move. That procedure serves verb agreement, address forms, vocabulary choice and punctuation. It also gives assessment a defensible target: justified rewriting for named readers. Such assessment honours both the written norm and the spoken language students bring to school.\n\nLimits remain. Constructed scenes reveal judgment logic, not national frequency. Corpus work across messages, essays, contracts, journalism and speeches would measure distribution and change. Regional comparison inside Brazil and with European Portuguese would refine the map. Those extensions would strengthen the framework without restoring the simplifications it replaces. Proclisis is not error. Mesoclisis is not an everyday duty. Enclisis is not politeness itself.\n\nThe final claim is practical. Brazilian Portuguese speakers already navigate placement with precision, choosing voices for friends, institutions and ceremonies. Teaching should make that navigation conscious rather than deny it. A student who can move from me liga to ligue-me to dir-lhe-ei and explain each move owns the system. That ownership, not memorised transformation, is grammatical competence worth certifying.\n\nConsider what a mature repertoire looks like in practice. The same person writes me manda o arquivo to a colleague, solicita-se o envio do arquivo in a report, and recognises far-se-á justiça in a solemn text without imitating it in an email. None of these choices is a compromise. Each is correct for its audience. The person has not memorised three rules. The person has learned to hear voice and to produce it deliberately. That is the competence a grammar course should certify, because it transfers to every document the student will ever sign.\n\nThe research agenda follows naturally. Corpora separated by genre could measure enclisis survival in journalism, academic prose and legal writing. Message data could show whether sentence-initial proclisis is stable across age groups. School writing could reveal whether register-based instruction reduces both informal leakage into formal texts and stiff overcorrection in personal writing. Each study would refine the map drawn here. The prediction is that genre, not general decline, explains the distribution.\n\nFor teachers, the immediate advice is to change the first question. Instead of asking where the pronoun must go, ask who is speaking to whom, in what genre, with what desired voice. Then apply the placement that serves that voice, respecting triggers as hard syntax. Students will still learn enclisis and mesoclisis. They will learn them as instruments rather than traps. Dir-lhe-ei will keep its ceremony, ligue-me its institution, and me liga its human warmth. A language with three voices should be taught in three voices.\n\nA mature writer also knows when to avoid the pronoun. Repeating the noun, restructuring the clause or choosing another verb can remove awkward placement. Dirija-se à secretaria may become procure a secretaria. A promised document may become você receberá o documento amanhã. Avoidance is editing, not surrender, and professional writers use that control constantly.\n\nPlacement is voice made visible in miniature. Proclisis speaks person to person and obeys triggers. Enclisis speaks institution to public. Mesoclisis speaks ceremony to memory. Periphrasis does everyday future work. A student who selects among those voices, justifies the selection and revises for a new audience has learned grammar as social action. That is the standard worth teaching and certifying.\n\nAssessment design should reflect the map. A fair item names audience, genre and purpose, then asks for placement and justification. An unfair item presents a bare sentence and expects one placement without context. The first measures competence; the second measures guessing the examiner's default genre. Schools that adopt contextual items will also teach differently, because students will practise audience analysis instead of transformation drills. Assessment reform and teaching reform reinforce each other.\n\nThe contribution can be summarised as a change of question. Where must the pronoun go is incomplete. Who is speaking, to whom, in what genre, and with what voice completes it. Syntax then supplies constraints, including triggers that admit no choice. That completed question respects Brazilian speech, formal writing and ceremonial survival at once. It also gives every student a procedure usable on the next document, which is what grammar instruction owes them."
+    }
+  ],
+  "slug": "clitic-placement-mesoclisis-enclisis-proclisis-formal-brazilian-portuguese",
+  "tables": [
+    {
+      "caption": "Table 1. Coding variables for clitic placement scenes",
+      "rows": [
+        [
+          "Variable",
+          "Values",
+          "Coding question"
+        ],
+        [
+          "Genre",
+          "message / essay / notice / ceremony",
+          "What voice is expected?"
+        ],
+        [
+          "Verb form",
+          "present / imperative / infinitive / future",
+          "Where can the clitic go?"
+        ],
+        [
+          "Trigger",
+          "negation / conjunction / question / none",
+          "Is proclisis required?"
+        ],
+        [
+          "Alternative",
+          "proclisis / enclisis / mesoclisis / periphrasis",
+          "What competes here?"
+        ],
+        [
+          "Judgment",
+          "ordinary / formal / stiff / archaic",
+          "How is placement heard?"
+        ]
+      ],
+      "source": "Author coding scheme for constructed scenes"
+    },
+    {
+      "caption": "Table 2. Scene outcomes in the constructed sample of twenty-four scenes",
+      "rows": [
+        [
+          "Block",
+          "Scenes",
+          "Proclisis",
+          "Enclisis",
+          "Mesoclisis or periphrasis"
+        ],
+        [
+          "Everyday speech",
+          "6",
+          "6",
+          "0",
+          "0"
+        ],
+        [
+          "Formal writing",
+          "6",
+          "1",
+          "5",
+          "0"
+        ],
+        [
+          "Triggered clauses",
+          "6",
+          "6",
+          "0",
+          "0"
+        ],
+        [
+          "Future and conditional",
+          "6",
+          "1",
+          "0",
+          "5"
+        ]
+      ],
+      "source": "Author constructed scene set, counts describe the sample only"
+    }
+  ],
+  "title": "Dir-lhe-ei or vou te dizer: clitic placement, mesoclisis and register in Brazilian Portuguese"
+}

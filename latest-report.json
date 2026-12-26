@@ -1,74 +1,113 @@
 {
   "approved": [
     {
-      "slug": "cstnews-multi-document-summarization-portuguese-discourse",
-      "title": "Discourse Relations in CSTNews Multi-Document Summarization for Portuguese",
+      "slug": "cue-cards-oral-presentation-reading-versus-memorising",
+      "title": "Cue Cards or Memorised Scripts: Oral Presentation Delivery, Eye Contact and Comprehension",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:19:00Z",
-      "published_long": "21 December 2026, 15:19 UTC (GMT)",
-      "abstract": "The objective of this article is to clarify the current difficulty for Portuguese language technology. The method combines corpus examination, protocol design and slice-based evaluation around subtopic segmentation. Results from the framework indicate that origin imbalance can hide inside seemingly solid behavior. In conclusion, the present problem advances when Portuguese variation is treated as cue instead than noise. Collections such as agency dispatches and news clusters ground the analysis in attested Portuguese usage. Evidence from failure taxonomy, robustness checks and calibration therefore matters as much as headline accuracy. Therefore the article contributes standards for developers, evaluators and corpus designers working in Portuguese. Cases including “a prefeitura informou depois” show how subtopic segmentation challenges overall scores and casual inspection. A novel contribution is an auditable procedure linking integrity, explanation, consent, deduction, plateau and assessment to decisions about research synthesis. The study also specifies sampling, annotation, exclusion and replication requirements for future Portuguese collections. Findings indicate conditional recommendations: choose methods by slice behavior, cost and failure price. The analysis compares cluster-based selection with RST feature weighting, using ROUGE-L and ROUGE-L as complementary standards.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This article examines cue-card use versus memorised scripts in student presentations, with attention to oral presentation, cue cards and memorisation. The objective is to explain how keyword cue design and verbatim memorisation fragility shape outcomes for students presenting research to their own class. The approach is a structured review and classroom design analysis, comparing research evidence with artefacts such as five index cards with keywords rather than full sentences. Worked examples, including a presenter reading slides word for word, show where ordinary routines succeed and where they quietly mislead. Results of the analysis indicate that small design decisions move audience recall scores more than exhortation or extra drilling. Findings also show that the belief that memorisation proves mastery survives mainly where evidence is never collected. A practical sequence is proposed in which teachers limit cards to keywords and numbers and then verify change with observable indicators. The conclusion is that cue-card use versus memorised scripts in student presentations should be taught explicitly, assessed fairly and revisited across the term. Therefore the article contributes a novel, evidence-aware framework that other teachers can adapt, test and extend in their own classrooms.",
       "keywords": [
-        "multi-document summarization",
-        "CSTNews",
-        "discourse",
-        "Portuguese",
-        "RST"
+        "oral presentation",
+        "cue cards",
+        "memorisation",
+        "delivery",
+        "speaking assessment"
       ],
-      "code": "W9Ck7NI6kLaJ"
+      "code": "orfNbtGF3z4a"
+    },
+    {
+      "slug": "diz-que-reportative-evidentiality-rumor-source-brazilian-portuguese",
+      "title": "Diz que: reportative evidentiality, rumour, and source in Brazilian Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:53:00Z",
+      "published_long": "26 December 2026, 16:53 UTC (GMT)",
+      "abstract": "Objective: this study examines diz que in Brazilian Portuguese, a reportative construction that presents information as coming from another source, as in diz que vai chover and diz que ele pediu demissão. The problem is whether diz que merely reports speech or whether it manages source, doubt, responsibility, and rumour in distinguishable ways. Method: one hundred and twenty constructed discourse sets were coded for source explicitness, speaker commitment, verifiability, genre, negation, and whether the report concerned weather, institutions, or private life. Results: diz que consistently marked information as second-hand while leaving speaker commitment variable, from neutral relay to open scepticism. Explicit sources, conditional framing, and genre shifted responsibility, and the same form served forecast, news caution, gossip, and institutional announcement. Conclusion: diz que should be taught as an evidential device that separates the source of information from the speaker's endorsement. Diagnostics based on source recovery, denial target, and commitment tests help students read news, rumour, and argument with precision.",
+      "keywords": [
+        "diz que",
+        "evidentiality",
+        "reportative",
+        "rumour",
+        "Brazilian Portuguese"
+      ],
+      "code": "fhxLa1WvAFPt"
+    },
+    {
+      "slug": "sessao-cessao-secao-homophone-spelling-semantic-fields-brazilian-portuguese",
+      "title": "Sessão, cessão, seção: homophone spelling and semantic fields in Brazilian Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:43:00Z",
+      "published_long": "26 December 2026, 16:43 UTC (GMT)",
+      "abstract": "Objective: this study examines sessão, cessão, and seção in Brazilian Portuguese, three homophone spellings whose sound gives writers no guidance. The problem is whether the choice among ss, c, and ç is arbitrary memorisation or a map of semantic fields. Method: constructed sentence sets placed each spelling inside institutional, legal, spatial, and everyday contexts, then tested substitution, collocation, and word-family cues. Results: sessão gathered meetings, screenings, and therapy appointments that occupy scheduled time. Cessão gathered transfers of rights, goods, and duties between parties. Seção gathered parts of buildings, texts, elections, and organisations. Collocates such as plenária, de direitos, and eleitoral predicted the spelling before the noun itself was read. Conclusion: homophone spelling here records semantic fields with unusual regularity. Writers who classify the referent before spelling choose correctly, even when pronunciation offers no help at all. The routine also explains why software correction fails here, since every option is a valid dictionary word and only the intended referent can decide among them during composition itself.",
+      "keywords": [
+        "sessão",
+        "cessão",
+        "seção",
+        "homophones",
+        "semantic fields"
+      ],
+      "code": "4BDLx2xj2U2N"
+    },
+    {
+      "slug": "tras-versus-traz-backward-place-verb-carry-brazilian-portuguese",
+      "title": "Trás or traz: backward place and the verb carry in Brazilian Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:43:00Z",
+      "published_long": "26 December 2026, 16:43 UTC (GMT)",
+      "abstract": "Objective: this study examines trás beside traz in Brazilian Portuguese, where one accent separates backward place from the verb carry. The problem is whether writers face an accent rule to memorise or a contrast between location and action. Method: constructed sentence sets contrasted directions, deliveries, memories, and fixed expressions across everyday, journalistic, and instructional registers. Each item was coded for subject presence, verb substitution, preposition choice, and paraphrase by behind or brings. Results: trás named a position behind a reference point and travelled with prepositions such as para, de, and por. Traz carried a subject, an object, and the bringing action of trazer in the present tense. Subject insertion and verb substitution predicted the spelling consistently. Conclusion: backward place and the verb carry form a teachable decision system. Writers who ask whether something is located or transported choose correctly, accent included. The routine also explains why software correction fails here, since both forms are valid dictionary words and only the intended scene, location or transportation, can decide between them during composition.",
+      "keywords": [
+        "trás",
+        "traz",
+        "trazer",
+        "place adverbs",
+        "Brazilian Portuguese"
+      ],
+      "code": "jdsjJnUj1BTG"
     }
   ],
   "rejected": [
     {
-      "file": "crowdsourced-dictionary-quality-portuguese-wiktionary.json",
+      "file": "cuiaba-cuiabano-vowel-lengthening-pantanal-tour-guiding.json",
       "reasons": [
-        "theme already published or too similar to published 'argument-quality-scoring-portuguese-school-essays' title 'Argument Quality Scoring for Portuguese School Essays Beyond Surface Fluency' (title word overlap 40%/17%, must be under 40%; shared words: ['portuguese', 'quality']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: crowdsourced-dictionary-quality-portuguese-wiktionary | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'argument-quality-scoring-portuguese-school-essays' title 'Argument Quality Scoring for Portuguese School Essays Beyond Surface Fluency' (title word overlap 40%/17%, must be under 40%; shared words: ['portuguese', 'quality']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cuiaba-cuiabano-vowel-lengthening-pantanal-tour-guiding | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "crpc-reference-corpus-contemporary-portuguese.json",
+      "file": "cuiabano-speech-tchapa-mato-grosso-portuguese-variation.json",
       "reasons": [
-        "abstract too similar to published 'antenor-nascentes-etymological-dictionary-1932' (abstract similarity 0.74, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: crpc-reference-corpus-contemporary-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'antenor-nascentes-etymological-dictionary-1932' (abstract similarity 0.74, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "cru-malpassado-ao-ponto-doneness-field-portuguese.json",
-      "reasons": [
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)",
-        "theme already published or too similar to published 'mal-passado-ao-ponto-and-bem-passado-at-a-barbecue-grill-and-a-scale-for-doneness' title 'Mal passado ao ponto and bem passado at a barbecue grill and a scale for doneness' (title word overlap 43%/23%, must be under 40%; shared words: ['ao', 'doneness', 'ponto']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'azedo-amargo-picante-taste-field-portuguese' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cru-malpassado-ao-ponto-doneness-field-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n2. theme already published or too similar to published 'mal-passado-ao-ponto-and-bem-passado-at-a-barbecue-grill-and-a-scale-for-doneness' title 'Mal passado ao ponto and bem passado at a barbecue grill and a scale for doneness' (title word overlap 43%/23%, must be under 40%; shared words: ['ao', 'doneness', 'ponto']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'azedo-amargo-picante-taste-field-portuguese' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "cruzar-os-bracos-inaction-protest-idiom.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cruzar-os-bracos-inaction-protest-idiom | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "ct-report-laudo-tomografia-portuguese.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "repeated series theme: title starts with 'reading the' like 3 already published in this discipline ['bank-statement-extrato-bancario-fees-portuguese', 'editorial-cartoon-interpretation-image-argument-satire', 'adult-literacy-bus-schedules-documents']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ct-report-laudo-tomografia-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. repeated series theme: title starts with 'reading the' like 3 already published in this discipline ['bank-statement-extrato-bancario-fees-portuguese', 'editorial-cartoon-interpretation-image-argument-satire', 'adult-literacy-bus-schedules-documents']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cuiabano-speech-tchapa-mato-grosso-portuguese-variation | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 268950,
+  "batch_inbox_bytes": 264333,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-W9Ck7NI6kLaJ"
+    "Dragonfly-orfNbtGF3z4a",
+    "Dragonfly-fhxLa1WvAFPt",
+    "Dragonfly-4BDLx2xj2U2N",
+    "Dragonfly-jdsjJnUj1BTG"
   ]
 }

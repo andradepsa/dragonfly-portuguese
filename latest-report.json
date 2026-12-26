@@ -1,78 +1,35 @@
 {
   "approved": [
     {
-      "slug": "casa-voicing-s-z-literacy-dictation",
-      "title": "Casa with a Z Sound: Intervocalic Voicing and Dictation",
+      "slug": "portuguese-tailor-fitting-notes-sleeve-hem-adjustments",
+      "title": "Portuguese tailor fitting notes for sleeve and hem adjustments",
       "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Few features of Portuguese attract quicker judgement than voicing of intervocalic s to a z sound in words such as casa, yet few repay analysis more reliably. The objective is to test a carelessness account against conditioned variation and find it wanting. The approach includes a practical probe proposed for classroom or editorial use, forcing justification where taste usually suffices. Attention to “mesa” and its neighbours keeps the argument answerable to speakers' actual choices. The evidence supports a repertoire account, given that a single s between vowels voices in Portuguese, so pronunciation cannot decide between s and z spellings. Institutions that ignore the mechanism will keep misreading speakers, since pupils are marked careless for writing exactly what they hear. The article advances debate by replacing prohibition lists with audience-specific, testable routines. Its conclusion is that dictation feedback should explain voicing and teach word families instead of merely counting errors, a modest reform with measurable effects. The discussion keeps intervocalic voicing, dictation, and orthographic learning in view throughout. Historical background is integrated where it explains present distribution.",
-      "keywords": [
-        "intervocalic voicing",
-        "s and z spelling",
-        "dictation",
-        "orthographic learning",
-        "Portuguese literacy"
-      ],
-      "code": "OVuC42pgbmaL"
-    },
-    {
-      "slug": "casamento-casa-marriage-household-portuguese",
-      "title": "Casamento: Marriage Named for the House It Founded",
-      "discipline": "Portuguese",
-      "bncc": "",
+      "bncc": "EM13LP002",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:00:00Z",
-      "published_long": "21 December 2026, 18:00 UTC (GMT)",
-      "abstract": "How did casamento, meaning marriage or wedding, reach its present shape and value? This study answers with documents, not anecdotes. Its objective is to trace casamento: Marriage Named for the House It Founded through registries, churches, and wedding halls and the speakers who carried it. The approach scores rival derivations of casamento for sound, sense, chronology, and contact, with counterexamples kept visible. Evidence shows a house-based noun for marriage beside learned matrimónio linking households, institutions, and markets across several centuries. Findings separate documented steps for casamento from probable ones and reject inherited stories that fail dated tests. In particular, the claim that that casamento derives from a Latin word for wedding ceremony does not survive comparison with casa and casar. Results indicate prestige and frequency decided among variants of casamento as much as phonology did. The original contribution extends etymology into social history for casamento and its neighbours. A four-step protocol makes the casamento analysis replicable for other words and other archives. The conclusion follows for casamento: contact explains survival better than purity or single invention. Teachers, editors, and lexicographers gain a graded account of casamento they can cite without overstating certainty. Small forms like casamento, handled carefully, carry large and checkable history.",
+      "published_at": "2026-12-26T00:59:00Z",
+      "published_long": "26 December 2026, 00:59 UTC (GMT)",
+      "abstract": "The objective of this review is to examine Portuguese tailor fitting notes that record sleeve and hem adjustments in a few abbreviated lines pinned to a garment. The method reviews research on genre, textual production and literacy practices, then applies a declared coding protocol to an illustrative corpus of fitting note patterns. The result is a four part framework of measure, abbreviation, body and promise. Evidence from the coding shows that numbers alone rarely carry the fitting, because a sleeve shortened for a bent arm differs from one shortened for a straight arm at rest. Abbreviations also work only while the same hands read them. The conclusion argues that the fitting note is workshop memory, not mere shorthand. Therefore tailors should record posture beside each measure, spell out unusual requests, and repeat the delivery promise where the client can see it. The framework protects apprentices, who inherit garments whose notes must speak for an absent master.",
       "keywords": [
-        "casamento",
-        "marriage",
-        "casa",
-        "kinship",
-        "word formation"
+        "tailor notes",
+        "Portuguese abbreviations",
+        "sleeve adjustment",
+        "hem fitting",
+        "workshop writing"
       ],
-      "code": "VCyMvZLbCWV6"
+      "code": "K0SfO0KzyOkW"
     }
   ],
-  "rejected": [
-    {
-      "file": "casamance-portuguese-creole-heritage-senegal-schools.json",
-      "reasons": [
-        "abstract too similar to published 'ananas-abacaxi-pineapple-lexicon-angola-mozambique-brazil' (abstract similarity 0.63, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: casamance-portuguese-creole-heritage-senegal-schools | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ananas-abacaxi-pineapple-lexicon-angola-mozambique-brazil' (abstract similarity 0.63, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "cascudo-folklore-dictionary-entry-evidence.json",
-      "reasons": [
-        "abstract too similar to published 'abnt-technical-terminology-standards-vocabulary' (abstract similarity 0.70, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cascudo-folklore-dictionary-entry-evidence | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abnt-technical-terminology-standards-vocabulary' (abstract similarity 0.70, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "caseiro-authenticity-food-advertising-brazilian.json",
-      "reasons": [
-        "title too similar to published 'aproveite-imperative-urgency-brazilian-advertising' (title word overlap 50%/31%, must be under 50%; shared words: ['advertising', 'and', 'brazilian', 'in', 'manufactured']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: caseiro-authenticity-food-advertising-brazilian | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'aproveite-imperative-urgency-brazilian-advertising' (title word overlap 50%/31%, must be under 50%; shared words: ['advertising', 'and', 'brazilian', 'in', 'manufactured']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 228052,
+  "batch_inbox_bytes": 46547,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-OVuC42pgbmaL",
-    "Dragonfly-VCyMvZLbCWV6"
+    "Dragonfly-K0SfO0KzyOkW"
   ]
 }

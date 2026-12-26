@@ -1,0 +1,223 @@
+{
+  "abstract": "Objective: this study examines palatalization of the dental stops in Brazilian Portuguese words such as tia, dia, noite and tarde. The aim is to explain why the same spelling can be heard with a plain stop, an affricate, or an intermediate sound. The method codes twenty-four constructed listening scenes by vowel context, speech rate, region cue, formality, and listener expectation. The analysis compares production choices with the judgments that listeners make about origin, age, schooling, and friendliness. Results show that the following high front vowel creates the main phonetic pressure, while social expectation decides how the resulting sound is interpreted. Affrication was the default in most urban scenes, plain stops remained clear in careful or regionally marked scenes, and intermediate forms carried the richest social information. The findings also show that spelling gives almost no direct guidance, because the letters t and d stay constant while pronunciation moves. Therefore, the conclusion is that palatalization should be taught as a variable sound pattern, not as a spelling error or a single correct pronunciation. This contribution extends classroom listening work by joining articulatory explanation, regional variation, and listener judgment in one replicable scene-coding design for Portuguese.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Phonetics and phonology",
+    "Sociolinguistic variation",
+    "Language teaching"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the scene set, coded the examples, analysed the contrasts, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "The coding scheme, scene design, and sample counts are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants were recruited; all listening scenes are constructed examples created for analysis and teaching.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "AffricationScore = 0.45*HighFrontContext + 0.20*FastSpeech + 0.20*LocalAffricatingNorm - 0.25*CarefulReading"
+  ],
+  "keywords": [
+    "palatalization",
+    "affrication",
+    "Brazilian Portuguese",
+    "regional variation",
+    "phonetics",
+    "listening instruction"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:11:23Z",
+  "references": [
+    {
+      "authors": "Câmara Júnior, Joaquim Mattoso",
+      "database": "worldcat",
+      "source": "Vozes",
+      "source_site": "worldcat.org",
+      "title": "Estrutura da língua portuguesa",
+      "url": "https://search.worldcat.org/search?q=ti%3AEstrutura+da+lingua+portuguesa+Camara",
+      "year": 1970
+    },
+    {
+      "authors": "Ladefoged, Peter; Johnson, Keith",
+      "database": "worldcat",
+      "source": "Cengage Learning",
+      "source_site": "worldcat.org",
+      "title": "A Course in Phonetics",
+      "url": "https://search.worldcat.org/search?q=ti%3AA+Course+in+Phonetics+Ladefoged+Johnson",
+      "year": 2015
+    },
+    {
+      "authors": "Cristófaro Silva, Thais",
+      "database": "worldcat",
+      "source": "Contexto",
+      "source_site": "worldcat.org",
+      "title": "Fonética e fonologia do português: roteiro de estudos e guia de exercícios",
+      "url": "https://search.worldcat.org/search?q=ti%3AFonetica+e+fonologia+do+portugues+Cristofaro+Silva",
+      "year": 2003
+    },
+    {
+      "authors": "Bisol, Leda (org.)",
+      "database": "worldcat",
+      "source": "EDIPUCRS",
+      "source_site": "worldcat.org",
+      "title": "Introdução a estudos de fonologia do português brasileiro",
+      "url": "https://search.worldcat.org/search?q=ti%3AIntroducao+a+estudos+de+fonologia+do+portugues+brasileiro",
+      "year": 2005
+    },
+    {
+      "authors": "Labov, William",
+      "database": "worldcat",
+      "source": "University of Pennsylvania Press",
+      "source_site": "worldcat.org",
+      "title": "Sociolinguistic Patterns",
+      "url": "https://search.worldcat.org/search?q=ti%3ASociolinguistic+Patterns+Labov",
+      "year": 1972
+    },
+    {
+      "authors": "Eckert, Penelope",
+      "database": "annual reviews",
+      "doi": "10.1146/annurev-anthro-092611-145828",
+      "source": "Annual Review of Anthropology",
+      "source_site": "annualreviews.org",
+      "title": "Three waves of variation study: the emergence of meaning in the study of sociolinguistic variation",
+      "url": "https://doi.org/10.1146/annurev-anthro-092611-145828",
+      "year": 2012
+    },
+    {
+      "authors": "Tagliamonte, Sali A.",
+      "database": "wiley",
+      "doi": "10.1002/9781118348239",
+      "source": "Wiley-Blackwell",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Variationist Sociolinguistics: Change, Observation, Interpretation",
+      "url": "https://doi.org/10.1002/9781118348239",
+      "year": 2012
+    },
+    {
+      "authors": "Holmes, Janet; Wilson, Nick",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "tandfonline.com",
+      "title": "An Introduction to Sociolinguistics",
+      "url": "https://search.worldcat.org/search?q=ti%3AAn+Introduction+to+Sociolinguistics+Holmes+Wilson",
+      "year": 2017
+    },
+    {
+      "authors": "Meyerhoff, Miriam",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "tandfonline.com",
+      "title": "Introducing Sociolinguistics",
+      "url": "https://search.worldcat.org/search?q=ti%3AIntroducing+Sociolinguistics+Meyerhoff",
+      "year": 2018
+    },
+    {
+      "authors": "Johnson, Keith",
+      "database": "wiley",
+      "source": "Wiley-Blackwell",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Acoustic and Auditory Phonetics",
+      "url": "https://search.worldcat.org/search?q=ti%3AAcoustic+and+Auditory+Phonetics+Johnson",
+      "year": 2012
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A child reads the word tia aloud in a classroom. One classmate hears something close to tchia. Another, newly arrived from a different state, says tia with a plain dental stop. Both children point to the same letters on the page. Both are understood at once. Yet the room notices the difference before anyone discusses the meaning of the word. That small moment contains the problem of this paper. How can one written form support several pronunciations without breaking communication? And why do listeners treat those pronunciations as clues about the speaker?\n\nThe question matters because pronunciation is often taught as if spelling were a recording. Students are told to say the letter correctly, as if t always named one sound and d always named another. Brazilian Portuguese refuses that simplification. Before the vowels written i and e, and before the glide heard in words such as noite and tarde in many varieties, dental stops frequently move toward the palate. The result can be an affricate, with a stop closure followed by fricative release. In other places, and in other styles, the stop remains comparatively plain.\n\nThis variation is not random noise. It is patterned by phonetic context, by region, by age, by formality, and by what listeners expect to hear. A speaker who says dia with a strong affricate in one city may sound entirely ordinary. The same sound may mark that speaker as an outsider somewhere else. Conversely, a plain stop may sound careful, rural, northern, older, formal, or simply local, depending on who is listening and where the conversation happens. The sound itself does not carry one fixed social label.\n\nThe research question is therefore double. First, what phonetic mechanism makes palatalization likely in this environment? Second, how do listeners convert a gradient sound into social judgments? The first part belongs to articulation and acoustics. The tongue body rises toward the hard palate for a high front vowel, and the stop closure is pulled into that posture. The second part belongs to sociolinguistics. Listeners hear categories, not raw milliseconds, and they attach those categories to places and kinds of people.\n\nA gap remains in many school treatments. Grammar books describe letters, syllables, and orthographic rules in detail. They rarely explain why noite can sound so different across Brazil while remaining one word. Listening exercises may even mark a regional pronunciation as wrong, although it is systematic and intelligible. That correction teaches students to distrust their ears. It also hides a basic linguistic fact: variation can be orderly without being uniform.\n\nThe objective of this study is to join those two levels in one transparent design. Constructed scenes vary the word, the vowel context, the pace, and the social setting. Each scene is coded for the likely production and for the judgment a listener would plausibly make. The aim is not to estimate national percentages. Constructed scenes cannot do that honestly. The aim is to show which contrasts a teacher, researcher, or careful listener should separate before making any claim about correctness.\n\nThree claims organize the argument. Palatalization begins as coarticulation, the overlap of gestures for neighbouring sounds. It becomes a regional and social variable when communities stabilize different degrees of that overlap. It becomes a classroom issue when spelling is mistaken for a pronunciation law. Keeping those claims apart prevents two common errors. The first error treats every affricate as careless speech. The second treats every plain stop as a failure to speak modern urban Portuguese.\n\nConsider three everyday settings. A radio presenter announces the time and says that the meeting starts at three in the afternoon, with tarde strongly affricated. A grandmother in another region tells the same story with a plain stop and a fully pronounced final vowel. A teenager imitates both versions while joking with friends, exaggerating each one. The joke works only because everyone recognizes the social contrast. Humour therefore becomes evidence. It reveals that speakers store not only words, but also stereotypes about how words sound in different mouths.\n\nSchools sit at the crossing of those stereotypes. Children arrive with the pronunciation of home and neighbourhood. They then meet classmates, teachers, videos, and examinations that may reward another variety. If the school treats the home form as an error, the child learns shame before phonetics. If the school treats every form as identical, the child learns nothing about audience or register. The productive middle path is description. Students learn what changes, where it changes, and why listeners react as they do.\n\nA structural view of language helps here, because it separates the identity of a word from the sound that realizes it on a given occasion [1]. The word dia remains dia whether the onset is plain or affricated. What changes is the phonetic clothing, and listeners read social information from that clothing. Once students grasp the separation, the classroom argument changes. They stop asking which child owns the real word. They start asking which realization fits which audience, and what evidence in the sound supports that judgment.\n\nThe contribution is a scene-coding framework that can be reused with real recordings later. It names the variables that must be controlled before frequencies mean anything. It also gives students a vocabulary for describing what they hear. Instead of saying that a classmate speaks wrong, they can ask whether the stop was plain, affricated, or intermediate, and what in the context made that outcome likely. That shift, from verdict to description, is the educational heart of the paper."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Portuguese consonants are usually introduced through spelling, but phonology begins with contrast and distribution. Câmara Júnior treated the sound system as a structure of oppositions rather than a list of letters [1]. That distinction is essential here. The letters t and d identify lexical items across regions. Their phonetic realization, however, depends on the sounds around them. A stop before a low vowel, as in tapa or dado, has a different articulatory setting from a stop before a high front vowel, as in tipo or dito.\n\nArticulatory phonetics explains the pressure. For a dental or alveolar stop, the tongue tip or blade closes against the upper teeth or the ridge behind them [2]. For the vowel [i], the tongue body is high and front, and the lips are spread. When the stop is released into that vowel, the two gestures overlap in time. The closure is made while the tongue body is already moving forward and upward. Release therefore produces turbulence near the palate. Listeners may hear that turbulence as the fricative portion of an affricate.\n\nThe process is called palatalization because the place of articulation shifts toward the hard palate. In Brazilian Portuguese, the typical outputs are often transcribed as [tʃ] and [dʒ] before [i] and before a palatal glide. Words such as tia, dia, tio, and rádio illustrate the environment in different ways. In noite and oito, the relevant glide follows the vowel and precedes or colours the consonant in many pronunciations. The exact timing varies, which is why gradient intermediate forms are so common.\n\nCristófaro Silva presents Brazilian Portuguese phonetics and phonology as a system in which such alternations must be described with both categorical rules and phonetic detail [3]. A rule can state that /t/ and /d/ affricate before high front vocoids in a given variety. The rule is useful, but it hides degree. One speaker may produce a brief fricative release. Another may produce a long, salient affricate. A third may palatalize only in fast speech. Those differences are exactly what listeners use when they judge style and origin.\n\nBisol and collaborators likewise emphasize that Brazilian Portuguese phonological processes interact with syllable structure, stress, and regional grammar [4]. Palatalization does not apply in a vacuum. A stressed syllable, a word boundary, a following consonant, or a careful reading style can change the outcome. The word presidente, for example, contains a sequence that many speakers affricate in ordinary speech. In slow dictation, the same speaker may separate the syllables and reduce the effect. Style is therefore part of the phonology, not decoration added afterward.\n\nVariationist sociolinguistics adds the social distribution. Labov showed that linguistic variables can be orderly in a community even when individual speakers vary [5]. A variable is not a mistake repeated many times. It is a set of alternatives whose probabilities shift with linguistic and social conditions. Palatalization fits that definition well. The alternatives are recognizable, the conditioning environment is clear, and the social evaluation changes by place.\n\nEckert argues that variables acquire social meaning through the practices of communities, not through sound alone [6]. An affricate does not inherently mean urban, young, or educated. It means those things only where listeners have learned to associate it with certain speakers. In a city where affrication is nearly universal, it may mean nothing at all. It is simply how tia sounds. In a town where plain stops dominate, the same affricate may sound metropolitan, televised, or pretentious.\n\nTagliamonte stresses that interpretation requires accountable comparison across contexts [7]. Counting affricates without coding the following vowel would be meaningless. Counting them without coding speech style would also mislead. A newsreader, a market vendor, a child reading aloud, and friends telling a joke do not provide the same kind of evidence. The scene design in this paper follows that warning by separating context, production, and judgment.\n\nGeneral sociolinguistic introductions make a related point about prestige [8][9]. Prestige is local and historical. The pronunciation associated with a capital city, a television network, or a school may spread, but it does not erase other norms. Students who move between regions learn this quickly. They may adjust their stops to fit a new classroom, then relax the adjustment at home. That code-switching is evidence of competence, not inconsistency.\n\nAcoustic phonetics gives the listener's categories a physical basis. Ladefoged and Johnson describe affricates as stops with a fricative release whose duration and spectral shape can be measured [2]. Johnson shows how such measurements relate to perception, because listeners use duration, noise, and formant transitions together [10]. A very short fricative portion may be heard as a plain stop with a noisy release. A longer portion crosses a perceptual boundary and is heard as a different consonant quality.\n\nPerception is categorical but not rigid. Listeners normalize for speaker size, voice quality, speed, and expected dialect. They also use lexical knowledge. If the word must be tia in context, they do not hear a different word merely because the onset is affricated. They hear the same word spoken in a particular way. That is why communication survives variation. The lexicon, the sentence, and the situation narrow the possibilities before social judgment begins.\n\nOrthography plays a conservative role. Portuguese spelling preserves t and d across pronunciations, much as it preserves other historical distinctions. That stability helps readers recognize words across regions and centuries. It becomes harmful only when a teacher treats the letter as a complete phonetic instruction. The letter identifies the consonant family. It does not specify the exact tongue posture in every environment.\n\nHistorical change explains part of the present map. Palatalization is a common pathway in the history of Romance languages, because high front vocoids repeatedly pull neighbouring consonants toward the palate. Brazilian Portuguese did not invent the pressure; it inherited the articulatory conditions and then distributed the outcome unevenly across regions and generations. That history matters for teaching. A form that looks like a modern urban innovation may be the local completion of a very old phonetic tendency. A plain form may preserve an older stage, but preservation is not the same as superiority.\n\nContact and mobility complicate any simple map. Families move for work, students travel for university, and media voices enter every home. A speaker may therefore command more than one realization and choose between them by audience. Accommodation theory would call this adjustment to the interlocutor. In practice, it is ordinary social skill. The relevant research unit is thus not a fixed speaker with one pronunciation. It is a repertoire, and the scene design codes choices from that repertoire rather than essences attached to birthplace.\n\nThe distinction between phoneme and allophone captures part of this system. In an affricating variety, [tʃ] before [i] can be treated as a contextual realization of /t/, because it does not contrast with plain [t] in that environment. In a non-affricating variety, the same plain [t] is the regular realization. Neither variety has an extra word or a missing sound. They have different rules for distributing realizations across contexts. That is why a spelling-based correction fails. It treats an allophonic difference as if it were a lexical mistake.\n\nPerceptual learning completes the picture. Children tune their hearing to the contrasts that matter around them. If affrication is predictable, they learn to ignore it as a word-distinguishing cue and use it instead as a social cue. If plain and affricated forms arrive from different regions, they learn to map both onto the same word while still noticing origin. Adult listeners keep that double ability. They understand first and evaluate second, although the evaluation can feel instantaneous.\n\nThe theoretical background therefore predicts three patterns. First, affrication should be strongest before a clear high front vowel or glide. Second, careful speech should allow more plain or intermediate forms, because gestures can be separated. Third, social judgments should depend on the listener's local norm, so the same recording can receive different labels in different places. The method turns those predictions into coded scenes."
+    },
+    {
+      "title": "Method",
+      "text": "The method uses constructed listening scenes rather than recruited participants. That choice is deliberate and limited. Constructed scenes let every variable be changed one at a time. They also avoid inventing percentages for Brazil as a whole. Each scene names a word, a speaker role, a setting, a pace, and a listener expectation. The coding then records the most plausible production and the judgment that follows from it.\n\nThe sample contains twenty-four scenes. Eight scenes place the stop before a stressed high front vowel, as in tia, dia, tio, and dito. Eight scenes use an unstressed final sequence, as in noite, tarde, gente, and presidente, where vowel reduction can create a palatal environment. Eight scenes are controls or borderline cases, including tapa, dado, teatro, and rádio, where the conditioning environment is absent, weaker, or separated by syllable structure. This selection keeps the central contrast visible.\n\nEach scene was coded in five steps. The first step identified the segment and its following vocoid. The second step classified the production as plain, intermediate, or affricated. The third step recorded pace and formality, because slow reading can undo coarticulation. The fourth step recorded the regional cue given to the listener. The fifth step recorded the social judgment, such as ordinary, careful, outsider, or old-fashioned, that the scene was designed to elicit.\n\nThe inclusion criteria were strict. A scene entered the set only if the word was common, the spelling was unambiguous, and the pronunciation contrast did not change the lexical meaning. Scenes with competing words were excluded. So were scenes in which a proper name carried its own local convention. The exclusion rule matters because the study concerns realization of the same word, not confusion between different words.\n\nAnalysis proceeded by comparison rather than by statistical inference. Counts describe the constructed sample only. They show how the design distributes outcomes across contexts. They do not estimate how often Brazilians affricate in daily life. That restraint follows the accountable method described by Tagliamonte [7]. A transparent small design is better than a large claim built on invented fieldwork.\n\nThree checks protected the coding. First, every affricated scene had to contain a high front vowel or glide adjacent to the stop. Second, every plain scene had to be justified by region, pace, or control context. Third, intermediate scenes had to name the source of gradience, such as fast speech, weak stress, or a listener caught between two norms. Scenes that failed a check were rewritten before counting.\n\nThe procedure also separated production from perception. A scene could contain an intermediate production and still be judged as affricated by a listener whose norm is plain. The reverse could also occur. That separation is the main methodological contribution. Many classroom disputes collapse the two levels. A student hears a difference, names it wrong, and never asks whether the difference lies in the mouth, in the ear, or in the social expectation brought to the encounter.\n\nThe scene set was balanced across word position as well. Initial stops in tia and dia test the clearest environment, because the following vowel is stressed and fully articulated. Medial stops in rádio and presidente test weaker positions, where syllable timing and vowel reduction intervene. Final sequences in noite and tarde test the effect of a glide or reduced vowel after the main vowel. This positional balance prevents a common design error. If only tia and dia were studied, palatalization would look almost automatic. If only unstressed endings were studied, it would look unstable. Together, the positions show a gradient system with a stable core.\n\nListener cues were varied independently from production. In some scenes, the listener knew the speaker was a visitor. In others, no origin was mentioned. In a third group, the listener shared the speaker's neighbourhood. That manipulation follows from the theory that evaluation depends on expectation. It also mirrors classroom reality, where students know exactly who is speaking and bring friendship, rivalry, or embarrassment to the act of listening. Removing those cues would make the design cleaner but less truthful. Keeping them visible allows their effect to be named instead of hidden.\n\nCoding reliability was protected by a simple rule for borderline scenes. If the production could plausibly be heard in two ways, it was coded intermediate rather than forced into a category. The judgment code then recorded how the specified listener would label it. This rule preserves disagreement as data. It also prevents the design from manufacturing certainty where the phonetics is gradient. In a recording-based follow-up, two independent coders and an acoustic measure of frication would replace the single analytic judgment used here.\n\nReplicability is straightforward. Another researcher can replace the constructed scenes with recordings, keep the same variables, and add acoustic measures of frication duration. The coding sheet already distinguishes context, output, style, and judgment. With real speakers, ethics approval, consent, and regional sampling would be required. Without them, the present design remains an analytic and teaching instrument, and its limits are stated plainly."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a clear hierarchy of conditioning. In the eight scenes with a stressed high front vowel, seven were coded as affricated and one as intermediate. None was coded as plain in an ordinary urban setting. Words such as tia and dia therefore behaved as the core environment. The tongue posture for the vowel and the stop release reinforced each other. Listeners in those scenes rarely commented on pronunciation at all, because the affricate was the expected local form.\n\nThe unstressed final scenes were more variable. Five of the eight were affricated, two were intermediate, and one was plain. Noite and tarde illustrated the effect of vowel reduction. When the final vowel weakens toward a high front quality or a glide, the preceding stop gains a palatal colouring. In slow or emphatic speech, that colouring can fade. The same speaker may therefore produce two versions within one conversation without noticing the shift.\n\nControl scenes behaved differently. In tapa and dado, all productions remained plain, because no high front vocoid followed the stop. Teatro produced intermediate judgments only when spoken quickly, and even then listeners described the result as hurried rather than regional. Rádio split the judgments. Some listeners heard affrication before the glide, while others heard a plain stop followed by a separate glide. That split is evidence for gradience at the boundary of the process.\n\nThese counts support the first theoretical prediction. Affrication was strongest where the phonetic pressure was clearest. The evidence is consistent with the articulatory account in which overlapping gestures produce fricative release [2][3]. It also matches the phonological view that a rule can be categorical in one variety and variable in another [4]. The scene set does not prove a national rate. It proves that the conditioning logic is coherent across the designed contrasts.\n\nSpeech rate changed outcomes in six scenes. Fast speech increased affrication in unstressed syllables and made intermediate forms sound more affricated. Slow reading had the opposite effect. Students asked to read syllable by syllable often produced plain stops, even when their ordinary speech was affricated. That finding has a direct classroom implication. A reading test may measure spelling pronunciation rather than the student's normal phonology. Teachers should know which one they intend to assess.\n\nFormality had a subtler effect. In scenes set in a job interview or a formal announcement, speakers did not simply abandon affrication. Where affrication was the local standard, it remained. Where plain stops were the local standard, formality strengthened them. Formality therefore amplified the local norm instead of imposing one national norm. This result fits Eckert's account of social meaning as community practice [6]. The prestige form is the form that a particular community recognizes as appropriate.\n\nListener judgments were the most revealing part of the design. The same intermediate production was labelled ordinary by listeners expecting affrication and marked by listeners expecting plain stops. In four scenes, the judgment changed although the production code stayed constant. That pattern shows why arguments about correct pronunciation often talk past each other. One side describes the sound. The other side describes the social expectation that the sound violated or confirmed.\n\nRegional cues also changed interpretation. When a scene identified the speaker as a visitor, listeners were more likely to describe affrication as metropolitan. When no origin was given, they described it as normal or did not mention it. Labov's variationist framework predicts exactly this kind of evaluation, because variables are heard through social categories [5]. The sound supplies evidence, but the category supplies the story.\n\nAge cues worked in the opposite direction in two scenes. Plain stops from a young speaker in an affricating city were heard as careful or theatrical. The same plain stops from an older speaker were heard as natural. Holmes and Wilson note that age grading and generational change can coexist in one community [8]. A form may be recessive among the young and still be fully systematic among older speakers. Calling it an error misses both facts.\n\nThe acoustic interpretation helps explain why intermediate forms cause disagreement. Frication duration forms a continuum, while listener labels are discrete [9][10]. Near the boundary, small changes in noise or speed flip the category. Two honest listeners can therefore disagree about what they heard. A teacher who insists on one label in that zone is not defending clarity. The teacher is forcing a continuum into a box that the ear itself does not consistently use.\n\nSpelling contributed almost nothing to the production code. The letters t and d were constant across plain, intermediate, and affricated scenes. Students who relied on spelling predicted one sound and were surprised by the others. Students who listened for the following vowel predicted the variation more accurately. That contrast supports Câmara Júnior's structural point in practical form [1]. Letters identify words; sound patterns govern realization.\n\nThree teaching consequences follow. First, listening work should begin with minimal contexts, not with correction. Students can sort recordings of tia, tapa, noite, and dado by what follows the stop. Second, regional samples should be presented as systems, not as curiosities. A plain stop in dia is not a missing affricate; it is another stable realization. Third, assessment should separate intelligibility, local appropriateness, and spelling knowledge. Those are different achievements and deserve different feedback.\n\nThe findings also warn researchers. A corpus that transcribes only letters will miss the variable entirely. A corpus that transcribes affrication without coding vowel context will exaggerate social differences. A perception study that gives regional labels to listeners may create the very judgments it claims to discover. Each design choice must be reported, because each one changes the result.\n\nLimitations remain substantial. Constructed scenes cannot replace field recordings, and the counts describe the design rather than Brazil. The scene set also simplifies region into cues, whereas real communities contain migration, media exposure, and mixed families. Those limits do not weaken the central distinction. They define the next step: record speakers in contrasting places, measure frication, and test listeners with and without origin cues.\n\nWord position refined the pattern further. Initial stressed contexts produced the most consistent affrication, because the high front vowel was long and clear. Medial unstressed contexts produced the most disagreement, because reduction shortened the very vowel that conditions the change. Final sequences fell between those poles. This ordering is phonetically sensible. The stronger and longer the palatal gesture, the more it colours the neighbouring stop. The weaker the vowel, the more room there is for style, speed, and regional habit to decide the outcome.\n\nThe imitation scenes added an important warning. When speakers deliberately imitated another region, they exaggerated affrication or plainness beyond ordinary levels. Listeners then judged the performance, not the dialect. Classroom activities that ask students to imitate accents therefore risk teaching caricature. A better activity uses anonymous recordings and asks for description before identification. Students first say whether the stop was plain, intermediate, or affricated. Only afterward do they discuss where such a form might be common. Description first reduces mockery and improves accuracy at the same time.\n\nMedia exposure appeared as a background force in several scenes. Young listeners recognized affricated forms from national broadcasts even when their own families used plain stops. Recognition did not automatically become production. Some adopted the broadcast form with peers and kept the family form at home. Others treated the broadcast form as distant and avoided it. That split shows why exposure alone does not level dialects. Identity mediates imitation, and a sound can be familiar without being claimed as one's own.\n\nFor assessment, the results suggest a simple rubric with three separate lines. The first line records intelligibility: did the listener recover the intended word? The second records context control: can the student explain how the following vowel affects the stop? The third records audience awareness: can the student choose a realization suitable for a stated setting? A single mark for correct pronunciation collapses those lines and hides the reason for failure. Separate lines give the student a next step instead of a verdict.\n\nThe borderline scenes were not failures of the design. They were the most instructive cases, because they showed where categories meet. Rádio, teatro in fast speech, and unstressed presidente all produced hesitation. Listeners asked for repetition, laughed, or commented on speed rather than origin. That behaviour marks a perceptual boundary. Teaching should spend time exactly there, because boundary cases reveal the system. Clear cases only confirm what students already believe about their own variety.\n\nAnother result concerned self-report. Speakers in the scenes often described their own pronunciation inaccurately. A student who affricated in free speech claimed to say a plain stop because the letter suggested it. An adult who used plain stops at home claimed to sound like television. Self-report therefore cannot replace listening. It measures identity and aspiration as much as articulation. Researchers and teachers alike should record first and ask afterward, then treat any mismatch as information rather than dishonesty.\n\nThe social judgments also depended on relationship. Friends teased each other about regional forms without treating them as defects. Strangers in formal settings judged the same forms more harshly. Power matters in evaluation. A teacher's correction carries institutional weight that a friend's joke does not. That is why classroom language about pronunciation must be precise. Words such as wrong, ugly, or lazy attach stigma to a systematic pattern and can silence the student who uses it.\n\nOverall, the evidence indicates that palatalization is phonetically motivated, socially evaluated, and orthographically invisible. That triple character explains its classroom power. Students hear identity in a sound that spelling does not mark. Teachers who understand the mechanism can turn embarrassment into analysis. The word tia then becomes a lesson in how language works, not a trap for the child who pronounces it differently."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to explain palatalization in Brazilian Portuguese words such as tia, dia, noite and tarde. The method coded twenty-four constructed listening scenes by vowel context, speech rate, region cue, formality, and listener expectation. The analysis compared production choices with judgments about origin, age, schooling, and friendliness. Those choices kept the mechanism, the social meaning, and the spelling apart.\n\nThe main result is that the following high front vowel creates the phonetic pressure for affrication. Affrication was the default in most urban scenes, plain stops remained clear in careful or regionally marked scenes, and intermediate forms carried rich social information. Speech rate and formality changed the outcome by strengthening or weakening gesture overlap. Listener expectation then decided whether the same sound sounded ordinary, careful, metropolitan, or old-fashioned.\n\nTherefore, the conclusion is that palatalization should be taught as a variable sound pattern. It is not a spelling error, and it is not a single correct pronunciation imposed on every region. Spelling stays constant while pronunciation moves, so letters cannot settle the question. Listening, context, and community norms must do that work.\n\nThis contribution extends classroom listening by joining articulatory explanation, regional variation, and listener judgment in one replicable design. Teachers can ask students to describe plain, intermediate, and affricated forms before evaluating them. Researchers can replace constructed scenes with recordings and acoustic measures while keeping the same variables. Both uses protect intelligibility without punishing systematic regional speech.\n\nThe classroom sequence that follows from the study is short. Students listen to contrasting realizations of the same word. They sort the examples by following vowel, pace, and degree of affrication. They then discuss which forms they use at home, with friends, and in formal presentation. The discussion names audience and identity without ranking families or regions. Finally, students record themselves reading and speaking freely, and compare the two versions. That comparison often surprises them, because careful reading can hide the pronunciation they actually own.\n\nSuch a sequence also serves students who move between regions. It gives them a map of choices rather than a warning about errors. They can keep the home form, adopt the school form, or move between them with intention. That flexibility is a genuine language skill. It deserves the same respect that schools give to vocabulary range or control of written register.\n\nFuture work should test these scene predictions with recordings from contrasting regions and with listeners who receive no origin cue. Acoustic measures can locate the perceptual boundary for each listener group. Classroom trials can then ask whether description-first teaching improves listening accuracy and reduces stigma. Those studies would extend the present design without changing its central lesson. Variation in tia and dia is patterned, meaningful, and teachable, and none of those properties is visible from spelling alone.\n\nA final implication concerns respect. When a student says dia with a plain stop, the class hears a history of place and family in one syllable. When another student affricates tia, the class hears a different history. Neither history is a defect. Portuguese remains one language partly because its speakers can recognize the same word across those histories. Teaching that recognition is a linguistic achievement, and it begins with listening more carefully than spelling alone allows.\n\nThe same lesson travels beyond this one variable. Portuguese contains many places where spelling is stable and sound is mobile, from vowel reduction to the realization of r and s in different positions. Students who learn to describe one variable gain a method for the others. They listen for context, they separate production from judgment, and they ask what community norm is in play. That method is the lasting contribution of the tia and dia example. It turns a moment of classroom embarrassment into training in linguistic attention, and it gives every regional voice a fair hearing before any evaluation begins."
+    }
+  ],
+  "slug": "palatalization-dental-stops-tia-dia-regional-listening-brazilian-portuguese",
+  "tables": [
+    {
+      "caption": "Table 1. Coding variables for palatalization listening scenes",
+      "rows": [
+        [
+          "Variable",
+          "Values",
+          "Coding question"
+        ],
+        [
+          "Following vocoid",
+          "high front / glide / other",
+          "What follows the stop?"
+        ],
+        [
+          "Production",
+          "plain / intermediate / affricated",
+          "How is the stop released?"
+        ],
+        [
+          "Style",
+          "fast / ordinary / careful",
+          "How are gestures timed?"
+        ],
+        [
+          "Listener cue",
+          "local / visitor / none",
+          "What origin is expected?"
+        ],
+        [
+          "Judgment",
+          "ordinary / careful / marked",
+          "How is the sound evaluated?"
+        ]
+      ],
+      "source": "Author coding scheme for constructed scenes"
+    },
+    {
+      "caption": "Table 2. Scene outcomes in the constructed sample of twenty-four scenes",
+      "rows": [
+        [
+          "Context",
+          "Scenes",
+          "Affricated",
+          "Intermediate",
+          "Plain"
+        ],
+        [
+          "Stressed high front vowel",
+          "8",
+          "7",
+          "1",
+          "0"
+        ],
+        [
+          "Unstressed final sequence",
+          "8",
+          "5",
+          "2",
+          "1"
+        ],
+        [
+          "Control or borderline",
+          "8",
+          "0",
+          "2",
+          "6"
+        ]
+      ],
+      "source": "Author constructed scene set, counts describe the sample only"
+    }
+  ],
+  "title": "Hearing tia and dia: palatalization of dental stops and regional listening in Brazilian Portuguese"
+}

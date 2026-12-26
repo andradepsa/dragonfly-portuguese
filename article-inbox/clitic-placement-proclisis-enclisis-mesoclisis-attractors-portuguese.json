@@ -1,0 +1,228 @@
+{
+  "abstract": "The objective of this review is to explain clitic placement in Portuguese: proclisis before the verb, enclisis after it, and mesoclisis inside future forms. The method compares normative rules, clitic theory and glossed minimal pairs across negation, questions, subordination, imperatives and Brazilian speech. The analysis shows that edited placement depends on what precedes the verb, because attractors such as não, que and interrogative words pull the pronoun forward. Results also show that Brazilian conversation prefers proclisis and often replaces clitics with tonic pronouns, while formal writing preserves enclisis and mesoclisis as register markers. The review separates grammatical placement from stylistic archaism and from outright error. Its novel contribution is a trigger-first decision sequence for writers. Examples cover commands, infinitives, reflexive se and fused clusters, because those contexts show where the written and spoken systems diverge most visibly. Therefore the conclusion is practical: find the attractor before choosing me, te, o or lhe position, and treat dir-lhe-ei as a formal fossil rather than a spoken model.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Morphosyntax",
+    "Pronouns",
+    "Portuguese grammar"
+  ],
+  "declarations": {
+    "acknowledgements": "Thanks are due to the grammarians and linguists whose published work made this synthesis possible.",
+    "author_contributions": "The author conceived the review, selected sources, constructed glossed examples and wrote the manuscript.",
+    "conflict_of_interest": "No conflict of interest is declared.",
+    "data_availability": "All examples are presented in the article; no external dataset was created.",
+    "ethics": "No human participants or personal data were involved; examples are constructed or drawn from published grammatical description.",
+    "funding": "No external funding supported this review.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "$\\text{attractor} + \\text{clitic} + \\text{verb} \\rightarrow \\text{proclisis}$",
+    "$\\text{verb} + \\text{clitic} \\rightarrow \\text{enclisis} \\quad ; \\quad \\text{infinitive} + \\text{clitic} + \\text{future ending} \\rightarrow \\text{mesoclisis}$"
+  ],
+  "keywords": [
+    "clitic placement",
+    "proclisis",
+    "enclisis",
+    "mesoclisis",
+    "Brazilian Portuguese",
+    "register"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T20:27:00Z",
+  "references": [
+    {
+      "authors": "Cunha, Celso; Cintra, Lindley",
+      "database": "lexikon",
+      "doi": "",
+      "source": "Lexikon Editora",
+      "title": "Nova gramática do português contemporâneo",
+      "url": "https://www.lexikon.com.br/",
+      "year": 2017
+    },
+    {
+      "authors": "Bechara, Evanildo",
+      "database": "nova fronteira",
+      "doi": "",
+      "source": "Nova Fronteira",
+      "title": "Moderna gramática portuguesa",
+      "url": "https://www.gruponovafronteira.com.br/",
+      "year": 2009
+    },
+    {
+      "authors": "Azeredo, José Carlos de",
+      "database": "publifolha",
+      "doi": "",
+      "source": "Publifolha",
+      "title": "Gramática Houaiss da língua portuguesa",
+      "url": "https://www.publifolha.com.br/",
+      "year": 2018
+    },
+    {
+      "authors": "Spencer, Andrew; Luís, Ana R.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Clitics: An Introduction",
+      "url": "https://www.cambridge.org/",
+      "year": 2012
+    },
+    {
+      "authors": "Mateus, Maria Helena Mira; Brito, Ana Maria; Duarte, Inês; Faria, Isabel Hub",
+      "database": "editorial caminho",
+      "doi": "",
+      "source": "Editorial Caminho",
+      "title": "Gramática da língua portuguesa",
+      "url": "https://www.leyaonline.com/",
+      "year": 2003
+    },
+    {
+      "authors": "Castilho, Ataliba Teixeira de",
+      "database": "editora contexto",
+      "doi": "",
+      "source": "Editora Contexto",
+      "title": "Nova gramática do português brasileiro",
+      "url": "https://www.editoracontexto.com.br/",
+      "year": 2010
+    },
+    {
+      "authors": "Whitlam, John",
+      "database": "taylor francis",
+      "doi": "",
+      "source": "Routledge",
+      "title": "Modern Brazilian Portuguese Grammar",
+      "url": "https://www.routledge.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Azevedo, Milton M.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Portuguese: A Linguistic Introduction",
+      "url": "https://www.cambridge.org/",
+      "year": 2005
+    },
+    {
+      "authors": "Neves, Maria Helena de Moura",
+      "database": "editora unesp",
+      "doi": "",
+      "source": "Editora Unesp",
+      "title": "Gramática de usos do português",
+      "url": "https://editoraunesp.com.br/",
+      "year": 2000
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Few topics make Brazilian students feel that written Portuguese is a foreign language like pronoun placement. A student writes Me disseram que a aula mudou, they told me the class changed, and a teacher corrects it to Disseram-me que a aula mudou. The same student writes Não me disseram nada and is told the pronoun is now correct. Nothing about the pronoun changed. What changed is the word before the verb. The problem is that placement rules are usually memorised as three labels, proclisis, enclisis and mesoclisis, without the trigger logic that chooses among them. The question of this review is simple: what pulls a clitic pronoun before the verb, what leaves it after, and why can it appear inside dir-lhe-ei?\n\nClitic pronouns are the unstressed object forms me, te, se, o, a, lhe, nos, vos, os, as and lhes. They cannot stand alone or carry emphasis. Cunha and Cintra present their placement as a central part of standard syntax, governed by the elements surrounding the verb [1]. In edited Portuguese, the default in many affirmative main clauses is enclisis: Vi-o ontem, I saw him yesterday; Entreguei-lhe o livro, I handed him the book. Proclisis appears when an attractor precedes: Não o vi, Quem lhe entregou o livro? Mesoclisis appears only inside synthetic future and conditional forms: Entregar-lhe-ei o livro, I shall hand him the book.\n\nBrazilian speech tells a different story. In conversation, Me liga amanhã, call me tomorrow, and Eu te vi ontem are ordinary, with proclisis where the norm expects enclisis or a different structure. Object clitics o and a are often replaced by tonic pronouns: Vi ele ontem instead of Vi-o ontem. Bechara records the normative system while acknowledging the distance between the written standard and spoken usage [2]. That distance is the heart of the teaching problem. Students are not making random errors. They are applying the spoken system, in which proclisis is the default, to a written system built on triggers.\n\nAzeredo's usage-oriented grammar helps frame the issue as register rather than intelligence [3]. A message to a friend, a school essay, a legal document and a nineteenth-century novel do not place pronouns identically. Each genre signals its formality partly through clitic position. Mesoclisis, for example, survives almost entirely as a formal written marker. A speaker who says Dir-lhe-ei a verdade in conversation sounds like a character from an old book. The form is grammatical, but its social meaning is archaism. Placement therefore carries stylistic information beyond grammaticality.\n\nClitic theory explains why these little words behave so strangely. Spencer and Luís show that clitics sit between words and affixes: they have grammatical functions like pronouns but phonological dependence like endings [4]. Because they lean on a host, their position is negotiated with the verb and with preceding functional words. Negation, complementisers and interrogatives are classic attractors in Romance languages. Portuguese preserves this system more visibly than Spanish or French in some contexts, while Brazilian speech simplifies it. Theory thus predicts both the edited rule and the direction of spoken change.\n\nThis review has three aims. First, it states the edited placement system as a trigger-first procedure. Second, it maps where Brazilian speech diverges and why that divergence is systematic. Third, it gives guidance for teaching and editing that respects both systems. The contribution is a decision sequence that begins with the preceding word, not with the pronoun. It is novel as a pedagogical synthesis of normative description and clitic theory. Mateus and colleagues supply the European Portuguese comparison, where enclisis remains stronger in speech [5].\n\nScope is the standard written language with Brazilian usage in the foreground. European examples appear only where the contrast clarifies the rule, as with sentence-initial clitics. Castilho describes the Brazilian system, including the retreat of o and a as spoken object pronouns [6]. Whitlam presents placement for learners, who must produce edited forms while understanding spoken ones [7]. Azevedo gives the general linguistic frame for Portuguese clitics [8]. Neves documents Brazilian usage patterns that the norm does not always capture [9]. These sources let the review distinguish error, variant and archaism.\n\nFour questions organise the argument. Which elements attract the clitic before the verb? When does edited prose require enclisis after the verb? Why does mesoclisis exist only with future and conditional forms? Finally, how should teachers treat spoken proclisis in student writing? The answers produce a sequence with three checks. Look left for an attractor, check the verb form, then consider register. That order reverses the usual memorisation and, this review argues, explains the data with fewer exceptions.\n\nA single school paragraph can contain the whole drama. A student writes Me chamaram para a reunião, Não me avisaram do horário and Quero que me expliquem tudo. Only the first sentence breaks the edited norm, because negation and que attract the pronoun in the other two. If correction marks all three as the same mistake, the student learns nothing except anxiety. If correction names the trigger in each sentence, the student sees a system. The first sentence needs enclisis in formal prose, Chamaram-me, or a recasting with an explicit subject. The other two are already correct. Placement teaching succeeds when it makes that discrimination visible [1][3].\n\nThe topic also matters for reading older and formal texts. Nineteenth-century prose places clitics with a freedom that surprises modern Brazilian readers, including mesoclisis and clusters that speech has abandoned. Legal and administrative writing still uses forms such as Intime-se o réu and Dar-se-á ciência às partes. A reader who cannot parse se and lhe in these formulas cannot follow the document. Placement is therefore a reading skill as well as a writing rule. Spencer and Luís show that clitic systems must be learned as systems, not as isolated pronoun lists [4]. This review serves readers of formal Portuguese as much as producers of it.\n\nPublic signage offers a compact illustration of the formal system. Vende-se, Aluga-se and Precisa-se de vendedora appear on walls and windows across Brazil. Each sign places se after the verb in the edited pattern, even when the shopkeeper would say Está vendendo in conversation. The sign borrows formality from the clitic construction. Readers understand both the message and the register signal. Placement is thus visible in everyday print, not only in examinations. A review of placement should account for that public presence [1][9]. The wall teaches the norm while the street speaks the variant, and Brazilians navigate both without confusion."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background begins with the nature of clitics. A clitic is phonologically dependent, needing a host word, but syntactically it behaves like a pronoun argument of the verb. Spencer and Luís use Portuguese and other Romance languages to show this dual character [4]. Because the clitic leans on the verb, its position relative to the verb becomes a grammatical signal. Proclisis places it before the verb, as in Não me viu. Enclisis places it after, hyphenated in writing, as in Viu-me. Mesoclisis inserts it inside, as in Ver-me-á, he will see me. The three positions are one system, not three unrelated rules.\n\nAttractors are the key theoretical notion. In edited Portuguese, certain elements before the verb pull the clitic forward into proclisis. Negation is the clearest: Não o conheço, Nunca lhe falei, Jamais se esqueceu. Subordinating conjunctions and relative words attract as well: Quero que me ajude, O livro que lhe dei. Interrogative and exclamative words attract: Quem te chamou? Quanto me custa! Cunha and Cintra catalogue these attractors as the core of the placement rule [1]. The list looks long, but its members share a property. They are functional elements that occupy the left edge of the clause, where clitics in Romance languages tend to cluster.\n\nAdverbs and indefinite words can also attract, though with more variation. Já me disseram, Sempre lhe escrevo and Alguém me chamou show proclisis after adverbs or indefinite subjects in edited prose. Bechara lists such cases while noting where usage allows both positions [2]. The variation is theoretically expected. Attraction strength differs by element, and some adverbs behave like clause-edge operators while others are ordinary modifiers. A rigid list hides that gradient. A trigger-first model can rank attractors from categorical, such as não and que, to preferential, such as já and sempre.\n\nEnclisis is the edited default when no attractor precedes. Affirmative main clauses beginning with the verb or with a subject normally place the clitic after: O professor entregou-lhe a prova. Imperatives take enclisis in the norm: Entregue-lhe a prova, Diga-me a verdade. Gerunds and infinitives also host enclisis: Entregando-lhe a prova, saiu; Quero entregar-lhe a prova. Azeredo presents these as the standard patterns for formal writing [3]. The hyphen in writing marks the phonological leaning of the clitic on its host. Students who omit the hyphen but place the pronoun correctly have an orthographic slip, not a syntactic error.\n\nMesoclisis exists because the synthetic future and conditional were once periphrases. Dir-lhe-ei preserves the old structure of infinitive plus haver, with the clitic between the two historical pieces. When no attractor precedes, edited prose requires mesoclisis with these forms: Falar-te-ei amanhã. With an attractor, proclisis returns: Não lhe direi nada, Amanhã lhe direi tudo in contexts where the adverb attracts. Mateus and colleagues describe mesoclisis as a living part of European formal grammar [5]. In Brazil it is largely a written register marker. Its rarity in speech follows from the retreat of the synthetic future itself, replaced by vou dizer.\n\nBrazilian spoken Portuguese reorganised the system around proclisis. Sentence-initial Me disseram, Te ligo depois and Se cuida are ordinary in conversation, though the edited norm forbids starting a sentence with an unstressed clitic. Castilho documents this Brazilian pattern as systematic usage, not carelessness [6]. Two changes interact. First, proclisis generalised as the default position. Second, third-person object clitics o and a retreated, replaced by ele and ela or by silence. Vi ele, Peguei ela and Já comprei, with omitted object, are spoken strategies. The written norm preserves a system that speech has partly dismantled.\n\nEuropean Portuguese kept enclisis stronger in speech. A Lisbon speaker says Diz-me, I tell myself the contrast, where a Brazilian says Me diz in conversation. Whitlam warns learners that placement differs across the Atlantic and across registers [7]. This contrast proves that proclisis in Brazil is a variety feature, not a universal simplification. It also explains why Brazilian students experience the norm as foreign. Their spoken grammar is coherent, but it is not the grammar of the examination. Teaching must name both systems instead of calling one of them broken.\n\nClitic clusters and special forms add a final theoretical layer. When indirect and direct object clitics combine, Portuguese fuses them: Entregou-mo, he handed it to me; Dei-lho, I gave it to him. After verb forms ending in r, s or z, o and a become lo and la: Quero vê-lo, to see him. After nasal endings they become no and na: Entregaram-no. Azevedo describes these morphophonological adjustments as part of the clitic system [8]. In Brazilian speech such clusters are rare, replaced by fuller pronouns. Their survival in writing again marks register. Neves documents the usage gap between these fused forms and everyday Brazilian choices [9].\n\nThe theory therefore predicts a three-way distinction for assessment. Some placements are errors in every register, such as a clitic stranded without a host. Some are spoken variants that edited prose revises, such as sentence-initial proclisis. Some are formal archaisms that conversation avoids, such as mesoclisis. A model that cannot separate these three will either overcorrect speech or underteach writing. The trigger-first sequence proposed here keeps them apart by checking attractors, verb form and register in that order.\n\nThe hyphen deserves a theoretical word of its own. In enclisis and mesoclisis, writing joins clitic and verb with hyphens: entregou-lhe, entregar-lhe-ei. In proclisis, no hyphen appears: não lhe entregou. The spelling thus diagrams the phonology. A clitic after the verb leans backward on its host, while a clitic before the verb leans forward into the verb phrase. Cunha and Cintra treat hyphenation as part of the placement rule itself [1]. Students who write entregou lhe have placed the pronoun correctly but spelled the leaning incorrectly. Separating placement error from hyphen error makes feedback fairer and more precise. Each belongs to a different layer of the system.\n\nSubject pronouns interact with placement in Brazilian speech in a revealing way. Eu me levanto cedo is ordinary conversation, with an explicit subject and proclisis. Levanto-me cedo is the edited affirmative default without emphasis. Eu levanto cedo drops the reflexive entirely and is also common. Castilho documents these Brazilian options as part of a reorganised pronoun system [6]. The explicit subject eu does not attract the clitic in the normative system, yet speech places me before the verb anyway. That fact confirms that spoken proclisis is a general default, not a response to attractors. Two grammars, two defaults, one shared vocabulary of pronouns.\n\nInformation structure adds a subtle layer to the attractor account. A topicalised object can change placement preferences in formal prose, as in O relatório, entreguei-o ontem, with the object announced before the clause. The clitic then resumes the topic inside the sentence. Brazilian speech prefers O relatório, eu entreguei ontem, without the resumptive clitic. Spencer and Luís discuss such resumptive uses in clitic systems generally [4]. The contrast again separates written architecture from spoken strategy. Both manage old and new information, but with different tools. Placement teaching that mentions topics helps advanced writers control emphasis, not only correctness."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a structured review of normative description, clitic theory and constructed minimal pairs. Sources were selected in three layers. Normative grammars form the first layer: Cunha and Cintra [1], Bechara [2] and Azeredo [3]. Linguistic theory and European description form the second layer: Spencer and Luís [4] and Mateus and colleagues [5]. Brazilian description and learner guidance form the third layer: Castilho [6], Whitlam [7], Azevedo [8] and Neves [9]. This layering separates the edited rule, the theoretical explanation and the spoken reality. No single layer is allowed to silence the others.\n\nThe procedure had four steps. First, clause types were listed: affirmative, negative, interrogative, subordinate, imperative, infinitival and future. Second, each type was tested with clitics me, lhe and o in proclisis, enclisis and, where possible, mesoclisis. Third, the edited preference and the spoken Brazilian preference were recorded separately. Fourth, contexts were grouped by attractor strength and register effect. Inclusion required a clear edited norm or a well-documented spoken variant. Exclusion removed literary archaisms that no contemporary genre requires, except mesoclisis, which examinations still demand.\n\nMinimal pairs carry the evidence. Disseram-me a verdade against Não me disseram a verdade isolates negation as an attractor. Quem lhe entregou o livro? against Entregou-lhe o livro isolates the interrogative. Dir-lhe-ei against Não lhe direi isolates mesoclisis and its cancellation by negation. Me disseram against Disseram-me isolates the spoken and edited defaults. Each pair changes one variable while holding pronoun and verb constant where possible. Where the spoken variant replaces the clitic entirely, as in Vi ele against Vi-o, the pair documents replacement rather than movement. Both phenomena belong in the map.\n\nSelection criteria favoured verbs that take indirect or direct objects naturally: dizer, entregar, ver, chamar and ajudar. These verbs allow me, lhe and o without semantic strain. Examples with se were included for reflexive and impersonal uses, such as Vende-se casa. Time and place adverbs were varied to test preferential attraction. The criteria were designed to expose gradients, not only categorical rules. If every attractor behaved identically, a list would suffice. The interesting result is that attractors differ in strength and that register decides the borderline cases.\n\nCitations follow first appearance and recur where a source supports a later claim. Tables summarise attractor classes and register outcomes after the prose justifies them. Equations state the placement logic in compact form. No human participants were involved, and no corpus was created. The limitation is explicit: the review cannot give frequencies for each variant in speech or writing. It gives the dimensions of choice and the direction of preference. For teaching and editing, those dimensions are the usable result, because they convert correction into explanation.\n\nQuality control checked every example for hyphenation, clitic form and translation. Special care went to lo and no allomorphs after verb endings, and to fused clusters such as mo and lho. European contrasts were flagged rather than blended into Brazilian claims. The word mesoclisis was reserved for future and conditional insertion, not used loosely for any internal position. The result is a decision sequence, not a demand that speech imitate formal writing. That distinction is the ethical centre of the article: describe both systems accurately, then teach the edited one for the genres that require it.\n\nA further check tested sentence-initial position separately, because it carries the strongest normative ban. Edited prose does not begin a sentence with an unstressed clitic: Me disseram and Te ligo are revised to Disseram-me and Ligo-te, or recast with subjects. Brazilian conversation begins sentences this way constantly. Recording the ban separately prevented it from contaminating the attractor analysis. Sentence-initial proclisis in speech is not caused by a trigger word, since no word precedes it. It is the spoken default operating at the clause edge. Bechara states the written prohibition clearly [2]. Teachers should present it as a genre rule for formal writing, not as proof that spoken Portuguese is careless.\n\nRegister labels were assigned conservatively, as in any usage review. A placement was called an error only when edited sources reject it in the relevant clause type. A placement was called a spoken variant when Brazilian description documents it as ordinary. A placement was called an archaism when contemporary genres reserve it for formal or literary effect, as with mesoclisis and fused clusters. Borderline adverb attraction was recorded as preferential rather than forced into either camp. This conservatism follows Azeredo's usage caution [3]. It keeps the decision sequence honest about gradients. Strong attractors decide, weak attractors incline, and register settles the rest.\n\nExamples were checked with plural and feminine clitics as well as with me and lhe. Não as vi, Entreguei-as ontem and Quero que as entreguem confirm that attraction does not depend on the particular pronoun. The same trigger logic governs o, a, os and as, even though speech replaces them most often. Checking the full set prevented the analysis from becoming a story about me alone. It also exposed where replacement is strongest: third-person direct objects, precisely the forms whose gender and number marking speech finds expendable. Castilho's description supports that distribution [6]. Method and finding align: the paradigm is uniform in writing and uneven in speech.\n\nTranslation equivalents were noted only as a diagnostic, never as evidence. English object pronouns always follow the verb, so they cannot explain Portuguese attraction. Spanish and French clitics helped formulate questions, but every claim rests on Portuguese sources and pairs. That separation matters because each Romance language settled placement differently. A diagnostic that becomes evidence would import foreign rules into Brazilian grammar. The review therefore keeps comparison at the level of theory and lets Portuguese data decide the sequence."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The central finding is that the word before the verb decides placement in edited Portuguese. Attractors pull the clitic forward, and their absence leaves enclisis as the default. Cunha and Cintra's catalogue supports this trigger-first reading [1]. Negation, subordination and interrogation are categorical attractors. Adverbs such as já and sempre are preferential attractors. Affirmative main clauses without attractors take enclisis. Future and conditional forms without attractors take mesoclisis. Brazilian speech overrides the whole system with generalised proclisis. Each clause type below tests one part of that summary.\n\nNegation is the clearest attractor. Não me disseram nada, Nunca lhe escrevi and Jamais se conformou all require proclisis in edited prose. Enclisis after não, as in Não disseram-me, is an error in the standard. Bechara states the rule without ambiguity [2]. The evidence shows why students who learn enclisis as the default overapply it after negation. They have learned a position without its condition. Teaching negation first, as the strongest trigger, prevents that error. The spoken system agrees here, since Não me disseram is also what Brazilians say. Convergence between speech and norm makes negation the easiest entry point.\n\nSubordination attracts with equal force. Quero que me ajude, Espero que lhe entreguem o documento and O aluno que me chamou all place the clitic before the verb. The complementiser que and the relative que occupy the clause edge and pull the pronoun forward. Azeredo's usage guidance confirms the pattern for formal writing [3]. Students often write Quero que ajude-me by carrying main-clause enclisis into the subordinate clause. The trigger-first sequence blocks that move. Once que is spotted before the verb, proclisis follows automatically. The rule becomes a reading habit rather than a memorised label.\n\nInterrogative and exclamative words behave the same way. Quem te chamou? Onde lhe entregaram a chave? Quanto me custa esta brincadeira! In each case the question word attracts the clitic. Spencer and Luís explain such attraction through the clitic's need to cluster at the clause edge with functional elements [4]. The result connects Portuguese to a wider Romance pattern. It also explains why the pronoun cannot wait until after the verb in these sentences. Edited prose treats Quem chamou-te? as a placement error. Speech, with its proclisis default, again converges with the norm.\n\nAffirmative main clauses show the edited default. O diretor entregou-lhe o relatório, Vi-o na reunião and A turma escolheu-me como representante all take enclisis. Sentence-initial clitics are barred in the norm, so Me entregaram o relatório must become Entregaram-me o relatório in formal writing. Mateus and colleagues describe the same enclitic default for European Portuguese, where speech supports it more strongly [5]. In Brazil the correction feels artificial because conversation prefers proclisis. The finding for teachers is uncomfortable but clear. This is the context where school writing most visibly departs from speech, and it needs explicit, non-moralising instruction.\n\nImperatives split by register. Edited prose prefers enclisis: Diga-me a verdade, Entregue-lhe os documentos, Levanta-te cedo. Brazilian conversation prefers proclisis or other strategies: Me diz a verdade, Levanta cedo without a pronoun. Castilho documents the spoken pattern as part of Brazilian grammar [6]. Negative imperatives attract proclisis even in the norm: Não me diga isso, Não lhe entregue nada. The contrast inside the imperative paradigm proves the attractor logic again. Affirmative command leaves enclisis, negation pulls the pronoun forward. One verb form, two placements, decided by the preceding word.\n\nInfinitives and gerunds host enclisis in edited prose, with some flexibility. Quero entregar-lhe o livro and Entregando-lhe o livro, saiu are standard. With a preposition and an attractor, proclisis can appear: para lhe entregar o livro is common and accepted in many contexts. Whitlam presents these options for learners as register-sensitive choices [7]. Brazilian speech often avoids the clitic altogether: Quero entregar o livro para ele. The evidence indicates a gradient rather than a wall. Formal writing keeps the clitic attached to the infinitive. Speech replaces it with a prepositional pronoun phrase. Both strategies are systematic.\n\nMesoclisis is the most formal corner of the system. Entregar-lhe-ei o relatório amanhã and Dir-te-ia a verdade follow the edited rule for synthetic future and conditional without attractors. With negation or subordination, proclisis returns: Não lhe entregarei nada, Espero que lhe entreguem. Azevedo explains mesoclisis through the historical composition of these verb forms [8]. In contemporary Brazil, vou entregar-lhe or vou lhe entregar replaces the future mesoclisis in most genres. The form survives in examinations, legal prose and deliberate archaism. Teaching it as a recognition item and a formal option is more honest than drilling it as speech.\n\nBrazilian spoken replacement deserves treatment as a system, not as decay. Vi ele ontem, Chamei ela para a reunião and Peguei o livro e entreguei para ela use tonic pronouns where the norm uses o, a and lhe. Neves documents such usage in Brazilian Portuguese [9]. The replacement preserves reference while abandoning clitic morphology. It also avoids the placement problem entirely, because tonic pronouns occupy ordinary object position. Students who write Vi ele in an essay are transferring a spoken strategy. The correction should teach the written clitic and its placement together. Correcting position alone, to Vi-o, without explaining the pronoun change, leaves half the system invisible.\n\nReflexive and impersonal se shows another spoken-written gap. Vende-se casa and Alugam-se apartamentos belong to signs and formal prose. Speech prefers Vende casa, Está vendendo or Tem casa para vender. Levanta-se cedo in writing becomes Levanta cedo or Se levanta cedo in conversation. Cunha and Cintra codify the se constructions as part of the standard [1]. The evidence shows that se placement follows the same attractor logic when the clitic is present. What speech changes is often the presence of se itself. Placement teaching that ignores omission will misread many student sentences.\n\nNumbers in the tables count analytical categories, not corpus tokens. The map distinguishes 3 positions, proclisis, enclisis and mesoclisis. It ranks attractors in 2 strength classes, categorical and preferential. It covers 7 clause types, from negation to future forms. These counts show a compact system with a register overlay. A writer does not need dozens of rules. The writer needs to look left, identify the attractor, check the verb form and choose the register. Bechara's normative detail supports that compact procedure [2]. Compactness matters because placement decisions occur in almost every paragraph of formal prose.\n\nFor teaching, the order of presentation should change. Begin with negation and que, where speech and norm agree on proclisis. Then introduce affirmative enclisis as the written default that speech does not share. Then add imperatives, infinitives and finally mesoclisis as a formal fossil. Azeredo's usage orientation supports sequencing by transparency rather than by tradition [3]. Students then experience the norm as a system with reasons. Correction becomes diagnosis: which trigger was missed, or which register was chosen? That question respects the student's spoken grammar while teaching the written one.\n\nFor editors, the map separates three interventions. True errors, such as enclisis after não in formal prose, should be corrected. Spoken variants, such as sentence-initial proclisis in dialogue, may be preserved for voice. Archaisms, such as mesoclisis in a casual text, should be modernised unless the genre demands them. Spencer and Luís supply the theoretical reason these categories differ [4]. The editorial question is not whether a pronoun is before or after the verb in the abstract. It is whether placement matches clause type and genre. That precision prevents both overcorrection and neglect.\n\nThe limits of the review are plain. It does not quantify variant frequencies by region, age or medium. It treats European Portuguese as a contrast, although enclisis remains stronger there, as Mateus and colleagues show [5]. It sets aside clitic climbing in complex verb phrases except where infinitives illustrate the gradient. Within those limits, the evidence converges. Attractors decide edited placement, enclisis is the affirmative default, mesoclisis marks formality, and Brazilian speech generalises proclisis or replaces clitics. Castilho's Brazilian description anchors that conclusion in usage [6].\n\nClitic clusters show the formal system at its most compressed. Entregou-mo ontem packs indirect and direct objects into one fused form. Dei-lho na reunião does the same with a third-person recipient. Brazilian speech unpacks both: Entregou para mim ontem, Dei para ele na reunião, often with the direct object omitted or named. Neves documents the spoken unpacking as normal Brazilian usage [9]. The evidence indicates that clusters survive mainly in writing and examinations. Teaching them for recognition is essential; drilling them for conversation is not. A student who understands mo and lho while reading has the competence that matters most.\n\nAllomorphs after verb endings create a similar recognition burden. Quero vê-lo, Vou chamá-la and Entregaram-no adjust the clitic to the preceding sound. Speech replaces these with ver ele, chamar ela or a silent object. Whitlam presents the written allomorphs as a defined set for learners [7]. The placement logic, however, is unchanged: the clitic follows the infinitive or verb because no attractor precedes. Separating shape from position helps students. First decide where the pronoun goes, then choose its written shape. Conflating the two decisions produces the familiar panic in which every pronoun looks like a new rule.\n\nDigital messages show the spoken system in written form, which confuses simple notions of correctness. A chat message Me liga quando chegar is writing, yet it follows spoken proclisis. The same writer may produce Entreguei-lhe o relatório in a work e-mail an hour later. Neither text is a mistake; each matches its genre. Azeredo's register perspective explains the switch without accusing the writer of inconsistency [3]. Schools should teach that switching explicitly. Students already perform it intuitively across chats and essays. Naming the registers turns intuition into control, which is the real goal of placement instruction."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This review set out to explain why a Portuguese object pronoun sometimes precedes the verb, sometimes follows it, and sometimes sits inside a future form. Normative rules, clitic theory and glossed minimal pairs were compared across negation, questions, subordination, imperatives and Brazilian speech. Edited placement turned out to depend on the preceding word. Elements such as não, que and interrogative words attract the pronoun forward. Brazilian conversation, by contrast, generalises proclisis and often replaces clitics with tonic pronouns. Formal writing keeps enclisis and mesoclisis as signals of register. Error, spoken variant and archaism must therefore be judged separately.\n\nThe main result is a trigger-first decision sequence. Look left for a categorical attractor and choose proclisis. Check preferential attractors such as já and sempre with register in mind. Without an attractor, choose enclisis in affirmative clauses and imperatives. With synthetic future or conditional forms and no attractor, choose mesoclisis in formal writing. Treat sentence-initial proclisis and Vi ele as spoken variants that edited prose revises. Treat dir-lhe-ei as a formal fossil rather than a spoken model. Each step follows from clause type, verb form and genre.\n\nTherefore writers should find the attractor before choosing me, te, o or lhe position. Teachers should present negation and subordination first, where speech and norm agree, and affirmative enclisis as the written default. The novel contribution is the ordered sequence that separates trigger, verb form and register. That sequence contributes practical guidance for classrooms and editing. It also contributes a fairer description of Brazilian usage, in which spoken proclisis is systematic rather than broken. The conclusion is that pronoun placement becomes learnable once the preceding word is read as the signal.\n\nThree habits summarise the practical advice. First, look left before writing the pronoun: negation, que, question words and similar attractors demand proclisis. Second, when nothing attracts, write enclisis in affirmative formal clauses and imperatives, with the hyphen that marks the leaning. Third, reserve mesoclisis for formal future and conditional forms, and expect speech to replace it with vou plus infinitive. These habits convert a memorised list into a reading routine. The preceding word becomes the signal, and the pronoun follows the signal.\n\nThe deeper lesson concerns respect for both systems. Brazilian spoken proclisis is grammar, not sloppiness, and edited enclisis is a genre convention, not moral superiority. Students deserve to be taught the written system explicitly because examinations and formal genres demand it. They also deserve an explanation that does not insult the language they speak at home. A trigger-first account delivers both: it states the norm precisely and shows why speech differs. Placement then becomes a choice of register made with open eyes.\n\nA final image may fix the system in memory. Attractors are magnets at the left edge of the clause, pulling the little pronoun toward them. Without a magnet, the pronoun rests after the verb in formal prose, hyphenated to its host. Inside future forms, it lodges between the old infinitive and the old auxiliary, a fossil of the periphrasis that created farei. Brazilian speech, meanwhile, lets the pronoun stand before the verb by default or replaces it with a fuller form. Seeing magnets, hosts and fossils together turns three labels into one mechanism. Writers who see the mechanism can choose placement deliberately, genre by genre, instead of guessing.\n\nOne caution closes the argument. The decision sequence describes the edited norm and the Brazilian spoken system as they stand, not as they must remain. Formal writing may relax sentence-initial proclisis, or examinations may drop mesoclisis, and either change would redraw the register map. Such change would not make today's description wrong. It would continue the long negotiation between speech and writing that Spencer and Luís place at the centre of clitic systems [4]. Teaching the present system clearly, while naming its spoken counterpart honestly, remains the fairest preparation for whichever norm students meet next."
+    }
+  ],
+  "slug": "clitic-placement-proclisis-enclisis-mesoclisis-attractors-portuguese",
+  "tables": [
+    {
+      "caption": "Table 1. Attractors and edited clitic placement",
+      "rows": [
+        [
+          "Preceding element",
+          "Placement",
+          "Example",
+          "Strength"
+        ],
+        [
+          "Negation não, nunca",
+          "Proclisis",
+          "Não me disseram nada",
+          "Categorical"
+        ],
+        [
+          "Complementiser or relative que",
+          "Proclisis",
+          "Quero que me ajude",
+          "Categorical"
+        ],
+        [
+          "Interrogative word",
+          "Proclisis",
+          "Quem te chamou?",
+          "Categorical"
+        ],
+        [
+          "Adverb já, sempre",
+          "Proclisis preferred",
+          "Já me disseram",
+          "Preferential"
+        ],
+        [
+          "No attractor, affirmative",
+          "Enclisis",
+          "Entregou-lhe o livro",
+          "Default"
+        ],
+        [
+          "No attractor, future form",
+          "Mesoclisis",
+          "Entregar-lhe-ei o livro",
+          "Formal default"
+        ]
+      ],
+      "source": "Author synthesis of the clause types compared in Development and Discussion"
+    },
+    {
+      "caption": "Table 2. Register outcomes for common placements",
+      "rows": [
+        [
+          "Form",
+          "Edited prose",
+          "Brazilian conversation",
+          "Reading"
+        ],
+        [
+          "Disseram-me",
+          "Standard",
+          "Formal or emphatic",
+          "Enclitic default"
+        ],
+        [
+          "Me disseram",
+          "Revised",
+          "Ordinary",
+          "Spoken proclisis"
+        ],
+        [
+          "Vi-o ontem",
+          "Standard",
+          "Rare, replaced by Vi ele",
+          "Written clitic"
+        ],
+        [
+          "Dir-lhe-ei",
+          "Formal standard",
+          "Archaism",
+          "Mesoclitic fossil"
+        ]
+      ],
+      "source": "Author synthesis of the register analysis"
+    }
+  ],
+  "title": "Proclisis, enclisis and mesoclisis: attractors and register in Portuguese clitic placement"
+}

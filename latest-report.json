@@ -1,35 +1,71 @@
 {
   "approved": [
     {
-      "slug": "portuguese-church-bell-pattern-wedding-funeral-signal",
-      "title": "Portuguese church bell patterns signalling weddings and funerals",
+      "slug": "cashback-terms-small-print-portuguese",
+      "title": "Cashback Terms in Portuguese: Percentages, Caps and the Real Value of Money Back",
       "discipline": "Portuguese",
-      "bncc": "EM13LP006",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:30:00Z",
-      "published_long": "26 December 2026, 01:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine Portuguese church bell patterns that signal weddings and funerals to a whole village before any words are spoken. The method reviews research on genre, expressive sound and community literacy, then applies a declared coding protocol to an illustrative corpus of bell pattern descriptions. The result is a four part framework of pattern, distance, timing and memory. Evidence from the coding shows that listeners decode rhythm, speed and pause together, so a joyful peal and a funeral toll are distinguished within seconds across fields and kitchens. New residents, however, hear only noise until someone teaches the code. The conclusion argues that bell patterns are a public language in sound, not background decoration. Therefore parishes should record local patterns, teach newcomers the code, and negotiate ringing hours with neighbours honestly. The framework preserves acoustic heritage while respecting those who live closest to the tower.",
+      "published_at": "2026-12-21T12:18:00Z",
+      "published_long": "21 December 2026, 12:18 UTC (GMT)",
+      "abstract": "The cashback terms page linked from a banner is examined as an everyday genre whose wording shapes decisions in the shopping app checkout and the wallet screen, touching portuguese, percentages, caps, real. The objective is to identify the moves readers depend on, the risks that undermine them and the revisions that help most. The method combines genre analysis, comparison of current versions and evaluation against task completion by online shoppers comparing offers. The result shows that early, explicit treatment of headline percentage and maximum return per purchase separates usable versions from confusing ones. Evidence indicates that the headline percentage applying to a category nobody buys and caps revealed only after purchase are the failure modes readers meet most often in practice. The conclusion recommends that issuers show the cap beside the percentage in the banner and simulate the return before checkout before attempting larger redesign of the document. This contribution extends the study of institutional genres to a text read under pressure and rarely analysed. Therefore clarity in the cashback terms page linked from a banner should be treated as service quality, measured by whether readers can act, verify and appeal.",
       "keywords": [
-        "church bell",
-        "Portuguese signalling",
-        "wedding peal",
-        "funeral tolling",
-        "village soundscape"
+        "cashback",
+        "terms",
+        "genre analysis",
+        "plain language",
+        "brazilian portuguese"
       ],
-      "code": "xLo1dgVzh2LO"
+      "code": "N98N0meuyf10"
+    },
+    {
+      "slug": "caso-conditional-subjunctive-clause-portuguese",
+      "title": "Caso Chova, Ficaremos: Conditional Clauses with Caso",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This article examines conditional clauses introduced by caso with subjunctive mood, illustrated by 'Caso chova, ficaremos em casa' (if it rains, we will stay home). The aim is to show which factors condition the alternation and how strongly each factor weighs. Analysis proceeds through substitution, reordering and continuation tests applied to six core examples. Results reveal a stable ordering of factors, with mood outweighing mere frequency. Using the indicative after caso, by analogy with se chover patterns, marks the sentence as unedited in formal contexts. Notices, contracts and examination instructions prefer caso for contingencies, while conversation defaults to se. The analysis yields predictions about boundary cases that earlier lists left unexplained. The keywords conditional clause, caso, subjunctive, hypothesis summarise the territory that the diagnostics are designed to map. The article therefore contributes evidence and tools rather than another usage slogan. A second illustration, 'Caso precise de ajuda, ligue' (if you need help, call), confirms the same conditioning from another angle. The companion example 'Caso precise de ajuda, ligue' (if you need help, call) shows the rival variant in its preferred setting.",
+      "keywords": [
+        "conditional clause",
+        "caso",
+        "subjunctive",
+        "hypothesis"
+      ],
+      "code": "ew5mJuwal0x7"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "caso-a-caso-distributive-reduplication-portuguese.json",
+      "reasons": [
+        "abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.68, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: caso-a-caso-distributive-reduplication-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.68, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "caso-conditional-case-noun-portuguese.json",
+      "reasons": [
+        "abstract too similar to published 'apenas-only-formal-portuguese' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "abstract too similar to published 'bem-cansado-intensifier-well-portuguese' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: caso-conditional-case-noun-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'apenas-only-formal-portuguese' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n2. abstract too similar to published 'bem-cansado-intensifier-well-portuguese' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46485,
+  "batch_inbox_bytes": 167154,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-xLo1dgVzh2LO"
+    "Dragonfly-N98N0meuyf10",
+    "Dragonfly-ew5mJuwal0x7"
   ]
 }

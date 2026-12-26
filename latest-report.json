@@ -1,36 +1,29 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "existential-tem-versus-ha-presentation-register-agreement-brazilian-portuguese",
-      "title": "Tem or há: existential presentation, register and agreement in Brazilian Portuguese",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T13:11:23Z",
-      "published_long": "26 December 2026, 13:11 UTC (GMT)",
-      "abstract": "Objective: this study examines existential constructions in Brazilian Portuguese, where speakers choose between tem and há to present people, things, and events. The aim is to separate grammar, register, agreement, and information structure in sentences such as tem muita gente na fila and há muita gente na fila. The method codes twenty-four constructed scenes by setting, tense, plurality, definiteness, and audience. The analysis compares the verb choice with judgments about formality, naturalness, and correctness. Results show that tem is the ordinary spoken presenter, há is the marked written or ceremonial presenter, and agreement follows different logics in the two constructions. Plural scenes reveal the sharpest contrast, because tem muita gente, têm muitas pessoas, and há muitas pessoas do not distribute approval in the same way. The findings also show that school correction often targets the verb while missing the real issue, which is fit between construction and situation. Therefore, the conclusion is that existential choice should be taught as register control, not as a simple ban on tem. This contribution extends Portuguese grammar teaching by joining scene coding, information structure, and practical revision guidance in one replicable design.",
-      "keywords": [
-        "existential construction",
-        "tem and há",
-        "register",
-        "agreement",
-        "information structure",
-        "Brazilian Portuguese"
+      "file": "clitic-placement-mesoclisis-enclisis-proclisis-formal-brazilian-portuguese.json",
+      "reasons": [
+        "theme already published or too similar to published 'mesoclisis-in-dir-lhe-ei-and-the-pronoun-tucked-inside-a-verb' title 'Mesoclisis in dir lhe ei and the pronoun tucked inside a verb' (title word overlap 50%/25%, must be under 40%; shared words: ['dir', 'ei', 'lhe', 'mesoclisis']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'mesoclisis-as-a-surviving-formal-register-marker' title 'Mesoclisis as a Surviving Formal Register Marker' (title word overlap 40%/13%, must be under 40%; shared words: ['mesoclisis', 'register']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'clitic-climbing-vou-te-dizer-portuguese' title 'Clitic Climbing in Vou Te Dizer and Auxiliary Constructions' (title word overlap 57%/27%, must be under 40%; shared words: ['clitic', 'dizer', 'te', 'vou']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "code": "z7qdQQ70WzNA"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: clitic-placement-mesoclisis-enclisis-proclisis-formal-brazilian-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'mesoclisis-in-dir-lhe-ei-and-the-pronoun-tucked-inside-a-verb' title 'Mesoclisis in dir lhe ei and the pronoun tucked inside a verb' (title word overlap 50%/25%, must be under 40%; shared words: ['dir', 'ei', 'lhe', 'mesoclisis']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'mesoclisis-as-a-surviving-formal-register-marker' title 'Mesoclisis as a Surviving Formal Register Marker' (title word overlap 40%/13%, must be under 40%; shared words: ['mesoclisis', 'register']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'clitic-climbing-vou-te-dizer-portuguese' title 'Clitic Climbing in Vou Te Dizer and Auxiliary Constructions' (title word overlap 57%/27%, must be under 40%; shared words: ['clitic', 'dizer', 'te', 'vou']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "palatalization-dental-stops-tia-dia-regional-listening-brazilian-portuguese.json",
+      "reasons": [
+        "theme already published or too similar to published 'palatalization-t-d-before-i-regional-speech-review' title 'Affricated tia and dia as regional signs in Brazilian speech' (title word overlap 57%/31%, must be under 40%; shared words: ['brazilian', 'dia', 'regional', 'tia']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: palatalization-dental-stops-tia-dia-regional-listening-brazilian-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'palatalization-t-d-before-i-regional-speech-review' title 'Affricated tia and dia as regional signs in Brazilian speech' (title word overlap 57%/31%, must be under 40%; shared words: ['brazilian', 'dia', 'regional', 'tia']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43014,
+  "batch_inbox_bytes": 85047,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-z7qdQQ70WzNA"
-  ]
+  "code_check": []
 }

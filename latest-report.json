@@ -1,77 +1,35 @@
 {
   "approved": [
     {
-      "slug": "condominium-pool-rules-portuguese-children-diving-weekend-caretaker",
-      "title": "Portuguese condominium pool rules read by children before weekend diving",
+      "slug": "neighbourhood-watch-message-portuguese-suspicious-van-night-patrol",
+      "title": "Portuguese neighbourhood watch messages about a suspicious van at night",
       "discipline": "Portuguese",
-      "bncc": "EM13LP002",
+      "bncc": "EM13LP007",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:13:00Z",
-      "published_long": "26 December 2026, 00:13 UTC (GMT)",
-      "abstract": "The objective of this review is to examine Portuguese condominium pool rules as they are read by children before weekend diving. The method reviews research on genre, textual cohesion and literacy, then applies a declared coding protocol to an illustrative corpus of pool rule board patterns. The result is a four part framework of address, reason, sequence and appeal. Evidence from the coding shows that boards naming children directly, giving a reason beside each prohibition and ordering rules by the journey from gate to water are obeyed more calmly than boards written as legal threats addressed to nobody. The caretaker who must enforce the rules every Saturday inherits whatever tone the board establishes, friendly or hostile. The conclusion argues that a rules board is a teaching text before it is a legal one. Therefore condominiums should write rules children can parse at the gate, explain the danger each rule prevents, and name the caretaker as a person to ask rather than a guard to evade.",
+      "published_at": "2026-12-26T00:17:00Z",
+      "published_long": "26 December 2026, 00:17 UTC (GMT)",
+      "abstract": "The objective of this review is to examine Portuguese neighbourhood watch messages reporting a suspicious van during a night patrol. The method reviews research on genre, modalization and textual production, then applies a declared coding protocol to an illustrative corpus of watch message patterns. The result is a four part framework of evidence, hedging, action and calm. Evidence from the coding shows that messages separating what was seen from what was inferred, marking uncertainty in the wording, proposing a proportionate step and keeping a calm tone produce useful vigilance, while messages written as certainties produce panic, false accusations and patrols confronting delivery drivers. The phone group where these messages circulate mixes neighbours who know each other with strangers who share only a street. The conclusion argues that modalization in Portuguese is public safety equipment. Therefore watch groups should report observations before interpretations, hedge what is unknown, propose checking before confronting, and correct earlier messages as visibly as they were sent.",
       "keywords": [
-        "pool rules",
-        "Portuguese notice",
-        "children readers",
-        "condominium",
-        "safety wording"
+        "neighbourhood watch",
+        "Portuguese message",
+        "modalization",
+        "suspicion",
+        "night patrol"
       ],
-      "code": "oMnIQGk21EVs"
-    },
-    {
-      "slug": "hairdresser-appointment-reminder-portuguese-polite-rescheduling-clients",
-      "title": "Portuguese hairdresser reminders that let clients reschedule without embarrassment",
-      "discipline": "Portuguese",
-      "bncc": "EM13LP006",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:11:00Z",
-      "published_long": "26 December 2026, 00:11 UTC (GMT)",
-      "abstract": "The objective of this review is to examine Portuguese hairdresser appointment reminders that allow clients to reschedule without embarrassment. The method reviews research on genre, politeness and textual production, then applies a declared coding protocol to an illustrative corpus of reminder message patterns from small salons. The result is a four part framework of warmth, permission, deadline and continuity. Evidence from the coding shows that reminders naming the client, offering two alternative times and stating a reply deadline produce honest answers, while reminders written as confirmations with no exit produce silence, late cancellations and empty chairs. The small salon depends on regulars whose loyalty is personal, so a message that sounds like a bank alert can damage a relationship built over years of conversation. The conclusion argues that politeness in the reminder is scheduling infrastructure, not decoration. Therefore salons should write reminders that invite change early, protect the client from shame, and keep the door open for the next appointment.",
-      "keywords": [
-        "hairdresser reminder",
-        "Portuguese politeness",
-        "rescheduling",
-        "client message",
-        "face saving"
-      ],
-      "code": "k7qbVwW0YwAT"
-    },
-    {
-      "slug": "wedding-invitation-portuguese-rsvp-deadline-guest-companions",
-      "title": "Portuguese wedding invitations that state an RSVP deadline and companion limits",
-      "discipline": "Portuguese",
-      "bncc": "EM13LP001",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:15:00Z",
-      "published_long": "26 December 2026, 00:15 UTC (GMT)",
-      "abstract": "The objective of this review is to examine Portuguese wedding invitations that must state an RSVP deadline and limits on companions without wounding family relationships. The method reviews research on genre, textual production and literacy, then applies a declared coding protocol to an illustrative corpus of invitation patterns. The result is a four part framework of honour, clarity, limit and reply. Evidence from the coding shows that invitations naming hosts warmly, stating date and place unambiguously, limiting companions in kind plain language and giving a reply deadline with an easy channel produce accurate guest counts, while invitations relying on hints produce extra companions, late answers and catering crises. In families where an invitation is read aloud and interpreted collectively, every ambiguity becomes a negotiation. The conclusion argues that etiquette wording is logistics wearing formal dress. Therefore couples should write the limit as care for the celebration, set the deadline before the caterer demands it, and make replying easier than asking a cousin.",
-      "keywords": [
-        "wedding invitation",
-        "Portuguese RSVP",
-        "deadline",
-        "companions",
-        "guest etiquette"
-      ],
-      "code": "YPq7UU8MqLhL"
+      "code": "VwDmeLU546PC"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 143813,
+  "batch_inbox_bytes": 48271,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-oMnIQGk21EVs",
-    "Dragonfly-k7qbVwW0YwAT",
-    "Dragonfly-YPq7UU8MqLhL"
+    "Dragonfly-VwDmeLU546PC"
   ]
 }

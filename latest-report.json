@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "portuguese-tailor-fitting-notes-sleeve-hem-adjustments",
-      "title": "Portuguese tailor fitting notes for sleeve and hem adjustments",
+      "slug": "portuguese-fishing-boat-name-painted-stern-blessing",
+      "title": "Portuguese fishing boat names painted on the stern with blessings",
       "discipline": "Portuguese",
-      "bncc": "EM13LP002",
+      "bncc": "EM13LP001",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:59:00Z",
-      "published_long": "26 December 2026, 00:59 UTC (GMT)",
-      "abstract": "The objective of this review is to examine Portuguese tailor fitting notes that record sleeve and hem adjustments in a few abbreviated lines pinned to a garment. The method reviews research on genre, textual production and literacy practices, then applies a declared coding protocol to an illustrative corpus of fitting note patterns. The result is a four part framework of measure, abbreviation, body and promise. Evidence from the coding shows that numbers alone rarely carry the fitting, because a sleeve shortened for a bent arm differs from one shortened for a straight arm at rest. Abbreviations also work only while the same hands read them. The conclusion argues that the fitting note is workshop memory, not mere shorthand. Therefore tailors should record posture beside each measure, spell out unusual requests, and repeat the delivery promise where the client can see it. The framework protects apprentices, who inherit garments whose notes must speak for an absent master.",
+      "published_at": "2026-12-26T01:13:00Z",
+      "published_long": "26 December 2026, 01:13 UTC (GMT)",
+      "abstract": "The objective of this review is to examine Portuguese fishing boat names painted on the stern together with short blessings, where a few words must identify a vessel and protect its crew. The method reviews research on genre, naming and literacy in working communities, then applies a declared coding protocol to an illustrative corpus of stern lettering patterns. The result is a four part framework of name, paint, blessing and harbour. Evidence from the coding shows that names honouring mothers, saints and home ports are read at distance by colour and rhythm before letters resolve. Blessings also work socially, signalling the crew values to buyers and officials. The conclusion argues that stern lettering is a floating signature, not decoration. Therefore painters should test legibility across the harbour, respect the blessing wording families choose, and record old names before repainting erases them. The framework preserves maritime memory that official registers rarely capture in full.",
       "keywords": [
-        "tailor notes",
-        "Portuguese abbreviations",
-        "sleeve adjustment",
-        "hem fitting",
-        "workshop writing"
+        "boat name",
+        "Portuguese naming",
+        "fishing harbour",
+        "stern painting",
+        "blessing words"
       ],
-      "code": "K0SfO0KzyOkW"
+      "code": "I2gbifIBYqQm"
+    },
+    {
+      "slug": "portuguese-lottery-ticket-seller-promise-dream-numbers",
+      "title": "Portuguese lottery ticket sellers promising luck from dream numbers",
+      "discipline": "Portuguese",
+      "bncc": "EM13LP007",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:27:00Z",
+      "published_long": "26 December 2026, 01:27 UTC (GMT)",
+      "abstract": "The objective of this review is to examine Portuguese lottery ticket sellers who promise luck by converting customers dreams into numbers at street corners. The method reviews research on genre, modalization and expressive language, then applies a declared coding protocol to an illustrative corpus of selling talk patterns. The result is a four part framework of dream, promise, price and trust. Evidence from the coding shows that sellers hedge carefully, saying the number is strong or due rather than guaranteed, which keeps hope alive without legal exposure. Dream interpretation also personalises chance, turning a random ticket into a story the buyer already owns. The conclusion argues that the seller sells narrative before probability. Therefore analysis of such talk should track modal verbs and hedges, and consumer protection should target guarantees rather than storytelling. The framework respects buyers intelligence while naming the linguistic machinery that makes hope feel personal and urgent.",
+      "keywords": [
+        "lottery seller",
+        "Portuguese persuasion",
+        "dream numbers",
+        "promise wording",
+        "street selling"
+      ],
+      "code": "oqq4iERnzhUZ"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46547,
+  "batch_inbox_bytes": 93360,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-K0SfO0KzyOkW"
+    "Dragonfly-I2gbifIBYqQm",
+    "Dragonfly-oqq4iERnzhUZ"
   ]
 }

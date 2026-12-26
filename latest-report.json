@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "portuguese-flat-listing-calls-tiny-room-cozy-buyers",
-      "title": "Portuguese flat listings that call a tiny room cozy for buyers",
+      "slug": "portuguese-neighbour-note-dripping-tap-ceiling-stain-apology",
+      "title": "Portuguese neighbour notes apologising for a dripping tap and ceiling stain",
       "discipline": "Portuguese",
-      "bncc": "EM13LP006",
+      "bncc": "EM13LP007",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:12:00Z",
-      "published_long": "25 December 2026, 21:12 UTC (GMT)",
-      "abstract": "The objective of this review is to examine Portuguese flat listings that call a tiny room cozy when addressing buyers and renters. The method reviews research on genre, expressive word choice and advertising discourse, then applies a declared coding protocol to an illustrative corpus of listing patterns. The result is a four part framework of euphemism, measure, light and cost. Evidence from the coding shows that cozy, charming and intimate often replace dimensions, while listings giving square metres, window direction and monthly charges let readers judge the warmth for themselves. Photographs taken from the doorway with a wide lens deepen the effect when no floor plan is offered. The conclusion argues that expressive adjectives are evidence to be checked, not decoration. Therefore portals should require dimensions beside adjectives and let buyers compare rooms by measure before visiting. The framework also protects honest agents, because measurable listings compete on the room itself rather than on the warmth of an adjective.",
+      "published_at": "2026-12-25T21:26:00Z",
+      "published_long": "25 December 2026, 21:26 UTC (GMT)",
+      "abstract": "The objective of this review is to examine Portuguese neighbour notes apologising for a dripping tap that has stained the ceiling below. The method reviews research on genre, modalization and politeness, then applies a declared coding protocol to an illustrative corpus of note patterns. The result is a four part framework of apology, evidence, repair and tone. Evidence from the coding shows that notes naming the stain, accepting responsibility and proposing a repair date calm conflict, while notes hedging with perhaps and maybe leave the downstairs neighbour reading evasion. A phone number and an invitation to inspect the damage together matter as much as the apology itself. The conclusion argues that modal words carry moral weight between neighbours. Therefore writers should separate uncertainty about causes from certainty about responsibility and next steps. The framework also protects the writer, because a clear note prevents a small leak from becoming a formal dispute between flats.",
       "keywords": [
-        "flat listing",
-        "Portuguese adjectives",
-        "cozy room",
-        "property advertising",
-        "euphemism"
+        "neighbour note",
+        "Portuguese apology",
+        "dripping tap",
+        "ceiling stain",
+        "modalization"
       ],
-      "code": "F5MCtO1gXrZl"
+      "code": "aa1pEqui0upZ"
+    },
+    {
+      "slug": "portuguese-taxi-driver-voice-message-airport-pickup-terminal",
+      "title": "Portuguese taxi driver voice messages arranging an airport pickup terminal",
+      "discipline": "Portuguese",
+      "bncc": "EM13LP002",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:40:00Z",
+      "published_long": "25 December 2026, 21:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine Portuguese taxi driver voice messages arranging an airport pickup at a named terminal. The method reviews research on genre, cohesion and spoken discourse, then applies a declared coding protocol to an illustrative corpus of voice message patterns. The result is a four part framework of anchor, sequence, confirmation and fallback. Evidence from the coding shows that messages anchoring terminal, exit, flight time and a visible landmark prevent the circling phone calls that follow vague promises. Repetition of the meeting point at the end, often dismissed as redundancy, functions as confirmation for a tired traveller with luggage. Fallback instructions for delays or a dead phone complete the plan. The conclusion argues that spoken cohesion is hospitality in motion. Therefore drivers should anchor, sequence, confirm and provide a fallback in every pickup message. The framework also protects drivers, because confirmed meeting points reduce circling, waiting fines and disputes about extra charges after delayed flights land late.",
+      "keywords": [
+        "taxi voice message",
+        "Portuguese cohesion",
+        "airport pickup",
+        "terminal directions",
+        "spoken text"
+      ],
+      "code": "V7uNtJ2UMs4H"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47834,
+  "batch_inbox_bytes": 97864,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-F5MCtO1gXrZl"
+    "Dragonfly-aa1pEqui0upZ",
+    "Dragonfly-V7uNtJ2UMs4H"
   ]
 }

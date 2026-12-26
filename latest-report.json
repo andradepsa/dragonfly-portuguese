@@ -1,71 +1,64 @@
 {
   "approved": [
     {
-      "slug": "citation-chaining-backward-forward-reading",
-      "title": "Following the Trail: Backward and Forward Citation Chaining",
+      "slug": "civil-inquiry-inquerito-civil-portuguese",
+      "title": "Before the Lawsuit: The Inquérito Civil as Investigative Writing",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:30:00Z",
-      "published_long": "21 December 2026, 11:30 UTC (GMT)",
-      "abstract": "The objective of this article is to examine keyword searching used where the citation network already knows the territory in Portuguese classrooms and libraries and to offer a usable framework for citation chaining. The discussion connects following, trail, backward, forward, citation as parts of one practical problem rather than separate techniques. Its method is a conceptual analysis and review of research on academic reading, organised around five linked concerns: seed quality, backward mining, forward tracking, saturation signal, trail log. Composite classroom examples, drawn from ordinary teaching situations rather than identifiable students, show how each concern appears in practice and where it fails. The central finding is that backward chaining mines a source references for foundations while forward chaining finds who extended, corrected or overturned it. Evidence from the cited literature indicates that explicit teaching of these moves outperforms exhortation, imitation and correction after the fact [1]. The article therefore proposes a sequence in which seed quality and backward mining are established before saturation signal is demanded of learners. A classroom task is described in which students chain backward and forward from one seed and map the five most important stops, making progress observable within a single teaching cycle. The conclusion is that citation chaining improves when criteria become visible, practicable and open to discussion, and this framework should contribute to fairer teaching of academic reading.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine the Inquérito Civil as Investigative Writing, centred on the inquérito civil as written in prosecution offices investigating collective harm. The method is structured move analysis of composite specimens, coding six recurrent moves, four failure patterns and the checks that investigated parties, witnesses and future courts can apply before acting on whether facts justify a collective claim, agreement or archiving. Attention falls on how the prosecutor opening and conducting the inquiry uses dated facts, named responsibilities, quantities and closing formulas, including “Instaurar inquérito civil para apurar descarte irregular” and “Promoção de arquivamento por ausência de dano coletivo”. The main result is that the inquérito civil succeeds or fails at its joints, where identification, evidence, deadline and signature carry consequences that fluent prose cannot repair, because an inquiry that never ends punishes reputation without judgment. Evidence from the specimens shows small wording choices allocating risk among writer, reader and the person named. The conclusion contributes a reusable audit protocol for instaurar, diligências and quesitos, transferable to teaching, supervision and document redesign in Brazilian Portuguese professional practice.",
       "keywords": [
-        "citation chaining",
-        "literature search",
-        "backward search",
-        "forward search",
-        "academic reading"
+        "inquérito civil",
+        "instaurar",
+        "diligências",
+        "professional genre",
+        "Brazilian Portuguese"
       ],
-      "code": "ioevMyszl71z"
+      "code": "JNyYy6C02mPD"
     },
     {
-      "slug": "citation-functions-support-contrast-method",
-      "title": "Why Is This Citation Here? Functions of References in Student Writing",
+      "slug": "claim-evidence-two-column-notebook",
+      "title": "Two Columns: Claims on the Left, Evidence on the Right",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T10:10:00Z",
-      "published_long": "21 December 2026, 10:10 UTC (GMT)",
-      "abstract": "The objective of this article is to examine references present as proof of reading rather than as moves in an argument in Portuguese academic classrooms and to offer a usable framework for citation functions. The discussion connects this, citation, here, functions, references as parts of one practical problem rather than separate techniques. Its method is a conceptual analysis and review of research on academic writing, organised around five linked concerns: support function, contrast function, method function, definition function, precedent function. Composite classroom examples, drawn from ordinary teaching situations rather than identifiable students, show how each concern appears in practice and where it fails. The central finding is that each citation should perform a named function, support, contrast, method, definition or precedent, that the sentence makes visible. Evidence from the cited literature indicates that explicit teaching of these moves outperforms exhortation, imitation and correction after the fact [1]. The article therefore proposes a sequence in which support function and contrast function are established before definition function is demanded of learners. A classroom task is described in which students label every citation with its function and delete or rewrite any citation they cannot label, making progress observable within a single teaching cycle. The conclusion is that citation functions improves when criteria become visible, practicable and open to discussion, and this framework should contribute to fairer teaching of Portuguese.",
+      "published_at": "2026-12-21T13:32:00Z",
+      "published_long": "21 December 2026, 13:32 UTC (GMT)",
+      "abstract": "This article examines two-column claim and evidence notes in Brazilian school and academic literacy, starting from a debate preparation lesson built from one article. Its objective is to turn an often invisible habit into a teachable sequence for ninth-grade students. The method combines analysis of examples such as ‘evidência’ with a four-step classroom protocol and observable criteria. Results show that the routine works because separating claim from support makes unsupported assertions visible at a glance. Evidence is gathered through a notebook page with no orphan claims left unmarked, which lets teachers distinguish strategy use from guesswork. The study also identifies characteristic traps, including copying quotations without claims, and shows how feedback can address them. Its contribution is a modest, transferable protocol aimed at essays, debates, science reports, and source-based examinations. The conclusion argues that explicit, repeatable moves deserve central place in Portuguese teaching, since they support independence, fairer assessment, and durable reading and writing habits across subjects and examination settings. Careful modelling precedes independent practice. Guided attempts receive prompt, specific feedback.",
       "keywords": [
-        "citation functions",
-        "referencing",
-        "academic writing",
-        "source use",
-        "Portuguese"
+        "two-column claim and evidence notes",
+        "Portuguese literacy",
+        "reading and writing instruction",
+        "school assessment",
+        "study strategies"
       ],
-      "code": "dXBIGOW0jB8b"
+      "code": "iF67jJsShC0t"
     }
   ],
   "rejected": [
     {
-      "file": "circumflex-voo-veem-double-vowel-accents.json",
+      "file": "civil-defence-weather-alert-sms-portuguese.json",
       "reasons": [
-        "abstract too similar to published 'alphabet-kwy-2009-portuguese-letters-return' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'modalization-uncertainty-portuguese-weather-forecasts' (title word overlap 57%/25%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'weather']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: circumflex-voo-veem-double-vowel-accents | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'alphabet-kwy-2009-portuguese-letters-return' (abstract similarity 0.59, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "cis-prefix-cisplatino-cisgenero-portuguese-neologisms.json",
-      "reasons": [
-        "abstract too similar to published 'algia-patia-medical-compounds-portuguese' (abstract similarity 0.64, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cis-prefix-cisplatino-cisgenero-portuguese-neologisms | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'algia-patia-medical-compounds-portuguese' (abstract similarity 0.64, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: civil-defence-weather-alert-sms-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'modalization-uncertainty-portuguese-weather-forecasts' (title word overlap 57%/25%, must be under 50%; shared words: ['and', 'in', 'portuguese', 'weather']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 173914,
+  "batch_inbox_bytes": 127039,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ioevMyszl71z",
-    "Dragonfly-dXBIGOW0jB8b"
+    "Dragonfly-JNyYy6C02mPD",
+    "Dragonfly-iF67jJsShC0t"
   ]
 }

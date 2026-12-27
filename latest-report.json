@@ -1,63 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "deliberative-que-fazer-infinitive-question-portuguese",
-      "title": "Que Fazer Agora? Deliberative Infinitive Questions",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The study investigates deliberative questions formed with wh word plus infinitive, starting from 'Que fazer agora' (what to do now). The purpose is to replace a memorised rule with conditions that predict fresh judgements. The study design holds vocabulary constant while context, register and structure change around it. Evidence from continuations shows expectations that the rival variant would disappoint hearers. Adding a conjugated verb and subject narrows the dilemma to one person and loses the essayistic openness. Headlines, advice columns and philosophy essays use deliberative infinitives as titles that promise exploration. What emerges is a compact routine teachers and editors can apply to new sentences. The keywords deliberative question, infinitive, que fazer, dilemma summarise the territory that the diagnostics are designed to map. The contribution, therefore, is a modest framework that extends earlier descriptions with explicit conditions. A second illustration, 'Para onde ir depois da formatura' (where to go after graduation), confirms the same conditioning from another angle. The companion example 'Para onde ir depois da formatura' (where to go after graduation) shows the rival variant in its preferred setting.",
-      "keywords": [
-        "deliberative question",
-        "infinitive",
-        "que fazer",
-        "dilemma"
-      ],
-      "code": "ARSjlJzL10Ew"
-    },
-    {
-      "slug": "delivery-tracking-status-updates-portuguese",
-      "title": "Delivery Tracking Updates in Portuguese: Stages, Delays and the Doorbell Moment",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T13:01:00Z",
-      "published_long": "21 December 2026, 13:01 UTC (GMT)",
-      "abstract": "The parcel tracking status page and messages is examined as an everyday genre whose wording shapes decisions in the buyer phone during the delivery day, touching updates, portuguese, stages, delays. The objective is to identify the moves readers depend on, the risks that undermine them and the revisions that help most. The method combines genre analysis, comparison of current versions and evaluation against task completion by online shoppers and couriers. The result shows that early, explicit treatment of order identification and stage names from dispatch to delivery separates usable versions from confusing ones. Evidence indicates that stage names that repeat without progress and estimates widening silently are the failure modes readers meet most often in practice. The conclusion recommends that issuers define each stage in one line and explain estimate changes before attempting larger redesign of the document. This contribution extends the study of institutional genres to a text read under pressure and rarely analysed. Therefore clarity in the parcel tracking status page and messages should be treated as service quality, measured by whether readers can act, verify and appeal.",
-      "keywords": [
-        "parcel",
-        "tracking",
-        "genre analysis",
-        "plain language",
-        "brazilian portuguese"
-      ],
-      "code": "yDHAz4iWxqH2"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "delivery-rider-gate-intercom-portuguese-apartment-blocks.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: delivery-rider-gate-intercom-portuguese-apartment-blocks | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 127609,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-ARSjlJzL10Ew",
-    "Dragonfly-yDHAz4iWxqH2"
-  ]
+  "code_check": []
 }

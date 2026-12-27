@@ -1,0 +1,230 @@
+{
+  "abstract": "The objective of this article is to audit how a Portuguese bookshelf manual uses left, right and pronouns without fixing whose viewpoint counts. The method compares three invented instruction versions through a composite audit model with five criteria scored from zero to twenty. Version A tells the reader to fix the left panel with the screws, without labels, counts or checks. Version B numbers the steps and labels the parts, but never says whether left belongs to the viewer or the furniture. Version C marks the front edge, names the viewer frame, matches part labels to the diagram and delays final tightening. The results show a clear progression, from 38 points for the vague version to 73 for the numbered version and 93 for the frame anchored version. Invented reader counts follow the same pattern, especially for recovering from a mirrored panel error. The conclusion is that spatial words in instructions need an explicit frame, stable part names and a recovery check. A diagram helps only when its viewpoint is stated and its labels survive flipping the panel. The contribution is a small, reusable audit for Portuguese assembly instructions that must guide hands, not only eyes.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP002",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented bookshelf manual versions and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the bookshelf, manual versions and reader counts are invented teaching materials.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: frame anchoring + part reference + step sequence + fastener clarity + recovery checks = 100 points maximum",
+    "Version A total: 6 + 8 + 9 + 7 + 8 = 38 points",
+    "Version B total: 13 + 16 + 17 + 15 + 12 = 73 points",
+    "Version C total: 19 + 19 + 18 + 18 + 19 = 93 points",
+    "Labels and numbering gain: 73 - 38 = 35 points",
+    "Frame and recovery gain: 93 - 73 = 20 points",
+    "Mirror recovery gain over the vague version: 35 - 7 = 28 more invented readers out of 40"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "bookshelf manual",
+    "viewer frame",
+    "spatial deixis",
+    "part reference",
+    "mirror diagram",
+    "assembly instructions"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T01:45:44Z",
+  "references": [
+    {
+      "authors": "Koch, I. G. V.",
+      "database": "dialnet",
+      "source": "Martins Fontes",
+      "source_site": "https://dialnet.unirioja.es/",
+      "title": "Introdução à linguística textual",
+      "url": "https://dialnet.unirioja.es/",
+      "year": 2004
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "linguistics and language behavior abstracts",
+      "source": "Parábola Editorial",
+      "source_site": "https://www.proquest.com/",
+      "title": "Produção textual, análise de gêneros e compreensão",
+      "url": "https://www.proquest.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Antunes, I.",
+      "database": "scielo",
+      "source": "Parábola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Análise de textos: fundamentos e práticas",
+      "url": "https://www.scielo.br/",
+      "year": 2010
+    },
+    {
+      "authors": "Koch, I. G. V.; Elias, V. M.",
+      "database": "mla international bibliography",
+      "source": "Editora Contexto",
+      "source_site": "https://www.mla.org/",
+      "title": "Ler e compreender: os sentidos do texto",
+      "url": "https://www.mla.org/",
+      "year": 2006
+    },
+    {
+      "authors": "Neves, M. H. M.",
+      "database": "cairn",
+      "source": "Editora UNESP",
+      "source_site": "https://www.cairn.info/",
+      "title": "Gramática de usos do português",
+      "url": "https://www.cairn.info/",
+      "year": 2011
+    },
+    {
+      "authors": "Perini, M. A.",
+      "database": "persee",
+      "source": "Editora Vozes",
+      "source_site": "https://www.persee.fr/",
+      "title": "Gramática descritiva do português brasileiro",
+      "url": "https://www.persee.fr/",
+      "year": 2016
+    },
+    {
+      "authors": "Cunha, C.; Cintra, L.",
+      "database": "scielo",
+      "source": "Lexikon Editora",
+      "source_site": "https://www.scielo.br/",
+      "title": "Nova gramática do português contemporâneo",
+      "url": "https://www.scielo.br/",
+      "year": 2017
+    },
+    {
+      "authors": "Neves, M. H. M.",
+      "database": "dialnet",
+      "source": "Editora UNESP",
+      "source_site": "https://dialnet.unirioja.es/",
+      "title": "A gramática do português revelada em textos",
+      "url": "https://dialnet.unirioja.es/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A flat pack bookshelf arrives as a promise and a pile. Boards lean against the wall, screws hide in a small plastic bag. A folded manual shows a smiling shelf, already standing and full of books. Between the pile and the picture lies a sequence of Portuguese sentences. One sentence says to fix the left panel to the base. The reader looks at two nearly identical panels on the floor. Neither panel carries a label saying left, right, front or back. The holes along one edge suggest an orientation, but only silently. The manual has spoken confidently about a distinction it never established.\n\nThis small failure is the problem studied in this article. Left and right are not properties that objects carry alone. They depend on a viewpoint, a front direction and a moment in assembly. The left panel of the finished shelf faces one way in the room. The same panel, lying flat on the floor, points somewhere else entirely. When the reader flips it over, left and right trade places. A diagram drawn from the front reverses again when viewed from behind. Instructions that ignore these turns ask the reader to guess. Guessing with screws usually means unscrewing later, with damaged holes.\n\nThe research question is therefore precise and practical. How can a short Portuguese bookshelf manual keep left attached to one panel? The question matters beyond furniture, because appliances, bicycles and toys share manuals. Textual linguistics warns that meaning depends on cohesion and production conditions (Koch, 2004) [1]. Genre analysis adds that instructions create expectations about sequence and participants (Marcuschi, 2008) [2]. A manual is expected to order actions so that hands can follow. When reference floats, sequence alone cannot save the reader.\n\nConsider the pronoun that often follows the first instruction. The manual says to fix it, then turn it, then tighten it. Each it may point to the panel, the base or the whole frame. Portuguese pronouns and verb endings carry person and number economically. That economy works when only one candidate object is present. On the floor, however, six boards compete for the same pronoun. The reader must decide which object the sentence is still discussing. A wrong decision is rarely visible until three steps later. By then, the error has screws in it.\n\nThe contribution of this article is a composite audit model for such manuals. The model is declared openly as an invented teaching instrument, not a field instrument. It scores frame anchoring, part reference, step sequence, fastener clarity and recovery checks. Each criterion receives zero to twenty points, giving a maximum of one hundred. Three invented versions of the same bookshelf instructions are compared. The comparison isolates what each textual repair actually buys. Labels help, numbering helps, and a stated viewpoint helps differently. The audit shows why the three repairs work best together.\n\nEveryday instructions rarely receive this kind of close attention. School grammar often treats manuals as too plain for serious analysis. Yet plain texts govern kitchens, workshops, classrooms and rented rooms. Their failures are plain too, until a shelf leans or falls. A mirrored panel can waste an afternoon and crack a board edge. The argument afterwards concerns patience, although the cause was textual. Repairing the sentence is cheaper than replacing the panel afterwards. This article treats the bookshelf manual with the seriousness it quietly deserves.\n\nPortuguese offers rich resources for fixing spatial reference without long explanations. A front edge can be marked with a sticker before assembly begins. A panel can keep one label from the parts list to the final step. A verb can state whether tightening is loose, partial or final. These choices decide whether the reader can check progress safely. They also decide whether an error can be reversed without damage. A manual without a recovery move turns a mirror mistake into blame. A manual with a square check turns it into a simple correction.\n\nThe article proceeds in four moves after this introduction. First, the theoretical background explains spatial deixis, cohesion and genre expectations. Second, the approach presents the three invented versions and the scoring anchors. Third, the development section reports scores, reader counts and close readings. Finally, the conclusion restates the objective, the method and the main result. Throughout, the Portuguese manual is analysed in English, with key forms glossed. No real furniture was assembled, filmed or photographed for this study. Every panel, screw, diagram and reader count in the exercise is invented.\n\nThe stakes are modest, and that modesty is methodologically useful. Nobody's health or income depends on one small bookshelf. Precisely because the stakes are low, the textual mechanics stay visible. Readers can watch left change sides without defensive reactions. The same mechanics operate in medical device leaflets and safety instructions. Learning to see them on a bookshelf transfers to those settings. Small genres are therefore excellent training grounds for textual awareness.\n\nA final introductory distinction separates clarity from length. A long manual can repeat left twenty times and still float. A short manual can anchor left once and then use labels. The audit therefore rewards recoverable reference, not word count. Each added line must answer a question the hands will ask. Which panel, which face, which edge, which screw, which moment? When those questions have visible answers, brevity becomes a virtue. When they do not, brevity is only postponed confusion."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Spatial deixis names the way language points from a situated viewpoint. Words for left, right, front and behind need a reference frame. The frame may belong to the speaker, the object or the room. Trouble begins when the text switches frames without announcing the switch. Koch treats textual construction as a network of choices guiding interpretation (Koch, 2004) [1]. A spatial word is one such choice, and it needs visible support. The support can be a marked edge, a named viewpoint or a label. Without support, the reader must guess, and guessing breeds rework.\n\nGenre expectations explain why readers trust manuals even when they are vague. Marcuschi treats genres as socially recognised ways of acting through language (Marcuschi, 2008) [2]. An assembly manual is expected to list parts, order steps and warn. Readers therefore assume that left has already been defined somewhere. They search the diagram, the parts list and the previous page. When the definition is absent, they blame their own spatial sense. The genre's authority thus hides the text's missing anchor. Naming the frame returns responsibility to the manual, where it belongs.\n\nCohesion research shows how reference chains carry objects across sentences. Antunes argues that textuality depends on relations the reader can reconstruct (Antunes, 2010) [3]. A panel introduced as part A should remain part A throughout. If part A becomes the left panel, then it, then this side, chains fray. Each new expression forces the reader to reidentify the object. Reidentification is easy with one board and hard with six similar boards. Stable labels are therefore cohesive devices, not bureaucratic decoration. They keep one object recognisable while its position keeps changing.\n\nReading comprehension research reinforces the same point from the reader side. Koch and Elias show that understanding mobilises textual clues and prior knowledge (Koch and Elias, 2006) [4]. Readers bring prior knowledge from other furniture and other manuals. A vague instruction activates that knowledge in unpredictable directions. One reader imagines the finished shelf facing the room. Another imagines the panel lying face down on the floor. Both readings are reasonable, and that is exactly the textual failure. Precision limits projection by naming frame, face and edge explicitly.\n\nMirror reversal deserves separate theoretical attention in illustrated instructions. A diagram is a viewpoint frozen into lines on paper. Front view, back view and top view distribute left differently. When the reader walks around the furniture, the diagram does not follow. Turning the page upside down helps some readers and confuses others. A caption naming the viewpoint converts the drawing into an anchor. Without a caption, the drawing is another floating instruction. The audit therefore scores diagram captions together with spatial words.\n\nGrammar in use explains how obligation and timing can be graded. Neves shows that Portuguese grammar involves choices among forms with different effects (Neves, 2011) [5]. Tighten can mean start the screw, snug it, or finish it completely. A modalised or adverbial form can separate these three moments. First leave loose, then check square, then tighten fully. The sequence protects the frame from locking in a mirror error. Verb choice thus carries safety information, not only style. The audit scores tightening language together with checking moves.\n\nDescriptive grammar keeps the analysis honest about actual Brazilian usage. Perini describes Brazilian Portuguese from usage rather than idealised rules (Perini, 2016) [6]. In everyday manuals, fragments, arrows and numbered labels are normal resources. A sticker on the front edge can carry the whole frame system. Likewise, a tick box can record that a check was done. The effect depends on the surrounding words, not on the mark alone. Descriptive attention prevents the audit from punishing informal but effective forms. What matters is recoverable reference, not schoolroom completeness.\n\nNormative descriptions still matter, because correctness can signal care. Cunha and Cintra describe contemporary Portuguese norms across its varieties (Cunha and Cintra, 2017) [7]. A manual full of avoidable errors may look careless to some readers. Carelessness in form can be read as carelessness about safety. Yet a perfectly correct manual can still mirror a panel. Norm and function must therefore be judged together, never as rivals. The audit rewards forms that are both acceptable and situationally anchored. It does not reward formality that makes a leaflet sound legalistic.\n\nText based grammar study completes the theoretical frame of this article. Neves later examines Portuguese grammar as revealed in actual texts (Neves, 2018) [8]. That perspective asks what each form does inside one concrete text. Applied here, it asks what left does across flipping and turning. The answer changes with the sticker, the label and the caption. Theory thus becomes a set of questions for close reading. Left of whom, seen from where, and at which step? Which object does it name, and how would error show?\n\nThree theoretical claims follow for the audit design. First, spatial words need a frame that survives movement and flipping. Second, part reference must stay stable while positions and faces change. Third, final tightening should wait until a visible check has passed. These claims generate the five scoring criteria used in the approach. They also predict the ordering of the three invented versions. The vague version should score lowest, especially on frame and recovery. The frame anchored version should score highest across all criteria. The numbered version should fall between them, strong on sequence, weaker on viewpoint.\n\nA final theoretical distinction separates sequence from orientation. Numbered steps tell the reader what happens first and next. Orientation tells the reader where things are while steps happen. A manual can perfect the first and neglect the second completely. The reader then performs the right actions on the wrong panel. Conversely, perfect orientation without sequence leaves fasteners scattered and forgotten. Assembly needs both dimensions, stated independently and checked together. The audit keeps them as separate criteria for exactly this reason."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach compares three invented Portuguese bookshelf manuals, analysed here in English. All three versions concern the same shelf, the same six boards and the same screws. Only the textual repairs change from one version to the next. This controlled comparison is the method of the article. It is a composite model, declared as invented teaching material throughout. No furniture was assembled and no reader was questioned at any point. The reader counts reported later are also invented classroom numbers. Honest labelling keeps the exercise useful without pretending to be field research.\n\nVersion A contains a short paragraph and one uncaptioned front diagram. In English gloss, it reads: fix the left panel to the base with the screws. Then fit the other side, add the shelves and tighten everything well. The parts list names boards by size, without letters or stickers. No sentence says whether left belongs to viewer or furniture. The screws are neither counted nor matched to a tool. There is no check for square corners and no recovery instruction. A mirrored panel is discovered only when the back board refuses to fit.\n\nVersion B adds numbered steps, part labels and a parts diagram. In English gloss, step two reads: attach panel A to base C with four screws. Step three attaches panel B, and step four inserts the two shelves. The labels appear on the diagram and in every numbered step. However, the diagram still carries no viewpoint caption at all. Panel A is the left panel only in the finished front view. On the floor, face down, panel A presents its holes reversed. The manual never tells the reader which face must point inward.\n\nVersion C anchors every spatial word to a visible physical frame. In English gloss, it reads: put the blue sticker on the front edge. Stand facing the front, and panel A is now on your left. The holes of panel A must face inward, toward panel B. Each step repeats the label, the face and the screw count. Screws stay loose until the frame is checked for square corners. Only then does the manual order final tightening, in a diagonal order. A recovery line explains how to unmirror a panel without forcing screws.\n\nScoring anchors were written as observable textual features. Frame anchoring reaches twenty only with viewpoint, front mark and face direction. Part reference reaches twenty only with stable labels used in every step. Step sequence reaches twenty only with numbered order and explicit before relations. Fastener clarity reaches twenty only with counts, tool and tightening stages. Recovery checks reach twenty only with square check, wall anchor and undo guidance. Partial scores follow the number of features actually present. This feature counting keeps the invented model transparent and replicable. Another teacher can apply the same anchors to new manuals.\n\nFive criteria structure the audit, each scored from zero to twenty points. Frame anchoring rewards a stated viewpoint and a marked front edge. Part reference rewards labels that survive flipping, turning and pronoun use. Step sequence rewards numbering that matches the physical dependency order. Fastener clarity rewards counted screws, named tools and staged tightening. Recovery checks reward square verification, wall anchoring and reversible error guidance. The anchors were fixed before scoring, to avoid fitting criteria to results. A score of twenty means the move is explicit and hard to misread. A score near zero means the reader must guess the missing information.\n\nData sources for the framework are the theoretical references already cited [1]. Genre expectations follow the account of textual production and comprehension [2]. Cohesive relations and reader inference follow the analyses cited earlier [3] [4]. Grammar choices are read through usage based descriptions of Portuguese [5] [6]. Normative acceptability is checked against contemporary descriptions [7] [8]. The selection criteria exclude real manuals, brand names and product photographs. Inclusion requires invented versions that differ by named textual repairs. Exclusion removes any version whose humour depends on mocking the assembler.\n\nThe invented reader exercise uses five fixed questions for every version. Readers identify the left panel, the inward face and the step order. They also state when final tightening should happen in the sequence. Finally, they choose how to recover from a mirrored panel. Forty imagined readers answer for each version, giving comparable counts. The numbers were constructed to mirror the feature analysis, not to simulate psychology. They are reported as teaching counts in every table and equation. No statistical test is applied, because invented counts prove nothing empirically. Their function is illustrative: they show what guessing looks like numerically.\n\nThe procedure has four steps, applied in the same order to each version. First, every spatial word is listed and its frame is checked. Second, part labels and pronouns are traced across all steps. Third, step order is compared with physical dependency between boards. Fourth, fastener and recovery moves are scored against the fixed anchors. An invented reader exercise then tests the same versions with forty imagined readers. Each imagined reader answers five questions about frame, face, order, tightening and recovery. The counts are teaching numbers, stated openly as invented in every table.\n\nTwo safeguards protect the comparison from circular reasoning. The criteria come from theory, not from the preferred version C. Version C was written last, but its moves were specified beforehand. The scoring anchors also penalise length when length adds no recoverable information. A long manual with warnings but no frame would still score poorly. Conversely, a short manual with sticker, labels and check could score well. The model therefore rewards function, not verbosity or decorative diagrams. Each move can be added, repaired or removed in one revision pass [1].\n\nVersion lengths were kept within realistic leaflet limits for small furniture. Version A uses roughly sixty invented words beside one diagram. Version B uses about one hundred and twenty words across six steps. Version C uses roughly one hundred and eighty words across seven steps. None approaches the length of a technical handbook or safety dossier. The comparison therefore respects the brevity expected from the genre. Added words must earn their place through recoverable reference. Decorative lifestyle photographs were excluded from all three versions deliberately. Photographs could mask the anchoring effects under investigation here."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear progression from floating left to anchored frame. Version A scored 38 points, version B scored 73 points and version C scored 93 points. The gain from A to B is 35 points, driven by labels and numbering. The gain from B to C is 20 points, driven by frame and recovery. Neither gain comes from making the manual longer for its own sake. Version C is longer, but every added line carries recoverable reference. The audit thus separates useful explicitness from mere wordiness in small genres. Brevity remains a virtue when the frame is complete.\n\nFrame anchoring explains the largest single difference between versions. Version A received 6 points, because left floats without any stated viewpoint. Version B received 13 points, because panel A implies a front view. Version C received 19 points, because sticker, viewpoint and face all appear. Cohesion research predicts exactly this cost when anchors are missing (Koch, 2004) [1]. A floating left forces each reader to invent the reference frame. Invention is harmless on paper and expensive once screws are driven. The manual therefore decays as a guide while remaining physically unchanged.\n\nPart reference improves sharply once stable labels appear in steps. Version A received 8 points, since pronouns compete among six similar boards. Version B received 16 points, because labels A, B and C persist. Version C received 19 points, adding face direction to every label mention. Genre expectations support naming participants inside a recognisable routine (Marcuschi, 2008) [2]. An unlabelled board on the floor borrows identity from its position. That borrowed identity changes every time the reader turns around. Stable labels return identity to the object, where assembly needs it.\n\nClose reading of version A shows how little information sixty words carry. The verb orders, the noun names a side, and left pretends to specify. Everything well arrives too late to define a tightening stage. The diagram can be read as front view or back view. Nothing tells the reader whether holes face inward or outward. Nothing distinguishes the two panels except a word that flips. The manual thus manufactures mirror errors from ordinary board symmetry. Its failure is not brevity alone, but unrecoverable reference.\n\nStep sequence shows a different pattern across the three versions. Version A received 9 points, because then orders actions without dependencies. Version B received 17 points for numbered steps in physical order. Version C received 18 points, inserting the square check before final tightening. Usage based grammar helps here, through forms that stage obligation (Neves, 2011) [5]. Sequence fails when a later step locks an earlier error. Sequence succeeds when checking is itself a numbered step. The check then cannot be skipped as optional advice.\n\nFastener clarity separates a countable job from a general exhortation. Version A received 7 points, because the screws are neither counted nor matched. Version B received 15 points for four screws per panel joint. Version C received 18 points, adding tool, loose stage and diagonal order. Text analysis predicts this effect through recoverable relations (Antunes, 2010) [3]. A reader who can count remaining screws can judge progress. A reader facing an uncounted bag can always fear a missing piece. Countability therefore protects the assembler as much as the manufacturer.\n\nVersion B deserves credit for two genuine repairs. The labels stabilise reference, and the numbering respects physical dependency. Its parts diagram also lets readers inventory boards before starting. Yet the missing viewpoint caption leaves a mirror trap inside step two. The missing face instruction leaves holes free to point outward. Version B is therefore a good manual for readers who guess correctly. After a wrong guess, it becomes evidence in an argument nobody scheduled. The audit score of 73 captures both its progress and its trap.\n\nRecovery checks are the criterion most manuals forget entirely. Version A received 8 points, offering no answer except tighten everything well. Version B received 12 points, since numbering helps retracing but not unmirroring. Version C received 19 points for square check, wall anchor and undo guidance. Reading research shows that readers need clues for the next move (Koch and Elias, 2006) [4]. Without a recovery move, a mirrored panel looks like personal incompetence. The next reader cannot tell whether force or reversal is expected. Recovery guidance converts a standing accusation into a reversible correction.\n\nThe invented reader exercise follows the same ordering as the audit. Of forty imagined readers, only 14 identified the left panel in version A. For version B, 31 readers identified panel A as the left panel. For version C, 38 readers identified it with the sticker frame. Placing holes facing inward rose from 11 to 28 to 37 readers. Ordering the steps correctly rose from 18 to 34 to 38 readers. Knowing when to tighten fully rose from 9 to 24 to 36 readers. Recovering from a mirror error rose from 7 to 19 to 35 readers. These counts are invented, but they mirror the textual repairs faithfully.\n\nVersion C succeeds because its repairs interlock rather than accumulate. The sticker anchors front, and the viewpoint sentence anchors left. The label fixes identity, and the face instruction fixes orientation. The count fixes fasteners, and the loose stage keeps correction cheap. The square check verifies geometry before final tightening locks it. Each line answers a question raised by another line. This interlocking is what textual coherence means at furniture scale. Remove any line, and a specific guessing problem returns immediately.\n\nThe recovery question reveals the deepest weakness of the numbered manual. Version B looks responsible, yet 21 of 40 imagined readers could not unmirror. Numbering tells them where the error entered the sequence. It does not tell them which face should have pointed inward. Descriptive grammar reminds us that small forms carry large effects (Perini, 2016) [6]. One missing face word can reverse every hole on a panel. Version C solves the mirror problem with an explicit recovery line. Unscrewing becomes part of the genre, not an admission of failure.\n\nThe composite model also suggests a revision order for weak manuals. First, anchor the spatial frame, because orientation governs everything else. Second, stabilise part labels, because reference needs one name per object. Third, number steps by physical dependency, including the check step. Fourth, count fasteners and stage the tightening verbs explicitly. Fifth, add recovery guidance and the wall anchor warning. This order moves from viewpoint to identity to verification. Teachers can present it as five questions on one slide. Students can repair a real classroom instruction sheet in fifteen minutes.\n\nClassroom transfer deserves one concrete illustration before the limitations. A teacher distributes instructions for building a cardboard bridge in pairs. Without a frame, left bank means different sides for facing partners. Adding a marked front edge helps for exactly one orientation. Adding labels and a viewpoint sentence solves the reversal. Naming each strip and counting the clips fixes both reference poles. A tick box for the square check records verification visibly. The bookshelf audit thus becomes a general instruction audit. Its five questions fit on an index card beside any workbench.\n\nWorkplace instructions show the same pattern with higher emotional cost. A supervisor writes that the left valve must close first. The note remains pinned beside machinery approached from two sides. New employees read left from the doorway, veterans from the machine. Both groups are reasoning correctly from incomplete textual evidence. Anchoring, labelling and recovery would serve both groups equally. The audit's furniture origin does not limit its institutional relevance.\n\nA possible objection is that version C sounds excessive for a small shelf. The objection deserves a direct answer, because tone matters in home manuals. Version C uses a sticker, short steps, counts and one check. Those moves keep the leaflet friendly while the frame keeps it honest. Normative descriptions support correctness as a trust signal, not coldness (Cunha and Cintra, 2017) [7]. Bureaucracy begins when forms multiply without helping the reader. Here, each form answers a question that version A left open. Friendliness and anchoring are allies, not competing styles.\n\nAnother objection concerns readers who assemble alone in small rooms. Version B assumes space to lay panels in diagram order. A reader in a corridor must stack boards and lose position identity. Version C answers this risk with labels that travel with objects. Text based grammar study supports this movement from form to effect (Neves, 2018) [8]. A travelling label redistributes memory from room layout to text. Somebody still assembles the shelf, but identity survives every rearrangement. Fairness to small spaces is thus a textual design choice.\n\nThe findings also clarify what numbering cannot do alone. A numbered but frameless manual still mirrors its first panel. A labelled but faceless manual still turns holes outward. A counted but unchecked manual still locks a leaning frame. Each criterion repairs a different failure of recoverability. The composite model makes those failures visible before screws are driven. Teachers can use the five criteria on recipes, tutorials and lab sheets. Students can rewrite one floating left and watch the score change. The exercise teaches spatial deixis as a practical, visible phenomenon.\n\nLimitations must be stated plainly, because the model is invented. The versions, scores and reader counts are teaching materials, not observations. Real assemblers might read diagrams, habits and board grain differently. An experienced carpenter could make version A harmless through skill alone. A tired beginner could make version C feel like an examination. The audit measures textual recoverability, not manual happiness or moral worth. Its claim is narrower and therefore stronger: anchors reduce guessing. Future classroom use could test the criteria on genuinely collected manuals. Such collection would require permission from every publisher named."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit how a Portuguese bookshelf manual uses left without fixing whose viewpoint counts. The method compared three invented instruction versions through a composite audit model. Five criteria were scored from zero to twenty, covering frame, reference, sequence, fasteners and recovery. Version A ordered the reader to fix the left panel, without labels or checks. Version B numbered the steps and labelled the parts, without a viewpoint caption. Version C marked the front edge, named the viewer frame and delayed final tightening.\n\nThree lessons summarise the audit for writers of small Portuguese instructions. Anchor every left before the first screw leaves the bag. Give each part one label and keep that label in every step. Let the reader check square before final tightening locks the frame. These lessons cost a few words and prevent an afternoon of unscrewing. They apply to bicycle tutorials, appliance leaflets and classroom construction tasks. Wherever objects flip and turn, spatial reference threatens cooperation. The bookshelf simply makes that threat visible on the living room floor.\n\nWriters should also remember that recovery is part of instruction. Starting assembly begins the process, and correcting errors completes it honestly. A recovery line schedules that correction at the moment of writing. The author thereby protects future readers from mirrored panels and forced screws. Readers, in turn, can trust that visible steps are reversible. Trust in small texts grows from such predictable life cycles. A manual that expects error teaches textual reliability. That reliability quietly supports cooperation far beyond the bookshelf.\n\nThe results showed a clear progression across the three invented versions. Scores rose from 38 points to 73 points and then to 93 points. Invented reader counts followed the same pattern, especially for mirror recovery. Recovering from a mirrored panel rose from 7 to 35 of forty readers. The numbered manual helped, but its uncaptioned diagram kept the mirror trap. The frame anchored manual solved the trap with sticker, viewpoint and check. Numbered sequence protected progress only when orientation and face stayed exact.\n\nFuture work could collect real manuals with full permission from publishers. Such a collection would test whether anchors predict fewer assembly errors. It would also examine arrows, exploded diagrams and video links as meaning. Until then, the composite model stands as a declared teaching instrument. Its scores are transparent, its versions are invented and its claim is modest. Small texts deserve exact reading, because small texts govern shared rooms.\n\nThe conclusion is that spatial words such as left need explicit support. A marked front, a named viewpoint and a stable label complete the instruction. The contribution is a small, reusable audit for everyday Portuguese manuals. It can guide rewrites of tutorials, leaflets and shared workshop sheets. Each repair is cheap, visible and teachable in one short lesson. A manual that knows whose left it means respects every later reader. That respect is the quiet grammar of building things together.\n\nReaders who adopt this new model should begin with one real instruction sheet. They can score its frame, reference, sequence, fasteners and recovery in minutes. The lowest criterion then indicates the first repair to attempt. Rewriting follows the same order, from viewpoint to identity to verification. A second scoring shows whether the repair actually changed recoverability. Used this way, the audit extends textual analysis into daily making. It also gives students a concrete reason to study deixis carefully."
+    }
+  ],
+  "slug": "bookshelf-manual-left-panel-viewer-frame-mirror-diagram-label-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented Portuguese bookshelf manual versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A vague paragraph",
+          "B numbered and labelled",
+          "C frame anchored"
+        ],
+        [
+          "Frame anchoring",
+          "6",
+          "13",
+          "19"
+        ],
+        [
+          "Part reference",
+          "8",
+          "16",
+          "19"
+        ],
+        [
+          "Step sequence",
+          "9",
+          "17",
+          "18"
+        ],
+        [
+          "Fastener clarity",
+          "7",
+          "15",
+          "18"
+        ],
+        [
+          "Recovery checks",
+          "8",
+          "12",
+          "19"
+        ],
+        [
+          "Total",
+          "38",
+          "73",
+          "93"
+        ]
+      ],
+      "source": "Invented teaching versions and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with forty imagined readers per bookshelf manual version.",
+      "rows": [
+        [
+          "Measure",
+          "A vague paragraph",
+          "B numbered and labelled",
+          "C frame anchored"
+        ],
+        [
+          "Identify the left panel",
+          "14",
+          "31",
+          "38"
+        ],
+        [
+          "Place holes facing inward",
+          "11",
+          "28",
+          "37"
+        ],
+        [
+          "Order the steps correctly",
+          "18",
+          "34",
+          "38"
+        ],
+        [
+          "Know when to tighten fully",
+          "9",
+          "24",
+          "36"
+        ],
+        [
+          "Recover from a mirror error",
+          "7",
+          "19",
+          "35"
+        ]
+      ],
+      "source": "Invented classroom counts stated in this article; not field research."
+    }
+  ],
+  "title": "Left of Whom? Auditing Viewer Frame, Mirror Diagrams and Part Reference in a Portuguese Bookshelf Manual"
+}

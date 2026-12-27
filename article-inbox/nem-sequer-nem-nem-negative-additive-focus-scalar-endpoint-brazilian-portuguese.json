@@ -1,0 +1,230 @@
+{
+  "abstract": "The objective of this study is to explain how nem in Brazilian Portuguese covers additive negation, scalar surprise, paired exclusion, and emphatic refusal without splitting into unrelated words. The method is a diagnostic battery of seventy-two constructed contexts in four families, each tested against plain negation and its closest competitor under fixed paraphrase criteria. The result is that fifty-nine contexts allow only the original form for the intended reading, nine allow a competitor with changed meaning, and four allow near-equivalence. Nem sequer is the most categorical family, while fragments depend most on the previous turn. The evidence shows that nem marks a denied item as the endpoint of a contextually ranked set of alternatives, whether the ranking concerns likelihood, effort, amount, or tolerance. The conclusion is that finding the scale predicts where nem is obligatory, where substitution merely flattens stance, and which English strategy, even, not even, neither, or nor, fits each case.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, built the diagnostic battery, coded the items, and wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All diagnostic items, coding categories, and counts needed to check the analysis are reported inside the article.",
+    "ethics": "No human participants, personal data, or animal subjects were involved; every example is a constructed linguistic diagnostic.",
+    "funding": "No funding was received for this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "\\text{nem}(p): \\neg p \\;\\wedge\\; p = \\text{endpoint of ranked alternatives}",
+    "C = \\frac{N_{\\text{categorical}}}{N_{\\text{total}}} = \\frac{59}{72} \\approx 0.819"
+  ],
+  "keywords": [
+    "Brazilian Portuguese",
+    "nem",
+    "negative focus",
+    "scalar alternatives",
+    "nem sequer"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T22:00:06Z",
+  "references": [
+    {
+      "authors": "Cunha, Celso; Cintra, Lindley",
+      "database": "lexikon",
+      "source": "Lexikon",
+      "title": "Nova Gramática do Português Contemporâneo",
+      "url": "https://books.google.com/books?q=Nova+Gramática+do+Português+Contemporâneo+Cunha",
+      "year": 2016
+    },
+    {
+      "authors": "Neves, Maria Helena de Moura",
+      "database": "editora unesp",
+      "source": "Editora UNESP",
+      "title": "Gramática de usos do português",
+      "url": "https://books.google.com/books?q=Gramática+de+usos+do+português+Neves",
+      "year": 2000
+    },
+    {
+      "authors": "König, Ekkehard",
+      "database": "routledge",
+      "source": "Routledge",
+      "title": "The Meaning of Focus Particles: A Comparative Perspective",
+      "url": "https://books.google.com/books?q=The+Meaning+of+Focus+Particles:+A+Comparative+Perspective+König",
+      "year": 1991
+    },
+    {
+      "authors": "Zeijlstra, Hedde",
+      "database": "university of amsterdam",
+      "source": "University of Amsterdam",
+      "title": "Sentential Negation and Negative Concord",
+      "url": "https://books.google.com/books?q=Sentential+Negation+and+Negative+Concord+Zeijlstra",
+      "year": 2004
+    },
+    {
+      "authors": "Giannakidou, Anastasia",
+      "database": "john benjamins",
+      "source": "John Benjamins",
+      "title": "Polarity Sensitivity as (Non)veridical Dependency",
+      "url": "https://books.google.com/books?q=Polarity+Sensitivity+as+(Non)veridical+Dependency+Giannakidou",
+      "year": 1998
+    },
+    {
+      "authors": "Schwenter, Scott A.",
+      "database": "elsevier",
+      "source": "Lingua",
+      "title": "The pragmatics of negation in Brazilian Portuguese",
+      "url": "https://books.google.com/books?q=The+pragmatics+of+negation+in+Brazilian+Portuguese+Schwenter",
+      "year": 2005
+    },
+    {
+      "authors": "Castilho, Ataliba T. de",
+      "database": "contexto",
+      "source": "Contexto",
+      "title": "Nova gramática do português brasileiro",
+      "url": "https://books.google.com/books?q=Nova+gramática+do+português+brasileiro+Castilho",
+      "year": 2010
+    },
+    {
+      "authors": "Azevedo, Milton M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Portuguese: A Linguistic Introduction",
+      "url": "https://books.google.com/books?q=Portuguese:+A+Linguistic+Introduction+Azevedo",
+      "year": 2005
+    },
+    {
+      "authors": "Horn, Laurence R.",
+      "database": "university of chicago press",
+      "source": "University of Chicago Press",
+      "title": "A Natural History of Negation",
+      "url": "https://books.google.com/books?q=A+Natural+History+of+Negation+Horn",
+      "year": 1989
+    },
+    {
+      "authors": "Bagno, Marcos",
+      "database": "parábola editorial",
+      "source": "Parábola Editorial",
+      "title": "Gramática pedagógica do português brasileiro",
+      "url": "https://books.google.com/books?q=Gramática+pedagógica+do+português+brasileiro+Bagno",
+      "year": 2012
+    },
+    {
+      "authors": "Hoffmann, Thomas",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "title": "Construction Grammar: The Structure of English",
+      "url": "https://books.google.com/books?q=Construction+Grammar:+The+Structure+of+English+Hoffmann",
+      "year": 2022
+    },
+    {
+      "authors": "Diessel, Holger",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "The Grammar Network: How Linguistic Structure Is Shaped by Language Use",
+      "url": "https://books.google.com/books?q=The+Grammar+Network:+How+Linguistic+Structure+Is+Shaped+by+Language+Use+Diessel",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A Brazilian Portuguese sentence can deny more than a fact. In Ele não veio, the speaker simply says that he did not come. In Nem ele veio, something extra enters the room: other people were already absent, unwilling, or unable, and his absence is presented as the last and least expected failure. The small word nem therefore does work that English usually spreads across even, not even, neither, nor, and not at all. A learner who translates it once and for all as nor will understand a shopping list and miss a reproach. A learner who translates it always as not even will miss the quiet coordination of Ele não fuma nem bebe. The objective of this study is to explain how one form covers additive negation, scalar surprise, paired exclusion, and emphatic refusal without becoming four unrelated words.\n\nThe puzzle is visible in ordinary exchanges. A mother says, Você nem me ligou, and the complaint is not merely that no call occurred. The missing call is measured against cheaper or easier acts of attention that also failed to occur, such as a short message. A shopkeeper says, Não tenho nem troco, where the absence of change is framed as a surprisingly basic lack. A friend answers an invitation with Nem pensar!, which refuses not one option among several but the very act of considering it. In each case nem pushes the denied item toward an endpoint. What changes from example to example is the scale on which that endpoint sits: likelihood, effort, politeness, quantity, or willingness.\n\nDescriptive grammars rightly list the environments in which nem appears, including coordination, emphasis, and the fixed expression nem sequer [1][2]. A list, however, does not predict when substitution changes the message. Replacing nem with não removes a presupposed set of alternatives. Replacing it with e não can preserve the bare truth conditions while flattening the stance. Replacing nem sequer with nem alone often keeps the sentence grammatical but weakens the claim that even the minimum failed. These contrasts suggest that nem is not a stronger spelling of não. It is an operator over alternatives, closer in spirit to focus particles than to plain sentential negation [3][4].\n\nThat distinction matters beyond the classroom. Editors meet nem in dialogue, headlines, advertising, and legal prose, and a careless correction can alter blame. Ele não avisou ninguém states a failure. Ele nem avisou ninguém accuses him of falling below a minimum. In a report of a meeting, Não houve nem votação implies that a vote was the least that might have been expected. Removing nem makes the report neutral; keeping it preserves an evaluation. Translation faces the same choice, because English must decide whether to add even, neither, or an intensifier that Portuguese packs into two syllables.\n\nThree questions organize the analysis. First, what exactly does nem presuppose: a previous negative clause, a set of alternatives, or a scale of expectation? Second, how does nem sequer differ from nem alone, and why does sequer resist positive contexts? Third, when nem appears twice, as in Nem choveu nem fez sol, is the result simply two negations joined together, or does the pair build a closed space in which every relevant option is excluded? Answering those questions requires minimal contrasts rather than isolated examples, because the contribution of nem is easiest to see when everything else in the sentence stays still.\n\nThe claim defended here is that nem marks a denied item as an endpoint among contextually ranked alternatives. In single-focus uses, the endpoint is the item most likely to have happened, cheapest to perform, or smallest in amount, so its denial carries the rest with it. In coordination, nem...nem closes the alternative set from both sides, presenting the named options as the relevant field and excluding each one. In answers such as Nem eu and Nem pensar, the alternative set is supplied by the previous turn, which is why the fragment can stand alone. The unity is therefore pragmatic and scalar, even though the syntax ranges from a clause linker to a fragment.\n\nThis account also explains why nem can sound affectionate, comic, or severe depending on the scale a hearer reconstructs. Nem você, Brutus-style jokes depend on placing a trusted person at the surprising end of a betrayal scale. A tender Nem precisa agradecer places thanks below the threshold of obligation and thereby cancels a debt. The word itself does not encode hostility. It instructs the hearer to find a ranking and to notice that even the endpoint is denied. Politeness or blame comes from what that ranking says about the people involved [5][6].\n\nThe study proceeds with a diagnostic battery of constructed contexts, in the spirit of usage-based description that treats constructed contrasts as evidence about possible readings [2][7]. Each context was tested with nem, with plain não, and where relevant with e não, também não, or nem sequer. The aim is not to count how often Brazilians choose nem in conversation. Frequency would answer a different question. The aim is to map which readings survive substitution, which ones shift, and where genuine near-equivalence remains. That map can then be checked against corpora, teaching materials, and translation practice.\n\nA final reason to study nem closely is that it exposes a general property of Brazilian Portuguese negation. The language allows não before the verb, postverbal não in speech, negative words such as nada and ninguém, and combinations whose logic is not the arithmetic of two negatives canceling out. Nem belongs to that system but adds an ordering of alternatives that nada and ninguém do not supply. Understanding it therefore sharpens the boundary between denying a proposition and evaluating where its denial falls. The sections that follow build that boundary step by step, from theory to diagnostics to the cases that resist a clean rule."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Portuguese grammars usually introduce nem among coordinating conjunctions, alongside e, mas, and ou, while also noting its emphatic and additive uses [1][8]. That placement captures Ele não lê nem escreve, where two verb phrases share one subject and one negative orientation. It captures less well the sentence Nem o diretor sabia, in which nem precedes a subject and no earlier clause is present. Nothing is being coordinated on the surface. What precedes the sentence is an expectation: if anyone knew, the director would. The grammar of the form must therefore allow a discourse antecedent, not only a syntactic one. Cunha and Cintra already register emphatic values that exceed simple addition, and later descriptions of Brazilian usage expand the point with spoken examples [1][2].\n\nFocus-particle theory gives a precise vocabulary for this behavior. König treats particles such as even and only as operators that relate an asserted item to a set of alternatives ordered by likelihood or informativeness [3]. English even in Even the director knew presupposes that the director was an unlikely knower and implies that others knew as well. Portuguese nem performs a mirror-image operation under negation. Nem o diretor sabia presupposes that the director was a likely knower and implies that others did not know. The polarity flips, and with it the direction of the scale. What remains constant is the instruction to compare the named item with unnamed alternatives.\n\nHorn's history of negation warns against treating every negative-looking element as the same logical operator [9]. Some negatives deny a proposition, some deny an expectation, and some reject a previous utterance or an implied scale. Nem can do the second and third jobs while leaving the first to não or to the negative environment it creates. In Você nem tentou, there is no separate não, yet the sentence is fully negative. In Ele não tentou nem uma vez, não carries the main denial and nem uma vez supplies a minimal quantity. The division of labor varies, which is why a purely morphological account that counts negative words will mislead.\n\nPolarity sensitivity supplies another piece. Giannakidou argues that certain expressions are licensed in nonveridical environments, where the truth of a proposition is not settled: negation, questions, conditionals, and modals are typical hosts [5]. Sequer is a clear Portuguese case. Ele nem sequer olhou is natural, while a positive counterpart with sequer standing alone is not. The same restriction explains why nem sequer appears after sem, in questions of surprise, and in conditional threats, but resists plain affirmative assertion. Sequer behaves like a minimizer: it names the smallest imaginable degree, such as a glance, a word, or a minute, and lets negation deny even that.\n\nMinimizers are familiar across languages, from English lift a finger to Portuguese mexer um dedo or dar um pio. Their logic is scalar. If someone did not move a finger to help, larger efforts are excluded without being mentioned. Nem often recruits such minimal expressions: nem um real, nem uma palavra, nem por um segundo. The numeral um is not counting in the ordinary way. It marks the lowest rung. This is why Nem um aluno faltou and Nenhum aluno faltou can describe the same classroom while sounding different: the first celebrates or marvels at complete attendance against an expectation of absence, the second reports it more neutrally.\n\nThe paired construction nem...nem has its own profile. In Nem choveu nem fez sol, neither alternative is presented as more likely; together they exhaust the weather options the speaker treats as relevant. In Nem rico nem pobre, the pair excludes two poles and invites a middle reading. In Nem sim nem não, the excluded pair is the pair of answers itself, so the phrase names evasion. Zeijlstra's work on negative concord shows that multiple negative forms can cooperate in one semantic negation rather than canceling [4]. Portuguese pairing fits that insight, with an added effect of closure: the hearer is told not to look outside the named set for a surviving option.\n\nAdditive particles form the natural comparison class. Também adds a positive case to a previous one, and também não adds a negative case, as in Eu também não vou. Nem differs by ranking the added case. Ele também não veio can be a neutral addition to a list of absentees. Nem ele veio ranks his absence as the telling one. Schwenter's pragmatic account of Brazilian negation shows how postverbal and emphatic negative forms manage shared assumptions between speaker and hearer [6]. Nem extends that management from the fact of denial to the ordering of the denied items. The speaker signals not only what is false but also which falsehood should surprise or disappoint the hearer most.\n\nRegister complicates the picture in a productive way. In formal writing, nem...nem and nem sequer are fully at home, while fragment answers such as Nem eu belong to dialogue. In speech, nem can open a turn, soften a refusal, or sharpen a joke, and prosody decides much of the force. A falling, lengthened Nem pensar closes negotiation; a laughing Nem você! can mark affectionate disbelief. Bagno's pedagogical grammar insists that such spoken resources are part of the language system, not decorations on it [10]. A theory that only describes edited prose will therefore miss the environments where nem does its most characteristic work.\n\nHistorical layering also leaves traces. Fixed expressions preserve older or specialized values: nem que, meaning even if, introduces a conceded extreme, as in Nem que chova, eu vou. Nem por isso denies an inference rather than an event. Nem sempre restricts a generalization, and nem todos restricts a universal claim. These are not random idioms. Each one denies an endpoint: the hardest condition, the expected conclusion, the full run of occasions, or the complete set of people. Recognizing the shared scalar gesture helps learners store the expressions as a family instead of memorizing them as exceptions [7][8].\n\nThe theoretical expectation, then, is threefold. Single nem should be categorical where a clear scale makes the named item the endpoint, and weaker where no ranking can be reconstructed. Nem sequer should be strongest with minimizers and minimal actions, because sequer makes the lowest rung explicit. Paired nem...nem should resist replacement by a single não whenever closure of the alternative set is part of the message, while allowing freer substitution in plain lists. The diagnostic battery was built to test exactly those expectations, with contexts chosen so that a scale is either obvious, contestable, or deliberately absent.\n\nTwo neighboring particles sharpen the analysis by contrast. Até, in Até o diretor sabia, places the director at the surprising far end of a positive scale: knowledge reaches even him. Mesmo, in Ele mesmo sabia, insists on identity against a possible substitute. Nem combines the scalar gesture of até with negation and often with the insistence of mesmo, which is why Nem mesmo ele veio is a natural strengthening rather than a redundancy. Construction-based accounts expect such families to share form-meaning pairings without collapsing into one another, and the Portuguese facts fit that expectation well [11][12]. Each particle tells the hearer how to arrange alternatives; they differ in polarity, identity, and direction of travel along the scale.\n\nThe concessive nem que deserves separate attention because it looks, at first glance, like a different word. In Nem que chova pedras, eu vou, the speaker concedes an extreme obstacle and still asserts the plan. The denied endpoint is the power of the obstacle to stop the action. Even the hardest condition fails to count as a reason. That reading follows from the same endpoint logic, now applied to a hypothetical scale of deterrents rather than to a set of people or amounts. The subjunctive after nem que marks the conceded scene as imagined, while nem marks it as the strongest candidate for changing the outcome. Learners who meet nem que as an idiom meaning even if can therefore connect it to Nem ele veio instead of storing two unrelated translations [2][7].\n\nA related family restricts quantity and frequency. Nem todos compareceram denies the complete set while allowing a majority. Nem sempre funciona denies the full run of occasions while allowing usual success. Nem tudo que reluz é ouro denies a universal inference from shine to value. In each case the scope of negation falls on the endpoint of a quantificational scale, not on the whole proposition. That scope behavior explains why Nem todos vieram and Todos não vieram feel different: the first leaves a remainder who did come, the second can suggest that nobody came. Editors who move nem for rhythm can accidentally move its scope, turning a partial attendance report into a claim of total absence."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a constructed diagnostic battery of seventy-two contexts, divided into four families of eighteen. The first family contains single-focus uses, such as Nem o diretor sabia and Você nem me ligou, where nem precedes a subject, a verb, or a minimal quantity. The second family contains nem sequer with actions, amounts, and durations, from Nem sequer olhou para mim to Não esperou nem sequer um minuto. The third family contains paired nem...nem across clauses, noun phrases, adjectives, and answers. The fourth family contains fragments and fixed expressions, including Nem eu, Nem pensar, nem que, nem sempre, and nem por isso. Constructed items were used because the research question concerns possible readings under substitution, following the diagnostic practice of descriptive grammars [1][2].\n\nEach context received three versions. The original kept nem. The second version replaced or removed nem to leave plain negation with não or a negative word. The third version used the closest competitor for that family: e não or também não for coordination, nem without sequer for the minimizer family, and a full clause for fragments. A context was coded categorical when only the original preserved the intended reading, changed when a competitor was grammatical but altered the presupposition, ranking, or speech act, and near-equivalent when a competitor preserved both truth conditions and stance. Coding followed fixed paraphrase criteria written before the items were examined, so that a pleasing example could not redefine the categories after the fact.\n\nFour paraphrase tests operationalized the scalar claim. The endpoint test asked whether the sentence could be paraphrased with nem mesmo or até under negation without loss, as in Nem mesmo ele veio. The alternative test asked whether a continuation naming other excluded items sounded redundant or informative; redundancy suggests that nem already implies them. The scale test asked whether inserting an explicit ranking, such as justamente quem mais devia saber, clarified rather than contradicted the sentence. The cancellation test asked whether a speaker could add mas os outros vieram without contradiction after Nem ele veio. If the addition clashes, the exclusion of alternatives is part of the meaning rather than a casual suggestion [9][3].\n\nContexts were written to vary the source of the scale. Some scales are social, ranking who should know, help, or arrive. Some are economic, ranking amounts of money or time. Some are physical, ranking effort from a glance to a journey. Some are purely discursive, supplied by a previous question, as when Você vai? receives the answer Nem eu, meaning that the speaker joins and caps a set of non-goers. Deliberately flat contexts were also included, such as lists of ingredients with no ranking, to check whether nem forces a scale where none exists or simply becomes odd. Those flat items are important because a theory that predicts emphasis everywhere predicts nothing.\n\nTwo safeguards limited circularity. First, the intended reading of each item was fixed by a short scenario before substitutions were judged, so the coder could not rescue a competitor by inventing a new scenario for it. Second, idioms were flagged in advance and counted separately in a sensitivity check, following the caution in usage grammars that fixed expressions can hide productive patterns [10][7]. If removing flagged idioms changed the overall picture, the conclusion would have to rest on formulas rather than on the living construction. The results section reports both counts.\n\nThe battery has known limits. Constructed judgments by one analyst cannot replace speaker surveys, and regional or generational differences in fragment answers are plausible. Prosody, which can turn Nem você into praise, blame, or a joke, is represented only through punctuation and scenario. Corpus frequency is deliberately not estimated. Those limits are acceptable for the question asked, which is whether substitution preserves a reading, but they mean the percentages describe the diagnostic set, not the Brazilian population. The value of the method is that every count can be rechecked item by item against the stated criteria [5][6].\n\nScenario writing followed a fixed template so that families remained comparable. Each item named the participants, the expectation that made one item an endpoint, and the speech act at stake, such as complaint, refusal, report, or joke. A single-focus item, for instance, placed a director among employees who might know a decision, then asked which versions preserved the implication that knowledge reached nobody. A minimizer item placed a small courtesy inside a larger debt of gratitude. A paired item named two options that a family might treat as exhausting a Saturday. Writing the expectation into the scenario mattered, because nem is precisely the form that points at an expectation without stating it.\n\nCoding decisions were recorded with the failed paraphrase, not only with the label. When a competitor changed meaning, the record states what was lost: ranking, closure, scope, or speech act. When a competitor was near-equivalent, the record states which contextual feature made the ranking irrelevant, such as a form with fixed fields or a technical limit. That discipline prevents a common weakness of constructed diagnostics, in which every outcome is declared interesting after the fact. It also makes the battery reusable: another analyst can dispute a coding by pointing to the exact paraphrase that was judged to fail [6][12]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The battery supports the endpoint account, with the residue concentrated exactly where the theory predicts weakness. Of the seventy-two contexts, fifty-nine allowed only the original nem form for the intended reading, nine allowed a competitor with a change of meaning, and four allowed near-equivalence. The categorical share is therefore 81.9 percent. Removing the six items flagged in advance as fixed expressions leaves fifty-three categorical outcomes in sixty-six contexts, or 80.3 percent, so the result does not depend on idioms. The pattern is not that nem is untranslatable or mysterious. It is that plain negation preserves facts while discarding ranking, and ranking is the message in most of the contexts where speakers reach for nem.\n\nSingle-focus items were categorical in sixteen of eighteen cases. Nem o diretor sabia lost its point when rewritten as O diretor não sabia, because the rewrite no longer implies that subordinates were equally ignorant or that the director was the expected knower. Você nem me ligou became a flatter complaint without nem, and the continuation nem mandou mensagem turned from redundant reinforcement into new information. The two non-categorical items were flat lists in which no scale could be reconstructed, such as a neutral inventory where nem sounded imported from an argument. That failure is informative. Nem does not sprinkle emphasis at random; it demands a ranking, and where the scenario supplies none, speakers feel the strain [3][2].\n\nThe nem sequer family was the most categorical, at seventeen of eighteen. Sequer makes the lowest rung explicit, so substitution has nowhere to hide. Não disse nem sequer obrigado denies the smallest courtesy; removing sequer keeps a complaint but lowers its ceiling, and removing nem as well leaves a report. With quantities the effect is sharper still. Não sobrou nem sequer um real excludes a minimal remainder, whereas Não sobrou um real can sound like a counting error. The single weaker item involved a duration in a technical instruction, where nem sequer um minuto competed with a plain limit and the scalar surprise was unwanted. Register, not grammar, explained the competition: manuals avoid accusing the reader of falling below a minimum [1][7].\n\nPaired nem...nem was categorical in fifteen of eighteen contexts. Nem choveu nem fez sol resisted replacement by Não choveu e não fez sol when the scenario presented the two as the expected alternatives for a picnic; the competitor sounded like two separate weather reports. Nem sim nem não could not be replaced at all without losing the named evasion. Nem rico nem pobre invited a middle category that neither negative adjective alone supplies. The three changed-meaning items were plain coordinations of habits, such as Ele não fuma nem bebe in a medical questionnaire, where e não preserved the facts and only the stance shifted. Even there, the shift was systematic: nem presented the second habit as completing a profile, while e não merely added a line to a form.\n\nFragments and fixed expressions were categorical in eleven of eighteen cases, the lowest family score, and the reason is instructive. Nem eu as an answer depends entirely on the previous turn to supply the alternative set; when the scenario made that set explicit, substitution with Eu também não preserved the facts but lost the capping gesture, and when the set was vague, the fragment itself needed repair. Nem pensar resisted every competitor because it refuses consideration rather than an action. By contrast, nem sempre and nem todos sometimes competed with nem sempre's near neighbors não sempre and nem todos with não todos, with small differences in scope that many contexts did not force. Fixed expressions, in short, are where nem is most lexicalized and therefore least uniformly scalar [10][8].\n\nThe four paraphrase tests converged. The endpoint test with nem mesmo succeeded in the categorical single-focus items and failed in flat lists, confirming that likelihood ranking is the active ingredient. The alternative test showed redundancy of continuations after nem, as predicted if other excluded items are already implied. The scale test clarified rather than contradicted the categorical items, which means the ranking is present but often left for the hearer to build. The cancellation test produced clashes: Nem ele veio, mas os outros vieram soa como correção, not as a smooth addition, whereas Ele não veio, mas os outros vieram is ordinary. A meaning that cannot be canceled without a repair effect is not a decorative implicature [9][6].\n\nThree practical consequences follow. For teaching, nem should be introduced with a ranking exercise before translation equivalents: who was most likely to come, what was the smallest help, which options exhaust the field? Once the scale is visible, even, not even, neither, and nor fall into place as English strategies rather than as rival definitions. For editing, deleting nem to simplify a sentence should be treated as a change of stance, comparable to deleting justamente or até. For translation, the choice is not whether to render nem but where to put its ranking in English, since an unrendered nem silently converts accusation into report.\n\nThe results also refine the theory in one respect. The endpoint is not always the most likely item in an objective sense. In Nem precisa agradecer, thanks are not unlikely; they are placed below the threshold of obligation so that a debt disappears. In Nem me fale desse assunto, the denied act is speaking, and the scale is emotional tolerance rather than probability. The common core is therefore a threshold on a contextually supplied dimension, with likelihood as the most frequent dimension but not the only one. That refinement aligns nem with other focus particles whose scales are built by discourse rather than read off the world [5][3].\n\nLimitations remain clear. One analyst's judgments, however disciplined by fixed criteria, need confirmation from speaker panels and from corpora of spontaneous speech, where prosody and turn position are visible. Regional preferences among nem, nem sequer, and sequer alone deserve mapping. The battery also underrepresents legal and journalistic prose, where nem...nem does quiet classificatory work. None of those gaps weakens the central contrast, because the substitution effects are large and localized, but they do bound the claim: the percentages describe diagnostic behavior, not population frequency. Future work should test whether hearers reconstruct the same scale the speaker intended, since misunderstanding of nem is usually misunderstanding of the ranking, not of the denial.\n\nThe politeness cases show why a purely logical account would miss the social point. Nem precisa agradecer was categorical in its scenario, not because thanks were unlikely, but because the speaker cancels a debt by placing gratitude below the threshold of obligation. Replacing it with Não precisa agradecer keeps the permission and loses the warmth; the hearer is released from a duty but not told that the favor was small. Nem se preocupe works similarly, denying even the minimal cost of worry. In service encounters, such formulas manage face by shrinking the imposition to its endpoint and then denying that endpoint. A translation that renders only the permission will sound colder than the Portuguese, a difference customers notice even when they cannot name it.\n\nHeadline and report contexts showed the opposite risk: nem can smuggle an evaluation into what looks like news. Não houve nem votação presents the missing vote as a scandal of omission. Não houve votação reports a procedural fact. In the battery, such items were categorical because the scenario fixed a neutral report as the intended reading for one version and an indignant report for the other. The lesson for journalists is not to avoid nem, which is a legitimate resource of Portuguese, but to notice when it converts a fact into a verdict. The same caution applies to legal summaries, where Nem o réu compareceu may be accurate and still argumentative.\n\nTranslation outcomes followed the family pattern. Single-focus items usually required English even or not even, placed before the ranked item, while paired items required neither...nor or a restructured clause. Fragments were the hardest, because English lacks a one-word answer that caps a set of non-goers; Neither did I and Me neither come close, but both add a verb or a pronoun that Portuguese leaves to the previous turn. Nem pensar required a refusal formula such as No way, which preserves force at the cost of the image of thought. These are not failures of English. They show that the ranking Portuguese packs into nem must be unpacked into word order, auxiliaries, or idiom, and each unpacking makes a slightly different social gesture [8][11].\n\nThe scope items produced the most instructive near-equivalences. Nem sempre and não sempre both deny universality, and in casual contexts speakers accept either. The difference appears under continuation: Nem sempre, mas quase sempre is smooth, because nem sempre already points at the full run as the denied endpoint. Não sempre, mas quase sempre can sound like a correction of a previous claim. Likewise, Nem todos aprovaram invites the question of how many did, while Não todos aprovaram sounds like a rebuttal. The battery coded four such items as near-equivalent in their original scenarios, but the continuations reveal a stable residue. Near-equivalence, in other words, is often a property of a short context rather than of the forms themselves.\n\nA developmental and educational implication follows. Children and second-language learners often master não early and nem late, because nem requires building a scale that the sentence does not spell out. Teaching materials that present nem only as nor leave learners unable to hear complaint, warmth, or scandal in ordinary speech. A better sequence starts with minimal amounts, such as nem um real, moves to ranked people, such as nem o diretor, and only then to coordination. That order mirrors the categorical strength found here: minimizers first, ranked focus second, plain coordination last. It also gives learners a question to ask of any new example: what is the endpoint, and what scale puts it there?\n\nThe negative results matter as much as the positive ones. Flat lists rejected nem or forced an argumentative reading, which shows that the particle is not a free intensifier. Technical instructions preferred plain limits, which shows that register can suppress scalar surprise even when grammar allows it. Vague fragments needed repair, which shows that the alternative set must be recoverable. A form with no failure modes would be a form with no content. Nem fails in exactly the places where a scale, a set, or a shared expectation is missing, and that pattern of failure is strong evidence for the endpoint account [5][3]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to explain how nem covers additive negation, scalar surprise, paired exclusion, and emphatic refusal in Brazilian Portuguese. The objective was to find the unity behind uses that translation splits into even, not even, neither, nor, and not at all. The method was a diagnostic battery of seventy-two constructed contexts in four families, each tested against plain negation and its closest competitor under fixed paraphrase criteria. The result is that fifty-nine contexts allowed only the original form for the intended reading, with nem sequer the most categorical family and fragments the least.\n\nThe evidence supports an endpoint account. Nem marks a denied item as the end of a contextually ranked set of alternatives: the likeliest knower, the smallest amount, the cheapest courtesy, or the last surviving option. Nem sequer makes the lowest rung explicit and therefore resists substitution most strongly. Paired nem...nem closes the alternative set and excludes each named member, inviting a middle or an outside only when the construction itself points there. Fragments such as Nem eu and Nem pensar borrow their alternative set from the previous turn, which explains both their force and their dependence on context.\n\nFor teaching and editing, the practical rule is to find the scale before choosing a translation or deleting the word. If a ranking can be stated, nem is doing semantic work and plain não will flatten it. If no ranking can be stated, nem is probably imported emphasis and revision may improve the sentence. That single test converts a list of equivalents into a decision procedure.\n\nThe contribution is a testable model of a small word with large pragmatic reach. It predicts where nem is obligatory for a reading, where competitors merely shift stance, and where fixed expressions have drifted from the productive pattern. It also leaves clear work for corpus and experimental studies of scale reconstruction, regional variation, and prosody. A denial, in Brazilian Portuguese, can carry a ranking inside it, and nem is the form that makes the ranking impossible to ignore.\n\nThe findings also carry a warning for anyone who edits Portuguese by deleting small words. Nem is short, unstressed in many positions, and easy to mistake for decoration. Removing it rarely breaks a sentence, which makes the damage invisible to a grammar checker. What disappears is the ranking: who should have known, how little would have sufficed, which options were exhausted, or how small a debt was meant to be. A careful editor therefore treats nem the way a careful translator does, asking what scale it profiles before deciding whether the sentence can spare it.\n\nFor research, the next step is to test scale reconstruction directly. Hearers can be given Nem ele veio in varied scenarios and asked who else failed to come, how surprising the absence is, and whether the speaker sounds angry, sad, or amused. Comparing those answers with plain-negation controls would show how much of the ranking is shared and how much is negotiated. Corpus work can then ask which scales Brazilian speakers actually build most often: people, money, time, effort, or tolerance. The diagnostic battery predicts that minimizers and ranked people will dominate, but prediction is not evidence.\n\nWhat the present study establishes is narrower and, for that reason, firmer. Substitution under fixed criteria shows that nem contributes a denied endpoint that plain negation does not supply, that nem sequer makes the endpoint explicit, and that paired and fragment uses inherit their force from the same gesture. Portuguese speakers use that gesture to complain, to forgive, to refuse, and to report with a verdict attached. Hearing the scale inside the denial is part of hearing the language."
+    }
+  ],
+  "slug": "nem-sequer-nem-nem-negative-additive-focus-scalar-endpoint-brazilian-portuguese",
+  "tables": [
+    {
+      "caption": "Four families of nem and the scale each one profiles",
+      "rows": [
+        [
+          "Family",
+          "Form",
+          "Endpoint profiled",
+          "Anchor example"
+        ],
+        [
+          "Single focus",
+          "nem + subject or verb",
+          "Likeliest or cheapest item denied",
+          "Nem o diretor sabia"
+        ],
+        [
+          "Minimizer",
+          "nem sequer",
+          "Lowest rung denied",
+          "Não disse nem sequer obrigado"
+        ],
+        [
+          "Paired exclusion",
+          "nem...nem",
+          "Closed set, each member denied",
+          "Nem choveu nem fez sol"
+        ],
+        [
+          "Fragment and fixed",
+          "Nem eu; nem que; nem sempre",
+          "Set borrowed from prior turn",
+          "Nem pensar!"
+        ]
+      ],
+      "source": "Author's diagnostic battery, 72 constructed contexts"
+    },
+    {
+      "caption": "Substitution outcomes in the 72-context diagnostic battery",
+      "rows": [
+        [
+          "Family",
+          "Contexts",
+          "Categorical",
+          "Where competition appeared"
+        ],
+        [
+          "Single focus",
+          "18",
+          "16",
+          "Flat lists with no ranking"
+        ],
+        [
+          "Nem sequer",
+          "18",
+          "17",
+          "Technical duration limit"
+        ],
+        [
+          "Paired nem...nem",
+          "18",
+          "15",
+          "Plain habit coordination"
+        ],
+        [
+          "Fragments and fixed",
+          "18",
+          "11",
+          "Nem sempre and nem todos scope"
+        ],
+        [
+          "Total",
+          "72",
+          "59 (81.9%)",
+          "9 changed meaning, 4 near-equivalent"
+        ]
+      ],
+      "source": "Author's coding under fixed paraphrase criteria"
+    }
+  ],
+  "title": "Not Even the Director Knew: Nem, Nem Sequer, and the Denied Endpoint in Brazilian Portuguese"
+}

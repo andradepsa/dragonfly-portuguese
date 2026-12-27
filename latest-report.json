@@ -1,53 +1,35 @@
 {
   "approved": [
     {
-      "slug": "echo-question-intonation-surprise-repetition",
-      "title": "He Did What? Echo Questions and Surprised Repetition",
+      "slug": "echo-reading-paired-fluency-prosody-modelling",
+      "title": "Echo Reading in Pairs: Prosody Modelling, Phrase Boundaries and Fluency Without Shame",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T12:00:00Z",
       "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Our objective is to explain he did what? echo questions and surprised repetition without reducing intonation of echo questions that repeat part of a prior utterance to a single prestige norm. Minimal comparisons around ela falou isso (she said that) separate the target pattern from neighbouring pronunciations. Evidence from timing, melody, voice quality and listener judgement converges on the same interpretation of the variation. Methodologically, the article synthesises acoustic studies, listening experiments and field observations under explicit selection criteria. The setting of dialogue, comedy and clarification requests shows why small pronunciation differences can matter far beyond the laboratory. The findings matter for pronunciation teaching, clinical assessment, speech technology and fair evaluation of regional voices. Results show a conditioned, gradient system rather than a categorical rule or a random deviation from a norm. The neighbouring alternative, ordinary information questions with a fresh contour, is treated as a partner in variation, not as the sole correct form. Therefore the article recommends honest description of variants in teaching, testing and technology alike. This contribution therefore reframes a familiar sound pattern as systematic, perceptible and socially meaningful evidence.",
+      "abstract": "This article examines echo reading where a partner models a phrase before imitation, with attention to echo reading, fluency and prosody. The objective is to explain how prosodic modelling and phrase boundary awareness shape outcomes for readers who decode accurately but phrase poorly. The approach is a structured review and classroom design analysis, comparing research evidence with artefacts such as two students sharing one book, alternating model and echo. Worked examples, including a long sentence echoed in meaningful chunks, show where ordinary routines succeed and where they quietly mislead. Results of the analysis indicate that small design decisions move phrase boundary accuracy more than exhortation or extra drilling. Findings also show that the belief that imitation is cheating at reading survives mainly where evidence is never collected. A practical sequence is proposed in which teachers choose texts slightly above solo level and then verify change with observable indicators. The conclusion is that echo reading where a partner models a phrase before imitation should be taught explicitly, assessed fairly and revisited across the term. Therefore the article contributes a novel, evidence-aware framework that other teachers can adapt, test and extend in their own classrooms.",
       "keywords": [
-        "echo question intonation",
-        "Portuguese phonetics",
-        "prosody and pronunciation",
-        "regional variation",
-        "Brazilian Portuguese"
+        "echo reading",
+        "fluency",
+        "prosody",
+        "paired reading",
+        "modelling"
       ],
-      "code": "ymQLuuhTSksk"
+      "code": "SuhRoWOc34nD"
     }
   ],
-  "rejected": [
-    {
-      "file": "echo-question-incredulity-contour-brazilian-portuguese.json",
-      "reasons": [
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'echo-questions-repair-foi-onde-portuguese' title 'Foi Onde?? Echo Questions, Repair and Incredulity' (title word overlap 50%/27%, must be under 40%; shared words: ['echo', 'incredulity', 'questions']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: echo-question-incredulity-contour-brazilian-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'echo-questions-repair-foi-onde-portuguese' title 'Foi Onde?? Echo Questions, Repair and Incredulity' (title word overlap 50%/27%, must be under 40%; shared words: ['echo', 'incredulity', 'questions']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "echo-questions-voce-viu-quem-portuguese.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "abstract too similar to published 'abstract-nouns-ez-eza-idade-competition-portuguese' (abstract similarity 0.72, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "theme already published or too similar to published 'voce-viu-quem-wh-in-situ-question-word-placement-brazilian-portuguese' title 'Você viu quem? Wh-in-situ, shared ground, and echo questions in Brazilian Portuguese' (title word overlap 100%/64%, must be under 40%; shared words: ['brazilian', 'echo', 'portuguese', 'quem', 'questions', 'viu', 'voce']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: echo-questions-voce-viu-quem-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'abstract-nouns-ez-eza-idade-competition-portuguese' (abstract similarity 0.72, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. theme already published or too similar to published 'voce-viu-quem-wh-in-situ-question-word-placement-brazilian-portuguese' title 'Você viu quem? Wh-in-situ, shared ground, and echo questions in Brazilian Portuguese' (title word overlap 100%/64%, must be under 40%; shared words: ['brazilian', 'echo', 'portuguese', 'quem', 'questions', 'viu', 'voce']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 125490,
+  "batch_inbox_bytes": 44819,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ymQLuuhTSksk"
+    "Dragonfly-SuhRoWOc34nD"
   ]
 }

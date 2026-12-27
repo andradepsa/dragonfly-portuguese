@@ -1,71 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "direct-speech-voice-shift-quotation-prosody",
-      "title": "Then She Said: Voice Shifts in Quoted Speech",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine voice shifts in quoted speech, with attention to pitch and tempo changes when speakers quote others. The study design is a critical synthesis: attested forms first, then mechanism, then social interpretation. Results show a conditioned, gradient system rather than a categorical rule or a random deviation from a norm. The findings matter for pronunciation teaching, clinical assessment, speech technology and fair evaluation of regional voices. The social life of the pattern is clearest in anecdotes, testimony and classroom retelling, where evaluation is swift and often unconscious. Examples such as ela falou: vem cá (she said: come here) and ele gritou: sai daí (he shouted: get out) show how a reset of pitch register at the quotation boundary shapes ordinary words. Against indirect reports that keep the narrator voice, the target forms emerge as one pole of a repertoire speakers actively control. Numbers from the literature, though small in milliseconds or hertz, are large enough for listeners to use. The conclusion is that flexible control of the repertoire, not imitation of one prestige form, should guide practice. The article contributes recommendations that follow directly from the evidence rather than from taste.",
-      "keywords": [
-        "direct speech voice",
-        "Portuguese phonetics",
-        "prosody and pronunciation",
-        "regional variation",
-        "Brazilian Portuguese"
-      ],
-      "code": "C3iZ5bfaKQq3"
-    },
-    {
-      "slug": "diretorio-indios-1757-pombaline-language-policy-amazon",
-      "title": "The Directory of 1757: Pombaline Language Policy and Amazonian Peoples",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T14:04:00Z",
-      "published_long": "21 December 2026, 14:04 UTC (GMT)",
-      "abstract": "The 1757 Directory ordered Indigenous peoples of Amazonia to abandon their languages for Portuguese, yet its coercive schooling reshaped rather than erased multilingual life. The objective is to explain diretorio dos indios in Portuguese Amazonia during 1757 to the nineteenth century without reducing speakers to passive carriers of change. The method is a critical review and analysis of published studies, historical records, documented forms and the examples assembled in the table. Evidence from Portuguese-only schooling clauses, prohibition of lingua geral and settlement directors and interpreters shows how coercive language planning interacted with schooling, prestige, migration and everyday intimacy. The findings indicate that pombaline policy and amazonian languages must be read together, since structure, memory and social evaluation changed at different speeds. The conclusion is that this history contributes a novel framework for teaching, documentation and policy, and therefore extends current accounts of Portuguese variation and contact. Keywords such as language prohibition and colonial brazil anchor the discussion in concrete forms, named places and datable social processes. Attention to Indigenous surnames and registries and river trade multilingualism keeps the argument answerable to observable usage rather than to inherited stereotypes about correct speech.",
-      "keywords": [
-        "Diretorio dos Indios",
-        "Pombaline policy",
-        "Amazonian languages",
-        "language prohibition",
-        "colonial Brazil"
-      ],
-      "code": "QJyg0NOQsRqt"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "direito-directum-straight-law-torto.json",
-      "reasons": [
-        "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: direito-directum-straight-law-torto | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "portuguese-genre-metaphor-reading-circles-technology-and-mediation-461.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-genre-metaphor-reading-circles-technology-and-mediation-461 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 180035,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-C3iZ5bfaKQq3",
-    "Dragonfly-QJyg0NOQsRqt"
-  ]
+  "code_check": []
 }

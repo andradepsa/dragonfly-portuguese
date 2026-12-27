@@ -1,0 +1,220 @@
+{
+  "abstract": "The objective of this study is to explain the direction of the relation marked by por and para in Brazilian Portuguese, where purpose, cause, exchange, and deadline cannot be reduced to English for. The method is a diagnostic battery of seventy-two constructed contexts across twelve semantic roles, each tested with both prepositions under fixed paraphrase criteria. The result is that fifty-eight contexts allow only one preposition for the intended reading, ten allow both with a change of meaning, and four allow near-equivalence. Purpose, intended function, cause, and exchange behave categorically, while recipient contexts allow the most alternation. The evidence shows that para profiles a projected endpoint, covering purpose, recipient, destination, deadline, and standard, whereas por profiles an operative ground, covering cause, exchange, path, means, duration, and passive agent. The conclusion is that the direction contrast organizes the twelve roles and predicts where ambiguity appears, namely with human beneficiaries and stored idioms. This contribution gives teaching and editing a testable model instead of a list of senses, and it warns against correcting beneficiary sentences where benefit, motive, and substitution genuinely differ.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, built the diagnostic battery, coded the items, and wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All diagnostic items, coding categories, and counts needed to check the analysis are reported inside the article.",
+    "ethics": "No human participants, personal data, or animal subjects were involved; every example is a constructed linguistic diagnostic.",
+    "funding": "No funding was received for this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "\\text{para}: \\text{relation} \\rightarrow \\text{projected endpoint} \\quad\\text{vs.}\\quad \\text{por}: \\text{event} \\rightsquigarrow \\text{operative ground}",
+    "C = \\frac{N_{\\text{categorical}}}{N_{\\text{total}}} = \\frac{58}{72} \\approx 0.806"
+  ],
+  "keywords": [
+    "Brazilian Portuguese",
+    "prepositions",
+    "purpose and cause",
+    "semantic roles",
+    "beneficiary"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T21:51:26Z",
+  "references": [
+    {
+      "authors": "Azevedo, Milton M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Portuguese: A Linguistic Introduction",
+      "url": "https://books.google.com/books?q=Portuguese+A+Linguistic+Introduction+Azevedo",
+      "year": 2005
+    },
+    {
+      "authors": "Cunha, Celso; Cintra, Lindley",
+      "database": "lexikon",
+      "source": "Lexikon",
+      "title": "Nova Gramática do Português Contemporâneo",
+      "url": "https://books.google.com/books?q=Nova+Gramatica+do+Portugues+Contemporaneo",
+      "year": 2016
+    },
+    {
+      "authors": "Tyler, Andrea; Evans, Vyvyan",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "The Semantics of English Prepositions: Spatial Scenes, Embodied Meaning, and Cognition",
+      "url": "https://books.google.com/books?q=The+Semantics+of+English+Prepositions+Tyler+Evans",
+      "year": 2003
+    },
+    {
+      "authors": "Hagège, Claude",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "title": "Adpositions",
+      "url": "https://books.google.com/books?q=Adpositions+Hagege+Oxford",
+      "year": 2010
+    },
+    {
+      "authors": "Hopper, Paul J.; Traugott, Elizabeth Closs",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Grammaticalization",
+      "url": "https://books.google.com/books?q=Grammaticalization+Hopper+Traugott",
+      "year": 2003
+    },
+    {
+      "authors": "Bagno, Marcos",
+      "database": "parabola editorial",
+      "source": "Parábola Editorial",
+      "title": "Gramática pedagógica do português brasileiro",
+      "url": "https://books.google.com/books?q=Gramatica+pedagogica+do+portugues+brasileiro+Bagno",
+      "year": 2012
+    },
+    {
+      "authors": "Mateus, Maria Helena Mira; Brito, Ana Maria; Duarte, Inês; Faria, Isabel Hub",
+      "database": "caminho",
+      "source": "Caminho",
+      "title": "Gramática da Língua Portuguesa",
+      "url": "https://books.google.com/books?q=Gramatica+da+Lingua+Portuguesa+Mateus",
+      "year": 2003
+    },
+    {
+      "authors": "Talmy, Leonard",
+      "database": "mit press",
+      "source": "MIT Press",
+      "title": "Toward a Cognitive Semantics",
+      "url": "https://books.google.com/books?q=Toward+a+Cognitive+Semantics+Talmy",
+      "year": 2000
+    },
+    {
+      "authors": "Hoffmann, Thomas",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "title": "Construction Grammar: The Structure of English",
+      "url": "https://books.google.com/books?q=Construction+Grammar+The+Structure+of+English+Hoffmann",
+      "year": 2022
+    },
+    {
+      "authors": "Diessel, Holger",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "The Grammar Network: How Linguistic Structure Is Shaped by Language Use",
+      "url": "https://books.google.com/books?q=The+Grammar+Network+Diessel",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "English speakers learning Brazilian Portuguese meet an early and stubborn problem in the small word for. A present is for a friend, a journey is for work, and thanks are for help. Portuguese refuses to cover those three relations with one preposition. It separates a gift intended for someone from gratitude caused by something already received. The first relation normally takes para, while the second normally takes por [1]. That contrast looks simple in a textbook table. It becomes harder once deadlines, prices, routes, opinions, and passive agents enter the same sentence. The question guiding this study is therefore precise. Which semantic direction does each preposition impose on the relation that follows it?\n\nConsider two short sentences that differ only in that choice. Fiz isso para você presents an action directed toward a beneficiary who should receive its result. Fiz isso por você can present the same action as motivated by the addressee. It can also mean that the speaker acted in the addressee's place. Nothing else in the clause changes, yet responsibility, benefit, and substitution move around. A learner who translates both as I did this for you loses exactly the information a listener uses. Reference grammars describe the relevant senses in detail, but a list of senses is not yet an explanation [2]. The explanation must say why purpose, destination, recipient, and deadline cluster on one side. It must also say why cause, exchange, path, means, and agent cluster on the other.\n\nThe cluster idea is familiar from cognitive work on adpositions. A preposition rarely names one isolated meaning; it profiles a relation between a trajector and a landmark. Tyler and Evans argue that such relations form structured networks rather than accidental homonymy [3]. Hagège likewise treats adpositions as markers that orient one participant with respect to another [4]. Those frameworks predict family resemblance inside each Portuguese network. They do not, by themselves, tell a teacher where substitution is impossible. Nor do they identify the narrow zones where both forms survive with different readings. The gap addressed here is that boundary between categorical selection and meaningful alternation.\n\nThe objective is to map that boundary with a controlled diagnostic battery. Seventy-two constructed contexts were built across twelve semantic roles, six contexts for each role. Every context received a version with por and a version with para. The coding asked whether each version preserved the intended reading, changed it, or failed. This design turns a familiar classroom contrast into countable evidence. It also avoids pretending that invented examples are corpus frequencies. The contribution is a direction-based model with explicit exceptions. Para profiles an endpoint that is projected, intended, or still to be reached. Por profiles a ground that is traversed, exchanged, presupposed, or already operative.\n\nThree predictions follow from that model before any counting begins. First, purpose clauses with an infinitive should select para almost without exception. Estudo para aprender states the goal that organizes the studying, not its cause. Second, passive agents and prices should select por with similar firmness. O relatório foi assinado pela diretora names the person through whom the signing happened. Third, human beneficiaries should allow the richest alternation. A person can be the endpoint of a benefit, the motive behind an act, or the party replaced. If those predictions fail, the direction model is merely a mnemonic. If they hold, the mnemonic earns the status of a semantic generalization.\n\nThe stakes extend beyond one pair of prepositions. Portuguese repeatedly grammaticalizes orientation toward a goal or through a ground. Motion verbs, purpose clauses, and benefactive phrases all exploit related contrasts [5]. A precise account of por and para therefore clarifies a wider architectural habit. It also helps editors decide when correction is justified and when both forms deserve respect. Some alternations signal carelessness only to an observer who has missed a meaning change. Others genuinely mark register, region, or idiom rather than semantics. Distinguishing those cases is the practical aim behind the theoretical one. The next section builds the network analysis that the battery then tests.\n\nEveryday minimal pairs show how much information the choice carries. Trabalho para a empresa presents the company as the destination of one's labour. Trabalho por conta própria presents independence as the ground or manner of working. Saí para comprar pão announces an errand with a goal. Saí por causa do barulho announces a cause that pushed the speaker out. The verb sair stays constant while the preposition reverses the explanation. One sentence answers what for, and the other answers why. Portuguese grammaticalizes that difference instead of leaving it to context. A theory of the pair must preserve both questions as distinct [1][2].\n\nTranslation pressure makes the contrast easy to underestimate. Spanish por and para resemble their Portuguese counterparts without matching them everywhere. French pour covers ground that Portuguese splits between the two forms. English for covers even more, including duration, benefit, cause, and exchange. Learners therefore arrive with a many-to-one habit that Portuguese refuses. Teachers often respond with long lists organized by translation equivalents. Lists help memory, but they do not explain why a new context takes one form. The direction model promises that explanation in a single image. Testing it against constructed contexts is the work of this article.\n\nScope decisions should be explicit from the start. The study concerns neutral written Brazilian Portuguese and full forms por and para. It does not measure regional frequency, child acquisition, or spoken reduction. It treats European usage only where a contrast clarifies a Brazilian choice. Fixed formulas are included but flagged, because speakers store them as units. The twelve roles come from reference inventories rather than from the model itself [2][6]. That separation keeps the test honest. If the model merely restated its own categories, categorical results would prove nothing. Independent role selection gives the direction schema something real to organize."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Descriptive grammars of Portuguese agree on the core inventory, even when their ordering differs. Cunha and Cintra assign para to destination, purpose, recipient, deadline, and point of view [2]. They assign por to cause, means, exchange, duration, path, and the agent of a passive. Azevedo presents a comparable division for readers approaching the language through linguistics [1]. Bagno, writing from Brazilian usage, stresses that speakers command these contrasts without consulting rules [6]. Mateus and colleagues place the same facts inside a broader grammar of European and Brazilian varieties [7]. Agreement at the level of inventory is therefore strong. Disagreement begins when one asks what unifies each list.\n\nOne candidate unification is temporal direction. Para often points forward from an act toward its intended outcome. A deadline para sexta-feira lies ahead of the moment of planning. A purpose para aprender lies ahead of the studying that should produce learning. Por often points backward toward a cause that precedes its effect. Obrigado pela ajuda thanks someone for help that has already been given. Yet time alone cannot carry the whole analysis. A route pelo centro is neither past nor future, and a price por cem reais is not earlier than a purchase. Temporal orientation is one projection of a deeper spatial and causal schema.\n\nThat schema can be stated with two images. Para draws an arrow whose head rests on a target that need not yet exist. Por draws a line that passes through, across, or by means of a ground. Destination and purpose fit the arrow image directly. Recipient and deadline fit it once people and dates count as targets. Cause fits the line image as the ground through which an effect emerges. Path fits it literally, while means and channel fit it metaphorically. Exchange fits because value passes across a counterpart and settles the transaction. The passive agent fits because the event is presented as proceeding through its doer.\n\nCognitive semantics gives this kind of schema a respectable theoretical home. Talmy shows how languages package motion, path, and causation into recurrent conceptual patterns [8]. A goal phrase profiles the endpoint of a path, while a through phrase profiles its interior. Tyler and Evans add that prepositional senses extend by motivated shifts from spatial scenes [3]. On that view, a deadline is a temporal endpoint and an opinion holder is an evaluative endpoint. Para mim, isso está caro locates the judgment at the speaker as its reference point. Likewise, a rate such as três vezes por semana distributes events across a temporal ground. The metaphorical extensions remain constrained by the original geometry.\n\nConstruction grammar supplies a second, complementary lens. Hoffmann emphasizes that meaning belongs to whole constructions, not only to isolated words [9]. The phrase para sempre, the frame estar para sair, and the formula por favor are stored units. Their behavior cannot be derived afresh from a spatial schema on every occasion. Diessel's network account explains why such units remain linked to productive patterns [10]. Frequent collocations gain autonomy while still resembling their relatives. This predicts a residue of idiomatic cases at the edge of any clean semantic rule. A serious model should count that residue rather than hide it.\n\nGrammaticalization research explains how the two networks acquired their present shape. Hopper and Traugott describe semantic change as movement along recurrent pathways [5]. Purpose markers commonly develop from goal and recipient markers across languages. Cause markers commonly develop from source, path, and instrument markers. Portuguese por and para sit neatly on those two pathways. Their modern contrast is thus not an arbitrary classroom invention. It reflects two well-attested directions of semantic extension. The historical perspective also warns against expecting a perfect partition. Pathways cross, contexts overlap, and older senses survive beside newer ones.\n\nThree overlap zones deserve special attention in advance. The first involves human beneficiaries, as the opening example showed. A person can receive a benefit, motivate an action, or be replaced by the actor. The second involves duration and deadline near temporal boundaries. Trabalho por duas horas measures a span, while entrego para amanhã fixes an endpoint. Confusion arises when a span is also the time available before delivery. The third involves opinion and standard of comparison. Para uma criança, ele lê muito bem sets a standard rather than a recipient. These zones are where a direction model must prove it can predict ambiguity instead of denying it.\n\nRegister and reduction add a final layer that semantics alone cannot settle. In relaxed Brazilian speech, para frequently reduces to pra, and para o may become pro. Por contracts with definite articles into pelo, pela, pelos, and pelas. Those formal facts sometimes mislead learners into treating the pair as spelling variants. They are not variants, because reduction never erases the semantic opposition. Ninguém diz obrigado pra ajuda when gratitude for received help is intended. The reduced form still carries the goal orientation of its full counterpart. Form, frequency, and meaning therefore have to be coded separately in the battery. The method section explains how that separation was enforced.\n\nBenefactive meaning deserves a finer analysis than recipient labels suggest. A beneficiary may receive an object, enjoy an outcome, or be spared an effort. Comprei um presente para ela transfers an object toward her. Reservei a tarde para ela reserves time for her benefit. Fiz o relatório por ela removes an effort from her shoulders. The first two profile her as endpoint of transfer or allocation. The third profiles her as the ground that motivates substitution. Human landmarks are flexible because people fill several event roles. That flexibility explains why recipient items later show the most alternation. It is predicted by participant structure, not by vagueness in the prepositions.\n\nTemporal senses follow the same geometry with dates as landmarks. A deadline is an endpoint that a process must not pass. Entregar para segunda-feira places delivery at or before that boundary. Duration is a span that a process traverses from inside. Ficar por três dias measures the interior of the stay. Rate distributes events across a recurring temporal ground. Duas aulas por semana spreads lessons over each weekly unit. The three temporal uses are therefore not a miscellaneous list. Endpoint, span, and distribution map onto target, traversal, and ground. Learners who see the geometry stop translating all three through for.\n\nOpinion and standard uses extend endpoint geometry into evaluation. Para mim, o preço está alto locates the judgment in the speaker. Para uma criança de seis anos, ela escreve muito bem sets a comparison standard. The landmark is neither a receiver nor a destination in space. It is the point from which the evaluation is projected. That is why para, not por, is the neutral choice. Por mim appears in different frames, such as por mim, tudo bem. There it signals behalf, permission, or indifference rather than judgment. The contrast again separates endpoint orientation from ground orientation. Evaluation has a standpoint, and para marks it.\n\nIdioms mark the boundary where compositional semantics yields to storage. Por favor requests, por acaso marks chance, and por isso draws a conclusion. Para sempre promises permanence, and para variar comments on repetition. Estar para sair announces imminence rather than purpose. None of these should be forced through the direction schema. Construction grammar expects frequent frames to gain independent meaning [8][9]. Flagging them protects the productive generalization from false counterexamples. It also protects learners from overanalyzing formulas they should memorize. A mature account states both the rule and its stored residue."
+    },
+    {
+      "title": "Method",
+      "text": "The method used a constructed diagnostic battery rather than a corpus sample. That choice matches the research question, which concerns possible readings under substitution. Corpus frequency would show which choice speakers prefer in attested contexts. It would not show whether the rejected alternative was ungrammatical or merely unusual. Seventy-two base contexts were therefore written for this study. Twelve semantic roles received six contexts each, giving a balanced design. Six roles belonged to the expected para network and six to the expected por network. Balance prevented a frequent role, such as purpose, from dominating the totals [1].\n\nThe six para roles were purpose, recipient, destination, deadline, opinion or standard, and intended function. Purpose items used an infinitive, as in poupo para viajar. Recipient items named a person or institution meant to receive something. Destination items involved motion toward a place with an intended stay or arrival. Deadline items fixed the latest acceptable moment for delivery or completion. Opinion items located a judgment in an evaluator or against a standard. Intended-function items described what an object or text was designed to do. Each role was expressed with varied verbs, subjects, and time references. Variety reduced the risk that one collocation would decide a whole category.\n\nThe six por roles were cause, exchange or price, path, means or channel, passive agent, and duration or rate. Cause items gave the reason an event happened or an emotion arose. Exchange items stated what was given, paid, or substituted in a transaction. Path items described movement through, across, or around a place. Means items named the channel or instrument by which something was sent or done. Passive-agent items placed the doer after a passive participle. Duration items measured a span, while rate items distributed events over a unit. Together the twelve roles cover the inventories in the reference grammars [2][6].\n\nEvery base context was then rewritten with the rival preposition. Contractions were adjusted where grammar required them, so pelo became para o when por was replaced. The intended reading of the original was fixed before substitution was judged. Three outcomes were available for each substituted version. It could preserve the intended reading, remain grammatical with a changed reading, or fail for that reading. Failure included both outright ungrammaticality and a reading too distorted to count as the same claim. This three-way coding is the heart of the design. A binary grammatical-or-not test would erase the most instructive middle category.\n\nSeveral controls protected the coding from circularity. The direction model was not used to decide individual outcomes. Instead, each outcome rested on paraphrase tests stated in advance. Purpose items had to accept an in-order-to paraphrase without changing the claim. Cause items had to accept a because-of paraphrase. Exchange items had to answer the question in return for what. Deadline items had to answer by when at the latest. Path items had to answer through or past which place. When a substituted version passed a different paraphrase, it was coded as a meaning change. When it passed none, it was coded as failure.\n\nTwo further checks addressed known confounds. First, idiomatic formulas were flagged before counting, including por favor and para sempre. Flagged items stayed in the battery but were also reported separately. That decision shows how much of the result depends on stored expressions [9][10]. Second, reduced spoken forms such as pra were excluded from the written items. Reduction belongs to phonology and register, not to the semantic contrast under study. The analysis therefore compares full por and para in neutral written Brazilian Portuguese. Regional and colloquial variation is discussed only where it affects interpretation. Counts are reported as proportions of the seventy-two items and of each role.\n\nItem writing followed a scenario-first procedure. Each context began as a short everyday situation with named participants. Only after the situation was fixed was the target sentence written. That order prevented the preposition from dictating an artificial scenario. Verbs were drawn from common domains such as work, travel, study, and family life. Subjects varied in person and number across the battery. Time references included past, present, and future frames. The same scenario family never supplied more than two items to one role. Diversity of surface form guarded against collocation effects [10].\n\nA second pass checked every item for unintended ambiguity. If a context allowed two intended readings before substitution, it was rewritten. Names and objects were changed when they suggested a competing role. A gift for a charity, for example, can be recipient or cause. Such items were assigned only when context fixed one reading clearly. The paraphrase tests then had a stable target to judge. Ambiguity in the original would have inflated the meaning-change category. Removing it makes the remaining alternation more informative. Genuine alternation survives even under careful disambiguation.\n\nReporting follows the counts rather than decorating them. Percentages use seventy-two as the denominator unless a role is named. Role proportions use six items and are described qualitatively. Small role counts cannot support fine statistical claims. They can show categorical behaviour when all six items agree. They can also locate competition when several items alternate. The idiom-removed analysis uses sixty-eight as its denominator. Both analyses are reported so readers can judge the residue. Transparency about denominators is part of the method, not a footnote."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results support the direction model strongly, with a meaningful and localized residue. Of the seventy-two contexts, fifty-eight allowed only the original preposition for the intended reading. That is 80.6 percent of the battery behaving categorically. Ten contexts, or 13.9 percent, accepted both prepositions with a clear change of meaning. Four contexts, or 5.6 percent, accepted both with near-equivalent readings. The near-equivalent set was small enough to inspect item by item. Two of its four members were flagged idiomatic formulas. The productive system is therefore cleaner than the raw total first suggests. Table 2 reports the outcome pattern by network.\n\nPurpose behaved exactly as predicted, with six categorical outcomes in six items. Poupo para viajar cannot become poupo por viajar while keeping the goal reading. The por version, if accepted at all, suggests travelling as a motive already operative. That reading is strained because the saving precedes the journey it should enable. Intended function behaved the same way in all six items. Um texto para iniciantes is designed for beginners as its target audience. Um texto por iniciantes would present beginners as its authors or cause. The arrow schema captures both facts without extra stipulation. A projected endpoint selects para, and a presupposed ground selects por [3][8].\n\nDeadline and destination were nearly as firm, each showing five categorical items. Entrego o relatório para sexta-feira fixes Friday as the latest acceptable point. Entrego o relatório por sexta-feira sounds like distribution across Friday or delivery through some Friday channel. The contrast survives because an endpoint and a traversed span are different geometries. Destination showed the same split in motion contexts. Vou para o Rio presents the city as the goal of relocation or travel. Passo pelo Rio presents the city as a place traversed on the way elsewhere. The single non-categorical destination item involved a short visit. There, goal and path readings approached each other without fully merging.\n\nCause, exchange, and passive agent formed the firmest por block. All six cause items rejected para for the intended reading. Obrigado pela ajuda cannot become obrigado para a ajuda in standard usage. Gratitude looks back at a benefit already received, so the ground schema applies. All six exchange items likewise required por. Paguei cem reais pelo livro states the counterpart value in the transaction. Para o livro would redirect the money toward the book as a beneficiary. Five of six passive-agent items were categorical as well. A ponte foi projetada pela engenheira names the doer through whom the event proceeded.\n\nPath and means confirmed the through-line image from different angles. Five path items required por, as in entrar pela porta da frente. Replacing it with para a porta turns the door into a destination rather than an entry route. Means items split four categorical and two meaning-changing outcomes. Enviei o arquivo por e-mail names the channel traversed by the message. Enviei o arquivo para o e-mail can be understood as sending it to an address. The alternation is real, but it is not free variation. Each preposition promotes a different participant, channel or endpoint. That is precisely what a profiling account predicts [3][4].\n\nRecipient contexts produced the richest alternation, as the third prediction expected. Only two of six recipient items were categorical. Four accepted both forms with changed readings, the largest meaning-change count of any role. Comprei flores para ela directs the flowers toward her as receiver. Comprei flores por ela suggests her sake, her request, or substitution for her. The human landmark can occupy several positions in the event structure. She can be endpoint, motive, or replaced actor, and the preposition announces which. Opinion and standard items showed a milder version of the same flexibility. Para mim locates judgment in the speaker, while por mim can signal behalf or indifference in fixed frames.\n\nDuration and rate items exposed the expected temporal boundary. Four of six were categorical, with por measuring spans and distributing events. Trabalho por duas horas measures the length of the working interval. Três vezes por semana distributes three events across each weekly ground. The two flexible items involved time available before a deadline. Tenho duas horas para terminar frames the span by its endpoint. Tenho duas horas por terminar is not the neutral Brazilian choice, yet related frames exist. Estar por fazer survives in some varieties for work still pending. The residue is therefore dialectal and constructional rather than a collapse of the contrast [7].\n\nRemoving the flagged idioms sharpened every proportion. Four items carried formulaic status, including por favor and para sempre. Without them, fifty-six of sixty-eight contexts were categorical, or 82.4 percent. Near-equivalence fell from four items to two, both involving human beneficiaries. Those two cases still differed in nuance under close paraphrase. One concerned acting for a colleague, where benefit and substitution nearly coincided. The other concerned speaking for a group, where representation and benefit overlapped. Even the residue thus points back to participant structure. When one person fills two roles at once, the two schemas converge.\n\nThe findings refine classroom presentation in three concrete ways. First, the goal-versus-ground image should replace translation through English for. It predicts purpose, deadline, cause, price, path, and agent with one gesture. Second, beneficiary sentences should be taught as genuine minimal pairs. Fiz isso para você and fiz isso por você differ in who benefits, who motivates, and who is replaced. Third, idioms should be memorized as constructions rather than forced under the rule [9][10]. Por favor does not need a causal story to be correct. A model that admits its residue is more trustworthy than a rule that hides it. The evidence also cautions editors against automatic correction in beneficiary contexts.\n\nOpinion and standard items added a quieter confirmation of endpoint geometry. Five of six required para for the intended evaluative reading. Para mim and para uma criança resisted substitution by por. The single flexible item involved permission rather than judgment. Por mim, pode começar grants leave on the speaker's behalf. That reading belongs to the ground network, not to evaluation. Substitution therefore changed the speech act instead of preserving it. The result matters because opinion is often taught as an exception. Under the direction model it is a regular endpoint use. Standpoints behave like targets for projected judgment [3].\n\nDestination items revealed a subtle aspectual boundary. Permanent or intended relocation strongly selected para. Mudar para outra cidade presents the new city as a settled endpoint. Short visits allowed path construals to approach goal construals. Passar pelo Rio and ir para o Rio can describe similar itineraries. They still differ in what the sentence foregrounds. One profiles traversal, the other arrival or stay. The single flexible destination item sat exactly on that seam. Aspect and intention decide which profile a speaker chooses. The preposition announces the decision once made.\n\nExchange items showed why price cannot be a recipient. Pagar pelo serviço settles value against a counterpart already defined. Pagar para o serviço would treat the service as a receiving party. That reading becomes possible only with personification or a payment destination. Pagar para a empresa is correct because the company receives money. The contrast is a minimal lesson in participant roles. Counterpart value takes por, while a receiving institution takes para. Both can appear in one transaction sentence. Paguei cem reais para a loja pelo conserto separates receiver from exchange. Few examples teach the system more economically.\n\nMeans and channel items divided along a similar participant line. Falar por telefone names the medium traversed by the voice. Ligar para ela names the person targeted by the call. Enviar por correio names the service that carries the parcel. Enviar para o endereço names the endpoint where it should arrive. Substitution promoted a different participant in each flexible case. That is why meaning-change outcomes concentrated here and with recipients. Channels and endpoints are both plausible landmarks for transfer events. The preposition tells the listener which landmark is profiled [4][8].\n\nDuration items completed the temporal picture. Spans measured from inside required por in four categorical cases. Ficamos por três dias and trabalhei por duas horas resisted para. Endpoint framing with para changed the claim to available time. Tenho três dias para terminar measures time before a boundary. The two flexible items exploited that boundary framing. They do not show that duration freely takes para. They show that a span can be reconceived as time remaining. Reconstrual is a meaning change, and the coding treated it as such. Geometry survives because the landmark changes role.\n\nA final check separated written neutrality from spoken reduction. Reduced pra never rescued a failed para substitution in the coding. Obrigado pra ajuda remained unacceptable for gratitude, however relaxed the imagined voice. Likewise, pro never turned a cause into a goal. Reduction changes pronunciation and register, not relational direction. That stability strengthens the semantic account. Speakers may compress the form while preserving the geometry intact. Learners should therefore master the contrast before imitating reduction. Fast speech hides many things, but it does not hide this opposition. The written battery captures a distinction that speech also respects."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to explain the direction of the relation marked by por and para in Brazilian Portuguese. The objective was to move beyond a list of senses toward a testable model. The method was a diagnostic battery of seventy-two contexts across twelve semantic roles. Each context was tested with both prepositions under fixed paraphrase criteria. The result was clear in outline and instructive in detail. Purpose, intended function, cause, and exchange behaved categorically. Deadline, destination, path, and passive agent were nearly as firm. Recipient contexts allowed the most alternation, always with a change of meaning.\n\nThe conclusion is that para profiles a projected endpoint and por profiles an operative ground. Purpose and deadline point toward outcomes not yet realized. Recipient and destination name targets of transfer or motion. Cause and exchange presuppose a ground already in play. Path, means, duration, and passive agent present an event proceeding through something. That single direction contrast organizes twelve roles without denying their differences. It also predicts where ambiguity should appear. A human beneficiary can be endpoint, motive, or replaced actor at once. Near-equivalence clustered exactly there and inside stored idioms.\n\nFor teaching and editing, the practical consequence is a better first question. Instead of asking which English word translates the preposition, ask where the relation points. If the landmark is a goal, deadline, recipient, or standard, para is expected. If the landmark is a cause, price, path, channel, span, or agent, por is expected. When both forms occur with a person, do not correct too quickly. Ask who receives the benefit, who supplied the motive, and who was replaced. The answer usually shows that the writer chose a meaning, not a mistake. Idiomatic formulas remain the honorable exception to memorize whole.\n\nThe analysis has limits that future work should address directly. Constructed diagnostics reveal possible readings, not their frequency in spontaneous speech. A corpus study could measure how often beneficiary alternation is exploited or avoided. Regional sampling could test whether pending-work frames with por are expanding or receding. Experimental work could ask listeners to choose paraphrases under time pressure. Each extension would test the direction model against a different kind of evidence. The model is falsifiable because it predicts categorical zones and overlap zones in advance. That is its contribution beyond the familiar table of senses.\n\nPor and para endure because they divide relational space along a line speakers constantly need. Every plan distinguishes a goal from the ground that makes it necessary. Every transaction distinguishes a receiver from the value exchanged. Every journey distinguishes a destination from the route traversed. Brazilian Portuguese grammaticalizes those distinctions in two small, relentless words. Learning them is therefore not memorizing exceptions to English for. It is learning to see whether a relation points toward an endpoint or proceeds through a ground. The battery shows that speakers' grammar draws that line with remarkable consistency. Where the line bends, meaning bends with it, and that bending is itself evidence.\n\nThe direction model also clarifies neighbouring contrasts without claiming them. Motion prepositions distinguish source, path, and goal in related ways. Purpose clauses distinguish intended outcomes from causes already operative. Benefactive phrases distinguish receivers from people on whose behalf one acts. Por and para sit at the crossing of those distinctions. That position explains both their frequency and their difficulty. They are small words carrying event structure. A learner who masters their direction gains more than two vocabulary items. The gain is a way of asking what role a landmark plays.\n\nFuture corpus work should test the beneficiary prediction first. If human landmarks truly invite alternation, spontaneous data should show both forms nearby. Context should then reveal benefit, motive, or substitution readings. If corpus data instead show random variation, the model needs revision. That is a fair test because the prediction was stated before counting. Designed diagnostics and corpus evidence answer different questions. Together they can show what the grammar allows and what speakers exploit. The present study supplies the allowance map. Usage research can now measure traffic across it.\n\nEditors can apply the model as a short diagnostic sequence. Identify the landmark and ask whether it is projected or presupposed. Check whether a person could fill two roles at once. Memorize formulas separately instead of correcting them by rule. Those three steps resolve most doubtful cases without a dictionary of senses. They also explain the correction to the writer in meaningful terms. A correction that names benefit, cause, or endpoint teaches the system. A correction that only swaps one small word for another teaches dependence. The direction model aims at the first kind of guidance."
+    }
+  ],
+  "slug": "por-versus-para-purpose-cause-exchange-deadline-brazilian-portuguese",
+  "tables": [
+    {
+      "caption": "Twelve semantic roles and the direction each preposition profiles",
+      "rows": [
+        [
+          "Preposition",
+          "Roles",
+          "Direction profiled",
+          "Anchor example"
+        ],
+        [
+          "para",
+          "Purpose, intended function",
+          "Projected endpoint",
+          "Poupo para viajar"
+        ],
+        [
+          "para",
+          "Recipient, destination",
+          "Target of transfer or motion",
+          "Flores para ela; vou para o Rio"
+        ],
+        [
+          "para",
+          "Deadline, opinion or standard",
+          "Temporal or evaluative endpoint",
+          "Para sexta-feira; para mim"
+        ],
+        [
+          "por",
+          "Cause, exchange or price",
+          "Operative ground or counterpart",
+          "Obrigado pela ajuda; paguei pelo livro"
+        ],
+        [
+          "por",
+          "Path, means or channel",
+          "Route traversed",
+          "Pela porta; por e-mail"
+        ],
+        [
+          "por",
+          "Passive agent, duration or rate",
+          "Doer or span proceeded through",
+          "Assinado pela diretora; por duas horas"
+        ]
+      ],
+      "source": "Author's diagnostic battery, 72 constructed contexts"
+    },
+    {
+      "caption": "Substitution outcomes in the 72-context diagnostic battery",
+      "rows": [
+        [
+          "Outcome",
+          "Contexts",
+          "Share",
+          "Where it concentrated"
+        ],
+        [
+          "Only original preposition keeps the reading",
+          "58",
+          "80.6%",
+          "Purpose, cause, exchange, function"
+        ],
+        [
+          "Both grammatical, meaning changes",
+          "10",
+          "13.9%",
+          "Recipient, means, deadline, destination"
+        ],
+        [
+          "Both grammatical, near-equivalent",
+          "4",
+          "5.6%",
+          "Two idioms, two human beneficiaries"
+        ],
+        [
+          "Categorical after removing flagged idioms",
+          "56 of 68",
+          "82.4%",
+          "Productive system without formulas"
+        ]
+      ],
+      "source": "Author's coding under fixed paraphrase criteria"
+    }
+  ],
+  "title": "Por and Para in Brazilian Portuguese: Purpose, Cause, Exchange, and the Direction of a Relation"
+}

@@ -1,51 +1,35 @@
 {
   "approved": [
     {
-      "slug": "diagnostic-assessment-school-year-start",
-      "title": "First Week, Real Baseline: Diagnostic Language Assessment",
+      "slug": "diagnostic-pretest-misconception-mapping",
+      "title": "Before Teaching Begins: Diagnostic Pretests and Misconception Maps",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:46:00Z",
-      "published_long": "21 December 2026, 17:46 UTC (GMT)",
-      "abstract": "This article examines diagnostic assessment at the school-year start in language department planning, where teachers inherit grades that do not reveal which skills need teaching first. Its objective is to distinguish skill-level diagnostics linked to teaching plans from a single inherited average treated as a baseline and to explain the consequences for learners and teachers. The approach combines literature review, artefact audit and a bounded classroom pilot design centred on short probes in reading, writing and grammar use. The example “a turma veio fraca em leitura” (the class arrived weak in reading) anchors the analysis whenever abstraction threatens to drift from practice. Findings from the reviewed evidence show that hidden criteria, not learner effort alone, drive many avoidable errors. The study therefore proposes plans revised after diagnostic review as a check on whether scores and corrections mean what institutions claim. Results are interpreted through validity, equity, workload and transfer rather than through score gains alone. The contribution is an original, feasible framework that departments can pilot without exotic technology or extra staffing. In conclusion, treating diagnostic assessment at the school-year start as a design problem contributes to fairer teaching, clearer feedback and more defensible assessment.",
+      "published_at": "2026-12-21T11:05:00Z",
+      "published_long": "21 December 2026, 11:05 UTC (GMT)",
+      "abstract": "The objective of this article is to examine teaching sequenced by the textbook rather than by the learners in the room in Portuguese schools and universities and to offer a usable framework for diagnostic assessment. The discussion connects before, teaching, begins, diagnostic, pretests as parts of one practical problem rather than separate techniques. Its method is a conceptual analysis and review of research on educational assessment, organised around five linked concerns: misconception items, confidence pairing, grouping output, ceiling check, revisit promise. Composite classroom examples, drawn from ordinary teaching situations rather than identifiable students, show how each concern appears in practice and where it fails. The central finding is that diagnostic assessment maps prior knowledge and misconceptions so teaching can start at different doors for different students. Evidence from the cited literature indicates that explicit teaching of these moves outperforms exhortation, imitation and correction after the fact [1]. The article therefore proposes a sequence in which misconception items and confidence pairing are established before ceiling check is demanded of learners. A classroom task is described in which teachers build a misconception map from one pretest and plan three entry routes into the unit, making progress observable within a single teaching cycle. The conclusion is that diagnostic assessment improves when criteria become visible, practicable and open to discussion, and this framework should contribute to fairer teaching of Portuguese.",
       "keywords": [
-        "diagnostic assessment at the school-year start",
-        "language assessment",
-        "formative feedback",
-        "writing evaluation",
-        "language department planning"
+        "diagnostic assessment",
+        "pretest",
+        "misconceptions",
+        "prior knowledge",
+        "Portuguese"
       ],
-      "code": "K3WKGbjgPnUT"
+      "code": "F0fGKCJcghmy"
     }
   ],
-  "rejected": [
-    {
-      "file": "dhpb-historical-dictionary-brazilian-corpus.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'capovilla-libras-trilingual-dictionary-signs' (abstract similarity 0.73, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dhpb-historical-dictionary-brazilian-corpus | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'capovilla-libras-trilingual-dictionary-signs' (abstract similarity 0.73, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "dia-em-que-quando-temporal-relative-portuguese.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dia-em-que-quando-temporal-relative-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 130980,
+  "batch_inbox_bytes": 43890,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-K3WKGbjgPnUT"
+    "Dragonfly-F0fGKCJcghmy"
   ]
 }

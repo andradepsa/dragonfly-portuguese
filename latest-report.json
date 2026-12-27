@@ -1,12 +1,80 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "apesar-de-embora-concessive-packaging-factivity-brazilian-portuguese",
+      "title": "Apesar de or embora: concessive packaging, factivity and the denied expectation in Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T23:51:19Z",
+      "published_long": "26 December 2026, 23:51 UTC (GMT)",
+      "abstract": "The objective of this study is to explain the Portuguese concessive contrast between apesar de, despite, followed by a noun or infinitive, and embora, although, followed by a finite clause usually in the subjunctive. The method coded 69 constructed diagnostic contrasts across weather, health, money, effort, politeness and argument. Each contrast varied factivity, subject identity, negation, tense, position and the possibility of denying the conceded content. The results show that apesar de packages the obstacle as a presupposed fact or circumstance, while embora presents a proposition whose truth is conceded against an expectation. Apesar de chover, saímos treats rain as background fact. Embora chova, saímos concedes rain as a proposition still being weighed. The conclusion is that the choice is not a matter of formality alone. It controls how firmly the obstacle is asserted, who its subject can be, and where argumentative weight falls. This contribution gives writers a testable rule for a contrast that translation as although or despite only partly captures.",
+      "keywords": [
+        "apesar de",
+        "embora",
+        "concession",
+        "factivity",
+        "subjunctive",
+        "Brazilian Portuguese"
+      ],
+      "code": "AqUqRuwZc8J3"
+    },
+    {
+      "slug": "primeiro-andar-terreo-res-do-chao-floor-numbering-vertical-reference-portuguese",
+      "title": "Primeiro andar, térreo, rés-do-chão: floor numbering and vertical reference in Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T23:15:06Z",
+      "published_long": "26 December 2026, 23:15 UTC (GMT)",
+      "abstract": "The objective of this study is to explain primeiro andar, térreo and rés-do-chão as a system of vertical reference in Portuguese. The method coded 72 constructed diagnostic scenarios covering elevator buttons, addresses, hotel directions, apartment numbers and wayfinding misunderstandings. Each scenario varied the floor label, the ordinal, the preposition and the presence of andar, piso or chão. The results show that Brazilian térreo and European rés-do-chão name the ground level without counting it as first. By contrast, primeiro andar names the level immediately above the ground in both varieties. The findings also show that piso in European usage counts levels from zero, while andar counts storeys from one. Therefore, the conclusion is that Portuguese separates the ground, which is named, from the storeys, which are counted. This novel account contributes a unified map of floor numbering and vertical reference. It predicts where visitors hesitate and which labels prevent misunderstanding. Signage, teaching and translation can apply the map directly in buildings where visitors must decide quickly and correctly.",
+      "keywords": [
+        "primeiro andar",
+        "térreo",
+        "rés-do-chão",
+        "floor numbering",
+        "vertical reference",
+        "Portuguese"
+      ],
+      "code": "3UbaoJAFoinY"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "consigo-comigo-contigo-reflexive-accompaniment-brazilian-portuguese.json",
+      "reasons": [
+        "theme already published or too similar to published 'comigo-contigo-consigo-pronouns' title 'Comigo contigo and consigo and company packed into pronouns' (title word overlap 57%/33%, must be under 40%; shared words: ['comigo', 'consigo', 'contigo', 'pronouns']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: consigo-comigo-contigo-reflexive-accompaniment-brazilian-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'comigo-contigo-consigo-pronouns' title 'Comigo contigo and consigo and company packed into pronouns' (title word overlap 57%/33%, must be under 40%; shared words: ['comigo', 'consigo', 'contigo', 'pronouns']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "isolated-rain-forecast-place-scope-umbrella-decision-audit-portuguese.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: isolated-rain-forecast-place-scope-umbrella-decision-audit-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "roadworks-detour-sign-except-buses-negation-scope-speed-reading-audit-portuguese.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: roadworks-detour-sign-except-buses-negation-scope-speed-reading-audit-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 210525,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-AqUqRuwZc8J3",
+    "Dragonfly-3UbaoJAFoinY"
+  ]
 }

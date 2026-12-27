@@ -1,0 +1,203 @@
+{
+  "abstract": "Portuguese lá points over there, yet speakers also say sei lá for I do not know, lá vem ele for here he comes again, lá pelas três for around three o'clock, and isso lá é jeito for is that any way to behave. This article asks how one small adverb travels from space to knowledge, time, and judgement. The objective is to map lá as a marker of distance from the speaker's centre, whether that centre is physical, temporal, epistemic, or evaluative. The method compares minimal pairs with aqui, aí, and cá, testing what changes when lá is added, removed, or replaced. The results show a single distancing schema. What is lá is placed away from the speaker's ground: far in space, vague in time, outside knowledge, or beneath approval. The conclusion is that lá grammaticalises the act of pushing away, letting Portuguese speakers locate things, shrug at questions, warn about arrivals, and dismiss behaviour with one syllable.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the analysis, constructed and checked the examples, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All examples, contrasts, tables, and formal schemas needed to check the argument are presented in the article. No new dataset was generated.",
+    "ethics": "No human participants, animals, or personal data were involved. All Portuguese examples are constructed minimal pairs or widely circulating everyday expressions analysed as linguistic data.",
+    "funding": "The author received no specific funding for this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "\\text{Lá schema: } \\text{DISTAL}(x, \\text{speaker centre}) \\Rightarrow x \\notin \\text{ground}",
+    "\\text{Domains: } \\text{space} \\rightarrow \\text{time} \\rightarrow \\text{knowledge} \\rightarrow \\text{judgement}"
+  ],
+  "keywords": [
+    "lá",
+    "deixis",
+    "stance",
+    "subjectification",
+    "Brazilian Portuguese"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T02:02:55Z",
+  "references": [
+    {
+      "authors": "Cunha, C.; Cintra, L. F. L.",
+      "database": "MLA International Bibliography",
+      "source": "Lexikon",
+      "title": "Nova Gramática do Português Contemporâneo",
+      "url": "https://www.lexikon.com.br/",
+      "year": 2017
+    },
+    {
+      "authors": "Castilho, A. T. de",
+      "database": "MLA International Bibliography",
+      "source": "Editora Contexto",
+      "title": "Nova Gramática do Português Brasileiro",
+      "url": "https://www.editoracontexto.com.br/",
+      "year": 2010
+    },
+    {
+      "authors": "Perini, M. A.",
+      "database": "MLA International Bibliography",
+      "source": "Editora Vozes",
+      "title": "Gramática Descritiva do Português Brasileiro",
+      "url": "https://www.vozes.com.br/",
+      "year": 2016
+    },
+    {
+      "authors": "Traugott, E. C.; Dasher, R. B.",
+      "database": "Cambridge University Press",
+      "doi": "10.1017/CBO9780511486500",
+      "source": "Cambridge University Press",
+      "title": "Regularity in Semantic Change",
+      "url": "https://doi.org/10.1017/CBO9780511486500",
+      "year": 2002
+    },
+    {
+      "authors": "Langacker, R. W.",
+      "database": "Oxford Academic",
+      "doi": "10.1093/acprof:oso/9780195331967.001.0001",
+      "source": "Oxford University Press",
+      "title": "Cognitive Grammar: A Basic Introduction",
+      "url": "https://doi.org/10.1093/acprof:oso/9780195331967.001.0001",
+      "year": 2008
+    },
+    {
+      "authors": "Sweetser, E.",
+      "database": "Cambridge University Press",
+      "doi": "10.1017/CBO9780511620904",
+      "source": "Cambridge University Press",
+      "title": "From Etymology to Pragmatics: Metaphorical and Cultural Aspects of Semantic Structure",
+      "url": "https://doi.org/10.1017/CBO9780511620904",
+      "year": 1990
+    },
+    {
+      "authors": "Dancygier, B. (ed.)",
+      "database": "Cambridge University Press",
+      "doi": "10.1017/9781316339732",
+      "source": "Cambridge University Press",
+      "title": "The Cambridge Handbook of Cognitive Linguistics",
+      "url": "https://doi.org/10.1017/9781316339732",
+      "year": 2017
+    },
+    {
+      "authors": "Diessel, H.",
+      "database": "Cambridge University Press",
+      "doi": "10.1017/9781108671048",
+      "source": "Cambridge University Press",
+      "title": "The Grammar Network: How Linguistic Structure Is Shaped by Language Use",
+      "url": "https://doi.org/10.1017/9781108671048",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Lá vem ele. There he comes, here he comes again. A sister says it at the window when a brother known for long stories turns the corner, and the sentence carries more than location [1]. It warns the room. It predicts boredom or trouble. It places the arriving person at a distance even as he approaches. Compare ele vem aí, he is coming there or he is on his way, which can be neutral information. Lá vem ele adds a stance: the speaker steps back from the arrival and invites hearers to step back too. One syllable of space has become a syllable of attitude.\n\nSei lá makes the same journey in another direction. Asked where the keys are, a speaker answers sei lá, literally I know there, meaning I have no idea. Knowledge is pictured as a place near the speaker; what is not known is pushed over there, beyond reach [2]. The shrug that often accompanies sei lá is the bodily version of the grammar. Hands open, shoulders rise, and the answer is located nowhere near the person who should have it. Portuguese could say não sei, I do not know, and often does. Sei lá adds indifference, evasion, or comic helplessness. It does not merely report ignorance; it distances the speaker from responsibility for knowing.\n\nTime receives the same treatment. Lá pelas três, around three o'clock, places the hour at a remove from precision. Chego lá pelas oito, I will arrive around eight, promises and hedges in one breath. Lá na frente, further ahead or later on, pushes a matter along a path away from the present. Lá um dia, someday, sends an event to a vague distance. In each case lá loosens the speaker's commitment to exact location in time. The event is real enough to mention and far enough to excuse imprecision [3].\n\nJudgement completes the set. Isso lá é jeito de falar com a mãe? Is that any way to speak to your mother? The lá does not locate the behaviour in space. It expels the behaviour from the speaker's standards. Quem lá sabe, who on earth knows, pushes knowledge away from everyone. Não é lá muito bom, it is not all that good, places quality at a distance from excellence. A rhetorical lá marks the gap between what is presented and what the speaker would accept as near, normal, or good [1].\n\nThe problem is to explain that range without treating each use as a separate idiom. Dictionaries can list spatial, temporal, and expressive senses in a row. The gap in that treatment is architecture: why should over there become I do not know, around three, and is that any way to behave? The question matters for learners, who meet lá as a place word and then hear it in shrugs and reproaches where no place is visible. It also matters for theory, because the path from space to stance is a classic route of semantic change that Portuguese displays in miniature [4].\n\nThe objective of this article is to map lá as a distancing marker organised around the speaker's centre. The contribution is a new framework in which physical distance is the prototype and temporal vagueness, epistemic withdrawal, and evaluative dismissal are extensions of the same gesture. This framework extends deictic theory by showing how a distal adverb becomes a stance device while keeping its spatial core audible [5]. Speakers who say sei lá still feel the push away, even if no map could show where the knowledge went.\n\nThe contrast with cá sharpens the picture. Vem cá, come here, pulls a person toward the speaker's ground, often with affection or authority. Sei cá, in European Portuguese usage, can mean how should I know, with a different flavour of exasperated closeness. Aqui marks the speaker's place, aí a place near the hearer or at middle distance, lá the far zone [1]. Portuguese deictics thus draw a social map before they draw a physical one. Where a thing is placed relative to me is already a comment on how I stand toward it. Lá is the far side of that map, and this article follows speakers as they push events, hours, answers, and behaviours across it.\n\nA classroom scene shows why the map matters. A learner who has memorised lá as over there hears a teacher answer sei lá about a timetable and looks around for a place. The same learner hears lá pelas três and waits for a location that never comes. A parent adds isso lá são horas and the learner hears a question about time where a reproach was intended. None of these misunderstandings is a vocabulary failure in the simple sense. The word is known; its geometry is not. Teaching the distancing schema converts three surprises into one recognition [3].\n\nThe verb phrases around lá also deserve notice. Ir lá, to go there, can be an errand or a threat depending on context: vou lá resolver isso, I will go there and sort it out, promises intervention at a distance. Ficar lá, to stay there, can exclude. Chegar lá, to get there, can mean to succeed: um dia eu chego lá, someday I will make it. Even success is pictured as arrival at a far place. The spatial prototype keeps generating metaphors because Portuguese speakers keep living by it [2].\n\nThere is also tenderness in the far point. Lá em casa, back home over there, can ache with homesickness when spoken by somebody far from home. Lá no fundo, deep down, locates a feeling at an interior distance: lá no fundo, ela sabia, deep down, she knew. The heart is pictured as a place with a far interior, and truth lives there. Distance, in other words, is not always rejection. It can mark depth, memory, and the places that matter precisely because they are not here [5].\n\nOne more everyday formula frames the whole inquiry. E lá se foi, and there it went, mourns or shrugs at something departed: e lá se foi o verão, there went the summer; e lá se foi o salário, there went the salary. The event is placed in a far zone from which it will not return to the centre. Regret, resignation, and humour share the sentence because all three begin by acknowledging distance. What is gone is lá, and the speaker remains aqui, measuring the gap. That measurement, repeated across space, time, knowledge, and judgement, is the subject of the pages that follow [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Reference grammars place lá among adverbs of place, in a deictic system with aqui, aí, ali, and cá. Cunha and Cintra describe the spatial values and note expressive uses in which lá reinforces distance, vagueness, or emphasis [1]. Castilho's description of Brazilian Portuguese treats adverbs as organisers of the scene relative to participants, not as mere labels for coordinates [2]. Perini cautions that small invariable words often carry discourse functions that their dictionary category hides, and that tests of omission and substitution reveal those functions [3]. Those observations set the task: keep the spatial prototype, and explain the expressive extensions by rule rather than by list.\n\nDeixis theory supplies the centre. Deictic expressions are interpreted relative to a ground, typically the speaker at the moment of speech, from which near and far are computed [5]. Aqui is near the ground, lá is away from it. Cognitive grammar describes such grounding as part of how a scene is construed: the same event can be presented as close to the conceptualiser or remote from them [5]. Lá chooses remoteness. When the scene is physical, remoteness is metres. When the scene is temporal, remoteness is vagueness or futurity. When the scene is epistemic, remoteness is not knowing. When the scene is evaluative, remoteness is disapproval. The dimension changes; the geometry of centre and distance remains.\n\nSemantic change research predicts this direction of travel. Sweetser shows how vocabulary of physical perception and space extends to mental and social domains through metaphorical mapping [6]. Traugott and Dasher describe subjectification, in which meanings shift from describing the external situation to expressing the speaker's attitude [4]. Lá follows both paths. Space maps onto knowledge, as in sei lá, and onto evaluation, as in isso lá é jeito. At the same time, the adverb's centre of gravity moves from the located object to the locating speaker. What matters is less where the thing is than how far the speaker stands from it.\n\nConstruction grammar explains why certain lá phrases feel like units. Sei lá, lá vem ele, lá pelas três, and isso lá é jeito are recurrent pairings of form and stance that speakers store as chunks [7]. Each chunk specialises the distancing schema. Sei lá specialises it for ignorance and indifference. Lá vem plus a person specialises it for warned arrival. Lá pelas plus an hour specialises it for approximate time. Isso lá é plus a noun specialises it for rhetorical dismissal. The schema is shared; the chunks carry the social instructions. Diessel's network view captures that organisation, with a schematic node above entrenched specific patterns [8].\n\nThe contrast set matters as much as the centre. Aqui can claim intimacy or insistence: fica aqui comigo, stay here with me. Aí can hand responsibility to the hearer: isso é com você aí, that is your department there. Cá pulls toward the speaker in vem cá and anda cá. Lá pushes away. A speaker choosing among these forms is choosing a stance geometry. Even in purely spatial uses, the choice can comment: ele mora lá longe, he lives way over there, can explain absence, excuse infrequent visits, or mark social distance between neighbourhoods. Space in Portuguese is rarely only space [2].\n\nNegation and rhetorical questions give lá a special edge. Isso lá é verdade? Is that supposed to be true? The question expects the answer no, and lá widens the gap between claim and credibility. Não sei lá o quê, I do not know what over there, dismisses a topic as unworthy of naming precisely. Quem lá estava, who was even there, shrinks the importance of whoever was present. In such uses lá approaches a particle of dismissal, almost detached from place. Almost is the key word. The push away is still felt, which is why the dismissal stings: the thing dismissed is not refuted, it is relocated to a zone beneath attention [4].\n\nProsody cooperates with grammar. Sei lá with a shrug and falling pitch resigns; sei lá with rising pitch can tease, inviting the hearer to guess. Lá vem ele said slowly warns; said brightly, it can welcome a beloved arrival with mock dread. The stance is therefore negotiated in delivery, but the distancing schema constrains the negotiation. Lá cannot easily mark eager closeness. A speaker who wants embrace chooses cá, aqui, or no adverb at all. That constraint is evidence that the spatial core still governs the expressive extensions [5].\n\nThe interior use, lá no fundo, refines the theory. If lá only pushed away in disapproval, deep-down truth would be a counterexample. Instead, the schema predicts it: what is far from the surface centre can be more authentic, because the surface is where performance happens. Lá no fundo eu queria ficar, deep down I wanted to stay, distances the true desire from the spoken decision. The geometry is vertical and inward rather than horizontal and outward, yet distance from the presented self remains the organising idea. Subjectification here becomes introspection [4].\n\nComparative Romance hints support the pathway. Spanish allá and ahí organise distance with their own expressive extensions, and French là appears in formulas of emphasis and dismissal that go beyond location. The details differ, and comparison must not flatten them. Still, distal forms becoming stance markers is a recurrent Romance story. Portuguese sei lá is a particularly compact chapter of that story, because the verb of knowing and the adverb of distance fuse into a shrug that needs no further grammar [6].\n\nIntensifying and minimising uses complete the theoretical picture. Não é lá muito bom minimises quality by placing it far from excellence. Lá muito would be odd alone, yet inside negation the distance reading is clear. É lá comigo, that is with me over there, can claim responsibility in European usage while keeping a playful remove. Each formula bends the schema without breaking it. A theory that predicts bending without breaking is preferable to a list that records each bend as a new fact [7].\n\nGesture studies, invoked cautiously, reinforce the account. Speakers point, shrug, wave away, and turn palms outward while using distal forms, and hearers read those movements as part of the message. Sei lá with a shrug is a multimodal formula; isso lá é jeito with a headshake doubles the expulsion. The grammar did not invent the gesture, and the gesture does not replace the grammar. They converge because both organise the same centre-and-distance geometry. A full account of lá in interaction would record hands as well as words [8].\n\nChild language again supplies a prediction. Spatial lá is learned early, in games of hiding, fetching, and pointing. Temporal hedging and evaluative dismissal arrive with schooling and family reproach. Sei lá may arrive earlier than expected, because children discover its evasive power quickly when questioned. That possible order, space first and stance later with an early shrug, mirrors the semantic pathway proposed here. Corpus work with family interaction could test it directly [2]."
+    },
+    {
+      "title": "Method",
+      "text": "The method compares lá with its deictic neighbours in controlled minimal sets. Scenes were built in four domains: physical location, arrival and warning, time approximation, and knowledge or evaluation [1]. Each scene was tested with lá, with aqui or aí or cá where grammatical, and with no adverb. Judgements concerned location, precision, responsibility, and approval. Constructed examples were checked against grammatical descriptions so that expressive uses were tested against the spatial baseline rather than floating free of it [3].\n\nThe procedure followed explicit steps. First, candidate formulas were selected from everyday speech: sei lá, lá vem ele, lá pelas três, lá na frente, isso lá é jeito, quem lá sabe, and não é lá muito bom. Second, omission tests removed lá to see what stance disappeared. Third, substitution tests replaced lá with aqui, aí, or cá to see how the geometry changed. Fourth, paraphrase tests used longe de mim, fora do meu alcance, mais ou menos, and longe do aceitável as candidate glosses. Fifth, the data were compared across domains to check whether one distancing schema predicted all four. Inclusion criteria required that a distance paraphrase be available; exclusion criteria removed purely locative uses from the expressive count while keeping them as the prototype [2].\n\nSource material combined reference grammars with deictic, cognitive, and semantic change theory [5][6][4]. The analysis compared those sources rather than letting any one decide alone. Grammars supplied the inventory of forms. Deixis theory supplied the centre. Semantic change theory supplied the predicted direction from space to stance. Construction grammar supplied the chunking of formulas. The protocol is therefore a review of inherited categories and a test of whether a single schema organises them.\n\nCoding distinguished four kinds of distance. Spatial distance measured removal from the speaker's place. Temporal distance measured vagueness or futurity relative to now. Epistemic distance measured removal from the speaker's knowledge or responsibility. Evaluative distance measured removal from the speaker's standards. Each example received a primary code and, where needed, a secondary code, because lá vem ele is spatial in form and evaluative in force. That double coding is not a weakness. It records exactly the layering that a prototype-and-extension model predicts [8].\n\nRegister and variety were noted. Sei lá is at home in informal Brazilian speech and can sound evasive in formal settings, where não sei or desconheço is safer. Lá vem ele belongs to family and neighbourhood talk. Isso lá é jeito carries a reproachful, often parental voice. European Portuguese shares the spatial system and many expressive uses, with its own preferences in formulas such as sei lá eu. The network claim does not depend on one variety; it depends on distance from a centre organising the uses, which holds across varieties [1].\n\nNo corpus frequencies are claimed. The contribution is a map with diagnostics and predictions that corpus work can later quantify: which formulas are most frequent, in which registers, and with what prosody. A map must precede a traffic count. Invented numbers would only disguise the absence of that count [4].\n\nWorked examples were checked in both directions. Starting from form, each lá formula was paraphrased by a distance gloss and judged for loss. Starting from meaning, scenes of ignorance, warning, hedging, and dismissal were expressed with and without lá to see what the adverb added. The two directions converge when the schema is real. If lá only decorated sentences, removal would change nothing systematic. Removal changed stance in every domain, which is the result the method was designed to detect [3].\n\nAmbiguous cases were kept visible. Lá vem a noiva can be announcement, warning, or tenderness; coding recorded arrival as primary and evaluation as secondary rather than forcing a single label. Sei lá can be ignorance, evasion, or teasing; coding recorded epistemic distance and left the social job to context. That restraint matters. A schema account should explain why ambiguity clusters where it does, not pretend ambiguity away. The clusters fall exactly where distance can be read in two domains at once [8].\n\nNegative evidence marked the boundary. Sei aqui cannot mean I do not know, because aqui claims the speaker's ground. Isso aqui é jeito can praise or present, but it cannot dismiss in the same way, because nearness endorses. Chego aqui pelas três is spatial nonsense in the hedging sense. Each failure follows from geometry: the wrong point on the compass gives the wrong stance. Negative evidence is the compass needle swinging away from impossible readings [5].\n\nTranscription choices were also considered, because lá formulas live in speech. Intonation was described in words rather than measured, which limits claims about prosody to qualitative contrasts: falling resignation against rising teasing, slow warning against bright mock alarm. Those contrasts are robust enough for the constructional map and modest enough for the evidence. A future study with recorded data could measure pitch and duration across the four domains and test whether evaluative lá carries a distinctive contour [8].\n\nOne more safeguard concerned translation. English glosses were written after the Portuguese analysis, never before it, so that English categories could not dictate the domains. Where English splits, as with over there, around, who knows, and is that any way, the split was treated as a fact about English. Where English converges, as with let it go beside deixa para lá in the neighbouring verb system, the convergence was noted as a hint. That order of operations keeps the Portuguese geometry in charge of its own description [3]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result is that omission removes stance while preserving the core event. Ele vem reports an arrival; lá vem ele warns about it. Não sei reports ignorance; sei lá shrugs at it. Pelas três approximates an hour; lá pelas três loosens the approximation further and excuses delay in advance. Isso é jeito de falar asks about manner; isso lá é jeito de falar condemns the manner before any answer. In each pair the facts survive and the speaker's position changes. That pattern identifies lá, in its expressive uses, as a stance marker built on a spatial prototype [4]. The finding shows that distance is being measured from the speaker, not from a map.\n\nThe second result concerns substitution. Replacing lá with aqui reverses the geometry and often the social meaning. Vem aqui summons; lá vem ele observes from a distance. Fica aqui acolhe, stay here and be welcomed; fica lá, stay over there, can exclude. Sei aqui is not an ignorance formula at all, which shows that sei lá is an entrenched chunk rather than a free combination [8]. Aí occupies the middle: ele está aí can place a person near the hearer or vaguely around, and e aí greets by pointing at the hearer's zone. The system is a small social compass, and lá is its far point.\n\nThe third result is the temporal pattern. Lá pelas três, lá pelas oito, lá para o fim do mês, and lá um dia all convert time into distance. Precision decreases as lá is added, and responsibility decreases with it. A speaker who promises chego às três can be late at three fifteen. A speaker who promises chego lá pelas três has built the excuse into the promise. Hearers understand the hedge and may accept or challenge it. The construction thus negotiates accountability through spatial metaphor: the hour is over there, so do not hold me to the minute [6].\n\nThe fourth result is epistemic. Sei lá does three jobs that não sei does not. It can confess genuine ignorance with indifference, as when a teenager answers where a sibling went. It can evade, when the speaker knows but will not say. It can tease, when the answer is obvious and the shrug invites play. Context and prosody select among the jobs, but all three push the answer away from the speaker's ground. Quem lá sabe generalises the push to everyone. Vai saber, go figure, is a cousin formula with the same gesture: knowledge is somewhere else, not here [2].\n\nThe fifth result is evaluative. Isso lá é jeito, isso lá é verdade, and não é lá muito bom place behaviour, claims, and quality at a distance from the speaker's standards. The rhetorical question form is especially strong because it pretends to ask while the lá has already answered. A parent who says isso lá são horas de chegar, is that any time to arrive, is not requesting information about clocks. The hour is expelled from the zone of acceptable hours. Dismissal by relocation is efficient because it avoids argument. The thing is not debated; it is put over there, where serious things are not [4].\n\nThe sixth result concerns arrival warnings and affection. Lá vem ele can dread a bore, fear a boss, or welcome a grandfather with mock alarm. Lá vem a noiva, here comes the bride, can be tender in a family that teases what it loves. The constant is not hostility but stepped-back observation: the speaker positions the arrival as a spectacle approaching from afar, even when the distance is a few steps. That theatrical framing explains the formula's humour. Intimacy is performed by pretending distance, which only works when real closeness is secure [5].\n\nThe seventh result involves lá longe and social geography. Ele mora lá longe can excuse absence from family events. Aquela gente lá de cima, those people up there, can mark class or regional distance. Lá no interior, out in the interior, can honour roots or patronise them depending on the speaker. Spatial lá thus carries social cartography: centre and periphery, capital and interior, us here and them there. The expressive uses grow from soil that was never purely geometric. Distance in Portuguese has always had a social shadow [2].\n\nTable 1 summarises the four domains of distance with examples and paraphrases. Table 2 summarises the contrast with aqui, aí, and cá. Together they show a system in which one far-point adverb serves space, time, knowledge, and judgement. The tables also give learners a procedure: ask from what centre the thing is being distanced, and the translation usually follows. Over there, around, who knows, and is that any way are English outcomes of one Portuguese gesture [4].\n\nA final observation concerns digital speech. Sei lá thrives in messages, where a shrug must be typed. Lá vem ele announces a colleague joining a call or a relative entering a group chat. Lá pelas três schedules loosely in the medium that made exact timestamps unavoidable. The formulas adapt because the need they serve, managing distance and accountability, survives every medium. A syllable that once pointed across a valley now points across a chat window, and the push away is still understood.\n\nFamily speech is the natural home of evaluative lá. Isso lá é jeito de responder, isso lá são horas, quem lá te ensinou isso: the reproach formula passes from grandparents to parents to older siblings. Its force comes from relocation. The behaviour is not argued with; it is placed outside the house of acceptable conduct, even when spoken inside the house. Children learn the geometry early. To be sent lá, in language, is to feel the centre withdraw. Few lessons in pragmatics are taught so economically or remembered so long [1].\n\nWorkplace hedging shows the temporal branch under pressure. Entrego lá pelo fim da tarde, I will deliver around late afternoon, can be honest uncertainty or strategic vagueness. Managers learn to hear the lá and ask for a firmer hour. Colleagues who always answer lá pelas tantas, around such-and-such a time, acquire a reputation built partly by an adverb. The reputation is not unfair. Repeated distancing from precision is a pattern of accountability, and hearers keep score. Grammar supplies the hedge; biography supplies the verdict [2].\n\nHumour exploits the epistemic branch. Sei lá, pergunta para o gato, I do not know, ask the cat, pushes knowledge to an absurd address. Sei lá eu, how should I know, adds the pronoun for exasperation. Comedians stretch sei lá into a philosophy of cheerful ignorance, and audiences recognise themselves. The joke works because everyone has stood at the centre, been asked for what was not there, and pointed over there instead. Laughter is the sound of a shared geometry recognised [6].\n\nSong and story give lá its lyrical register. Lá longe, far away, opens horizons in Brazilian song; lá no sertão, out in the backlands, names a geography of memory and hardship; um lugar lá, a place over there, can hold a whole imagined life. Narrative lá places the reader at a distance from the scene and then invites longing across that distance. The same adverb that dismisses behaviour in a kitchen can consecrate a landscape in a song. Register selects the emotion; geometry supplies the stage [7].\n\nA final result concerns politeness. Sei lá can soften a refusal to answer, sparing the questioner a blunt não sei and sparing the speaker a lie. Lá pelas três can soften a promise that might otherwise be broken. Isso lá é jeito is impolite by design, yet its indirectness, condemning by relocation rather than by naming a fault, can be gentler than a direct accusation. Politeness and impoliteness both use distance; they differ in whether distance protects the hearer or expels the act. Portuguese speakers calibrate that difference with tone, relationship, and timing [4].\n\nRegional colour adds a final layer. In parts of Brazil, lá ele and related joking formulas play with distance and teasing in ways that outsiders misread. In Portugal, lá está, there it is or exactly, can agree by pointing at a shared conclusion as if it stood over there, visible to both. Lá isso é verdade, that much is true, concedes a point while keeping the rest at arm's length. Each regional formula bends the compass to local humour and politeness. The bending is recognisable because the compass is shared [1].\n\nThe contrast with ali deserves a sentence. Ali often marks a specific visible spot at middle distance: senta ali, sit there. Lá is vaguer and farther: senta lá, sit over there, can dismiss as much as direct. Specificity belongs to ali; stance belongs more readily to lá. That division of labour explains why expressive extensions chose lá rather than ali. Vagueness is a resource when the point is not location but removal. A precise far point would still be a place; lá offers a direction away from the centre, which is exactly what shrugs and reproaches need [5]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Four domains, one gesture: that is the finding in brief. The objective set at the start, to organise spatial, temporal, epistemic, and evaluative uses around a speaker centre, survives the tests applied in the method. Omission removed stance, substitution reversed geometry, and distance paraphrases held across domains. The results therefore support a distancing schema rather than a list of idioms, with sei lá, lá vem ele, lá pelas três, and isso lá é jeito as its clearest witnesses.\n\nFor theory, lá is subjectification in miniature. A word for over there becomes a word for not my knowledge, not my precision, and not my standard, while keeping the push away audible. For description, the deictic system emerges as a social compass rather than a set of coordinates. For teaching, the centre question gives learners a portable rule. Ask what the speaker is distancing, and sei lá, lá vem ele, lá pelas três, and isso lá é jeito stop being four idioms and become one intelligible habit.\n\nPortuguese could manage without expressive lá. It could say não sei, ele vem, pelas três, and isso não é jeito, and be understood. What would vanish is the geometry of stance: the shrug inside the answer, the warning inside the arrival, the excuse inside the hour, the expulsion inside the question. Lá keeps that geometry in one syllable. It lets speakers locate things and, in the same breath, locate themselves in relation to things. Few adverbs do so much social work while pointing so simply away.\n\nFuture work can count what this map predicts. Corpus studies could measure the frequency of sei lá across registers and ages, the prosody of lá vem formulas, and the spread of temporal hedging in messages. Experimental work could test whether hearers judge lá pelas três as a weaker promise than pelas três and isso lá é jeito as stronger condemnation than isso não é jeito. Each study would extend the framework by weighting its domains. The map comes first; the measurements follow.\n\nThe four domains can be carried in one image. A speaker stands at a centre and points away: away in space to a far place, away in time to a vague hour, away in knowledge to an answer not held, away in judgement to behaviour not accepted. Lá is the pointing. Sei lá, lá vem ele, lá pelas três, and isso lá é jeito are four directions of the same arm. Once the image is seen, the formulas stop competing for memory and start explaining one another.\n\nFor learners, the practical rule is to ask what centre is being defended. If the centre is place, translate over there. If the centre is the clock, translate around. If the centre is knowledge, translate who knows or I have no idea. If the centre is standards, translate is that any way. The Portuguese form stays constant because the gesture stays constant. English varies because it names the domain instead of the gesture.\n\nLá therefore reveals a habit of mind as much as a point of grammar. Portuguese speakers manage closeness and distance constantly: pulling loved ones cá, handing matters aí, keeping ground aqui, and pushing the far, the vague, the unknown, and the unacceptable lá. To hear that compass is to hear social life being mapped in real time. One small adverb, pointed away, tells us where the speaker stands.\n\nA closing example gathers the domains in one kitchen. A grandmother looks at the clock and says lá pelas seis ele chega, around six he will arrive, hedging the hour. The grandson enters late and she says lá vem ele, here he comes, warning and welcoming at once. Asked where he was, he answers sei lá, pushing the answer away. She replies isso lá são horas, is that any time, expelling the lateness from acceptable conduct. Four uses of lá in one minute, and nobody in the kitchen feels a change of word. They feel a centre being defended, teased, and restored. That is the phenomenon this article has mapped, and it is why one small adverb deserves a whole study.\n\nE lá se foi can therefore close the argument as it closes so many conversations. What departs, what is unknown, what is late, and what is unacceptable are all sent to the same far side of the compass. The speaker stays at the centre and points. Portuguese trusts that pointing to carry feeling, and hearers trust it too. Sei lá is never only about knowledge, lá vem ele never only about arrival, and isso lá é jeito never only about manner. Each is a small act of placement, and placement is stance. That placement is available to every speaker, in every kitchen, station, classroom, and chat window where Portuguese is spoken, and it costs exactly one syllable each time it is used well. Hearing that syllable clearly is hearing Portuguese think about distance, responsibility, and care all at once."
+    }
+  ],
+  "slug": "sei-la-la-vem-ele-deictic-distancing-stance-portuguese",
+  "tables": [
+    {
+      "caption": "Table 1. Four domains of distance marked by lá.",
+      "rows": [
+        [
+          "Domain",
+          "Example",
+          "Distance paraphrase",
+          "Stance effect"
+        ],
+        [
+          "Spatial",
+          "Ele mora lá longe",
+          "Far from my place",
+          "Absence explained"
+        ],
+        [
+          "Temporal",
+          "Chego lá pelas três",
+          "Far from exact time",
+          "Promise hedged"
+        ],
+        [
+          "Epistemic",
+          "Sei lá",
+          "Far from my knowledge",
+          "Responsibility shrugged off"
+        ],
+        [
+          "Evaluative",
+          "Isso lá é jeito?",
+          "Far from my standards",
+          "Behaviour dismissed"
+        ],
+        [
+          "Arrival",
+          "Lá vem ele",
+          "Approaching from afar",
+          "Warning or mock dread"
+        ]
+      ],
+      "source": "Author's minimal-pair analysis described in Method."
+    },
+    {
+      "caption": "Table 2. The deictic compass: aqui, aí, cá, and lá.",
+      "rows": [
+        [
+          "Form",
+          "Geometry",
+          "Example",
+          "Social flavour"
+        ],
+        [
+          "aqui",
+          "At the speaker's ground",
+          "Fica aqui comigo",
+          "Welcome or insistence"
+        ],
+        [
+          "aí",
+          "Near the hearer or middle zone",
+          "Isso é com você aí",
+          "Responsibility handed over"
+        ],
+        [
+          "cá",
+          "Toward the speaker",
+          "Vem cá",
+          "Affectionate summons"
+        ],
+        [
+          "lá",
+          "Away from the speaker",
+          "Sei lá",
+          "Shrug, warning, dismissal"
+        ]
+      ],
+      "source": "Author's substitution tests described in Method."
+    }
+  ],
+  "title": "Sei Lá, Lá Vem Ele: Deictic Distancing and Stance in Portuguese"
+}

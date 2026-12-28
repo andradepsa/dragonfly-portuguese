@@ -1,77 +1,45 @@
 {
   "approved": [
     {
-      "slug": "elevator-braille-button-labels-portuguese-terminology",
-      "title": "Braille Button Labels in Portuguese Elevators: Terminology Touch Must Read Correctly",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:49:00Z",
-      "published_long": "21 December 2026, 17:49 UTC (GMT)",
-      "abstract": "This article examines Braille button label terminology in Portuguese elevators, a problem situated in apartment blocks, hospitals and public buildings. Its objective is to explain how blind residents, lift technicians, building managers and translators can handle the Braille label plate beside each elevator button so that one tension does not decide outcomes by default: a label placed for compliance can still mislead the finger that trusts it. The method combines critical review of the literature with analysis of named cases, including 'piso térreo', 'botão de alarme' and 'abrir portas'. Evidence from the cases shows that labels sit beside buttons at a consistent reachable height and that floor symbols follow one published convention per building. The findings also reveal a recurring failure in which Braille dots are flattened by cleaning until numbers become guesswork. A new framework is proposed in which alarm and door controls receive tactile labels first, while blind users test plates after installation and after renovation. The conclusion therefore contributes an original and testable account for blind residents, lift technicians, building managers and translators, linking 'fechar portas' and 'subsolo' to graded scrutiny, public criteria and dated revision.",
-      "keywords": [
-        "Braille labels",
-        "elevators",
-        "Portuguese terminology",
-        "accessibility",
-        "tactile signage"
-      ],
-      "code": "LyEB7nr821he"
-    },
-    {
-      "slug": "elevator-inspection-certificate-wording-portuguese-buildings",
-      "title": "The Lift Certificate on the Wall: Inspection Wording and Trust in Portuguese Buildings",
+      "slug": "menas-menos-invariable-quantifier-gender-hypercorrection-portuguese",
+      "title": "Menas or Menos: Gender Hypercorrection and the Invariable Quantifier in Portuguese",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:00:00Z",
-      "published_long": "21 December 2026, 17:00 UTC (GMT)",
-      "abstract": "This article examines the elevator inspection certificate as a Portuguese everyday genre whose wording decides whether residents board a lift they cannot themselves verify. The objective is to explain how such a short text distributes duty, time, trust and blame among building manager, lift technician and residents. The method compares situated examples, including “Inspeção válida até março” (inspection valid until March), across the residential tower lobby and the channels through which residents, visitors and delivery workers actually receive them. Results show that a dated official formula transfers technical judgement into a visible public promise, so clarity depends on sequence, deadline and named responsibility rather than on politeness alone. The characteristic breakdown is an expired sticker read as decoration rather than prohibition, and it is predictable from the wording before any individual error occurs. The conclusion recommends a concrete revision: place the expiry date, responsible firm and stop-use instruction in one visual block. That change protects residents, visitors and delivery workers, reduces disputes about whether residents board a lift they cannot themselves verify, and treats the elevator inspection certificate as public communication worthy of the same care as longer official documents. A novel contribution is a reader-condition test: wording passes only when it works for a hurried, distracted or worried reader, not merely for its author.",
+      "published_at": "2026-12-27T03:07:06Z",
+      "published_long": "27 December 2026, 03:07 UTC (GMT)",
+      "abstract": "The objective of this study is to explain why menas appears beside feminine nouns although standard Portuguese requires invariable menos. The method codes seventy-two constructed diagnostic frames with feminine, masculine and uncountable nouns. Frames vary syntactic function, distance from the noun and the presence of agreeing adjectives nearby. The analysis compares quantifier, adverb and comparative uses of menos. Results show that menas is a systematic hypercorrection, not a random spelling slip. Speakers extend the dominant feminine ending pattern to a word that standard grammar keeps invariable. The pressure is strongest when menos stands directly before a feminine plural noun. It weakens when menos modifies a verb, an adjective or a whole comparison. The conclusion is that correction should teach invariability as a category property. Shaming the form misses its grammatical logic and its social meaning. A category-based rule contributes to fairer teaching, editing and assessment. It also clarifies how agreement pressure can create nonstandard regularity.",
       "keywords": [
-        "elevator inspection certificate",
-        "Portuguese everyday genres",
-        "public communication",
-        "genre analysis",
-        "reader conditions"
+        "menas and menos",
+        "hypercorrection",
+        "Portuguese agreement",
+        "invariable quantifier",
+        "linguistic prejudice",
+        "gender morphology"
       ],
-      "code": "WSZKGjZgdYtn"
-    },
-    {
-      "slug": "ellipsis-cohesion-recoverable-omission-brazilian-portuguese",
-      "title": "What the Sentence Leaves Out: Ellipsis as Cohesion in Brazilian Portuguese",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T10:05:29Z",
-      "published_long": "21 December 2026, 10:05 UTC (GMT)",
-      "abstract": "This article studies ellipsis as a cohesive device across clauses and turns in Brazilian Portuguese. Its objective is to explain how omitted subjects, verbs and objects remain recoverable and bind texts together. The method is a close analysis of ten composite examples drawn from family dialogue, news headlines, recipes and manuals and school summaries. Each example is tested against six notions: subject ellipsis, verb phrase ellipsis, gapping in coordination, object omission, recoverability condition and ellipsis versus fragment. The result shows that ellipsis is cohesion by controlled omission, and its success depends on how uniquely the missing material can be recovered. Evidence from minimal contrasts indicates that surface form alone rarely settles interpretation. Readers instead combine grammatical cues with genre expectations, shared knowledge and the practical purpose of the text. Five recurrent misconceptions are identified and corrected with counterexamples. The conclusion is that teaching ellipsis and cohesion works best through diagnosis of real contrasts. Memorised labels help only after learners can say what changes when one form replaces another. This contribution is novel in joining grammatical description to decisions writers actually face. It therefore extends classroom grammar toward reading, revision and public writing.",
-      "keywords": [
-        "ellipsis",
-        "cohesion",
-        "omission",
-        "recoverability",
-        "Brazilian Portuguese"
-      ],
-      "code": "ZxmcWSNQq8M5"
+      "code": "N7RORirG3gZi"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "defective-verbs-falir-abolir-present-paradigm-gap-portuguese.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)",
+        "theme already published or too similar to published 'falir-and-the-defective-verb-that-refuses-several-forms' title 'Falir and the defective verb that refuses several forms' (title word overlap 43%/25%, must be under 40%; shared words: ['defective', 'falir', 'forms']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: defective-verbs-falir-abolir-present-paradigm-gap-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n2. theme already published or too similar to published 'falir-and-the-defective-verb-that-refuses-several-forms' title 'Falir and the defective verb that refuses several forms' (title word overlap 43%/25%, must be under 40%; shared words: ['defective', 'falir', 'forms']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 125094,
+  "batch_inbox_bytes": 90651,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-LyEB7nr821he",
-    "Dragonfly-WSZKGjZgdYtn",
-    "Dragonfly-ZxmcWSNQq8M5"
+    "Dragonfly-N7RORirG3gZi"
   ]
 }

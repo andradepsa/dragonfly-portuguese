@@ -1,97 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "electroglottography-contact-quotient-portuguese-phonation",
-      "title": "Watching the Glottis Close: Electroglottographic Contact in Portuguese",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:19:00Z",
-      "published_long": "21 December 2026, 12:19 UTC (GMT)",
-      "abstract": "The objective of this study is to clarify the proportion of each glottal cycle during which the vocal folds touch in Portuguese spoken language. The method combines a critical examination of documented evidence with a fully specified experimental design. Composite examples such as modal, breathy and creaky productions of the same clauses anchor the discussion in routine words. The core contrast examined here is modal phonation against breathy and creaky registers at prosodic unit edges. Evidence from preceding work suggests that creaky tokens will exhibit long closed phases while breathy tokens barely reach full contact. The design therefore metrics contact quotient, closing-peak sharpness and fundamental frequency from the EGG signal and closing-peak sharpness and fundamental frequency from the EGG signal under controlled contexts. A major confounding factor, namely that electrode placement and neck tissue change signal amplitude between voices, is treated as a quantity rather than ignored. The inference is that rigorous quantification can distinct grammatical profile from performance noise. This contribution supplies a novel and reproducible scheme whose usefulness extends to vocal quality pedagogy for singers and actors learning register governance.",
-      "keywords": [
-        "electroglottography",
-        "contact",
-        "quotient",
-        "Portuguese phonetics",
-        "experimental design"
-      ],
-      "code": "ddIVObW8Wb48"
-    },
-    {
-      "slug": "mirandese-official-recognition-intergenerational-transmission-miranda-douro-portugal",
-      "title": "Official Recognition without Transmission: Mirandese Survival in Miranda do Douro, Portugal",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T02:33:29Z",
-      "published_long": "27 December 2026, 02:33 UTC (GMT)",
-      "abstract": "The objective of this study is to explain why Mirandese, an Astur-Leonese language of northeastern Portugal, gained official recognition while intergenerational transmission continued to weaken. The approach is an analytical synthesis of sociolinguistic surveys, legal and orthographic milestones, historical linguistics and recent prosodic research, combined with scenario calculations for speaker decline and school exposure. The evidence shows a paradox: Law 7/99 and the 1999 orthographic convention raised prestige and enabled teaching, yet the most recent survey counts only about 3500 people who know Mirandese and far fewer regular users, concentrated among older speakers. Results indicate that recognition changed attitudes faster than daily language choice, because Portuguese dominates schooling, media, administration and labour markets while Mirandese remains optional, local and weakly supplied with teachers and materials. Demographic scenarios show that even strong school enrolment cannot replace home transmission unless children use the language with peers and parents. The conclusion is that Mirandese contributes a testable model of minority-language policy in which legal status is necessary, prestige is insufficient, and survival depends on converting symbolic recognition into ordinary intergenerational use.",
-      "keywords": [
-        "Mirandese",
-        "language revitalisation",
-        "intergenerational transmission",
-        "official recognition",
-        "Astur-Leonese",
-        "Miranda do Douro"
-      ],
-      "code": "jh7Ch8iFujsP"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "electropalatography-palatal-contact-lh-nh-portuguese.json",
-      "reasons": [
-        "theme already published or too similar to published 'palatal-sonorants-lh-nh-brazilian-portuguese-digraphs' title 'Filho, Banho, Manhã: LH and NH Palatal Sonorants in Brazilian Portuguese' (title word overlap 50%/31%, must be under 40%; shared words: ['lh', 'nh', 'palatal', 'portuguese']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: electropalatography-palatal-contact-lh-nh-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'palatal-sonorants-lh-nh-brazilian-portuguese-digraphs' title 'Filho, Banho, Manhã: LH and NH Palatal Sonorants in Brazilian Portuguese' (title word overlap 50%/31%, must be under 40%; shared words: ['lh', 'nh', 'palatal', 'portuguese']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "eles-vague-other-conspiracy-posts-portuguese.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: eles-vague-other-conspiracy-posts-portuguese | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "eletricista-portuguese-home-repair-diagnosis-talk.json",
-      "reasons": [
-        "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "abstract too similar to published 'argentine-spanish-portuguese-foz-taxi-drivers' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: eletricista-portuguese-home-repair-diagnosis-talk | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'argentine-spanish-portuguese-foz-taxi-drivers' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "portuguese-semantics-enunciation-museums-methods-and-evidence-596.json",
-      "reasons": [
-        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'portuguese-accentuation-argumentation-rural-communities-methods-and-evidence-69' title 'Accentuation and Argumentation in Rural Communities: Methods And Evidence' (title word overlap 40%/22%, must be under 40%; shared words: ['evidence', 'methods']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'portuguese-accentuation-argumentation-rural-communities-methods-and-evidence-69' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-semantics-enunciation-museums-methods-and-evidence-596 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'portuguese-accentuation-argumentation-rural-communities-methods-and-evidence-69' title 'Accentuation and Argumentation in Rural Communities: Methods And Evidence' (title word overlap 40%/22%, must be under 40%; shared words: ['evidence', 'methods']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'portuguese-accentuation-argumentation-rural-communities-methods-and-evidence-69' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "portuguese-syntax-enunciation-extension-programmes-methods-and-evidence-595.json",
-      "reasons": [
-        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 2, synonym/acronym 1, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'portuguese-accentuation-argumentation-rural-communities-methods-and-evidence-69' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-syntax-enunciation-extension-programmes-methods-and-evidence-595 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 references count on this theme (theme 2, synonym/acronym 1, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'portuguese-accentuation-argumentation-rural-communities-methods-and-evidence-69' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 314949,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-ddIVObW8Wb48",
-    "Dragonfly-jh7Ch8iFujsP"
-  ]
+  "code_check": []
 }

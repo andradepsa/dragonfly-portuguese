@@ -1,64 +1,67 @@
 {
   "approved": [
     {
-      "slug": "enem-essay-prompt-thematic-scope",
-      "title": "Narrowing the Theme Without Closing It: ENEM Essay Prompt Scope",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:03:00Z",
-      "published_long": "21 December 2026, 17:03 UTC (GMT)",
-      "abstract": "This article examines thematic scope in essay prompts in ENEM essay preparation classes, where a broad theme invites memorised essays while an over-narrow one blocks legitimate positions. Its objective is to distinguish a theme with a specified tension and population from a theme naming only a vast social domain and to explain the consequences for learners and teachers. The approach combines literature review, artefact audit and a bounded classroom pilot design centred on mapping theme, tension, population and possible positions. The example “a tecnologia muda a escola” (technology changes the school) anchors the analysis whenever abstraction threatens to drift from practice. Findings from the reviewed evidence show that hidden criteria, not learner effort alone, drive many avoidable errors. The study therefore proposes prompt-alignment checks before drafting as a check on whether scores and corrections mean what institutions claim. Results are interpreted through validity, equity, workload and transfer rather than through score gains alone. The contribution is an original, feasible framework that departments can pilot without exotic technology or extra staffing. In conclusion, treating thematic scope in essay prompts as a design problem contributes to fairer teaching, clearer feedback and more defensible assessment.",
-      "keywords": [
-        "thematic scope in essay prompts",
-        "ENEM and vestibular assessment",
-        "item design",
-        "essay evaluation",
-        "ENEM essay preparation classes"
-      ],
-      "code": "3ziEW0pLDHzD"
-    },
-    {
-      "slug": "enem-essay-repertoire-film-book",
-      "title": "A Film Is Not Evidence by Itself: Sociocultural Repertoire in ENEM Essays",
+      "slug": "enem-intervention-proposal-competency-scoring",
+      "title": "A Proposal With an Agent: Scoring the Intervention Proposal in the ENEM Essay",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:04:00Z",
-      "published_long": "21 December 2026, 17:04 UTC (GMT)",
-      "abstract": "This article examines sociocultural repertoire in argumentative essays in final-year essay workshops, where students cite films and books decoratively without connecting them to the claim. Its objective is to distinguish a reference analysed for a mechanism from a reference dropped as cultural ornament and to explain the consequences for learners and teachers. The approach combines literature review, artefact audit and a bounded classroom pilot design centred on the claim-reference-mechanism triangle exercise. The example “como no filme, a cidade exclui quem chega” (as in the film, the city excludes newcomers) anchors the analysis whenever abstraction threatens to drift from practice. Findings from the reviewed evidence show that hidden criteria, not learner effort alone, drive many avoidable errors. The study therefore proposes rubric lines separating mention from productive use as a check on whether scores and corrections mean what institutions claim. Results are interpreted through validity, equity, workload and transfer rather than through score gains alone. The contribution is an original, feasible framework that departments can pilot without exotic technology or extra staffing. In conclusion, treating sociocultural repertoire in argumentative essays as a design problem contributes to fairer teaching, clearer feedback and more defensible assessment.",
+      "published_at": "2026-12-21T15:00:00Z",
+      "published_long": "21 December 2026, 15:00 UTC (GMT)",
+      "abstract": "The objective of this article is to specify how intervention proposal scoring can serve secondary students drafting conclusions in ENEM essay preparation without overstating what one probe proves The discussion of proposal agent scoring intervention proposal essay keeps Portuguese examples, learner profiles and classroom constraints in the same frame. The method combines item design, standardised administration, error coding and profile interpretation around conclusions coded for agent, action, means and purpose Examples including «o governo deve investir»; «por meio de campanhas nas escolas» show how behaviour at item level changes the teaching decision that follows Results from the assessment literature indicate that vague wishes beside specified interventions, while global scores conceal that pattern The analysis therefore separates accuracy, fluency, knowledge and opportunity to learn before any inference is drawn A central finding is that memorised proposal formulas without feasibility whenever administration, scoring or interpretation rules remain tacit The article contributes a replicable protocol, decision rules and cautions for moderation among teachers In conclusion, intervention proposal scoring is defensible as formative evidence when proposal elements present and coherent is reported with examples and a next step",
       "keywords": [
-        "sociocultural repertoire in argumentative essays",
-        "ENEM and vestibular assessment",
-        "item design",
-        "essay evaluation",
-        "final-year essay workshops"
+        "proposal scoring",
+        "Portuguese literacy",
+        "writing assessment",
+        "formative assessment",
+        "Brazilian education"
       ],
-      "code": "CsIUOvkOob6G"
+      "code": "vfhQkJtR4A4G"
     }
   ],
   "rejected": [
     {
-      "file": "portuguese-voice-reference-community-workshops-language-and-representation-660.json",
+      "file": "enem-excerpt-cuts-source-texts.json",
+      "reasons": [
+        "repeated series theme: title starts with 'where the' like 2 already published in this discipline ['enem-introduction-thesis-placement-first-paragraph', 'orthoepy-rubrica-pudico-gratuito-stress-placement']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: enem-excerpt-cuts-source-texts | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. repeated series theme: title starts with 'where the' like 2 already published in this discipline ['enem-introduction-thesis-placement-first-paragraph', 'orthoepy-rubrica-pudico-gratuito-stress-placement']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-agreement-reference-vocational-training-language-and-representation-661.json",
+      "reasons": [
+        "theme already published or too similar to published 'portuguese-agreement-narrative-vocational-training-assessment-and-feedback-31' title 'Agreement and Narrative in Vocational Training: Assessment And Feedback' (title word overlap 50%/33%, must be under 40%; shared words: ['agreement', 'training', 'vocational']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'portuguese-agreement-narrative-vocational-training-assessment-and-feedback-31' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "abstract too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-agreement-reference-vocational-training-language-and-representation-661 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'portuguese-agreement-narrative-vocational-training-assessment-and-feedback-31' title 'Agreement and Narrative in Vocational Training: Assessment And Feedback' (title word overlap 50%/33%, must be under 40%; shared words: ['agreement', 'training', 'vocational']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'portuguese-agreement-narrative-vocational-training-assessment-and-feedback-31' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. abstract too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-crase-reference-distance-learning-data-and-interpretation-663.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'portuguese-phonology-register-open-courses-data-and-interpretation-143' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-crase-reference-distance-learning-data-and-interpretation-663 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'portuguese-phonology-register-open-courses-data-and-interpretation-143' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-regency-reference-examination-preparation-language-and-representation-662.json",
       "reasons": [
         "abstract too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-voice-reference-community-workshops-language-and-representation-660 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-regency-reference-examination-preparation-language-and-representation-662 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 137822,
+  "batch_inbox_bytes": 236477,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-3ziEW0pLDHzD",
-    "Dragonfly-CsIUOvkOob6G"
+    "Dragonfly-vfhQkJtR4A4G"
   ]
 }

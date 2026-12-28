@@ -1,80 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "enem-item-position-fatigue-language",
-      "title": "Late Items, Tired Readers: Position Effects in ENEM Language Blocks",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:05:00Z",
-      "published_long": "21 December 2026, 17:05 UTC (GMT)",
-      "abstract": "This article examines item position and reader fatigue in ENEM test assembly, where difficult reading items placed late may measure stamina more than comprehension. Its objective is to distinguish difficulty spread across the block from the hardest texts clustered at the end and to explain the consequences for learners and teachers. The approach combines literature review, artefact audit and a bounded classroom pilot design centred on rotating item order in school mock tests. The example “depois de quarenta questões, o texto parece maior” (after forty questions, the text seems longer) anchors the analysis whenever abstraction threatens to drift from practice. Findings from the reviewed evidence show that hidden criteria, not learner effort alone, drive many avoidable errors. The study therefore proposes comparing accuracy by position across rotated forms as a check on whether scores and corrections mean what institutions claim. Results are interpreted through validity, equity, workload and transfer rather than through score gains alone. The contribution is an original, feasible framework that departments can pilot without exotic technology or extra staffing. In conclusion, treating item position and reader fatigue as a design problem contributes to fairer teaching, clearer feedback and more defensible assessment.",
-      "keywords": [
-        "item position and reader fatigue",
-        "ENEM and vestibular assessment",
-        "item design",
-        "essay evaluation",
-        "ENEM test assembly"
-      ],
-      "code": "U9lwoKiJOw0U"
-    },
-    {
-      "slug": "enem-option-length-cues-item-writing",
-      "title": "Longer Options, Easier Guesses: Length Cues in ENEM Language Items",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:00:00Z",
-      "published_long": "21 December 2026, 17:00 UTC (GMT)",
-      "abstract": "This article examines option-length cues in multiple-choice language items in ENEM item-writing workshops, where candidates can sometimes select the key by surface length rather than comprehension. Its objective is to distinguish parallel options of similar length from one conspicuously detailed key among short distractors and to explain the consequences for learners and teachers. The approach combines literature review, artefact audit and a bounded classroom pilot design centred on rewriting four options to matched length and specificity. The example “a alternativa mais longa costuma parecer a mais completa” (the longest alternative usually looks the most complete) anchors the analysis whenever abstraction threatens to drift from practice. Findings from the reviewed evidence show that hidden criteria, not learner effort alone, drive many avoidable errors. The study therefore proposes blind option-only trials that should stay near chance as a check on whether scores and corrections mean what institutions claim. Results are interpreted through validity, equity, workload and transfer rather than through score gains alone. The contribution is an original, feasible framework that departments can pilot without exotic technology or extra staffing. In conclusion, treating option-length cues in multiple-choice language items as a design problem contributes to fairer teaching, clearer feedback and more defensible assessment.",
-      "keywords": [
-        "option-length cues in multiple-choice language items",
-        "ENEM and vestibular assessment",
-        "item design",
-        "essay evaluation",
-        "ENEM item-writing workshops"
-      ],
-      "code": "go8YnOmrTrLu"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "enem-linguistic-variation-items-attitudes.json",
-      "reasons": [
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'enem-item-position-fatigue-language' title 'Late Items, Tired Readers: Position Effects in ENEM Language Blocks' (title word overlap 43%/23%, must be under 40%; shared words: ['enem', 'items', 'language']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: enem-linguistic-variation-items-attitudes | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'enem-item-position-fatigue-language' title 'Late Items, Tired Readers: Position Effects in ENEM Language Blocks' (title word overlap 43%/23%, must be under 40%; shared words: ['enem', 'items', 'language']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "enem-registration-confirmation-message-portuguese-candidates.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 0, synonym/acronym 3, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[6]', '[8]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'bluesky-starter-pack-description-portuguese-communities' (abstract similarity 0.65, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: enem-registration-confirmation-message-portuguese-candidates | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 0, synonym/acronym 3, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[6]', '[8]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'bluesky-starter-pack-description-portuguese-communities' (abstract similarity 0.65, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "transatlantico-and-transformar-and-rival-formations-in-the-lexicon.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: transatlantico-and-transformar-and-rival-formations-in-the-lexicon | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 227916,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-U9lwoKiJOw0U",
-    "Dragonfly-go8YnOmrTrLu"
-  ]
+  "code_check": []
 }

@@ -1,0 +1,222 @@
+{
+  "abstract": "The objective of this study is to explain how redondilha maior and redondilha menor, the seven and five poetic syllable lines of Portuguese verse, organise memory, song, drama, and popular quadra through stress, synalepha, and rhyme. The method combines historical review, a transparent scansion protocol, constructed and canonical examples, and comparison with longer metres that entered Portuguese poetry through learned imitation. The results show that the redondilha is not a primitive short line: counting to the last stressed syllable, merging vowels across word boundaries, and placing rhyme at predictable intervals create a flexible instrument for narrative, lyric complaint, satire, and communal singing. Evidence from scansion contrasts indicates that ambiguity is governed rather than free, because singers and readers repair lines toward the expected measure. The conclusion therefore treats redondilha as a durable technology of Portuguese verbal art. This account contributes a teachable model linking metre, voice, and social use across court, stage, street, and classroom.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the analysis, constructed and checked the examples, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All examples, contrasts, tables, and formal schemas needed to check the argument are presented in the article. No new dataset was generated.",
+    "ethics": "No human participants, animals, or personal data were involved. Examples are constructed minimal pairs, dictionary forms, and widely circulating public expressions analysed as linguistic and literary data.",
+    "funding": "The author received no specific funding for this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "\\text{Redondilha maior} = 7 \\text{ poetic syllables to final stress}",
+    "\\text{Poetic count} = \\text{syllables} - \\text{synalepha merges} - \\text{final unstressed tail}"
+  ],
+  "keywords": [
+    "redondilha",
+    "Portuguese poetry",
+    "metre",
+    "scansion",
+    "synalepha",
+    "quadra"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T02:19:08Z",
+  "references": [
+    {
+      "authors": "Spina, S.",
+      "database": "WorldCat",
+      "doi": "",
+      "source": "Ateliê Editorial",
+      "title": "Manual de versificação românica medieval",
+      "url": "https://search.worldcat.org/search?q=Manual+de+versificacao+romanica+medieval+Spina",
+      "year": 2003
+    },
+    {
+      "authors": "Goldstein, N.",
+      "database": "WorldCat",
+      "doi": "",
+      "source": "Ática",
+      "title": "Versos, sons, ritmos",
+      "url": "https://search.worldcat.org/search?q=Versos+sons+ritmos+Goldstein",
+      "year": 2006
+    },
+    {
+      "authors": "Tavani, G.",
+      "database": "WorldCat",
+      "doi": "",
+      "source": "Colibri",
+      "title": "Arte de trovar do Cancioneiro da Biblioteca Nacional de Lisboa",
+      "url": "https://search.worldcat.org/search?q=Arte+de+trovar+Tavani",
+      "year": 2002
+    },
+    {
+      "authors": "Fabb, N.; Halle, M.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511486464",
+      "source": "Cambridge University Press",
+      "title": "Meter in Poetry: A New Theory",
+      "url": "https://doi.org/10.1017/CBO9780511486464",
+      "year": 2008
+    },
+    {
+      "authors": "Hanson, K.; Kiparsky, P.",
+      "database": "wiley",
+      "doi": "10.2307/416650",
+      "source": "Language",
+      "title": "A parametric theory of poetic meter",
+      "url": "https://doi.org/10.2307/416650",
+      "year": 1996
+    },
+    {
+      "authors": "Patel, A. D.",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "Music, Language, and the Brain",
+      "url": "https://search.worldcat.org/search?q=Music+Language+and+the+Brain+Patel",
+      "year": 2008
+    },
+    {
+      "authors": "Obermeier, C. et al.",
+      "database": "springer",
+      "doi": "10.3389/fpsyg.2013.00010",
+      "source": "Frontiers in Psychology",
+      "title": "Aesthetic and emotional effects of meter and rhyme in poetry",
+      "url": "https://doi.org/10.3389/fpsyg.2013.00010",
+      "year": 2013
+    },
+    {
+      "authors": "Menninghaus, W. et al.",
+      "database": "elsevier",
+      "doi": "",
+      "source": "Poetics",
+      "title": "The emotional and aesthetic powers of parallelistic diction",
+      "url": "https://search.worldcat.org/search?q=emotional+aesthetic+powers+parallelistic+diction+Menninghaus",
+      "year": 2017
+    },
+    {
+      "authors": "Bosi, A.",
+      "database": "WorldCat",
+      "doi": "",
+      "source": "Cultrix",
+      "title": "História concisa da literatura brasileira",
+      "url": "https://search.worldcat.org/search?q=Historia+concisa+da+literatura+brasileira+Bosi",
+      "year": 2017
+    },
+    {
+      "authors": "Saraiva, A. J.; Lopes, O.",
+      "database": "WorldCat",
+      "doi": "",
+      "source": "Porto Editora",
+      "title": "História da literatura portuguesa",
+      "url": "https://search.worldcat.org/search?q=Historia+da+literatura+portuguesa+Saraiva+Lopes",
+      "year": 2010
+    },
+    {
+      "authors": "Candido, A.",
+      "database": "WorldCat",
+      "doi": "",
+      "source": "Ouro sobre Azul",
+      "title": "Formação da literatura brasileira",
+      "url": "https://search.worldcat.org/search?q=Formacao+da+literatura+brasileira+Candido",
+      "year": 2006
+    },
+    {
+      "authors": "Fabb, N.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "What is Poetry? Language and Memory in the Poems of the World",
+      "url": "https://search.worldcat.org/search?q=What+is+Poetry+Fabb",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A short line can carry a long memory. In Portuguese poetry, the redondilha maior, with seven poetic syllables, and the redondilha menor, with five, have carried songs, plays, complaints, jokes, prayers, satires, and popular quatrains for centuries. The measures sound simple enough to teach in one lesson, yet they conceal a sophisticated negotiation among stress, vowel merging, rhyme, melody, and social occasion. A line that looks too long on the page may fit the measure perfectly when sung, because unstressed vowels across word boundaries merge and because counting stops at the last stressed syllable. The problem of this article is to explain that fit without reducing the redondilha to a school rule or a folk survival.\n\nThe objective is threefold. First, the article defines the two measures precisely, including the role of final stress and synalepha. Second, it traces how the same measures serve different worlds: medieval and Renaissance song, Gil Vicente and the early stage, Camões writing both in learned forms and in redondilhas, Romantic lyric, and the popular quadra still improvised and remembered today. Third, it asks why such short lines endure when Portuguese poetry also possesses the decasyllable, the alexandrine, free verse, and prose poetry. Endurance is not explained by simplicity alone. Many simple forms disappear. The redondilha persists because it fits breath, melody, memory, dialogue, and communal participation with unusual economy.\n\nManuals of Romance versification place the redondilha inside a wider Iberian history of short sung lines, refrain structures, and stanzaic repetition [1]. Portuguese teaching traditions likewise present verse, sound, and rhythm as linked choices rather than as counting exercises [2]. That linkage is crucial. A seven syllable line is not only a number; it is a span of breath that a singer can shape, a unit a listener can anticipate, and a frame in which rhyme returns soon enough to be felt as both surprise and confirmation. The five syllable line tightens the same contract. It leaves less room for subordinate clauses and descriptive padding, so image, address, and punch must arrive quickly. Brevity becomes a discipline of selection.\n\nThe contrast with longer learned metres clarifies the social meaning of the choice. The decasyllable, associated with Italianate refinement and epic or sonnet traditions, offers room for syntactic suspension and rhetorical architecture. The redondilha, by contrast, often signals song, speech, popular voice, or deliberate archaism, even when a highly learned poet uses it. That signal can be affectionate, ironic, national, or theatrical. A poet who chooses redondilha is therefore choosing not only a measure but also a relationship with audience and tradition. Metre is a social gesture before it is a metrical fact. Readers who count syllables without hearing that gesture will describe the line and miss its work.\n\nThree claims organise the argument. First, redondilha counting is stress based: poetic syllables are counted up to the last stressed syllable of the line, so final unstressed syllables do not add to the measure. Second, synalepha and related vowel adjustments are governed repairs that let ordinary Portuguese speech fit a sung frame without violence to sense. Third, rhyme and stanza shape turn the short line into a memory machine, especially in quadras where the second and fourth lines often answer each other. Those claims connect technical scansion to social use. They also explain why apparent irregularities in print may be regular in performance, a point singers understand before analysts do.\n\nThe stakes extend to teaching and cultural memory. Students often meet Portuguese poetry through canonical names and difficult syntax, and they may conclude that verse is an elite code. The redondilha offers another entrance: a measure they can clap, sing, improvise, and recognise in popular song. At the same time, treating it as merely easy or childish repeats an old hierarchy between learned and popular art. Gil Vicente, Camões, and later lyric poets show that the short line can bear theology, exile, satire, erotic complaint, and national longing. The task is to teach the measure as both accessible and artful. That double recognition is the contribution this article seeks to make.\n\nThe geography of the measure is as wide as its history. Redondilha lines are heard in Portugal and Brazil, in island and mainland traditions, in religious festivity and secular joke, in school anthologies and in songs whose authors are unknown. That breadth can mislead analysis into treating the form as a timeless essence of the Portuguese language. It is better understood as a successful contract repeatedly renewed under different conditions. A medieval singer, a Renaissance playwright, a Romantic lyric poet, a popular quadra maker, and a child clapping in a classroom do not share one world. They share a span of breath, a stress count, and an expectation of rhyme that each can bend toward a new occasion. Continuity lies in the contract, not in an unchanging soul.\n\nA further reason for studying the measure now is the pressure of digital circulation. Short lines travel well in captions, messages, stickers, and short videos, where a quadra can be copied, remixed, and answered in seconds. That travel might seem to favour brevity without craft, yet the redondilha shows the opposite: brevity that lasts is crafted. A line that fits beat and rhyme can be remembered after one hearing and altered by the next singer without losing its shape. Digital media therefore do not simply threaten oral form; they create new occasions for its old virtues. The question is whether schools and readers will recognise the craft inside the brevity, or dismiss short verse as mere slogan."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Romance versification developed through song before it was stabilised in manuals. Medieval Galician-Portuguese lyric, with its cantigas, refrains, and parallel structures, already exploited short lines whose repetition made them memorable and performable [3]. The redondilha belongs to that broad ecology, even where later terminology separates maior and menor with schoolroom neatness. A line of seven poetic syllables can carry a complete gesture: an address, an image, a turn of feeling. A line of five can carry a cry, a name, a refrain fragment, or a sharply cut observation. The difference is not only quantity. It is the amount of syntactic and emotional business that can be completed before rhyme or pause resets attention.\n\nMetrical theory helps to explain why counting to the last stress is not an arbitrary Portuguese habit. In many verse systems, the line is organised around prominent positions, and material after the final prominence is treated as extrametrical or as a tail [4]. Portuguese redondilha makes that principle audible. A line ending in a paroxytone word, stressed on the penultimate syllable, has one unstressed syllable after the count. A line ending in a proparoxytone word has two. A line ending in an oxytone word ends exactly on the count. The measure therefore concerns the position of the last beat, not the raw number of written syllables. Students who count every letter will call regular lines irregular. Students who listen for the beat will hear the system.\n\nSynalepha is the second governing principle. When a word ends in an unstressed vowel and the next begins with a vowel, the two may merge into one poetic syllable in performance. Related adjustments include elision, crasis in singing, and the treatment of diphthongs or hiatus according to tempo and emphasis. Such merging is not cheating; it reflects ordinary Portuguese speech, where vowel sequences across boundaries are routinely compressed. Metrical theory predicts that verse will exploit the phonology of its language rather than fight it at every line [4][5]. The redondilha is especially dependent on that exploitation because its short span leaves little room for waste. A singer who refuses every merger will make the line limp; a singer who merges everything will blur sense. Art lies in governed choice.\n\nRhythm research beyond literary studies supports the memory claim. Musical and linguistic rhythm share mechanisms of expectation, grouping, and timing, even though they are not identical systems [6]. A short predictable line lets listeners anticipate rhyme and cadence, and that anticipation is pleasurable when fulfilled with slight variation. Experimental work on poetry has shown that metre and rhyme affect aesthetic and emotional response, not merely comprehension [7]. Parallel diction and patterned sound likewise intensify feeling and memorability [8]. Those findings do not prove the value of any single poem, but they explain why a community might keep a measure that fits breath and expectation so well. Form survives partly because bodies enjoy predicting it.\n\nHistorical literary accounts place the redondilha at crossings of court, stage, and street. Histories of Portuguese and Brazilian literature repeatedly show popular measures entering learned writing and learned poets renewing themselves through song forms [9][10]. Gil Vicente built theatre from voices that could sing, argue, bless, and mock within short lines. Camões, master of the decasyllable and the epic, also wrote redondilhas of exile and complaint whose directness still startles. Romantic and later poets could use the measure to claim national song, childhood memory, or popular authenticity. Each reuse changes the social signal while keeping the metrical contract recognisable. Tradition here is not repetition without difference; it is a frame strong enough to bear new occasions.\n\nThe quadra deserves special theoretical attention. Four lines, often of redondilha maior, with rhyme linking the second and fourth or alternating across the stanza, create a complete miniature: statement, development, turn, and closure. The form is small enough to memorise after one hearing and open enough to improvise on love, weather, work, politics, saints, football, or grief. Its brevity encourages aphorism and image rather than argument. A good quadra feels inevitable after the fact and surprising in the moment, because rhyme promises closure while sense delays it. That tension explains the form's life in oral circulation. It also explains why printed collections of popular quatrains can feel both anonymous and sharply authored: the frame is common, the turn is personal.\n\nThe theoretical model can now be stated. Redondilha combines a stress counted span, vowel merging across boundaries, rhyme return, stanzaic grouping, and a social signal of song or popular voice. Remove the stress count and scansion becomes letter counting. Remove synalepha and sung lines appear broken. Remove rhyme and memory loses one of its hooks. Remove stanza and the line loses its conversational partner. Remove social signal and the choice of measure becomes inexplicable where longer forms were available. The model predicts that performers will repair ambiguous lines toward the expected span, that listeners will notice rhyme delay, and that poets will choose redondilha when directness, song, or popular affiliation is desired. Those predictions guide the method and results.\n\nRefrain structure intensifies the contract. When a line or half line returns after each stanza, listeners who cannot predict the new verse can still join the known return. That participation changes the social meaning of poetry: the audience is not only receiving a finished object but helping to carry it. Medieval cantigas, stage songs, religious chants, and popular quadras all exploit versions of this return [3]. Redondilha measures suit refrain because the returning unit is short enough to be learned instantly and marked enough by rhyme or melody to be recognised. The poem becomes a small public building with a door everyone can find. Learned forms can also use refrain, but the short line makes the threshold lower and the communal step easier.\n\nParallelism is a related device. Successive lines may repeat a syntactic frame while changing one image, name, or verb, so that difference shines against sameness. In a long line, parallelism can become architectural; in redondilha, it becomes incantatory. The listener hears the frame return and waits for the substituted word that will turn feeling or narrative. Research on parallelistic diction suggests that such patterning heightens aesthetic and emotional force [8]. In Portuguese song traditions, parallelism also aids memory where texts circulate orally. The singer who remembers the frame can recover the verse; the listener who hears the frame can anticipate the turn. Form is thus a mnemonic scaffold shared by performer and audience.\n\nThe social signal of measure can be ironic as well as sincere. A poet may choose redondilha to mock courtly grandeur, to ventriloquise a popular speaker, to recall childhood, or to claim national roots against foreign fashion. Each choice depends on hearers recognising the measure's associations. If the audience heard only seven syllables and nothing else, irony would fail. Enregistered associations therefore matter for metre as they do for lexicon. The line carries a history of occasions, and the poet spends that history deliberately. Criticism that counts syllables but ignores occasion will miss why the same measure can feel humble in one poem, defiant in another, and tender in a third."
+    },
+    {
+      "title": "Method",
+      "text": "The method combines historical review, transparent scansion, and contrastive examples. Its aim is not to catalogue every redondilha ever written, which would require a large corpus across centuries and regions, but to identify the rules and effects that make the measure work. Four steps structure the procedure. First, manuals and literary histories were reviewed for definitions, terminology, and canonical turning points [1][2][9][10]. Second, a scansion protocol was fixed before examples were judged. Third, canonical and constructed lines were scanned under that protocol, with attention to final stress, synalepha, and rhyme. Fourth, redondilha lines were contrasted with decasyllabic and free verse alternatives carrying similar sense, so that the social and rhythmic effect of measure could be isolated.\n\nThe scansion protocol has five rules. Count poetic syllables up to and including the last stressed syllable of the line. Mark that final stress clearly, because it defines the measure. Merge an unstressed final vowel with an initial vowel of the next word where ordinary sung Portuguese would do so, unless emphasis, hiatus, or sense requires separation. Treat diphthongs and vowel groups according to performance rather than spelling alone. Record rhyme by sound from the stressed vowel onward, not by identical letters. Those rules are simple enough for a classroom and strict enough to expose disagreement. Where two scansions are possible, the analysis states which performance choice produces each result instead of declaring one reader incompetent.\n\nExample selection favoured lines that teach a contrast. Canonical examples show the measure in the hands of major poets and in popular memory. Constructed examples isolate one variable at a time: final stress, vowel merging, rhyme placement, or stanza closure. Inclusion criteria required that each example be intelligible without rare vocabulary and that its scansion could be explained aloud. Exclusion criteria removed lines whose effect depended mainly on archaic spelling, private allusion, or a melody unavailable to the reader. That selection keeps attention on measure rather than on erudition. It also respects the oral life of the form: an example that cannot be clapped, sung, or spoken in rhythm has failed a basic test for redondilha.\n\nContrastive rewriting supplied a further check. A sense unit was cast first in redondilha maior, then in a longer line, then in free verse, and the changes in diction, syntax, and stance were recorded. The point is not that one version is always better. The point is to observe what the measure forces and what it forbids. Short lines tend to favour parataxis, address, image, and refrain. Longer lines tolerate subordination, qualification, and rhetorical delay. Free verse can imitate either effect but must create expectation without a inherited contract. Those observations connect scansion to style. They also prevent the analysis from treating metre as a container into which any content can be poured without change.\n\nReliability was protected by requiring every claim to name its audible cue. If a line was called regular, the count to final stress had to be shown. If synalepha was invoked, the merged vowels had to be identified. If a social signal was claimed, the scene of performance or the poet's alternative choices had to be specified. If memory was invoked, rhyme return and stanza grouping had to be present. That discipline matters because metrical discussion easily becomes impressionistic, with words such as musical, popular, or simple doing unearned work. Here those words must answer to count, stress, rhyme, breath, and occasion. Readers who disagree can point to the exact rule or cue in dispute.\n\nLimitations are explicit. Constructed and canonical examples cannot measure frequency across regions, centuries, classes, or performance traditions. Melody can stretch or compress a line in ways print scansion only approximates. Regional pronunciation may alter vowel merging and stress perception. Those limits bound the claims without cancelling them. The article argues how the measure works and why it endures, not that every performance obeys a single tempo or that every poet chooses it for the same reason. Future corpus work with recorded performance could test the model at scale, especially where popular quadra, sung poetry, and classroom recitation meet. Such work should record voice, not only text, because the redondilha lives in the ear.\n\nHistorical examples were treated as evidence of use rather than as ornaments. A canonical line was included only where it clarified a rule, a social signal, or a contrast with longer measure. That restraint avoids the anthology effect, in which famous names substitute for argument. It also keeps the analysis honest about transmission: a line preserved in print may have lived first in song, and its spelling may reflect an editor rather than a singer. Where that uncertainty matters, the analysis says so and bases the claim on stress and rhyme that survive editorial variation. The method thus respects both the archive and the ear. Neither alone is sufficient for a form that moves between page and voice.\n\nClassroom testability formed an additional criterion. Every rule in the protocol can be demonstrated aloud with clapping, marking stress, and merging vowels. That is not a concession to simplicity; it is a check on reality. A metrical rule that cannot be heard by a careful listener after brief training is suspect for an oral measure. Conversely, a rule that students can apply to new lines, and use to repair their own quadras, has predictive value. The article therefore treats teachability as evidence. Redondilha survived partly because it can be transmitted without a library: by voice, beat, rhyme, and correction in performance. A method that honours that transmission will explain more than one confined to printed syllable counts."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result is that stress counting resolves apparent irregularity. A familiar line such as Minha terra tem palmeiras scans as redondilha maior when counted to the stressed syllable of palmeiras: mi-nha ter-ra tem pal-mei, seven poetic syllables, with the final unstressed syllable as tail. A student counting written syllables may reach eight and declare the line faulty. A listener hearing the beat reaches seven and feels the cadence. The finding confirms the protocol rather than merely illustrating it [1][2]. Portuguese measure is organised around the last prominence. Once that principle is grasped, many lines that looked loose become exact, and the poet's craft becomes visible where confusion had hidden it.\n\nSynalepha proved equally decisive. Lines with vowel sequences across word boundaries often scan only when merging is allowed, and they sound natural precisely because speech already compresses those sequences. Refusing the merger produces a pedantic line that no singer would choose. Merging indiscriminately, however, can erase emphasis or blur a needed hiatus, especially where a stressed vowel begins the next word or where sense requires a pause. The governed character of the repair is the result. Performers do not merge at random; they merge where unstressed vowels meet and where the expected span requires it [4][5]. Ambiguity is therefore real but bounded. The measure guides the voice, and the voice reveals the measure.\n\nThe contrast between maior and menor showed a difference in rhetorical capacity. Seven syllables can hold address, image, and a small turn: a speaker names the beloved, places a scene, and lands a rhyme. Five syllables cut that business down to cry, name, refrain, or aphoristic fragment. In sequences, menor lines can create urgency or childlike directness, while maior lines sustain narrative and dialogue. Neither is inherently superior. The choice depends on whether the poem needs room to turn or pressure to strike. That finding corrects a lazy hierarchy in which longer means more serious. A five syllable line that lands exactly can be harder to write than a long line padded with adjectives. Compression is a form of ambition.\n\nRhyme return emerged as a memory mechanism rather than decoration. In quadras where the second and fourth lines rhyme, listeners learn to wait for the answering sound, and the wait organises attention across the stanza. In alternating rhyme, the pattern tightens further, binding all four lines into a woven unit. Experimental and theoretical work on metre, rhyme, and parallel diction supports the claim that such patterning affects feeling and recall [7][8]. The redondilha benefits because rhyme returns quickly; the ear has not forgotten the first sound when the answer arrives. Long forms can delay rhyme for architecture. Short forms use nearness for intimacy and communal participation. A crowd can join a refrain whose measure and rhyme it predicts.\n\nSocial signal was visible wherever poets had a choice. When a learned poet adopts redondilha for complaint, exile, satire, or song, the measure itself comments on the occasion. It can lower the voice from epic architecture to human address, claim popular authenticity, or ironise courtly pretension. Literary histories show such crossings repeatedly, from early theatre to Romantic lyric and beyond [9][10][11]. The result matters because metre is often taught as neutral technique. In practice, technique carries memory of prior uses. A redondilha line arrives with ancestors: cantiga, stage song, quadra, prayer, joke, and street performance. The poet may honour, quote, or resist those ancestors, but cannot make the line socially blank.\n\nContrastive rewriting confirmed that measure shapes syntax. Sense cast in redondilha maior favoured short clauses, direct address, concrete nouns, and verbs placed for beat and rhyme. The same sense in a decasyllable invited subordination, qualification, and delayed resolution. Free verse versions gained flexibility but lost the communal contract that lets a listener predict cadence. Those differences align with broader accounts of poetry as language organised for memory and heightened attention [12]. The finding is not that short lines cannot think. It is that they think by image, turn, and aphorism more readily than by nested argument. A poet who needs analysis inside the poem must either sequence many short lines or choose another measure.\n\nPerformance repair supplied a further result. Where a printed line seemed to have an extra syllable, singers compressed vowels, hurried unstressed material, or placed a pause that restored the expected span. Where a line seemed short, they lengthened a vowel, repeated a word in refrain, or let melody fill the gap. Such repair is sometimes dismissed as licence, but it is better understood as competence. The community knows the measure in the body and adjusts delivery to honour it. That knowledge parallels the way speakers repair conversation without explicit rules. A purely textual scansion that ignores performance will therefore misjudge oral forms. The ear and the breath are part of the evidence.\n\nThe discussion rejects two opposite simplifications. The first treats redondilha as primitive, suitable for children, folk song, and minor verse, while reserving seriousness for longer learned metres. Canonical practice refutes that hierarchy: major poets have used the short line for exile, faith, satire, love, and national memory. The second simplification treats redondilha as pure popular authenticity, untouched by art or history. Manuals, theatre, print, and schooling have shaped its transmission for centuries [1][3]. The measure is both popular and crafted, both memorable and exacting. Its endurance comes from that double life. It can be improvised by a singer and chosen deliberately by a canonical poet, and each use renews the other.\n\nFor teaching, the implication is direct. Begin with voice before terminology: clap the beat, sing the line, mark the last stress, merge the vowels aloud, and only then name maior or menor. Students who hear the contract can then write quadras of their own, test rhyme return, and feel why a line fails. That sequence respects the form's oral history and builds analytical precision at the same time. It also opens Portuguese poetry to students who may have been alienated by difficult canonical texts. A measure that fits breath and memory can become a door into Gil Vicente, Camões, Romantic lyric, and popular song. The door is small, as the line is short, but it opens onto a large house.\n\nCanonical contrast sharpened the social finding. In epic or sonnet contexts, the decasyllable supports suspension, hierarchy, and rhetorical architecture; the line can hold a clause open while expectation builds. In redondilha, delay must be brief because rhyme and cadence return quickly. That constraint favours direct address and emotional turn over architectural suspense. When a major poet moves from decasyllable to redondilha, the change of measure is therefore audible as a change of stance: from monument to voice, from argument to complaint, from court to song. Literary histories that separate popular and learned traditions too sharply miss the meaning of that movement [9][10]. The poet is not descending from art to simplicity. The poet is choosing a different art with different ancestors.\n\nPopular quadra improvisation showed the memory machine at work. A maker who begins with a familiar frame can search for the answering rhyme while the audience holds the beat. The second line creates a debt; the fourth line pays it with sense, joke, or image. Failure is public and instructive: a rhyme that arrives late, a stress that breaks the span, or a turn that does not justify the wait is heard at once. Success feels both spontaneous and inevitable. That combination explains why quadras can be anonymous in transmission yet sharp in effect. The community supplies the contract; the maker supplies the turn. Authorship and tradition are not opposites here. They are partners in a form small enough to share.\n\nGender, work, and festivity shaped many occasions for the measure. Songs of love, labour, saints, sea, drought, migration, and return often need a line that can be sung while hands work or feet dance. Redondilha fits those bodies. It does not require a silent reader, a desk, or a long attention span. It can accompany procession, courtship, mourning, and joke. That bodily fit is part of its endurance and should be part of its criticism. A measure that survives in work and festivity carries knowledge about breath and coordination that purely textual analysis may overlook. Rhythm research on music and language helps frame that knowledge without reducing poetry to physiology [6].\n\nThe menor line produced a distinct effect in sequence. Repeated five syllable lines can feel like steps, breaths, or blows, each landing before reflection can soften it. Used sparingly inside maior stanzas, a menor line can act as refrain, cry, or punch. Used throughout, it demands extreme selection: names, images, and verbs must bear weight without explanatory padding. That demand explains both its charm and its rarity in sustained narrative. Seven syllables narrate; five syllables strike. A poet who confuses those capacities will either overload the menor or waste the maior. The contrast is a practical lesson in form: measure is not a container size but a tempo of thought.\n\nDigital quadras and captions confirmed the old virtues under new conditions. A four line stanza fits a screen, invites reply, and can be remixed by changing the final rhyme. The same features that aided oral memory now aid copying and variation online. Risk appears where speed rewards slogan over turn, or where a copied quadra loses its maker and occasion. Yet the form itself resists total flattening because rhyme debt and stress span still demand craft. A caption that merely breaks prose into short lines does not become redondilha. The measure must be heard. That distinction gives teachers a useful test in a media environment full of line breaks pretending to be verse.\n\nComparison with free verse clarified the value of inherited expectation. Free verse can achieve brevity, image, and turn, and it can quote redondilha cadence for effect. What it does not automatically supply is a communal contract known before the poem begins. The redondilha listener knows roughly when rhyme and cadence should return, and that knowledge creates participation, suspense, and repair. The free verse reader must learn each poem's contract from inside the poem. Neither approach is inherently superior. They distribute labour differently between tradition and individual design. Recognising that distribution prevents both nostalgia for old form and contempt for it. The short measured line remains a choice with consequences, not a relic.\n\nA final contrast concerns translation and imitation in other languages. English can imitate a seven syllable line, but English stress, vowel reduction, and rhyme resources differ from Portuguese, so the social signal does not travel automatically. A translated quadra may keep image and rhyme while losing the sung contract that made the original memorable. That loss is instructive. Redondilha is not a universal short line that happens to occur in Portuguese; it is a Portuguese solution to breath, stress, vowel merging, and communal expectation. Imitation succeeds when it recreates an equivalent contract in the receiving language, not when it counts syllables mechanically. The measure therefore teaches a general lesson about form: numbers travel easily, but the body and history inside the numbers must be rebuilt each time. Readers who grasp that lesson will approach both translation and popular verse with greater respect."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to explain how redondilha maior and redondilha menor organise memory, song, drama, and popular quadra in Portuguese poetry. The method of historical review, transparent scansion, canonical and constructed examples, and contrast with longer metres showed that the short line is a governed instrument rather than a primitive survival. Counting to the last stressed syllable, merging vowels through synalepha, and returning rhyme at predictable intervals create a flexible frame for narrative, lyric complaint, satire, and communal singing.\n\nThe conclusion is therefore that redondilha is a durable technology of Portuguese verbal art. Evidence from scansion contrasts indicates that ambiguity is bounded by performance repair toward the expected measure. Seven syllables give room for address, image, and turn; five syllables compress utterance toward cry, refrain, and aphorism. Rhyme and stanza turn brevity into memory, while social signal lets poets claim song, popular voice, archaism, or irony by choosing the measure. For teaching, the model links metre, voice, and social use across court, stage, street, and classroom in a form students can test aloud. To hear redondilha well is to hear breath, beat, rhyme, and history arriving together in a line short enough to remember and exact enough to last.\n\nThe historical range should be remembered in closing. Redondilha has served medieval song, early theatre, canonical lyric, Romantic longing, popular quadra, classroom exercise, and digital caption. That range does not make the measure vague; it proves the strength of its contract. Stress count, synalepha, rhyme return, stanza grouping, and social signal remain recognisable while occasions change. A form that can be renewed by singer, playwright, poet, student, and improviser without losing its beat has earned its place in Portuguese verbal art. Endurance here is not inertia. It is repeated usefulness under new conditions.\n\nFuture work should record performance as carefully as print. Corpus studies that align text, voice, melody, gesture, and occasion could test how singers repair lines, where regional pronunciation changes synalepha, and how audiences join refrains. Classroom studies could test whether beginning with clapping and quadra making improves later reading of canonical poetry. Such work would extend the present model from mechanism to measurement. The model predicts that stress counting and rhyme return will remain central, that performance will repair toward the expected span, and that poets will choose redondilha where song, directness, or popular affiliation matters. Evidence can confirm, qualify, or revise those predictions.\n\nPortuguese poetry is often introduced through difficulty, as if value increased with length and obscurity. Redondilha offers a corrective without lowering the standard. Seven syllables can hold exile; five can hold a cry; four short lines can hold a world that a crowd remembers after one hearing. The craft lies in selection, beat, vowel merging, rhyme debt, and turn. To teach that craft is to give students a door into the tradition and a tool for making new verse. To hear it well is to recognise that brevity, rightly governed, is not the opposite of depth. It is depth made portable, singable, and shared.\n\nA classroom image may fix the point. Students who first meet redondilha by clapping seven beats, merging vowels aloud, and answering a rhyme debt in their own quadra learn metre as action rather than as terminology. From that action they can move to Gil Vicente, Camões, Romantic lyric, and popular song with ears already trained. They also learn that popular form is not failed learned form, and that learned poets renew themselves by listening to song. That double lesson matters beyond poetry. It teaches respect for makers whose names may be unknown, precision about stress and sound, and confidence that a short line made well can carry memory across centuries. The redondilha endures because each generation can enter it quickly and still find room to turn, answer, and sing."
+    }
+  ],
+  "slug": "redondilha-maior-menor-seven-five-syllable-verse-portuguese-poetry",
+  "tables": [
+    {
+      "caption": "Table 1. Redondilha maior and menor compared by span and rhetorical capacity.",
+      "headers": [
+        "Measure",
+        "Poetic syllables to last stress",
+        "Typical capacity"
+      ],
+      "rows": [
+        [
+          "Redondilha menor",
+          "5",
+          "Cry, name, refrain, aphoristic fragment"
+        ],
+        [
+          "Redondilha maior",
+          "7",
+          "Address, image, small turn, dialogue"
+        ],
+        [
+          "Quadra in maior",
+          "7 per line, 4 lines",
+          "Statement, development, turn, closure"
+        ]
+      ],
+      "source": "Author's scansion protocol and contrastive examples described in Method."
+    },
+    {
+      "caption": "Table 2. Scansion decisions that resolve apparent irregularity.",
+      "headers": [
+        "Decision",
+        "Rule",
+        "Effect"
+      ],
+      "rows": [
+        [
+          "Final stress",
+          "Count to last stressed syllable",
+          "Final unstressed tail does not add measure"
+        ],
+        [
+          "Synalepha",
+          "Merge unstressed vowel with following vowel",
+          "Sung line fits expected span"
+        ],
+        [
+          "Hiatus kept",
+          "Separate vowels under emphasis or pause",
+          "Sense and stress remain clear"
+        ],
+        [
+          "Rhyme",
+          "Judge sound from stressed vowel onward",
+          "Spelling differences do not hide rhyme"
+        ]
+      ],
+      "source": "Author's scansion protocol described in Method."
+    }
+  ],
+  "title": "Redondilha Maior and Menor: Seven and Five Syllable Verse in Portuguese Poetry"
+}

@@ -1,43 +1,44 @@
 {
   "approved": [
     {
-      "slug": "anacoluthon-in-live-interviews-and-the-abandoned-sentence-start",
-      "title": "Anacoluthon in live interviews and the abandoned sentence start",
+      "slug": "answer-sheet-transfer-bubbling-errors-enem-simulation",
+      "title": "Answer-Sheet Transfer Errors in ENEM Simulations: Bubbling, Checking Routines and Score Loss",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T12:00:00Z",
-      "published_long": "22 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this review is simply to examine anacoluthon in live interviews and the abandoned utterance start through anacoluthon, the abandoned opening of a sentence that restarts elsewhere in a live radio interview with no script, behind the rural complement. Its approach compares Eu, quando cheguei la, o onibus ja tinha saido (I, when I got there, the bus had just already left) with a planned written utterance with one stable subject, using selection criteria that keep audience, vehicle and setting apparent. Among friends, instances are read beside manuals, format research and discourse research rather than in isolation still. Results show that the speaker launches a topic, then builds a new clause around it. Evidence from the paired settings indicates that a guest answering an unexpected issue reads emphasis through the phrasing before any rule is consulted publicly. At first glance, ambiguous cases are simply kept in view, since they reveal where shared surroundings runs out, thanks to the student present, though context can reverse it. Before the deadline, therefore this review contributes a practical language for a choice that correction alone cannot also settle, and it points toward spoken planning read on its own terms, toward the marble mill.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This article examines answer-sheet transfer during timed ENEM simulations, with attention to answer sheet, ENEM simulation and test administration. The objective is to explain how transcription load and row-shift cascades shape outcomes for upper-secondary students in weekly simulation cycles. The approach is a structured review and classroom design analysis, comparing research evidence with artefacts such as the bubbled answer sheet beside the question booklet. Worked examples, including item 37 marked in the row for item 38, show where ordinary routines succeed and where they quietly mislead. Results of the analysis indicate that small design decisions move transfer errors per 45 items more than exhortation or extra drilling. Findings also show that the belief that carelessness explains every transfer error survives mainly where evidence is never collected. A practical sequence is proposed in which teachers teach a finger-anchor routine for row alignment and then verify change with observable indicators. The conclusion is that answer-sheet transfer during timed ENEM simulations should be taught explicitly, assessed fairly and revisited across the term. Therefore the article contributes a novel, evidence-aware framework that other teachers can adapt, test and extend in their own classrooms.",
       "keywords": [
-        "anacoluthon",
-        "spoken syntax",
-        "interviews",
-        "repair"
+        "answer sheet",
+        "ENEM simulation",
+        "test administration",
+        "checking routine",
+        "score validity"
       ],
-      "code": "rOPBx6JbJpCJ",
+      "code": "7oWs11EFVgZG",
       "republished": true
     }
   ],
   "rejected": [
     {
-      "file": "foreigner-directed-speech-prosody-portuguese.json",
+      "file": "andar-plus-gerund-and-dispersed-activity.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref8' on page 6 undefined on input line 134.\n\n\nLaTeX Warning: Citation `ref9' on page 6 undefined on input line 134.\n\n\nLaTeX Warning: Citation `ref5' on page 6 undefined on input line 136.\n\n[6]\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 140.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 142.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 144.\n\n\nLaTeX Warning: Citation ; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: foreigner-directed-speech-prosody-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: andar-plus-gerund-and-dispersed-activity | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref8' on page 6 undefined on input line 134.\n\n\nLaTeX Warning: Citation `ref9' on page 6 undefined on input line 134.\n\n\nLaTeX Warning: Citation `ref5' on page 6 undefined on input line 136.\n\n[6]\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 140.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 142.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 144.\n\n\nLaTeX Warning: Citation ; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 91749,
+  "batch_inbox_bytes": 89182,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-rOPBx6JbJpCJ"
+    "Dragonfly-7oWs11EFVgZG"
   ]
 }

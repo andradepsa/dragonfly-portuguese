@@ -1,22 +1,137 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "football-match-report-statistics-tables",
+      "title": "Possession Is Not Victory: Reading Football Match Reports and Statistics",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:00:00Z",
+      "published_long": "21 December 2026, 15:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine weighing narrative claims against possession, shots and fouls tables among young sports readers who must act on a football match report written in Portuguese. The title states the problem plainly: possession is not victory: reading football match reports and statistics. The approach combines document analysis of items such as 'domínio territorial', 'finalizações no alvo', 'bola parada' and 'acréscimos', a review of reading research, and the design of teachable checking routines. The central mechanism is evidence checking in sports journalism, where adjectives must answer to numbers. Evidence from the literature shows that comprehension fails predictably when readers practise equating possession percentage with deserved victory. Results of the proposed analysis indicate that performance should be judged through statistic selection, bias detection, and separation of event from interpretation, rather than through a single total score. The contribution is a novel framework linking document anatomy, guided practice and decision rules for young sports readers. In conclusion, weighing narrative claims against possession, shots and fouls tables is teachable, observable and worth explicit attention wherever a football match report governs a real decision. Teachers, advisers and front-line workers therefore gain a new approach that respects both the document and the reader.",
+      "keywords": [
+        "football reports",
+        "statistics",
+        "Portuguese",
+        "media literacy",
+        "reading"
+      ],
+      "code": "1L9JgEoelRys"
+    },
+    {
+      "slug": "football-match-ticket-ingresso-portuguese",
+      "title": "Football Match Tickets in Portuguese: Gates, Sectors and Safe Arrival at the Stadium",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:30:00Z",
+      "published_long": "21 December 2026, 13:30 UTC (GMT)",
+      "abstract": "The football match ticket and entry instructions is examined as an everyday genre whose wording shapes decisions in the stadium surroundings on match day, touching tickets, portuguese, gates, sectors. The objective is to identify the moves readers depend on, the risks that undermine them and the revisions that help most. The method combines genre analysis, comparison of current versions and evaluation against task completion by supporters, stewards and transport operators. The result shows that early, explicit treatment of match, date and kickoff time and stadium, gate and sector separates usable versions from confusing ones. Evidence indicates that gate letters confused with sector names and prohibited items learned at the turnstile are the failure modes readers meet most often in practice. The conclusion recommends that issuers print gate and sector in different colours and publish prohibited items with the ticket before attempting larger redesign of the document. This contribution extends the study of institutional genres to a text read under pressure and rarely analysed. Therefore clarity in the football match ticket and entry instructions should be treated as service quality, measured by whether readers can act, verify and appeal.",
+      "keywords": [
+        "football",
+        "match",
+        "genre analysis",
+        "plain language",
+        "brazilian portuguese"
+      ],
+      "code": "nObdQLibiIp8"
+    },
+    {
+      "slug": "invented-dish-name-diminutive-house-grandmother-portion-expectation-audit-portuguese",
+      "title": "Little Beans from Grandmother: A Diminutive and House-Phrase Audit of Invented Dish Names and Portion Expectation",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T14:15:22Z",
+      "published_long": "29 December 2026, 14:15 UTC (GMT)",
+      "abstract": "The objective of this article is to audit invented names for simple dishes on a popular restaurant menu. It separates two expressive devices in Brazilian Portuguese. The first device is the diminutive suffix on a food noun. The other device is a house or grandmother possessive phrase. The method builds a declared composite sample of twenty four invented names. Four groups of six names cross the two devices. Each name is coded for warmth cues, ingredient clarity, and portion ambiguity. Prices follow a declared premium model, not observed market data. The results show a clear gradient across the four groups. Plain names state seventeen of eighteen ingredient slots. Combined names state only eleven of eighteen slots. Combined names also reach the highest warmth and portion ambiguity scores. The conclusion is that affectionate naming needs a short factual gloss. Six added words can state portion, main ingredient, and servings. That repair preserves the invented name and protects the buyer. Teachers can reuse the protocol to teach expressive word choice.",
+      "keywords": [
+        "invented dish names",
+        "Portuguese diminutive",
+        "menu language",
+        "portion expectation",
+        "expressive word choice",
+        "grandmother phrase"
+      ],
+      "code": "8zG5btvFsmRb"
+    },
+    {
+      "slug": "traffic-sign-negation-scope-exception-order-glance-distance-audit-portuguese",
+      "title": "Only Residents Must Not Park? Negation Scope, Exception Order and Glance Distance in a Portuguese Traffic Sign",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T14:23:51Z",
+      "published_long": "29 December 2026, 14:23 UTC (GMT)",
+      "abstract": "The objective of this article is to audit negation scope, exception order and glance distance in a Portuguese traffic sign whose word order allows two opposite readings. The problem sign places the focus word for only before residents and negation before the parking verb, so a driver may read a ban for residents or a ban for everyone except residents. The method compares three invented sign versions under five explicit criteria, an invented reader exercise with sixty imagined drivers per version, and a declared glance model at thirty and forty kilometres per hour. The results show that the ambiguous version scores thirty-seven of one hundred audit points and produces the opposite action in twenty-seven of sixty imagined readings. The action-first version, which names the banned group and the free group on separate lines, scores eighty-nine points and produces the opposite action in only two readings. Its modelled glance lasts 1.53 seconds, shorter than the 1.97 seconds needed when the first reading must be repaired. The conclusion is that exception order is a safety feature of Portuguese syntax, not a stylistic detail. This contribution offers a novel audit protocol that teachers, sign writers and students can repeat with checkable counts.",
+      "keywords": [
+        "traffic sign word order",
+        "negation scope",
+        "exception order",
+        "glance distance",
+        "Portuguese syntax",
+        "driver first reading"
+      ],
+      "code": "vQxjY9jYmMQ7"
+    }
+  ],
   "rejected": [
     {
-      "file": "speech-community-around-amazonense-speech-in-manaus.json",
+      "file": "football-lexicon-english-loans-portuguese-adaptation.json",
       "reasons": [
-        "abstract too similar to published 'portunhol-at-the-brazilian-uruguayan-border' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "abstract too similar to published 'clitic-climbing-with-restructuring-verbs-in-european-portuguese' (abstract similarity 0.50, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "abstract too similar to published 'listening-to-paranaense-leite-and-closed-e' (abstract similarity 0.76, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "abstract too similar to published 'alphabet-kwy-2009-portuguese-letters-return' (abstract similarity 0.59, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: speech-community-around-amazonense-speech-in-manaus | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portunhol-at-the-brazilian-uruguayan-border' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. abstract too similar to published 'clitic-climbing-with-restructuring-verbs-in-european-portuguese' (abstract similarity 0.50, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. abstract too similar to published 'listening-to-paranaense-leite-and-closed-e' (abstract similarity 0.76, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: football-lexicon-english-loans-portuguese-adaptation | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'alphabet-kwy-2009-portuguese-letters-return' (abstract similarity 0.59, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "football-radio-penalty-kick-suspense-silence-portuguese.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: football-radio-penalty-kick-suspense-silence-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "fora-isso-exceptive-addition-portuguese.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.67, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fora-isso-exceptive-addition-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'a-caminho-de-trajectory-phrase-portuguese' (abstract similarity 0.67, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "foral-charter-municipal-vocabulary-medieval.json",
+      "reasons": [
+        "abstract too similar to published 'alferes-al-faris-arabic-military-title' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: foral-charter-municipal-vocabulary-medieval | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'alferes-al-faris-arabic-military-title' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "medical-exam-notice-softened-callback-extra-image-action-audit-portuguese.json",
+      "reasons": [
+        "theme already published or too similar to published 'medical-exam-notice-softened-words-patient-fear-portuguese-review' title 'Softened words in a medical exam notice and the management of patient fear' (title word overlap 75%/46%, must be under 40%; shared words: ['exam', 'fear', 'medical', 'notice', 'patient', 'softened']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: medical-exam-notice-softened-callback-extra-image-action-audit-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'medical-exam-notice-softened-words-patient-fear-portuguese-review' title 'Softened words in a medical exam notice and the management of patient fear' (title word overlap 75%/46%, must be under 40%; shared words: ['exam', 'fear', 'medical', 'notice', 'patient', 'softened']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44253,
+  "batch_inbox_bytes": 397111,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-1L9JgEoelRys",
+    "Dragonfly-nObdQLibiIp8",
+    "Dragonfly-8zG5btvFsmRb",
+    "Dragonfly-vQxjY9jYmMQ7"
+  ]
 }

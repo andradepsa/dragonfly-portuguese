@@ -1,0 +1,260 @@
+{
+  "abstract": "The objective of this article is to audit how unique reader counting changes the argument for Saturday library opening. A gate counter can record three hundred entries during one invented Saturday. Those entries need not mean three hundred different readers. The method compares three invented versions of a defence of Saturday opening. Version A cites entries alone, version B separates entries from unique readers, and version C adds cost, Saturday-only readers and a review threshold. Each version is scored on claim clarity, counting unit honesty, denominator use, cost linkage and treatment of refutation. An invented reader exercise with sixty imagined readers per version checks hesitation and unit confusion. The results show a large gain when entries stop impersonating readers. Version A scores 18 of 100 points, version B scores 60 points and version C scores 89 points. In the invented Saturday, 300 entries come from 210 unique readers, and 84 readers could not come on a weekday. The conclusion is that a Saturday opening argument should report entries, unique readers, Saturday-only readers, cost per Saturday-only reader and a dated review rule together.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented argument versions, counts, costs, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the library, Saturday counts, costs, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: claim clarity + counting unit honesty + denominator and comparison + cost linkage + refutation and negotiation = 100 points maximum",
+    "Version A total: 8 + 3 + 2 + 1 + 4 = 18 points",
+    "Version B total: 14 + 16 + 12 + 8 + 10 = 60 points",
+    "Version C total: 18 + 19 + 17 + 18 + 17 = 89 points",
+    "Return entries: 300 entries - 210 unique readers = 90 return entries",
+    "Cost per unique reader: 1680 reais / 210 readers = 8 reais per reader",
+    "Cost per Saturday-only reader: 1680 reais / 84 readers = 20 reais per reader",
+    "Break-even Saturday-only readers at the ceiling: 1680 reais / 24 reais = 70 readers"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "Saturday library opening",
+    "unique readers",
+    "visit counting",
+    "argumentation and refutation",
+    "cost per reader",
+    "denominator neglect"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T03:54:56Z",
+  "references": [
+    {
+      "authors": "Silva Junior, L. D. da; Costa-Maciel, D. A. G. da",
+      "database": "scielo",
+      "source": "Revista Brasileira de Linguística Aplicada",
+      "source_site": "https://www.scielo.br/",
+      "title": "O que propõe o livro didático de Língua Portuguesa quando didatiza o gênero Artigo de Opinião? Investigações da obra Português: contexto, interlocução e sentido",
+      "url": "https://doi.org/10.1590/1984-6398201913090",
+      "year": 2019
+    },
+    {
+      "authors": "Toulmin, S. E.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Uses of Argument",
+      "url": "https://doi.org/10.1017/CBO9780511840005",
+      "year": 2003
+    },
+    {
+      "authors": "Gonçalves-Segundo, P. R.",
+      "database": "scielo",
+      "source": "Bakhtiniana: Revista de Estudos do Discurso",
+      "source_site": "https://www.scielo.br/",
+      "title": "A configuração funcional da argumentação epistêmica: uma releitura do layout de Toulmin em perspectiva multidisciplinar",
+      "url": "https://doi.org/10.1590/2176-457347130",
+      "year": 2020
+    },
+    {
+      "authors": "van Eemeren, F. H.; Garssen, B.; Krabbe, E. C. W.; Snoeck Henkemans, A. F.; Verheij, B.; Wagemans, J. H. M.",
+      "database": "springer",
+      "source": "Handbook of Argumentation Theory",
+      "source_site": "https://link.springer.com/",
+      "title": "The Pragma-Dialectical Theory of Argumentation",
+      "url": "https://doi.org/10.1007/978-90-481-9473-5_10",
+      "year": 2014
+    },
+    {
+      "authors": "Walton, D.; Reed, C.",
+      "database": "springer",
+      "source": "Anyone Who Has a View",
+      "source_site": "https://link.springer.com/",
+      "title": "Diagramming, Argumentation Schemes and Critical Questions",
+      "url": "https://doi.org/10.1007/978-94-007-1078-8_16",
+      "year": 2003
+    },
+    {
+      "authors": "Yu, S.; Zenker, F.",
+      "database": "springer",
+      "source": "Argumentation",
+      "source_site": "https://link.springer.com/",
+      "title": "Schemes, Critical Questions, and Complete Argument Evaluation",
+      "url": "https://doi.org/10.1007/s10503-020-09512-4",
+      "year": 2020
+    },
+    {
+      "authors": "Nadal, L. M. K.; Picinin, C. T.; Madruga, M. L. C. B.",
+      "database": "scielo",
+      "source": "RDBCI: Revista Digital de Biblioteconomia e Ciência da Informação",
+      "source_site": "https://www.scielo.br/",
+      "title": "Análise estatística como suporte ao processo decisório sobre o funcionamento aos sábados de uma biblioteca universitária",
+      "url": "https://doi.org/10.20396/rdbci.v15i3.8648418",
+      "year": 2017
+    },
+    {
+      "authors": "Park, S. J.",
+      "database": "korea citation index",
+      "source": "Journal of the Korean Society for Information Management",
+      "source_site": "https://journal.kci.go.kr/",
+      "title": "Analyzing Library Space Use Patterns in a Public Library Through Smartphone WiFi",
+      "url": "https://doi.org/10.3743/KOSIM.2019.36.1.295",
+      "year": 2019
+    },
+    {
+      "authors": "Reyna, V. F.; Brainerd, C. J.",
+      "database": "elsevier",
+      "source": "Learning and Individual Differences",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Numeracy, Ratio Bias, and Denominator Neglect in Judgments of Risk and Probability",
+      "url": "https://doi.org/10.1016/j.lindif.2007.03.011",
+      "year": 2008
+    },
+    {
+      "authors": "Garcia-Retamero, R.; Galesic, M.; Gigerenzer, G.",
+      "database": "sage journals",
+      "source": "Medical Decision Making",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Do Icon Arrays Help Reduce Denominator Neglect?",
+      "url": "https://doi.org/10.1177/0272989X10369000",
+      "year": 2010
+    },
+    {
+      "authors": "Morris, A.; Hawkins, M.; Sumsion, J.",
+      "database": "sage journals",
+      "source": "Journal of Librarianship and Information Science",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Value of Book Borrowing from Public Libraries: User Perceptions",
+      "url": "https://doi.org/10.1177/096100060103300404",
+      "year": 2001
+    },
+    {
+      "authors": "Hajek, P.; Stejskal, J.",
+      "database": "emerald publishing",
+      "source": "Library Hi Tech",
+      "source_site": "https://www.emerald.com/",
+      "title": "Library Usage Mining in the Context of Alternative Costs: The Case of the Municipal Library of Prague",
+      "url": "https://doi.org/10.1108/LHT-01-2017-0019",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A public library door can count crossings without counting people. A student enters, leaves for lunch and returns with a friend. A parent crosses the gate three times during one morning. A worker steps out to answer a telephone call, then comes back inside. The counter adds one unit at every crossing. Nothing dishonest has happened at the door. Trouble begins later, when a speaker renames those crossings as readers. Three hundred entries quietly become three hundred neighbours served. The number stays the same, while its meaning grows. That small renaming can carry a whole argument about Saturday opening.\n\nThe scene in this article is invented from start to finish. A neighbourhood library opens on one trial Saturday. Its gate records 300 entries between nine in the morning and five in the afternoon. A sign-in sheet, also invented, identifies 210 unique readers behind those entries. Among them, 84 say that weekday opening hours exclude them. The other 126 could, in principle, visit from Monday to Friday. Opening the building for that Saturday costs an invented 1,680 reais. Staff time, cleaning and electricity make up that round sum. Every figure here is a teaching device, not a measurement. The declared invention lets each calculation be checked by hand.\n\nA defender of Saturday opening can use these figures in weaker or stronger ways. The weakest defence says only that 300 people came. That sentence is false inside the invented scene, because 90 entries are returns. A better defence separates entries, unique readers and Saturday-only readers. The strongest defence also states cost and accepts a review threshold. It answers the obvious objection about paying for repeat visits. It also negotiates a pilot period instead of demanding permanence at once. Those moves match the argumentative pattern of support, refutation and negotiation. Brazilian textbook research describes opinion writing through exactly those three movements [1]. This article turns that classroom pattern into an audit instrument.\n\nThe research problem is therefore a problem of units inside persuasion. Which additions to a Saturday opening claim most improve its honesty and usefulness? Does naming unique readers matter more than naming cost? Does a threshold help a council member decide, or does it merely decorate the claim? How often do imagined readers confuse entries with people under each wording? The gap addressed here sits between library statistics and language teaching. Librarians already know that visits and users are different units. Students of Portuguese argumentation meet support and refutation as textual moves. Fewer classroom exercises join the two, asking what a number counts before asking whether it convinces.\n\nThis article makes a novel contribution by joining those two habits. It proposes a new framework called the counting unit audit. The framework treats every public number as a claim with a unit, a denominator and a beneficiary. It then scores how openly an argument declares all three. The contribution extends argumentation analysis beyond naming a standpoint. A standpoint can sound generous while hiding its arithmetic. The audit asks who was counted, how often, at what cost and compared with what. Those questions give refutation a precise target instead of a vague suspicion. They also give negotiation something concrete to trade, such as hours, months or a cost ceiling.\n\nSaturday opening is a fitting test case for this framework. Weekend hours help people whose jobs or classes fill the week. They also cost money that could fund weekday services instead. Supporters naturally reach for a crowd figure to show demand. Opponents naturally ask whether the same loyal readers returned several times. Neither side needs bad faith for the dispute to stall. Each side may simply choose the unit that favours its standpoint. Entries flatter the supporter, because returns inflate the crowd. Unique readers flatter nobody, because they describe reach rather than activity. Saturday-only readers sharpen the equity claim, because they name who gains access. Cost per Saturday-only reader sharpens the budget claim in return.\n\nThe article proceeds through theory, method, worked results and limits. The theoretical section links Toulmin, pragma-dialectics, argument schemes and denominator neglect. It also reviews library studies that separate visits, loans and users. The approach section defines three invented argument versions and five scoring criteria. The development section reports scores, reader confusion and cost ratios. It also tests how the verdict changes when the cost ceiling moves. The conclusion restates the reporting rule that a fair Saturday argument should follow. Readers who teach argumentation can reuse the audit with another public service. A swimming pool, a health post or a school canteen would serve as well. The unit question travels even when the building changes.\n\nA further reason to study this small scene is its familiarity. Many readers have heard a public number used as a crowd. A mayor cites attendances, a school cites enrolments, a clinic cites consultations. Each figure may be accurate inside its own register. The persuasive step happens when the register is forgotten. Argumentation teaching usually trains students to find the thesis first. This article trains a prior reflex, almost a courtesy toward evidence. Ask what was counted before applauding or rejecting the total. That reflex protects supporters from accidental exaggeration. It also protects opponents from dismissing real access gains. Both protections matter in a town deciding about Saturday hours [1].\n\nThe stakes are small in money and large in trust. A library is one of the few indoor places open to everyone. Its Saturday hours can decide whether a worker ever enters. Misstating the crowd may win one meeting and lose the next. Councillors remember being misled longer than they remember totals. An honest count therefore protects future requests as well."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Argumentation theory gives this audit its first set of tools. Toulmin separates claim, data, warrant, backing, qualifier and rebuttal [2]. In the Saturday case, the claim asks for regular weekend opening. The data might be a gate count, a reader count or a cost figure. The warrant says why that data should move a council to act. A hidden warrant often does the persuasive damage. It may assume that every entry represents a newly served citizen. Once that assumption is spoken aloud, its weakness becomes visible. The rebuttal then has a fair object to attack. A qualifier can limit the claim to a three-month pilot. Toulmin therefore helps locate where a number stops being data. It becomes an argument only through the warrant attached to it [2].\n\nBrazilian scholarship has revisited that layout for discourse analysis. Gonçalves-Segundo reframes claim, data, warrant, backing, qualifier and rebuttal as functional parts [3]. His reading stresses both justification and the winning of adherence. That double stress suits a library hearing very well. A speaker must justify Saturday opening with defensible figures. The same speaker must also win adherence from tired councillors. A bare crowd number may win adherence for one evening. It will not survive the first question about repeat entries. A qualified claim with named units can survive that question. It may sound less triumphant, yet it keeps its footing. Adherence bought by a unit error is adherence on loan [3].\n\nPragma-dialectics adds the discipline of a critical discussion. Van Eemeren and colleagues treat argumentation as an attempt to resolve a difference of opinion [4]. Their model assigns stages, rules and a burden of proof. The party advancing a standpoint must defend it when challenged. That rule matters when a supporter cites 300 entries. A challenger may ask how many distinct readers those entries represent. Refusing the question breaks the spirit of the discussion. Answering it may weaken the headline while strengthening the case. The supporter can concede repeat visits and still defend access. Concession is not surrender inside a critical discussion. It is the price of keeping the standpoint reasonable [4].\n\nArgument schemes supply the matching critical questions for common moves. Walton and Reed show how schemes pair with diagrams and critical questions [5]. A Saturday defence often argues from consequences. Opening will help workers, students and parents, says the supporter. The critical questions ask whether those consequences will really follow. They also ask whether other consequences, such as staff fatigue, were ignored. A second scheme argues from sign, treating entries as a sign of demand. Its critical questions ask whether the sign could have another explanation. Repeat crossings by loyal readers form exactly such an explanation. The scheme approach thus converts suspicion into answerable questions [5]. Yu and Zenker argue that complete evaluation should ask the relevant critical questions [6]. Skipping the unit question leaves the evaluation incomplete by design.\n\nLibrary research shows why the unit question is not pedantic. Nadal, Picinin and Madruga studied Saturday opening at a Brazilian university library [7]. Their decision problem involved staff welfare, overtime and falling Saturday loan demand. They analysed book loans by user type across two years. Crucially, loans, users and opening hours were kept apart. A loan count could fall while study-room use stayed steady. Their caution warns against letting one service statistic speak for all use. A public library argument needs the same separation of units. Entries measure movement, loans measure borrowing and unique readers measure reach. Each unit answers a different policy question [7].\n\nSpace-use research adds a further warning about return visits. Park analysed public library use through smartphone WiFi signals in Seoul [8]. That study found that many users returned in the following month. It also found short stays and uneven use across the day. The setting differs from the invented scene in this article. Still, the lesson transfers without strain. Presence data describe episodes before they describe people. A returning reader is real use, not fake use. The error lies only in relabelling episodes as distinct citizens. Honest reporting can value repeat visits and still count readers separately. Loyalty and reach are both goods, but they are different goods [8].\n\nCognitive research explains why the relabelling persuades so easily. Reyna and Brainerd describe denominator neglect in judgments of risk and probability [9]. People attend to the numerator and underweight the group beneath it. A crowd figure works like a numerator without a visible base. Three hundred sounds large until the base becomes 210 readers. It sounds different again beside 84 Saturday-only readers. None of those bases makes the Saturday worthless. Each base answers a sharper question than the headline did. Denominator neglect lets the largest available number answer every question. The audit refuses that shortcut by naming each base [9].\n\nRepresentation can repair part of that neglect. Garcia-Retamero, Galesic and Gigerenzer tested icon arrays against denominator neglect [10]. Adding a visual array drew attention toward the denominator. Participants then judged treatment risk reduction more accurately. A library report can borrow that representational lesson. One row of dots could show 300 entries. A second row could show 210 unique readers inside them. A third row could mark the 84 Saturday-only readers. The eye would see nesting instead of three rival crowds. Words alone can state the nesting, though less vividly. Either way, the denominator must travel with the numerator [10].\n\nValue research completes the theoretical frame. Morris, Hawkins and Sumsion asked users to value book borrowing from public libraries [11]. Readers could attach a modest money value to a loan. That finding cautions against treating cost as the only serious number. A Saturday reader may gain study space, internet access or quiet. None of those gains appears inside a gate count. Hajek and Stejskal likewise studied library use beyond circulation data [12]. Their Prague case joined frequency, duration and alternative costs of visits. Together, these studies resist a purely financial verdict. Cost per reader belongs in the argument, but not alone on the throne. Equity of access remains a reason that arithmetic can inform without replacing [11][12].\n\nThese strands converge on one shared demand for explicitness. Toulmin asks for the warrant behind the data [2]. Pragma-dialectics asks the standpoint holder to answer challenges [4]. Scheme theory lists the critical questions in advance [5][6]. Library studies keep visits, loans, users and hours apart [7][8]. Denominator research shows why hidden bases mislead judgement [9][10]. Value research keeps money ratios from swallowing access itself [11][12]. The counting unit audit simply binds those demands into one checklist. Its novelty lies in the binding, not in inventing each strand. A teacher can therefore justify every criterion from prior literature. No criterion rests on taste alone, and each can be debated openly.\n\nOne more distinction completes the frame before scoring begins. Reach counts how many distinct people a service touches. Intensity counts how deeply or often those people use it. Equity counts whether the touched people had another chance. A single gate total crushes all three ideas into one. The audit separates them so each can be argued on merit [7][12]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented materials. No library was visited and no reader was interviewed. The invented Saturday supplies one fixed set of underlying facts. Three argument versions then present those facts with different honesty. Holding the facts constant isolates the effect of wording and unit choice. That design suits a theoretical article about argument quality. It does not estimate demand in any real neighbourhood. A teacher can rerun the audit with local figures later. The criteria, rather than the invented totals, carry the transferable value.\n\nVersion A is the headline defence. It says that 300 people came on Saturday, so the library should open every Saturday. The sentence converts entries into people without warning. It gives no hours, no cost and no comparison with weekday use. It also demands permanence from a single trial day. Version A is not a caricature of every supporter. It resembles the compressed claim heard in posters and short speeches. Brevity explains the compression without excusing the unit error. The audit scores the sentence that a listener actually receives. Good intentions hidden in a speaker's notebook earn no points.\n\nVersion B is the separated-units defence. It reports 300 entries made by 210 unique readers. It adds that 90 entries were return crossings during the day. It also states the opening span from nine to five. Version B still asks for regular Saturday opening. It does not yet mention cost or Saturday-only readers. Its advance is therefore narrow but real. The crowd stops impersonating a headcount of distinct citizens. A listener can now ask the next question about who needed Saturday. Version B invites that question instead of blocking it. The audit rewards that invitation under denominator use.\n\nVersion C is the negotiated defence. It reports entries, unique readers and return crossings together. It adds that 84 of the 210 readers could not come on weekdays. It states the invented cost of 1,680 reais for the day. It then divides that cost by the 84 Saturday-only readers. The resulting 20 reais per Saturday-only reader meets a stated ceiling. The ceiling used here is 24 reais per Saturday-only reader. Version C asks for a three-month pilot, not instant permanence. It promises a review using the same units each month. It also accepts shorter hours if the ceiling is breached. Support, refutation and negotiation all appear inside one standpoint [1].\n\nFive criteria score each version from zero to twenty points. Claim clarity asks whether the requested decision is explicit. Counting unit honesty asks whether entries, readers and beneficiaries stay distinct. Denominator and comparison asks whether bases and weekday alternatives appear. Cost linkage asks whether money is tied to the people who gain access. Refutation and negotiation asks whether objections receive answers and trades. The five criteria sum to a maximum of 100 points. Anchors were fixed before scoring the three versions. A score near twenty requires explicit wording, not charitable inference. A score near zero marks absence or active mislabelling. The same anchors apply to every version without exception.\n\nThe scoring procedure followed four steps in a fixed order. First, each version was read as a listener would hear it. Second, every number was tagged with its unit and base. Third, each criterion received a score against its anchor. Fourth, totals and ratios were recomputed from the raw invented figures. This procedure mirrors the critical questioning recommended for schemes [5][6]. It also follows the burden of proof in a critical discussion [4]. The supporter must answer the unit question when challenged. The auditor merely writes that challenge down in advance. Selection of criteria favoured questions a councillor could ask aloud. Exclusion removed criteria that need real field data, such as satisfaction.\n\nAn invented reader exercise accompanies the criterion scores. Sixty imagined readers hear each version in this teaching scenario. Each imagined reader ends in one of three states. Some act with a stated reason, such as supporting the pilot. Some hesitate before deciding, asking for missing information. Some misread entries as distinct readers and repeat the error. The three states sum to sixty for every version. These counts are invented to display a plausible classroom pattern. They are not survey results and must not be quoted as such. Their role is to make confusion visible beside the scores. A version can score well and still confuse some listeners. The exercise keeps that residual confusion in view.\n\nCost ratios use three denominators drawn from the same Saturday. Cost per entry divides 1,680 reais by 300 entries. Cost per unique reader divides the same sum by 210 readers. Cost per Saturday-only reader divides it by 84 readers. Each ratio answers a different question for a different critic. The first measures cheapness of movement through the door. The second measures cheapness of reaching distinct citizens. The third measures the price of access for those otherwise excluded. A fair argument may cite all three ratios together. Citing only the smallest ratio repeats the headline trick in money form. The audit therefore checks which denominator a speaker chooses to display.\n\nSensitivity checks vary the ceiling rather than the invented facts. At a ceiling of 24 reais, the pilot needs at least 70 Saturday-only readers. The invented Saturday supplies 84, leaving a margin of 14 readers. At a ceiling of 16 reais, the same Saturday would fail. That failure would not prove Saturday opening worthless. It would show that the negotiated terms need changing. Shorter hours, fewer Saturdays or shared staffing could follow. The threshold thus turns refutation into redesign instead of stalemate. This is the practical payoff of stating a number before the vote. Everyone knows which future count would change the decision.\n\nTwo safeguards keep the invented design from overclaiming. First, every invented figure is labelled as invented where it appears. No reader should mistake the trial Saturday for fieldwork. Second, the audit separates wording quality from policy wisdom. A high score means the argument declares its units and trades. It does not prove that every town should open on Saturdays. A poor town might reject even a perfectly honest version C. A rich town might accept a clumsy version A and still benefit. The audit judges the defence, not the final budget vote. That separation keeps language analysis inside its proper jurisdiction [3][4].\n\nThe anchors also penalise silent shifts between versions. A speaker may not call entries people in the headline. The same speaker may not retreat to visits under questioning. That retreat is exactly what critical discussion should expose [4][6]. Scoring the public wording, rather than private intent, prevents it."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep separation between the three versions. Version A scores 18 of 100 points in the audit. Version B scores 60 points, and version C scores 89 points. The jump from A to B comes mainly from unit honesty. Separating entries from readers repairs the central mislabelling. The jump from B to C comes from cost and negotiation. Naming Saturday-only readers gives the equity claim a denominator. Adding a ceiling and a pilot answers the budget objection. No single addition explains the whole gain. Honesty, equity and negotiability stack on top of each other. That stacking is the main finding of the audit.\n\nClaim clarity rises from 8 points in version A to 18 in version C. Version A asks for every Saturday forever after one trial. Its demand is clear in direction but careless in duration. Version B keeps the same open-ended demand. It earns 14 points because the evidence beneath the demand is clearer. Version C asks for a three-month pilot with a review date. A councillor can vote for that request without signing a blank cheque. Clarity here means a decision with edges, not louder wording. Toulmin's qualifier does visible work in version C [2]. The claim shrinks, and its defensibility grows at the same time.\n\nCounting unit honesty shows the sharpest contrast of all. Version A earns only 3 points because entries become people. Version B earns 16 points by naming 210 unique readers. Version C earns 19 points by adding the 84 Saturday-only readers. The remaining point is withheld for a reason. Even version C relies on an invented sign-in sheet. A real library would need a privacy-respecting way to count unique readers. Library cards, anonymous tokens or sampled counts could serve. Each device carries error that an honest report should state. The audit rewards declared units, not magical certainty. Park's WiFi study shows that presence traces need careful interpretation [8].\n\nDenominator and comparison scores move from 2 to 12 to 17 points. Version A offers no base beneath its crowd figure. Version B supplies readers beneath entries, exposing 90 return crossings. Those returns form 30 percent of all entries that day. Unique readers form the remaining 70 percent of the entry count. Version C adds the weekday comparison through Saturday-only readers. They are 40 percent of unique readers in the invented scene. They are also 28 percent of the original 300 entries. Each percentage answers a different critic in the room. Denominator neglect fades when those bases travel together [9][10].\n\nCost linkage separates version C from both rivals. Version A earns 1 point because money never appears. Version B earns 8 points, since a listener can at least ask about cost. Version C earns 18 points by tying cost to beneficiaries. The invented day costs 1,680 reais in total. That sum equals 5.60 reais per entry through the gate. It equals 8 reais per unique reader reached. It equals 20 reais per Saturday-only reader served. The last ratio is the honest price of the equity claim. Quoting only 5.60 reais would hide who actually needed Saturday. Morris and colleagues warn that value exceeds such ratios anyway [11].\n\nRefutation and negotiation scores rise from 4 to 10 to 17 points. Version A treats one busy day as a permanent verdict. It leaves staff fatigue, overtime and weekday trade-offs unanswered. Nadal and colleagues show those concerns can decide a real case [7]. Version B answers the repeat-visit objection by conceding returns. It still offers no trade if costs prove high. Version C accepts a ceiling, a pilot and possible shorter hours. That acceptance follows the negotiation movement in opinion argumentation [1]. It also honours the burden of proof in critical discussion [4]. The supporter no longer fears the strongest question in the room. The standpoint was built to survive it.\n\nThe invented reader exercise mirrors the criterion scores. Under version A, only 16 of 60 imagined readers act with a stated reason. Another 26 hesitate, and 18 repeat the entries-as-people error. Under version B, 35 act with a reason and 8 misread the unit. Under version C, 48 act with a reason and only 3 misread it. Hesitation falls from 26 readers to 9 across the versions. These counts are invented, so they prove nothing about real audiences. They do display the mechanism a teacher should test locally. Confusion falls when the unit is named before the conclusion. A class can replace the imagined readers with a real show of hands.\n\nThe threshold arithmetic deserves a slower look. A ceiling of 24 reais per Saturday-only reader sets the test. Dividing 1,680 reais by 24 gives 70 readers required. The invented Saturday supplies 84 such readers. The margin is therefore 14 readers above the minimum. That margin equals about 17 percent of the 84 readers. A modest fall in Saturday-only attendance would not break the pilot. A fall below 70 readers would trigger the promised review. The trigger was agreed before emotions could move the goalposts. This is negotiation converted into a calendar rule. It protects supporters and opponents from later reinterpretation alike.\n\nSensitivity analysis shows where the argument could honestly lose. Suppose only 56 readers were Saturday-only instead of 84. Cost per Saturday-only reader would rise to 30 reais. That figure would breach the 24-real ceiling. Version C would then require redesign, not louder advocacy. Opening from ten to two might halve staffing cost. Two Saturdays per month might preserve access at lower expense. A partner school might share cleaning or security costs. Each redesign changes the numerator, the denominator or both. The audit does not dictate which redesign a town should choose. It dictates that the chosen redesign state its units again.\n\nRepeat visits also deserve a fairer hearing than opponents sometimes give. A reader who returns three times is not three readers. Neither is that reader a fraud upon the statistics. Return visits can signal trust, habit and unfinished study. Hajek and Stejskal join frequency and duration when valuing library use [12]. A long Saturday stay may matter more than a brief crossing. The invented scene does not record stay duration at all. That absence limits every version, including the strongest one. A fuller audit would add median stay and service used. It would still refuse to rename episodes as citizens. Valuing loyalty and counting reach are compatible duties.\n\nThe framework also travels beyond libraries without losing its edge. A clinic defending Saturday vaccination can report doses, patients and first-time patients. A pool defending weekend lessons can report entries, swimmers and new learners. A canteen defending Saturday meals can report trays, diners and food-insecure diners. In each case, the largest number is the easiest to misuse. The beneficiary denominator is usually the politically decisive one. Cost should be divided by that denominator in public. Refutation should be invited on that ratio, not on the headline. Negotiation can then trade hours, frequency or eligibility. The counting unit audit names that whole sequence in advance [5][6].\n\nLimits must be stated as plainly as the scores. All counts, costs and reader reactions here are invented. The scoring anchors reflect one auditor's reasoned judgement. Another auditor might shift a few points between criteria. The ranking of versions would likely survive such shifts. Version A mislabels its unit under any plausible anchor. Version C answers more critical questions under any scheme list [6]. Still, real adoption needs real counts and privacy safeguards. Counting unique readers must never become tracking named citizens. Anonymous tokens or sampled tallies can protect readers. A library that defends access should not erode trust to prove access.\n\nA classroom replication would add one more useful contrast. Students could rewrite version A without changing any underlying fact. The rewrite would keep 300 entries and the same request. It would add readers, Saturday-only readers, cost and a review date. Comparing drafts would show revision as an ethical act, not decoration. Each added unit answers a named critic in advance. The exercise also teaches concession without humiliation. Admitting 90 return entries does not betray the library. It shows respect for listeners who would have asked anyway. That respect is itself an argumentative resource in public life [1][4].\n\nNotice what version C does not promise anyone. It does not promise that Saturday readers will borrow more books. It does not promise better grades, jobs or health. Those outcomes would need evidence beyond one invented day. The claim stays close to access, cost and review. Modesty about outcomes is part of its high score [2][11]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit unique reader counting inside the argument for Saturday library opening. The method compared three invented versions of that defence. Version A cited 300 entries as if they were 300 people. Version B separated 300 entries from 210 unique readers. Version C added 84 Saturday-only readers, cost and a review threshold. The results gave 18, 60 and 89 points out of 100. Imagined reader confusion fell as the counting unit became explicit. Cost reached 20 reais per Saturday-only reader in the invented Saturday. That ratio, not the gate total, prices the equity claim honestly.\n\nThe conclusion is a reporting rule for any Saturday opening argument. Report entries, unique readers and Saturday-only readers together. State the cost beside the readers who gain access. Name a ceiling and a review date before the pilot begins. Answer the repeat-visit objection instead of hiding returns. Negotiate hours or frequency when the ceiling is breached. Those moves join support, refutation and negotiation in one standpoint [1]. They also satisfy the critical questions that schemes demand [5][6]. A smaller, qualified claim can then carry real weight [2][3].\n\nThis contribution extends argumentation teaching toward public numbers. Students often learn to spot a thesis and a counterargument. The counting unit audit adds a prior question about evidence. What exactly was counted, and who sits in the denominator? That question exposes denominator neglect before it persuades [9][10]. It also respects library evidence about visits, loans and users [7][8]. Value and access remain reasons beyond the ratio itself [11][12]. A fair Saturday argument should therefore sound less like a crowd chant. It should sound like an invitation to check the count together. Three hundred entries can still justify opening the doors. They justify it best when 210 readers stand honestly behind them.\n\nThe practical invitation is modest enough to use next week. Before citing a crowd, write its unit beside the number. Before dividing a cost, name the beneficiary in the denominator. Before demanding permanence, offer a pilot with a review rule. Before dismissing repeat visits, ask what loyalty might signal. Those four habits would improve many public arguments beyond libraries. They cost nothing except a little rhetorical thunder. In return, they give opponents fewer honest reasons to distrust the speaker. They also give supporters a claim that survives the second question. Saturday opening deserves that sturdier kind of defence. So do the readers who can only arrive when the week releases them.\n\nKeep the gate counter, then, but demote its headline. Let entries describe movement, readers describe reach and Saturday-only readers describe equity. Let cost follow the beneficiary, and let the pilot carry a date. The argument will sound quieter and stand longer. That is the whole lesson of the three hundred entries. A number earns trust when its unit, base and beneficiary travel with it into every room where the decision is made."
+    }
+  ],
+  "slug": "saturday-library-opening-unique-reader-visit-count-cost-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented defences of Saturday library opening.",
+      "rows": [
+        [
+          "Criterion",
+          "A entries only",
+          "B separated units",
+          "C cost and threshold"
+        ],
+        [
+          "Claim clarity",
+          "8",
+          "14",
+          "18"
+        ],
+        [
+          "Counting unit honesty",
+          "3",
+          "16",
+          "19"
+        ],
+        [
+          "Denominator and comparison",
+          "2",
+          "12",
+          "17"
+        ],
+        [
+          "Cost linkage",
+          "1",
+          "8",
+          "18"
+        ],
+        [
+          "Refutation and negotiation",
+          "4",
+          "10",
+          "17"
+        ],
+        [
+          "Total",
+          "18",
+          "60",
+          "89"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per Saturday opening argument version.",
+      "rows": [
+        [
+          "Outcome",
+          "A entries only",
+          "B separated units",
+          "C cost and threshold"
+        ],
+        [
+          "Act with a stated reason",
+          "16",
+          "35",
+          "48"
+        ],
+        [
+          "Hesitate before deciding",
+          "26",
+          "17",
+          "9"
+        ],
+        [
+          "Misread entries as distinct readers",
+          "18",
+          "8",
+          "3"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "Three Hundred Entries, Two Hundred and Ten Readers: Unique Reader Counting in the Argument for Saturday Library Opening"
+}

@@ -1,0 +1,259 @@
+{
+  "abstract": "The objective of this article is to audit softened callback wording in a medical exam notice that requests an extra image from a patient. A gentle notice can reduce patient fear, yet softened wording may also hide the reason, the action and the deadline. The method compares three invented notice versions for one declared composite callback scene after an imaging exam. Version A softens the callback request without a reason, version B adds a plain reason for the extra image, and version C adds patient action, time, place and contact details. Each version receives scores for reason clarity, action clarity, time anchoring, fear softening and modal honesty. An invented reader exercise with sixty imagined patients per version checks correct action, hesitation and misreading. The results show a clear gain when softened wording keeps the extra image reason visible and states the next patient action. Version A scores 26 of 100 points, version B scores 58 points and version C scores 88 points. The conclusion is that a medical exam notice should soften the manner, name the callback reason, request the extra image plainly and anchor patient action in time and contact.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented notice wordings, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the callback scene, notice wordings, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: reason clarity + action clarity + time anchoring + fear softening + modal honesty = 100 points maximum",
+    "Version A total: 4 + 3 + 2 + 12 + 5 = 26 points",
+    "Version B total: 15 + 9 + 7 + 14 + 13 = 58 points",
+    "Version C total: 18 + 19 + 18 + 16 + 17 = 88 points",
+    "Full audit gain: 88 - 26 = 62 points",
+    "Correct action version C: 48 / 60 = 0.800, or 80.0 percent",
+    "Correct action gain: 80.0 - 26.7 = 53.3 percentage points"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "medical exam notice",
+    "softened callback wording",
+    "extra image request",
+    "patient action clarity",
+    "euphemism and modalization",
+    "plain language readability"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:18:46Z",
+  "references": [
+    {
+      "authors": "Casas Gómez, M.",
+      "database": "elsevier",
+      "source": "Language Sciences",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Towards a new approach to the linguistic definition of euphemism",
+      "url": "https://doi.org/10.1016/j.langsci.2009.05.001",
+      "year": 2009
+    },
+    {
+      "authors": "Tayler, M.; Ogden, J.",
+      "database": "elsevier",
+      "source": "Patient Education and Counseling",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Doctors' use of euphemisms and their impact on patients' beliefs about health: an experimental study of heart failure",
+      "url": "https://doi.org/10.1016/j.pec.2004.09.001",
+      "year": 2005
+    },
+    {
+      "authors": "Austoker, J.; Ong, G.",
+      "database": "sage journals",
+      "source": "Journal of Medical Screening",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Written information needs of women who are recalled for further investigation of breast screening: results of a multicentre study",
+      "url": "https://doi.org/10.1177/096914139400100411",
+      "year": 1994
+    },
+    {
+      "authors": "Corbari, A. T.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://www.scielo.br/",
+      "title": "Modalizadores: a negociação em artigo de opinião",
+      "url": "https://doi.org/10.1590/1982-4017-160106-3715",
+      "year": 2016
+    },
+    {
+      "authors": "Bittner, A.; Jonietz, A.; Bittner, J.; Beickert, L.; Harendza, S.",
+      "database": "elsevier",
+      "source": "Patient Education and Counseling",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Translating medical documents into plain language enhances communication skills in medical students: a pilot study",
+      "url": "https://doi.org/10.1016/j.pec.2015.05.024",
+      "year": 2015
+    },
+    {
+      "authors": "Okuhara, T.; Furukawa, E.; Okada, H.; Yokota, R.; Kiuchi, T.",
+      "database": "elsevier",
+      "source": "Patient Education and Counseling",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Readability of written information for patients across 30 years: a systematic review of systematic reviews",
+      "url": "https://doi.org/10.1016/j.pec.2025.108656",
+      "year": 2025
+    },
+    {
+      "authors": "Dunnett, J.; Holkham, J.; Trebacz, A.; Baldasera, C.; Francis, C.; Dawson, L.; Swiers, R.; Christie-de-Jong, F.",
+      "database": "elsevier",
+      "source": "Public Health",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Effectiveness and acceptability of interventions to improve readability of patient healthcare materials: a narrative systematic review",
+      "url": "https://doi.org/10.1016/j.puhe.2025.105937",
+      "year": 2025
+    },
+    {
+      "authors": "Gram, E. G.; Jønsson, A. B. R.; Larsen, L. B.; Adlouni, M.; Mussmann, B.",
+      "database": "elsevier",
+      "source": "Radiography",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Communicating the risk of recall in mammography screening: enskilment in breast radiography",
+      "url": "https://doi.org/10.1016/j.radi.2024.10.025",
+      "year": 2025
+    },
+    {
+      "authors": "Athar, M. W.; Mativo, C.; Landis, R.; Wright, S. M.",
+      "database": "pubmed central",
+      "source": "Patient Preference and Adherence",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Communication of laboratory data and diagnostic test results to hospitalized patients: a study of preferences and recall",
+      "url": "https://doi.org/10.2147/PPA.S111190",
+      "year": 2016
+    },
+    {
+      "authors": "Zhang, Z.; Kmoth, L.; Luo, X.; He, Z.",
+      "database": "pubmed",
+      "source": "JMIR Human Factors",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "User-centered system design for communicating clinical laboratory test results: design and evaluation study",
+      "url": "https://doi.org/10.2196/26017",
+      "year": 2021
+    },
+    {
+      "authors": "Talevski, J.; Wong Shee, A.; Rasmussen, B.; Kemp, G.; Beauchamp, A.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://journals.plos.org/",
+      "title": "Teach-back: a systematic review of implementation and impacts",
+      "url": "https://doi.org/10.1371/journal.pone.0231350",
+      "year": 2020
+    },
+    {
+      "authors": "Ross, J.; Salmi, L.; Lin, C.-T.",
+      "database": "pubmed",
+      "source": "Journal of Participatory Medicine",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Don't worry, we'll call you: an anticipatory guidance framework for addressing test-related anxiety",
+      "url": "https://doi.org/10.2196/89201",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A medical exam notice can sound kind and still leave a patient unsure. The invented notice in this audit says that a small extra image would be helpful. It asks the patient to return when convenient for a quick callback visit. Nothing in that wording sounds harsh, cold or frightening. Yet the patient still lacks a reason, a deadline and a clear action. The central problem is therefore not softness itself. The problem is softened wording that removes the facts a patient needs. This article asks how callback wording can calm fear without hiding action. It also asks which sentence parts carry reason, time and contact. The question matters because a callback notice arrives after an exam. The patient reads it while already wondering about the result. A vague gentle phrase can invite two opposite misreadings at once. One reader hears that nothing important is happening at all. Another reader hears that staff are hiding a serious finding. Both readings grow from the same missing explanation. Softened language thus needs an audit, not a ban.\n\nEuphemism research helps name this tension with precision. Casas Gomez treats euphemism as a discursive process shaped by context and intention [1]. A word is not gentle by nature in every setting. Its effect depends on who speaks, who reads and what follows. In a callback notice, the following sentence matters greatly. A soft opening followed by a plain reason can protect dignity. A soft opening followed by silence can protect only the institution. The distinction guides the whole audit in this article. Softness is judged by what remains visible after the softening. Reason, action, timing and contact must remain visible to the patient. Fear may fall because the path becomes clearer. Fear should not fall because the path has disappeared. This standard keeps kindness and honesty in the same sentence. It also gives teachers a concrete language object for analysis. Students can mark each clause and ask what work it performs.\n\nClinical wording studies show that labels change patient beliefs. Tayler and Ogden found different beliefs after direct and euphemistic condition labels [2]. The softer label lowered anxiety in that experimental setting. It also changed beliefs about seriousness, duration and variability. A callback notice faces a similar trade between calm and accuracy. Words such as small, quick and routine can lower alarm. Those same words can also lower the perceived need to return. The patient may postpone the extra image for weeks. Delay then becomes a language effect, not a character flaw. Written recall information has long shown this practical link. Austoker and Ong studied written information needs after breast screening recall [3]. Their work linked fuller recall information with reassurance and explanation. Sensitive words needed care, but information amount also mattered. A notice therefore needs both gentle tone and enough content. Tone without content leaves the patient alone with inference.\n\nThe callback scene used here is invented and declared as composite. No real patient, clinic, exam result or notice was used. A fictional imaging service asks one patient to return for an extra image. The extra image is needed because one view was not clear enough. That reason is ordinary, limited and easy to state plainly. The audit compares three wordings for exactly that same situation. Version A uses softened wording with almost no explanation. Version B adds the unclear view as the callback reason. Version C adds action steps, a time window and a contact route. The clinical facts stay constant across all three versions. Only the language changes from one version to the next. This control makes the wording effect easier to inspect. Scores then reflect sentence choices rather than medical severity. Reader counts are also invented for teaching arithmetic. They illustrate possible misreading patterns without claiming field evidence.\n\nThe contribution of this article is a novel audit for callback notices. It offers a new approach that separates softening from concealing. Five criteria make that separation visible and countable. Reason clarity checks whether the extra image has a stated cause. Action clarity checks whether the patient knows the next step. Time anchoring checks deadline, place and contact information. Fear softening checks tone without rewarding missing facts. Modal honesty checks whether certainty matches the stated knowledge. A notice can score well on tone and poorly on action. That split is precisely what a single readability score would hide. The audit also treats modal words as practical instructions. Words such as may, please, need and when convenient guide behaviour. Their force changes when a deadline stands beside them. The framework therefore extends euphemism analysis into notice design. It also gives Portuguese language teaching a real genre problem. Students can rewrite the notice and defend every modal choice.\n\nThe notice genre also carries an institutional voice problem. The clinic writes as a system, but the patient reads as a person. System language prefers neutral formulas and avoids direct address. Personal reading searches for intention behind every neutral formula. A phrase such as attendance is requested hides the requester. A phrase such as please call us restores a human contact. That restoration can calm fear without adding medical claims. It tells the patient that a person will answer questions. The audit therefore values named contact as language evidence. Contact is not administrative decoration after the real message. Contact completes the modal circuit opened by the request. A request without a reply route leaves obligation one sided. The patient must obey a voice that cannot be questioned. Version C repairs that imbalance with a desk and number. The repair is linguistic before it is operational."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Modalization gives the audit its first theoretical tool. Corbari describes modalizers as marks of negotiation between producer, content and interlocutor [4]. A callback notice negotiates even when it looks like a simple instruction. The clinic must request action without sounding like an accusation. The patient must receive uncertainty without receiving a verdict. Epistemic modalizers mark how certain the writer claims to be. Deontic modalizers mark obligation, permission and requested action. Appreciative wording marks care, respect or reassurance toward the reader. Version A mixes appreciative softness with weak deontic force. The phrase when convenient turns a needed return into an option. Version C keeps appreciation but strengthens the requested action. It says please return within seven days for one extra image. The modal balance changes although the tone stays polite. This balance is the linguistic heart of the audit. Softness should modify manner, not erase obligation or uncertainty.\n\nEuphemism theory adds a second distinction about replacement. A euphemistic expression replaces a term felt as harsh or frightening [1]. Replacement can clarify by choosing a familiar everyday word. Replacement can also conceal by choosing a vague pleasant word. The word image is familiar and less frightening than investigation. The phrase small check is pleasant but much less specific. Both choices soften, yet only one preserves the object. The audit therefore asks what each soft word replaces. It also asks what information survives that replacement. A good replacement keeps the referent easy to identify. A weak replacement makes the referent blur into reassurance. This test works at word, clause and paragraph levels. A whole paragraph can euphemize by omitting the reason. Silence can soften a notice more than any adjective. The criteria catch that silence through reason and action scores.\n\nPlain language research supplies the third theoretical support. Bittner and colleagues studied translation of medical documents into plain language [5]. Their pilot work linked plain rewriting with communication skill gains. Plain language is not the same as softened language. A plain sentence names actor, action, object and timing. A softened sentence may avoid all four elements. The best callback wording needs plain structure with gentle tone. For example, one view was unclear is plain and calm. We need one extra image is direct without being alarming. Please call this number today gives a concrete next step. None of those sentences needs a frightening technical term. Clarity itself can perform the calming work. The patient fears the unknown more than the stated step. A visible step gives fear a smaller and bounded object.\n\nReadability evidence warns against trusting surface simplicity alone. Okuhara and colleagues reviewed readability of written patient information across decades [6]. Most materials exceeded recommended reading levels in that large review. Short words alone did not solve the access problem. A callback notice can use short words and still confuse. Version A is short, warm and easy to pronounce. Its difficulty lies in missing reason and missing deadline. Readability formulas rarely detect that kind of omission. Dunnett and colleagues reviewed interventions for patient material readability [7]. Simplified language and structured formatting improved understanding and preference. Structure matters because the patient scans under emotional pressure. Headings, line breaks and ordered steps support that scanning. The audit therefore scores content anchors, not syllable counts. A notice must be readable as a task, not only as prose.\n\nRecall communication research grounds the extra image scene. Gram and colleagues studied communicating recall risk in mammography screening [8]. Radiographers informed women early about recall and false positive possibilities. That early framing aimed to soften later surprise and distress. The callback notice in this audit arrives after the exam. It cannot rely on an earlier conversation for every patient. The notice itself must carry the normalizing explanation. It should say that an unclear view can require another image. It should separate that reason from a diagnosis claim. It should also avoid promising that everything is fine. False reassurance is another form of modal dishonesty. The writer knows the view was unclear, not the final result. Honest wording states exactly that limited knowledge. Calm grows from bounded uncertainty, not from invented certainty.\n\nThree language layers interact in every callback sentence. The first layer is reference, naming the exam and extra image. The second layer is modality, marking certainty and obligation. The third layer is stance, showing care toward the patient. Weak notices often invest only in the third layer. They sound caring while reference and modality fade away. Strong notices distribute work across all three layers. Reference tells the patient what object is missing. Modality tells how firm the request and knowledge are. Stance tells the patient that staff understand the worry. A sentence can carry all three layers at once. We know this callback may worry you shows stance. One view was unclear gives reference and limited certainty. Please return within seven days gives obligation and timing. The audit criteria map directly onto those layers. Reason clarity and action clarity test reference in use. Modal honesty tests certainty against the available knowledge. Fear softening tests stance without rewarding concealment.\n\nGenre expectations complete the theoretical frame for the notice. A notice is a short public genre with an action purpose. Readers expect sender, reason, instruction and contact in compact form. When those slots are empty, readers fill them by guessing. Guessing under fear rarely produces a neutral interpretation. Some patients imagine the worst hidden diagnosis immediately. Others treat the gentle tone as permission to delay. Both guesses are rational responses to missing genre slots. The writer created the gap that the reader must fill. Teaching can make those slots visible on the page. Students can label reason, action, time, place and contact. They can then compare versions without debating taste alone. The audit turns taste into inspectable language evidence. That move fits Portuguese classes on expressive word choice. Word choice effects become visible through reader consequences.\n\nSpeech act theory, used lightly here, clarifies the request structure. A callback notice performs a directive act toward the patient. It also performs an assertive act about the unclear view. It may perform an expressive act of care or apology. Weak wording often blurs those three acts together. The directive sounds like a suggestion rather than a request. The assertion disappears behind a pleasant adjective. The expressive act then carries more weight than it should. Strong wording separates the acts into visible sentences. One sentence asserts the limited reason for callback. One sentence directs the patient toward a timed action. One sentence expresses care about possible worry. Separation does not make the notice cold or bureaucratic. It makes each act answerable to its own standard. Assertions must be true, directives must be doable, expressions must be sincere. The five criteria operationalize those three standards for teaching.\n\nPoliteness research in the broad sense adds another caution. Indirectness can protect face when a request imposes cost. Returning for an extra image imposes time, travel and worry. A blunt command may therefore feel disrespectful to patients. Yet excessive indirectness can hide the cost itself. The patient cannot plan around a cost that stays unnamed. Respect requires naming travel, timing and preparation honestly. Version C names the return window and contact desk. It does not pretend that returning is effortless. It also avoids blaming the patient for the unclear view. The reason sits in the image, not in patient behaviour. That placement protects face better than vague softness. Face protection and factual clarity can thus reinforce each other. The audit rewards that reinforcement through separate criteria."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented materials. No real notice, patient, clinic, image or result was used. The scene, wordings, scores and reader counts were constructed for teaching. Every number can be checked from the tables and equations. The protocol has five explicit steps for replication. Step one fixes one callback situation and one clinical reason. Step two writes three notice versions with graded explicitness. Step three scores each version on five criteria. Step four applies an invented reader exercise to each version. Step five compares totals, gains and misreading patterns. Selection criteria for the scene were simplicity and genre fit. The extra image reason had to be ordinary and stateable. The patient action had to be observable in principle. The deadline had to matter without creating an emergency. Those criteria keep language effects separate from medical drama.\n\nVersion A represents softened wording without supporting facts. Its invented text says that a small extra image would be helpful. It invites the patient to return when convenient for a quick visit. It closes with warm thanks and no contact instruction. The words small, helpful, convenient and quick carry the softening. No sentence explains why another image is needed. No sentence states a deadline or a booking action. Version B keeps a gentle opening and adds the reason. It says one view was not clear enough for reading. It requests one extra image to complete the exam. It still lacks a firm deadline and contact route. Version C keeps reason and adds full action anchoring. It asks the patient to call within two working days. It gives a seven day return window and a named desk. It states that the callback does not by itself give a diagnosis. That final sentence bounds uncertainty without false reassurance.\n\nScoring criteria were defined before totals were calculated. Each criterion ranges from zero to twenty points. Reason clarity awards points for a stated extra image cause. Action clarity awards points for a named next patient step. Time anchoring awards points for deadline, place and contact. Fear softening awards points for calm respectful tone. Modal honesty awards points for certainty matched to knowledge. A version cannot earn reason points through tone alone. A version cannot earn action points through warm closing words. This separation prevents kindness from masking missing information. The sample is three versions, not three patient groups. Data are the invented texts and their criterion scores. Analysis compares totals and criterion profiles across versions. The procedure is transparent enough for classroom replication. Students can rescore the versions and dispute each anchor. Disagreement then targets definitions rather than impressions.\n\nWritten result communication research informed the reader exercise design. Athar and colleagues studied preferences and recall for diagnostic test results [9]. Written formats were appreciated and supported recall in that study. Zhang and colleagues designed systems for communicating laboratory test results [10]. Their work stressed clear takeaway messages and jargon clarification. The invented exercise borrows that takeaway principle for notices. Each imagined patient must state the next action after reading. Correct action means naming the extra image and timing. Hesitation means uncertainty about reason, urgency or contact. Misreading means treating the notice as all clear or emergency. Sixty imagined patients read each version in the exercise. The denominator stays constant so percentages compare cleanly. Counts are invented and must not be quoted as evidence. They serve only to make misreading arithmetic visible.\n\nTeach back research shaped the action clarity criterion. Talevski and colleagues reviewed teach back implementation and impacts [11]. Teach back checks understanding by asking patients to restate information. A notice cannot ask questions, but it can enable restatement. The patient should be able to repeat reason and next step. Version C supports that restatement in one short sequence. Version A leaves the patient with tone but no sequence. Anticipatory guidance research shaped the timing criterion as well. Ross and colleagues addressed test related anxiety and contact expectations [12]. Knowing when contact will happen can reduce avoidable uncertainty. The audit applies that idea to callback deadlines. A stated window tells the patient how long waiting should last. A contact route tells the patient where questions belong. Inclusion rules kept only wording features visible in the text. Exclusion rules removed layout, colour and sender reputation effects. Those exclusions keep the audit focused on language choices.\n\nArithmetic checks were built into the protocol from the start. Criterion scores must sum to each version total. Reader outcome counts must sum to sixty per version. Percentages use sixty as the denominator for every version. Gains subtract the lower total from the higher total. No statistical test is claimed for invented counts. No confidence interval is attached to teaching numbers. The analysis is descriptive and explicitly composite. This restraint is part of the method, not a weakness. Invented data can test a framework without pretending to measure patients. Real validation would need ethics approval and real readers. It would also need varied literacy, age and language backgrounds. The present article prepares that future test with clear criteria. It does not replace that future test with imagined success.\n\nVersion texts were kept short to mirror real notice length. Each version fits on one small card or message screen. Length differences were allowed only where anchors required words. Version A is shortest because it omits genre slots. Version C is longest because it completes those slots. This length pattern is itself part of the finding. Brevity purchased by omission is not the same as clarity. The protocol therefore records completeness before elegance. A future study could hold word count constant across versions. That design would test whether anchors beat filler words. The present audit asks a prior question for writers. Which slots must exist before style choices begin? Reason, action, time, contact and honest modality form that minimum. Style then decides how gently those slots are phrased. The order matters for revision practice in clinics and classrooms.\n\nScoring anchors were written as observable text features. Reason clarity requires a cause clause for the extra image. Action clarity requires a verb addressed to the patient. Time anchoring requires a deadline or dated window. Contact anchoring requires a route for patient questions. Fear softening requires respectful tone without false reassurance. Modal honesty requires certainty matched to the stated knowledge. Each anchor can be checked by underlining words in the notice. That underlining exercise suits Portuguese lessons on word choice. Students see exactly which words earn or lose points. They also see that deletion is a choice with effects. The method thus links linguistic analysis to revision decisions. It avoids judging the writer intention behind the notice. Only the received text and its likely readings are scored."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep profile change across the three versions. Version A scores 26 of 100 points in total. Version B scores 58 points after adding the callback reason. Version C scores 88 points after adding action anchoring. The gain from A to B is 32 points. The gain from B to C is 30 points. The full gain from A to C is 62 points. These numbers are audit scores, not patient outcomes. They show how much explicit structure each wording carries. Reason alone lifts the notice above vague reassurance. Action anchoring then converts understanding into a doable step. Neither gain requires frightening or technical language. The softest sounding version is not the kindest in effect. Kindness appears when the patient can act without guessing. The table profile matters more than the total alone. Each criterion tells the writer what to repair next.\n\nCriterion scores reveal where softened wording succeeds and fails. Version A earns 12 points for fear softening. Its tone is warm, brief and non threatening. Yet it earns only 4 points for reason clarity. It earns 3 points for action clarity as well. Time anchoring earns only 2 points in version A. Modal honesty earns 5 points because certainty stays vague. The profile is therefore kind in manner and weak in guidance. Version B raises reason clarity to 15 points. Modal honesty rises to 13 points with the unclear view stated. Action clarity reaches only 9 points without booking details. Time anchoring reaches 7 points without a firm window. Version C raises action clarity to 19 points. Time anchoring reaches 18 points with deadline and contact. Fear softening still earns 16 points in version C. Explicitness did not destroy gentleness in this audit. It gave gentleness a factual frame to work within.\n\nThe invented reader exercise mirrors the criterion profile closely. In version A, 16 of 60 imagined patients act correctly. That count equals 26.7 percent of the imagined readers. Another 26 patients hesitate before deciding what to do. The remaining 18 patients misread the notice meaning. Misreading splits between all clear and hidden emergency interpretations. Version B raises correct action to 33 of 60 patients. That count equals 55.0 percent of imagined readers. Hesitation falls to 19 patients in version B. Misreading falls to 8 patients in that version. Version C raises correct action to 48 of 60 patients. That count equals 80.0 percent of imagined readers. Hesitation falls to 9 patients in version C. Misreading falls to 3 patients in the anchored version. The correct action gain from A to C is 53.3 percentage points. These counts are invented, so they prove no clinical effect. They demonstrate how the framework would read real counts.\n\nEuphemism theory explains why version A produces split misreadings [1]. The soft replacement removes the frightening object from view. Readers then supply their own object from fear or hope. Hopeful readers supply a routine administrative explanation. Fearful readers supply a concealed serious diagnosis. Both groups read the same gentle adjectives. The missing reason, not the adjective, drives the split. Version B narrows that interpretive space with one plain clause. One unclear view is a bounded and ordinary reason. The patient no longer needs to invent a hidden cause. Version C narrows the space further with action steps. A deadline also prevents the all clear delay reading. Contact details give remaining fear a legitimate destination. The patient can ask a person instead of rereading alone. Softening then works with facts rather than against them. This finding supports the clarifying versus concealing distinction. It also shows why omission belongs in euphemism analysis.\n\nModal choices explain the delay risk in version A. Corbari links modalizers to negotiation with the interlocutor [4]. When convenient negotiates the return as a free preference. Would be helpful negotiates the extra image as optional. Quick visit lowers the imagined cost of returning. Those choices may raise attendance among anxious patients. They may also lower urgency among busy patients. The same modal softness can push behaviour in opposite directions. Version C uses please with a firm time window. Please preserves respect while the deadline preserves obligation. Need states the institutional requirement without blaming the patient. May worry you acknowledges emotion without predicting outcome. Each modal form has a separate job in version C. That division of labour is the practical lesson. Writers should assign one job to each modal choice. Blended softness makes every job harder to inspect.\n\nPlain language evidence supports the version C design choices [5]. Actor, action, object and timing appear in short sentences. The patient can restate the sequence after one reading. Readability reviews caution that materials often exceed reading levels [6]. Version C answers that caution with structure, not only vocabulary. Ordered steps reduce search effort under emotional pressure. Intervention reviews link simplified structure with better understanding [7]. The audit extends that link to callback specific anchors. Reason, deadline and contact are structural elements here. They deserve the same attention as font size or headings. A beautifully formatted vague notice would still fail action clarity. A plain text anchored notice could still guide the patient. Format and wording should be audited together in practice. This article isolates wording so teachers can see its share. Real services should then test the full notice package.\n\nRecall research adds an important caution about reassurance. Gram and colleagues found value in early recall risk framing [8]. Patients benefit when callback is presented as a known possibility. Version C performs a late version of that framing. It states that one unclear view can require another image. It avoids claiming that the result is already known. Austoker and Ong likewise linked information with reassurance after recall [3]. Their findings argue against protecting patients through silence. Sensitive phrasing matters, but information amount matters too. The audit scores reflect that dual requirement directly. Fear softening cannot compensate for missing reason points. A high total requires both tone and information. This rule prevents a common writing temptation. Teams often soften a notice by deleting difficult sentences. Deletion feels humane during drafting and harmful during reading. The criteria expose that transfer of burden to patients.\n\nResult communication studies clarify the contact route value. Athar and colleagues found written results supported patient recall [9]. A callback notice should be rereadable at the kitchen table. Zhang and colleagues stressed clear takeaways in result systems [10]. Version C gives one takeaway in its first action sentence. Return for one extra image within seven days. Supporting sentences then explain reason and contact. Teach back evidence supports checking restated understanding [11]. Services could test version C with teach back interviews. Patients would restate reason, deadline and contact route. Errors would point to exact sentences needing repair. Anticipatory guidance also supports naming contact timing [12]. Patients suffer when they do not know who will call. The notice should state who initiates the next contact. Version C assigns that initiation to the patient clearly. Ambiguous contact ownership is another hidden modal problem.\n\nSeveral limits bound the claims of this composite audit. The scores come from defined anchors, not independent raters. Another team might assign slightly different criterion points. The ranking is more robust than the exact totals. Version A lacks whole genre slots that B and C supply. Reader counts are invented and cannot estimate real behaviour. Literacy, language background and prior exam experience were excluded. Layout, translation and digital delivery were also excluded. Medical urgency was held at an ordinary callback level. Emergency notices would need stronger and faster action language. The framework still transfers to other exam notices. Blood test repeats and imaging recalls share similar slots. Each genre must define its own reason and deadline anchors. Teachers can adapt the criteria without copying the scores. That adaptability is part of the contribution. The audit is a lens, not a clinical guideline.\n\nA practical rewriting sequence follows from the evidence and scores. First, name the exam and the missing extra image. Second, state the limited reason in one plain clause. Third, separate callback reason from diagnosis with honest modality. Fourth, give the patient action as a numbered step. Fifth, anchor deadline, place and contact in the same block. Sixth, add one sentence acknowledging possible worry. Seventh, read the notice aloud for tone and restatement. Each step repairs one criterion without harming the others. The sequence keeps softened wording in its proper place. Softness frames the facts instead of replacing them. Writers can check every sentence against the five criteria. Missing slots become visible before the notice reaches patients. That visibility is the main operational result here. It turns a vague plea for kindness into revision work.\n\nThe criterion profile also guides repair order for real notices. A team should repair reason clarity before polishing adjectives. Adding one cause clause lifted version B by eleven reason points. That single clause also lifted modal honesty by eight points. Action anchoring then produced the next large gain. Deadline and contact lifted time anchoring by eleven points. Tone work alone could never produce those gains. Version A already had the warmest surface of the three. Its total stayed low because genre slots were empty. Revision budgets should therefore start with missing slots. Adjective tuning belongs after reason, action and contact exist. This order prevents cosmetic softening of an incomplete notice. It also gives managers a countable revision checklist. Each added slot can be verified in the next draft. Patient testing can then check whether scores predict understanding."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective of auditing softened callback wording. A medical exam notice requesting an extra image must calm and guide. The method compared three invented versions in a declared composite scene. Version A softened the callback request without reason or deadline. Version B added the unclear view as the extra image reason. Version C added patient action, time window, place and contact. The results show totals of 26, 58 and 88 points. Correct action in the invented exercise rose from 16 to 48 patients. That rise equals 53.3 percentage points across sixty imagined readers. Hesitation and misreading fell as reason and action became explicit. Fear softening remained strong in the most explicit version. Gentle tone and clear guidance therefore do not compete. They compete only when softening is used to delete facts. The audit contribution is that separation made countable. Its new approach treats omission as a wording choice with consequences [1].\n\nModal honesty stands at the centre of the final recommendation. Writers should state what is known and what is not known. One unclear view is known at the callback stage. The final diagnosis is not known from that fact alone. Please return within seven days states obligation with respect. A contact route states where uncertainty can be taken. Those sentences soften fear by bounding the unknown. They also protect patient action from hopeful delay. Teachers can use the five criteria in Portuguese language classes [4]. Students can label reason, action, time, tone and modality. They can rewrite version A without making it frightening. They can defend each modal verb and softened noun. Services can pilot the criteria with real readers and teach back [11]. Real testing must replace invented counts before clinical claims. Until then, the rule is clear and modest. Soften the manner, name the reason, anchor the action.\n\nThe classroom value of the audit deserves explicit mention. Portuguese teaching often asks students to analyse expressive word choices. A callback notice gives that analysis a consequential object. Students can compare small, quick and convenient with plain anchors. They can ask who acts, who knows and who can reply. They can rewrite the notice for an older patient. They can rewrite it again for a patient with low literacy. Each rewrite must preserve reason, deadline and contact. Each rewrite may change tone, sentence length and address forms. The criteria keep those versions comparable without flattening style. Discussion then moves from taste to evidence about reading. That movement matches the curricular focus on language effects. Word choice becomes a public responsibility, not decoration.\n\nService teams can use the same criteria before printing notices. A draft scoring below sixty should not reach patients unchanged. Missing reason or action slots should block release. Tone review should happen after completeness review, not before. Patient representatives can test restatement with teach back prompts [11]. Staff can record which slot patients fail to repeat. That record points to the exact sentence needing repair. Translation teams should preserve anchors across every language version. A translated notice must keep deadline, contact and modality force. Softening in translation must not delete the callback reason. Digital messages need the same discipline in shorter space. A text message can still name reason, action and contact. Brevity is compatible with completeness when slots are prioritised. The audit therefore scales from paper card to phone screen.\n\nFuture research should test the framework with real readers. Studies could randomise notice versions after genuine callback decisions. Outcomes should include restatement, attendance timing and anxiety. Literacy and language background should be measured with care. Qualitative interviews could explain split misreadings in detail. Such work would need ethics approval and clinical partnership. It would also need to protect patients from delayed care. No version below a safety threshold should be tested live. The present composite audit prepares that ethical boundary. It shows which omissions are too risky to randomise. Version A belongs in classrooms, not in patient envelopes. Version C offers a safer starting draft for testing. That practical boundary is a further contribution of the audit. Theory, teaching and service design meet in one checklist."
+    }
+  ],
+  "slug": "medical-exam-notice-softened-callback-extra-image-action-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented softened callback notice versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A soft only",
+          "B soft plus reason",
+          "C soft plus action anchor"
+        ],
+        [
+          "Reason clarity",
+          "4",
+          "15",
+          "18"
+        ],
+        [
+          "Action clarity",
+          "3",
+          "9",
+          "19"
+        ],
+        [
+          "Time anchoring",
+          "2",
+          "7",
+          "18"
+        ],
+        [
+          "Fear softening",
+          "12",
+          "14",
+          "16"
+        ],
+        [
+          "Modal honesty",
+          "5",
+          "13",
+          "17"
+        ],
+        [
+          "Total",
+          "26",
+          "58",
+          "88"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined patients per callback notice version.",
+      "rows": [
+        [
+          "Outcome",
+          "A soft only",
+          "B soft plus reason",
+          "C soft plus action anchor"
+        ],
+        [
+          "Act correctly",
+          "16",
+          "33",
+          "48"
+        ],
+        [
+          "Hesitate before deciding",
+          "26",
+          "19",
+          "9"
+        ],
+        [
+          "Misread as all clear or emergency",
+          "18",
+          "8",
+          "3"
+        ],
+        [
+          "Total imagined patients",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, clinic or field data."
+    }
+  ],
+  "title": "Softened Callback Wording in a Medical Exam Notice: Extra Image, Patient Action and Fear"
+}

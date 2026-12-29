@@ -1,0 +1,259 @@
+{
+  "abstract": "The objective of this article is to audit negation scope, exception order and glance distance in a Portuguese traffic sign whose word order allows two opposite readings. The problem sign places the focus word for only before residents and negation before the parking verb, so a driver may read a ban for residents or a ban for everyone except residents. The method compares three invented sign versions under five explicit criteria, an invented reader exercise with sixty imagined drivers per version, and a declared glance model at thirty and forty kilometres per hour. The results show that the ambiguous version scores thirty-seven of one hundred audit points and produces the opposite action in twenty-seven of sixty imagined readings. The action-first version, which names the banned group and the free group on separate lines, scores eighty-nine points and produces the opposite action in only two readings. Its modelled glance lasts 1.53 seconds, shorter than the 1.97 seconds needed when the first reading must be repaired. The conclusion is that exception order is a safety feature of Portuguese syntax, not a stylistic detail. This contribution offers a novel audit protocol that teachers, sign writers and students can repeat with checkable counts.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented sign wordings, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the street scene, sign wordings, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: scope clarity + group identification + action clarity + exception visibility + glance economy = 100 points maximum",
+    "Version A total: 4 + 8 + 10 + 3 + 12 = 37 points",
+    "Version B total: 14 + 16 + 15 + 8 + 13 = 66 points",
+    "Version C total: 19 + 19 + 18 + 18 + 15 = 89 points",
+    "Glance time A: 0.35 + 4 x 0.18 + 0.90 = 1.97 seconds",
+    "Glance time B: 0.35 + 4 x 0.18 + 0.30 = 1.37 seconds",
+    "Glance time C: 0.35 + 6 x 0.18 + 0.10 = 1.53 seconds",
+    "Distance at 40 km/h for version A: 11.11 x 1.97 = 21.9 metres; version C: 11.11 x 1.53 = 17.0 metres"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "traffic sign word order",
+    "negation scope",
+    "exception order",
+    "glance distance",
+    "Portuguese syntax",
+    "driver first reading"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:23:51Z",
+  "references": [
+    {
+      "authors": "Roca, J.; Insa, B.; Tejero, P.",
+      "database": "sage journals",
+      "source": "Human Factors",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Legibility of text and pictograms in variable message signs: Can single-word messages outperform pictograms?",
+      "url": "https://doi.org/10.1177/0018720817751623",
+      "year": 2018
+    },
+    {
+      "authors": "Tagliani, M.; Panizza, D.; Melloni, C.",
+      "database": "springer",
+      "source": "Journal of Psycholinguistic Research",
+      "source_site": "https://link.springer.com/",
+      "title": "The role of the negated information in processing negation: A visual world study",
+      "url": "https://doi.org/10.1007/s10936-025-10161-5",
+      "year": 2025
+    },
+    {
+      "authors": "Mioto, C.",
+      "source": "Cadernos de Estudos Linguísticos",
+      "source_site": "https://periodicos.sbu.unicamp.br/",
+      "title": "Tipos de negação",
+      "url": "https://periodicos.sbu.unicamp.br/ojs/index.php/cel/article/download/8637055/4777/6796",
+      "year": 1998
+    },
+    {
+      "authors": "Furtado da Cunha, M. A.",
+      "database": "scielo",
+      "source": "D.E.L.T.A.",
+      "source_site": "https://www.scielo.br/",
+      "title": "O modelo das motivações competidoras no domínio funcional da negação",
+      "url": "https://www.scielo.br/j/delta/a/NtQfY4vnjp7R3ZpjjHQ7m5S/",
+      "year": 2001
+    },
+    {
+      "authors": "Peters, S.; Westerståhl, D.",
+      "database": "springer",
+      "source": "Linguistics and Philosophy",
+      "source_site": "https://link.springer.com/",
+      "title": "The semantics of exceptives",
+      "url": "https://doi.org/10.1007/s10988-022-09349-y",
+      "year": 2023
+    },
+    {
+      "authors": "de Andrade, A.; Galves, C.",
+      "database": "crossref",
+      "source": "Glossa: A Journal of General Linguistics",
+      "source_site": "https://www.glossa-journal.org/",
+      "title": "Contrast and word order: A case study on the history of Portuguese",
+      "url": "https://doi.org/10.5334/gjgl.897",
+      "year": 2019
+    },
+    {
+      "authors": "Albu, E.; Tsaregorodtseva, O.; Kaup, B.",
+      "database": "springer",
+      "source": "Journal of Psycholinguistic Research",
+      "source_site": "https://link.springer.com/",
+      "title": "Contrary to expectations: Does context influence the processing cost associated with negation?",
+      "url": "https://doi.org/10.1007/s10936-021-09799-8",
+      "year": 2021
+    },
+    {
+      "authors": "Xiang, M.; Kramer, A.; Nordmeyer, A. E.",
+      "database": "pubmed",
+      "source": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "An informativity-based account of negation complexity",
+      "url": "https://doi.org/10.1037/xlm0000851",
+      "year": 2020
+    },
+    {
+      "authors": "Huette, S.",
+      "database": "crossref",
+      "source": "Psychology of Language and Communication",
+      "source_site": "https://reference-global.com/",
+      "title": "Negation polarizes agreement dynamics during sentence comprehension",
+      "url": "https://doi.org/10.2478/plc-2020-0001",
+      "year": 2020
+    },
+    {
+      "authors": "Simons-Morton, B. G.; Guo, F.; Klauer, S. G.; Ehsani, J. P.; Pradhan, A. K.",
+      "database": "elsevier",
+      "source": "Journal of Adolescent Health",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Keep your eyes on the road: Young driver crash risk increases according to duration of distraction",
+      "url": "https://doi.org/10.1016/j.jadohealth.2013.11.021",
+      "year": 2014
+    },
+    {
+      "authors": "Han, S.; Glaser, Y.; Klauer, C.; Anderson, G.; Guo, F.",
+      "database": "elsevier",
+      "source": "Journal of Safety Research",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Crash risk associated with eyes-off-road duration by road control type and intersection type",
+      "url": "https://doi.org/10.1016/j.jsr.2025.03.003",
+      "year": 2025
+    },
+    {
+      "authors": "Gois, T. S.; Cardoso, P. B.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/",
+      "title": "negativas: A prototype for searching and classifying sentential negation in speech data",
+      "url": "https://doi.org/10.25189/2675-4916.2025.v6.n4.id861",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is a traffic sign whose word order generates a double reading for drivers. The scene is small and familiar. A residential street has a short row of visitor bays near a gate. The intended rule is simple: residents must not park in those bays, because the bays stay free for visitors, deliveries and carers. The invented sign that announces the rule reads, in Portuguese, \"Só moradores não estacionem\", word by word \"only residents do not park\". One reading matches the intended rule: residents, and only residents, are the people who must not park there. The other reading reverses the rule completely: nobody may park there except residents. Both readings use every word on the board. Neither reading needs a missing letter, a faded colour or a careless driver. The problem is therefore a problem of syntax before it is a problem of attention, and the research question follows directly: which ordering of negation, focus and exception makes the intended reading the first reading, at driving speed?\n\nA sign is not a page. Research on variable message signs shows that short text can be read at a greater distance and with fewer glances than a pictogram when the message is kept to very few words [1]. That advantage, however, depends on the words forming one recoverable instruction. A four-word sign that supports two opposite instructions spends its brevity badly. The driver must decide whether to stop, continue or turn, and the decision point approaches while the sentence is still being parsed. Legibility research usually asks whether letters can be seen in time. This article asks the prior linguistic question: once the letters are seen, does the order of those letters settle who is banned and who is free?\n\nNegation is the hinge of the difficulty. Experimental work on negation processing finds that negative sentences are identified more slowly than their affirmative counterparts, even when the negated content is perceptually prominent [2]. A traffic sign that contains negation therefore starts with a processing cost that an affirmative instruction would not carry. The cost grows when a second operator, the focus word \"só\" meaning only, competes for scope over the same group noun. The driver must work out whether only restricts the banned group or carves an exception out of a general ban. In ordinary conversation, intonation, gesture and the chance to ask a question repair such scope uncertainty. On a board beside a moving car, none of those repairs is available.\n\nThe objective of this article is to audit three orderings of the same rule and to price the ambiguity in seconds and metres. The first version keeps the ambiguous fronting of the focus word. The second version removes the focus word and fronts the banned group alone. The third version abandons the single clause and splits the rule into two lines, one naming the banned group and one naming the free group. All three versions are invented teaching materials in a declared composite scenario. No real street, driver, sign or survey stands behind the counts reported here. The numbers are stated openly so that any reader can recompute them, dispute the anchors and rerun the audit with different assumptions.\n\nThe contribution of the article is a novel audit protocol for exception signs in Portuguese. The protocol joins three checks that are usually separated. The first check is syntactic: it asks which constituent the negation scopes over and which constituent the focus word restricts. The second check is pragmatic: it asks what a reasonable driver, seeing the sign once, would do next. The third check is physical: it converts the extra reading time into metres travelled at ordinary urban speeds. This new approach treats word order as a measurable safety variable rather than as a matter of taste. It also gives classroom work on constituent order a concrete object, because students can rewrite the sign, rescore it and defend each change with counts.\n\nThree claims organise the argument. First, the double reading is real grammar, not a trick: Portuguese allows the focus word to associate with the fronted group in two different structures. Second, deleting the focus word helps but does not finish the job, because the free group remains unnamed and must be inferred. Third, naming both groups on separate lines costs two extra words yet removes the repair step, so the longer sign is read faster in the model. Each claim is tested against the same criteria, the same invented reader exercise and the same glance arithmetic. The conclusion returns to the classroom and to the street, where the same ordering lesson applies to gates, queues, clinics and school doors.\n\nThe street in the scenario is deliberately ordinary, because ordinary streets are where exception signs multiply. A condominium paints a rule for visitor bays, a school paints a rule for the staff gate, and a clinic paints a rule for the ambulance bay. Each writer reaches for the shortest wording that sounds complete, and the focus word feels like completeness because it seems to sharpen the rule. The audit shows that the sharpening can cut in the wrong direction. A word that adds precision in conversation, where the contrast set is shared, subtracts precision on a board, where the contrast set must be built from the board alone. Recognising that reversal is the first step toward signs that say one thing."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Portuguese negation has a well described canonical shape. In the standard pattern, the negative particle \"não\" stands immediately before the finite verb, and its scope extends over the predicate that follows. Work on types of negation in Brazilian Portuguese distinguishes sentential negation, which operates over the whole clause, from narrower negation of a constituent [3]. That distinction matters on the sign. In \"Só moradores não estacionem\", the particle still precedes the verb, so the clause is sententially negative in form. The uncertainty lies elsewhere: the fronted phrase \"só moradores\" can be understood as the subject that the prohibition targets, or as an excepted group lifted out of a prohibition that silently covers everyone else. Form alone does not choose between those structures, and the driver receives form alone.\n\nBrazilian Portuguese also shows that negation is not a single rigid template. Studies of spoken corpora describe three strategies, the canonical preverbal pattern, double negation with a second particle after the verb, and final negation with the particle at the end of the clause [4]. Those variants carry discourse functions such as breaking an expectation or softening a denial. A sign, however, cannot rely on discourse function, because the reader has no shared history with the writer. The sign writer who borrows a conversational ordering imports conversational ambiguity into a setting without conversation. The audit therefore treats the canonical pattern as the safe baseline and asks what each departure from it costs.\n\nThe focus word \"só\" adds a second operator with its own logic. Exceptive and exclusive expressions combine a general claim with a comment on the cases that fall outside it [5]. When a sign says only residents, it presupposes a larger set, here all drivers, and singles out one subset. The reader must then decide how that subset relates to the negation. If only restricts the subject of the prohibition, residents are banned and visitors are free. If only marks the exception to an unstated general prohibition, residents are free and visitors are banned. Both completions respect the semantics of exclusives, because both supply a generality and an exception. They differ only in which side of the line the named group occupies, which is precisely the information a driver needs.\n\nWord order in Portuguese has long carried information structure, marking what is contrasted, what is given and what is new. Historical work on contrast and word order in Portuguese shows that fronted constituents can delimit a contrast set against alternatives [6]. Fronting \"só moradores\" therefore does real communicative work: it contrasts residents with some other group. The trouble is that the contrast is underspecified. The sign never names the alternative group, so the reader must invent it, and two readers may invent opposite alternatives. A contrast without a named second term is an invitation to guess. In a poem that invitation is a virtue. At a gate it is a defect, because the guess decides where a car stops.\n\nProcessing research explains why the guess is expensive. Negation is harder to process when it appears without a context of plausible denial, and explicit context can remove much of the extra cost [7]. The ambiguous sign offers the opposite of explicit context: it presents a denial whose target is contested by its own first word. Informativity accounts add that negation comprehension depends on whether the denial answers the question the reader is actually asking [8]. The driver approaching visitor bays asks one question: may I park here, or not? The sign answers a different, tangled question about residents in general. The mismatch between the reader question and the sign answer is a second source of delay, separate from the scope ambiguity itself.\n\nPragmatic felicity sharpens the point. Negated statements that deny something nobody expected can feel odd and slow agreement, because the reader searches for the expectation being denied [9]. On the street, a resident reading \"only residents do not park\" may search for the implied expectation that residents would park in visitor bays, while a visitor searches for the implied expectation that visitors would be banned. Each reader supplies a different background story. The sign thus sorts its readers by the story they invent, not by the rule the writer intended. An audit that only checks grammaticality would pass the sign, because both readings are grammatical. An audit that checks first action catches the failure.\n\nThe driving literature supplies the time budget within which this grammar must work. Naturalistic studies of young drivers find that crash and near-crash risk rises with the duration of the longest glance away from the forward roadway, with glances over two seconds carrying markedly higher odds [10]. More recent work on eyes-off-road duration finds that risk begins rising well before two seconds at intersections and on uncontrolled access roads [11]. A sign that needs a second reading therefore spends a scarce and risky resource. The relevant comparison is not between a short sign and a long sign in the abstract. It is between a sign understood in one glance and a sign that forces repair, however few words the repair sign contains.\n\nRecent corpus tools make the Portuguese side of this problem easier to study at scale. A prototype classifier for sentential negation in Brazilian Portuguese speech distinguishes preverbal, double and postverbal patterns and reports where automatic classification struggles [12]. Such tools confirm that the position of the negative particle is a stable, countable feature of real usage. The present audit borrows that spirit of counting positions. It counts where negation stands, where the focus word stands, and where the exception is named, then attaches consequences to each position. Syntax, in this framing, is not decoration on the message. Syntax is the mechanism that assigns the ban to a group, and a misassigned ban is a wrong instruction delivered on time.\n\nA further theoretical point concerns line division as a syntactic signal. Readers treat a line break as a boundary between information units, so two lines invite two complete predications rather than one tangled clause. Version C exploits that expectation: the first line is a complete prohibition with its target, and the second line is a complete permission with its holder. No constituent must be carried across the boundary and reinterpreted. The line break therefore does grammatical work, separating the generality claim from the exception claim that exceptive semantics requires the reader to recover [5]. Painters often treat line breaks as layout, decided by board width. The audit treats them as punctuation with scope consequences, chosen by the structure of the rule.\n\nThe same reasoning explains why adding a comma to version A would not rescue it. A comma after the focus phrase might favour the subject reading for a careful reader at rest. At driving speed, punctuation is the weakest signal on the board, easily lost to glare, distance or a dirty surface. Word order and line division survive those conditions because they are carried by the largest elements of the sign, the words themselves and their arrangement. A robust sign puts its meaning in its most visible features. That principle, borrowed from legibility research on message format [1], completes the theoretical frame: scope must be visible, not merely punctuated."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit with declared composite data. No human participants, vehicles or streets were observed. The scenario, the three sign versions, the scores and the reader counts are invented teaching materials, stated in full so that the arithmetic can be checked. This design follows the logic of a bench test: the same rule is held constant while one variable, constituent order, changes across versions. Because the data are invented, the article makes no claim about how often real drivers misread real signs. The claim is narrower and stronger in its own terms: given the stated anchors, the ordering that removes scope ambiguity also removes the modelled repair time, and any reader who rejects an anchor can substitute another and recompute.\n\nThe selection of versions followed three criteria. First, each version had to express the same intended rule: residents banned from visitor bays, visitors free to use them. Second, each version had to be a plausible board that a condominium, school or clinic might actually paint, using ordinary Portuguese words. Third, the versions had to differ mainly in order and line division, not in colour, size or symbols, so that syntax remained the tested variable. Version A, \"Só moradores não estacionem\", fronts the focus phrase and keeps one clause of four words. Version B, \"Moradores não estacionem aqui\", deletes the focus word, fronts the banned group and adds a place word, also four words. Version C splits the rule into two lines, \"Estacionamento proibido para moradores\" and \"Visitantes: livre\", six words in total, naming both groups explicitly.\n\nThe analysis protocol has five steps. Step one parses each version and records the scope of negation, the associate of the focus word and the position of the exception. Step two scores each version on five criteria, each from zero to twenty points: scope clarity, group identification, action clarity, exception visibility and glance economy. The scoring anchors were fixed before the versions were compared. A criterion earns near twenty when a first reading settles the question it names, near ten when the answer must be inferred, and near zero when the first reading can settle it wrongly. Step three runs the invented reader exercise, in which sixty imagined drivers per version act correctly, act on the opposite reading, or hesitate. Step four converts reading into time and distance with a declared glance model. Step five checks sensitivity by asking which conclusions survive if the anchors move.\n\nThe glance model is deliberately simple and fully declared. Modelled reading time equals a base of 0.35 seconds, plus 0.18 seconds per word, plus a repair penalty when the first reading must be revised. The repair penalty is 0.90 seconds for version A, where the scope contest forces a second parse; 0.30 seconds for version B, where the unnamed free group must be inferred; and 0.10 seconds for version C, where only the line change costs time. These penalties are assumptions, not measurements, and the article labels them as such wherever they are used. Distance travelled during the glance equals speed multiplied by time, computed at thirty and at forty kilometres per hour, ordinary urban approach speeds. A driver who needs the whole glance to understand the sign has travelled that distance before beginning any manoeuvre.\n\nThe sample of imagined drivers is also declared rather than disguised. Sixty readers per version give counts that convert cleanly into percentages and keep the arithmetic visible. The distribution across correct action, opposite action and hesitation was set to reflect the parse analysis: version A splits readers between the two grammatical readings, version B leaves a minority unsure about the unnamed group, and version C leaves only a small residue of hesitation. These counts are a teaching device for comparing orderings, not evidence about any population. Their role in the argument is comparative. If a reader believes the true split for version A would be kinder, the equations still show how much kindness the ambiguous ordering needs before it matches the explicit one.\n\nTwo exclusion rules protect the audit from flattering itself. First, no version earns credit for information outside the board, such as local custom, a painted bay colour or a guard who explains the rule. The sign must work for the stranger it was written for. Second, no version is penalised for lacking symbols, arrows or pictograms, because the catalogue variant concerns word order. A real redesign could add a symbol, and the discussion notes that possibility, but the audit isolates syntax so that its effect can be seen. Inclusion of the exception as a named group, by contrast, is part of the tested variable, because naming the exception is itself an ordering choice.\n\nFinally, the procedure includes a falsification check. The preferred version must win on scope clarity and opposite actions without losing so much glance economy that its total time exceeds the ambiguous version. If the explicit version were both longer and slower, the recommendation would change: the article would then advise keeping the short sign and moving it earlier, giving drivers more distance. The data section reports whether that check passes. A method that cannot fail its own favourite is not an audit but an advertisement, and the protocol is written to avoid that failure.\n\nOne more procedural safeguard concerns the order in which the versions were scored. The anchors were written from the parse analysis before any totals were computed, so the totals could not be tuned to crown a preferred version. Each criterion also had to be scored from the board alone, without consulting the reader exercise, and the reader exercise was distributed from the parse rather than from the scores. This separation keeps the three checks partly independent: syntax predicts, scores summarise and counts illustrate. Where the three agree, the conclusion is stronger than any single check. Where they might disagree in a future application, the disagreement itself becomes the finding to investigate.\n\nThe protocol also records what it does not measure. It does not measure letter height, contrast, retroreflectivity, placement height or approach angle, although legibility research shows those factors govern how far away a sign can first be read [1]. It does not measure driver age, familiarity with the street or pressure from following traffic. Those omissions are scope decisions, not oversights: the catalogue variant isolates word order, and the audit honours that isolation. A field study could later cross the ordering variable with distance and speed in a simulator. The present article supplies the hypothesis such a study would test, together with the exact strings to test it on."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the parse. Version A supports two structures with opposite practical meanings. In the first structure, the focus phrase is the subject of the prohibition: only residents must not park, and by implication visitors may. In the second structure, the focus phrase is the exception to an unspoken general prohibition: nobody may park, only residents being excepted. Both structures are available because the sign names one group, one negation and one verb, but never states the general rule to which the group is either subject or exception. The finding is consistent with the semantics of exceptives, where a generality claim and an exception claim must both be recovered [5]. Version A forces the reader to supply the generality, and the supplied generality decides the action.\n\nVersion B removes the focus word and with it the second structure. \"Moradores não estacionem aqui\" can only ban residents, because no operator remains that could except them from a wider ban. The parse is therefore settled, and the audit scores rise accordingly. What version B does not settle is the status of everyone else. A visitor reading the sign learns that residents are banned but must infer that the bays are meant for visitors. Inference is usually correct here, yet inference is still work, and a cautious visitor may hesitate or drive on. The evidence from negation processing suggests that explicit context, not inference, is what removes the extra cost of a denial [7]. Version B supplies half of that context: the banned group is explicit, the free group is not.\n\nVersion C names both groups and separates them by line. The first line states the prohibition and its target; the second line states the permission and its holder. No focus word appears, no exception must be reconstructed, and the negation scopes over a nominalised prohibition, \"estacionamento proibido\", whose target follows in a prepositional phrase. The reader question, may I park here, is answered by matching the reader identity to one of two named groups. This is the informativity condition in practical form: the sign answers the question the driver is asking, for both kinds of driver [8]. The cost is two extra words and a line break. The audit asks whether that cost is repaid.\n\nTable 1 reports the five criterion scores. Version A totals thirty-seven points: scope clarity four, group identification eight, action clarity ten, exception visibility three and glance economy twelve. Version B totals sixty-six: fourteen, sixteen, fifteen, eight and thirteen. Version C totals eighty-nine: nineteen, nineteen, eighteen, eighteen and fifteen. The pattern matters more than the totals. Version A loses most heavily exactly where the parse predicted, on scope and exception visibility, while keeping a respectable glance economy score for its four words. Version C wins even on glance economy despite six words, because the anchor rewards a sign that settles its question in one pass. Brevity that triggers repair is not economy; it is deferred cost.\n\nTable 2 reports the invented reader exercise. Of sixty imagined drivers facing version A, twenty-one act correctly, twenty-seven act on the opposite reading and twelve hesitate. The opposite action is the modal outcome, at forty-five percent, which is the signature of a genuinely ambiguous sign rather than a merely difficult one. Version B produces forty-two correct actions, nine opposite actions and nine hesitations. Version C produces fifty-four correct actions, two opposite actions and four hesitations. In percentage terms, correct action rises from thirty-five percent to seventy percent to ninety percent across the three orderings. These counts are declared inventions, but their ordering follows the parse analysis rather than decorating it: each removed ambiguity removes its share of opposite actions.\n\nThe glance arithmetic converts the same story into time and distance. Version A needs 0.35 plus four times 0.18 plus a 0.90 repair penalty, totalling 1.97 seconds. Version B needs 0.35 plus 0.72 plus 0.30, totalling 1.37 seconds. Version C needs 0.35 plus six times 0.18 plus 0.10, totalling 1.53 seconds. The explicit sign is therefore slower than the merely unambiguous sign by 0.16 seconds, an honest cost that the falsification check required the article to report. Against the ambiguous sign, however, the explicit sign saves 0.44 seconds, because it deletes the repair step that its two extra words might have seemed to waste. At thirty kilometres per hour, a car travels about 16.4 metres during the version A glance and about 12.8 metres during the version C glance. At forty kilometres per hour, the figures are about 21.9 and 17.0 metres. The ambiguous ordering thus spends roughly four to five extra metres of approach road on grammar repair.\n\nThose metres matter because glance duration is not a neutral resource. Risk rises with the longest glance away from the forward roadway, and the rise begins before the familiar two-second mark in intersection settings [10][11]. Version A, at 1.97 modelled seconds, sits just under two seconds only because the model is kind; a slightly larger repair penalty, a moment of glare or an older reader pushes it over. Version C keeps a margin of about half a second under the same threshold while also delivering the correct action. The safety argument and the grammar argument therefore point the same way. Removing scope ambiguity is not pedantry about a particle. It is the cheapest available reduction in eyes-off-road time, cheaper than larger letters, because it attacks the repair step rather than the seeing step.\n\nSensitivity checks show which conclusions are robust. If the repair penalty for version A were halved to 0.45 seconds, its glance would last 1.52 seconds, about equal to version C, yet its opposite-action problem would remain untouched. If the per-word cost doubled to 0.36 seconds, version C would last 2.61 seconds and version A 2.69 seconds, so the explicit sign would still not be the slowest. If version B named the free group in a second short line, it would converge on version C, which is precisely the recommendation. The robust conclusion is about opposite actions and scope, not about the second decimal of reading time. Time estimates move with the anchors; the double reading does not move at all, because it is a property of the string.\n\nThe discussion must also mark the limits of the audit. The counts are invented, the penalties are assumed, and no claim is made about any real street or population of drivers. Real sign design also involves letter height, contrast, placement, symbols and legal standards, none of which this article tests. A pictogram could reinforce version C, and earlier legibility work suggests text and symbol performance depends on format and distance [1]. The article claims only that, holding those factors constant, constituent order decides whether the first reading is the intended one. That claim is theoretical, checkable by parsing, and illustrated by declared counts. It is also enough to act on, because repainting a board in a better order costs almost nothing.\n\nFor teaching, the sign is a compact laboratory for constituent order. Students can be asked to draw both structures for version A, to explain why deleting one word changes the available readings, and to rewrite the rule for a school gate, a clinic queue or a library door. Each rewrite can be scored with the same five criteria and defended with the same arithmetic. The exercise joins syntax to consequence: a fronted phrase is no longer an abstract movement but a decision about who stops and who proceeds. Corpus tools that classify negation positions in real speech show that such positions are countable in authentic data [12], so the classroom audit connects to research practice rather than floating free of it. The sign on the street and the sentence in the grammar book turn out to be the same object, read at different speeds.\n\nA practical rewriting rule emerges from the three versions. State the prohibition first, attach its target immediately, then state the permission and its holder on a separate line. Avoid the focus word unless the contrast set is named in the same breath, as in a wording that lists both groups before restricting one of them. Prefer a nominalised prohibition, such as parking prohibited for a named group, over an imperative whose subject must be guessed. Each element of the rule corresponds to a criterion in the audit, so a writer can check a draft board line by line. The rule is short enough to print on the back of the board itself, where the next painter will find it.\n\nThe counterargument deserves a hearing. Defenders of the short sign may say that local drivers learn the rule and strangers can ask, so the ambiguity costs little in practice. Learning, however, is exactly what an exception sign cannot assume, because its whole purpose is to govern people who do not yet know the local arrangement. A resident who has learned the rule no longer reads the sign at all. The sign exists for the visitor, the delivery rider and the new neighbour, the readers with the least context and the greatest need for explicit scope. Designing for the learned reader while abandoning the stranger inverts the purpose of public writing. The audit scores that inversion as the central defect of version A."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit negation scope, exception order and glance distance in a Portuguese traffic sign whose word order allows two opposite readings. The method compared three invented sign versions under five criteria, an invented reader exercise with sixty imagined drivers per version, and a declared glance model at thirty and forty kilometres per hour. The results show a clear ordering. The ambiguous version, fronting the focus word before the banned group, scores thirty-seven of one hundred points and sends twenty-seven of sixty imagined drivers to the opposite action. Deleting the focus word raises the score to sixty-six and cuts opposite actions to nine. Naming both the banned group and the free group on separate lines scores eighty-nine, cuts opposite actions to two, and shortens the modelled glance from 1.97 to 1.53 seconds.\n\nThe conclusion follows from the grammar rather than from the invented counts alone. A sign that names one group, one negation and no general rule leaves the reader to supply the rule, and different readers supply opposite rules. Exception order is therefore a safety feature of Portuguese syntax, in line with the generality and exception claims that exceptive expressions must make recoverable [5]: the exception must be named as an exception, the banned group as banned, and the free group as free, in an order that the first reading already settles. The contribution is a novel, repeatable audit protocol that joins scope analysis, first-action counting and glance arithmetic in one checkable procedure. Teachers can run it in a classroom, sign writers can run it before painting, and students can dispute every anchor while still learning why order matters. The next sign that says only, in any language, deserves the same three questions: only whom, banned from what, and free to do what instead?\n\nThe wider lesson concerns every short public text that distributes rights and duties between groups. Queue signs, clinic notices, school gate boards and library door rules all compress a generality and an exception into a few words. Compression is necessary, because the reader is moving, waiting or deciding. The audit shows that compression should remove decoration before it removes the names of the groups. Two extra words that name the free group are not verbosity; they are the exception made visible, and visibility is what separates an exception from a trap. Writers who count only words will keep producing elegant boards that instruct half their readers backwards.\n\nFor the study of Portuguese, the sign confirms that constituent order is a living instrument rather than a museum piece. Fronting, focus marking and negation placement decide real actions at real gates, and students who parse the sign are practising the same analysis that corpus research applies to authentic speech. The classroom version of the audit needs no equipment beyond three wordings, five criteria and honest arithmetic. Its result is a habit of reading: whenever a short text bans or permits, ask which group each operator scopes over, and refuse to act until the text answers. That habit, carried from the grammar lesson to the street, is the durable contribution of a four-word sign that meant two opposite things.\n\nFuture work can take the protocol in two directions without changing its logic. The first direction is empirical: the three strings audited here can be placed in a driving simulator or a timed reading task, so that modelled glance times are replaced by measured ones and invented reader counts by observed choices. The second direction is comparative: the same five criteria can audit exception signs in other languages and other settings, from hospital corridors to airport queues, testing whether naming both groups always repays its extra words. Either direction would strengthen or revise the present conclusions, which is the proper fate of a theoretical audit. What neither direction can revise is the parse itself. Until the wording changes, the ambiguous sign will keep offering two rules to two readers, and the street will keep obeying whichever rule each driver happened to read."
+    }
+  ],
+  "slug": "traffic-sign-negation-scope-exception-order-glance-distance-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented Portuguese traffic sign versions with different negation scope and exception order.",
+      "rows": [
+        [
+          "Criterion",
+          "A focus fronted",
+          "B focus deleted",
+          "C both groups named"
+        ],
+        [
+          "Scope clarity",
+          "4",
+          "14",
+          "19"
+        ],
+        [
+          "Group identification",
+          "8",
+          "16",
+          "19"
+        ],
+        [
+          "Action clarity",
+          "10",
+          "15",
+          "18"
+        ],
+        [
+          "Exception visibility",
+          "3",
+          "8",
+          "18"
+        ],
+        [
+          "Glance economy",
+          "12",
+          "13",
+          "15"
+        ],
+        [
+          "Total",
+          "37",
+          "66",
+          "89"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined drivers per traffic sign version.",
+      "rows": [
+        [
+          "Outcome",
+          "A focus fronted",
+          "B focus deleted",
+          "C both groups named"
+        ],
+        [
+          "Act correctly",
+          "21",
+          "42",
+          "54"
+        ],
+        [
+          "Act on opposite reading",
+          "27",
+          "9",
+          "2"
+        ],
+        [
+          "Hesitate before deciding",
+          "12",
+          "9",
+          "4"
+        ],
+        [
+          "Total imagined drivers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, road or field data."
+    }
+  ],
+  "title": "Only Residents Must Not Park? Negation Scope, Exception Order and Glance Distance in a Portuguese Traffic Sign"
+}

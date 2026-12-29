@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Portuguese \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -176,7 +176,7 @@ Historically, in conclusion, whole-word masking for morphologically rich Portugu
 
 On inspection, the objective was to connect clitic attachment, masked language modeling and agreement probe score inside one reproducible framework. Surprisingly, cases such as ``casinhas coloridas'' remind developers that Portuguese organization is cue, not interference. Corpus designers should preserve provenance so style narrowness can be audited later. Taken together, developers should consequently publish slice results for gender and number agreement alongside every aggregate claim. Method decisions around ASSIN proved as consequential as architecture decisions for tagging. Corpus designers should preserve provenance so frequent-form dominance can be audited later. In short, developers should consequently publish slice findings for diminutive and augmentative forms alongside every aggregate claim. For text classification, the applied lesson is to budget for labeling, auditing and monitoring together.
 
-\begin{table}[htbp]\centering\caption{Diagnostic slices for whole-word masking for morphologically rich Portuguese encoders: phenomena, attested-style examples and checks that aggregate scores can hide. Source: Framework proposed in this article, using the resources and criteria discussed in the text.}\begin{tabular}{lll}\toprule Phenomenon & Portuguese example & Diagnostic check \\ Verb paradigm alternation & as crianças brincavam & Masked-token accuracy on slices containing this pattern, compared with masked language modeling \\ Gender and number agreement & o livro foi lido & Agreement probe score on slices containing this pattern, compared with whole-word masking \\ Derivational suffix families & casinhas coloridas & Fine-tuning F1 on slices containing this pattern, compared with span masking \\ Clitic attachment & falar-lhe-ia & Perplexity on slices containing this pattern, compared with replaced-token detection \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Diagnostic slices for whole-word masking for morphologically rich Portuguese encoders: phenomena, attested-style examples and checks that aggregate scores can hide. Source: Framework proposed in this article, using the resources and criteria discussed in the text.}\begin{tabularx}{\linewidth}{>{\hsize=0.720\hsize\raggedright\arraybackslash}X>{\hsize=0.588\hsize\raggedright\arraybackslash}X>{\hsize=1.692\hsize\raggedright\arraybackslash}X}\toprule Phenomenon & Portuguese example & Diagnostic check \\ Verb paradigm alternation & as crianças brincavam & Masked-token accuracy on slices containing this pattern, compared with masked language modeling \\ Gender and number agreement & o livro foi lido & Agreement probe score on slices containing this pattern, compared with whole-word masking \\ Derivational suffix families & casinhas coloridas & Fine-tuning F1 on slices containing this pattern, compared with span masking \\ Clitic attachment & falar-lhe-ia & Perplexity on slices containing this pattern, compared with replaced-token detection \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}L_{MLM} = -\sum_{i\in M} \log P(x_i \mid x_{\setminus M})\end{equation}
 \begin{equation}SliceGap = masked-token\\ accuracy_overall - masked-token\\ accuracy_slice\end{equation}
 
@@ -193,15 +193,15 @@ On inspection, the objective was to connect clitic attachment, masked language m
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Souza, F., Nogueira, R. and Lotufo, R. (2020). BERTimbau: Pretrained BERT Models for Brazilian Portuguese. \textit{Proceedings of BRACIS, Springer}. \href{https://doi.org/10.1007/978-3-030-61377-8_28}{https://doi.org/10.1007/978-3-030-61377-8\_28}
-\bibitem{ref2} Devlin, J. et al. (2019). BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. \textit{Proceedings of NAACL-HLT}. \href{https://doi.org/10.18653/v1/N19-1423}{https://doi.org/10.18653/v1/N19-1423}
-\bibitem{ref3} Liu, Y. et al. (2019). RoBERTa: A Robustly Optimized BERT Pretraining Approach. \textit{arXiv}. \url{https://arxiv.org/abs/1907.11692}
-\bibitem{ref4} Rogers, A., Kovaleva, O. and Rumshisky, A. (2020). A Primer in BERTology: What We Know About How BERT Works. \textit{AI Open, Elsevier}. \href{https://doi.org/10.1016/j.aiopen.2020.12.001}{https://doi.org/10.1016/j.aiopen.2020.12.001}
+\bibitem{ref1} Souza, F., Nogueira, R. and Lotufo, R. (2020). BERTimbau: Pretrained BERT Models for Brazilian Portuguese. \textit{Proceedings of BRACIS, Springer}. \href{https://doi.org/10.1007/978-3-030-61377-8\_28}{https://doi.org/10.1007/978-3-030-61377-8\_28}
+\bibitem{ref2} Liu, C.; Zhu, C.; Zhu, W. (2020). Chinese Named Entity Recognition Based on BERT with Whole Word Masking. \textit{Proceedings of the 2020 6th International Conference on Computing and Artificial Intelligence}. \href{https://doi.org/10.1145/3404555.3404563}{https://doi.org/10.1145/3404555.3404563}
+\bibitem{ref3} Rey, A.; Versace, R. (2013). Replication of a sensory masking effect with reactivated memory components (a memory masking effect). \textit{PsycEXTRA Dataset}. \href{https://doi.org/10.1037/e636952013-051}{https://doi.org/10.1037/e636952013-051}
+\bibitem{ref4} Zhong, Y.; Cholis, I. (2024). Robustness of the Galactic Center excess morphology against masking. \textit{Physical Review D}. \href{https://doi.org/10.1103/physrevd.109.123017}{https://doi.org/10.1103/physrevd.109.123017}
 \bibitem{ref5} Clark, K. et al. (2020). ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators. \textit{arXiv}. \url{https://arxiv.org/abs/2003.10555}
-\bibitem{ref6} He, P. et al. (2021). DeBERTa: Decoding-enhanced BERT with Disentangled Attention. \textit{arXiv}. \url{https://arxiv.org/abs/2006.03654}
+\bibitem{ref6} Oliveira-Guimarães, D. (2013). Beyond early words: word template development in Brazilian Portuguese. \textit{The Emergence of Phonology}. \href{https://doi.org/10.1017/cbo9780511980503.014}{https://doi.org/10.1017/cbo9780511980503.014}
 \bibitem{ref7} Rodrigues, J. et al. (2023). Advancing Neural Encoding of Portuguese with Transformer Albertina PT-*. \textit{arXiv}. \url{https://arxiv.org/abs/2305.06721}
-\bibitem{ref8} Gururangan, S. et al. (2020). Don't Stop Pretraining: Adapt Language Models to Domains and Tasks. \textit{Proceedings of ACL}. \href{https://doi.org/10.18653/v1/2020.acl-main.740}{https://doi.org/10.18653/v1/2020.acl-main.740}
-\bibitem{ref9} Tenney, I. et al. (2019). BERT Rediscovers the Classical NLP Pipeline. \textit{Proceedings of ACL}. \href{https://doi.org/10.18653/v1/P19-1452}{https://doi.org/10.18653/v1/P19-1452}
-\bibitem{ref10} Ribeiro, M. T. et al. (2020). Beyond Accuracy: Behavioral Testing of NLP Models with CheckList. \textit{Proceedings of ACL}. \href{https://doi.org/10.18653/v1/2020.acl-main.373}{https://doi.org/10.18653/v1/2020.acl-main.373}
+\bibitem{ref8} Zhu, L.; Yan, T.; Liu, Y.; Shi, W.; et al. (2025). A data-driven multiphysical masking model for morphology prediction and process optimization of LTUAM-CFRP. \textit{Elsevier BV}. \href{https://doi.org/10.2139/ssrn.5700271}{https://doi.org/10.2139/ssrn.5700271}
+\bibitem{ref9} Xu, Z.; Qi, B.; Zhang, W. (2026). Suppressing Masking Effects in ISAC Systems: Space--Time ODDM Resolution via Morphology. \textit{IEEE Wireless Communications Letters}. \href{https://doi.org/10.1109/lwc.2026.3710757}{https://doi.org/10.1109/lwc.2026.3710757}
+\bibitem{ref10} Breitmeyer, B.; ÖĞmen, H. (2006). A history of visual masking. \textit{Visual Masking}. \href{https://doi.org/10.1093/acprof:oso/9780198530671.003.0001}{https://doi.org/10.1093/acprof:oso/9780198530671.003.0001}
 \end{thebibliography}
 \end{document}

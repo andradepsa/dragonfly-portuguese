@@ -1,0 +1,260 @@
+{
+  "abstract": "The objective of this article is to audit how a school lunch opinion article earns its thesis about lunch quality. The method compares three invented opinion article versions in a declared composite scenario. Each version receives scores for thesis scope, tasting sample denominator, menu served match, refutation fairness and negotiation proposal. The results show that a loud verdict without a denominator scored only 15 of 100 points. A version naming who tasted, how many ate and what the menu promised reached 53 points. The strongest version separated adhesion, acceptability and plate waste, and scored 89 points. It also answered the kitchen cost objection and proposed a dated review. The conclusion is that lunch quality opinion writing becomes persuasive when its claim fits its sample. This new approach contributes a checkable audit for sustentation, refutation and negotiation in Portuguese argumentative writing. Adhesion was 70 percent, acceptability among eaters was 75 percent, and fruit fidelity was 40 percent. Those separated figures explain why the strongest text criticizes delivery rather than the whole kitchen. Teachers can reuse the five criteria without turning student protest into mere arithmetic.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented opinion article versions, counts, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the school lunch scene, opinion article versions, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: thesis scope + denominator clarity + menu served match + refutation fairness + negotiation proposal = 100 points maximum",
+    "Version A total: 5 + 2 + 3 + 2 + 3 = 15 points",
+    "Version B total: 13 + 9 + 10 + 11 + 10 = 53 points",
+    "Version C total: 18 + 18 + 17 + 17 + 19 = 89 points",
+    "Adhesion: 168 / 240 = 0.70, or 70 percent of present students",
+    "Acceptability among eaters: 126 / 168 = 0.75, or 75 percent",
+    "Approval among all present: 126 / 240 = 0.525, or 52.5 percent",
+    "Fruit menu fidelity: 2 / 5 = 0.40, or 40 percent of promised days"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "school lunch opinion article",
+    "argumentation audit",
+    "tasting sample denominator",
+    "menu served gap",
+    "adhesion and acceptability",
+    "plate waste"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T10:32:44Z",
+  "references": [
+    {
+      "authors": "Silva Junior, L. D. da",
+      "database": "scielo",
+      "source": "Revista Brasileira de Linguística Aplicada",
+      "source_site": "https://www.scielo.br/",
+      "title": "O que propõe o livro didático de Língua Portuguesa quando didatiza o gênero Artigo de Opinião?",
+      "url": "https://doi.org/10.1590/1984-6398201913090",
+      "year": 2019
+    },
+    {
+      "authors": "Corbari, A. T.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://www.scielo.br/",
+      "title": "Modalizadores: a negociação em artigo de opinião",
+      "url": "https://doi.org/10.1590/1982-4017-160106-3715",
+      "year": 2016
+    },
+    {
+      "authors": "Toulmin, S. E.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Uses of Argument",
+      "url": "https://doi.org/10.1017/CBO9780511840005",
+      "year": 2003
+    },
+    {
+      "authors": "Walton, D.; Reed, C.; Macagno, F.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Argumentation Schemes",
+      "url": "https://doi.org/10.1017/CBO9780511802034",
+      "year": 2008
+    },
+    {
+      "authors": "Hahn, U.; Hornikx, J.",
+      "database": "springer",
+      "source": "Synthese",
+      "source_site": "https://link.springer.com/",
+      "title": "A normative framework for argument quality: argumentation schemes with a Bayesian foundation",
+      "url": "https://doi.org/10.1007/s11229-015-0815-0",
+      "year": 2016
+    },
+    {
+      "authors": "Cunha, D. T. da; Gonçalves, H. V. B.; Lima, A. F. A. de; Martins, P. A.; Rosso, V. V. de; Stedefeldt, E.",
+      "database": "scielo",
+      "source": "Revista de Nutrição",
+      "source_site": "https://www.scielo.br/",
+      "title": "Regional food dishes in the Brazilian National School Food Program: acceptability and nutritional composition",
+      "url": "https://doi.org/10.1590/1415-52732014000400004",
+      "year": 2014
+    },
+    {
+      "authors": "Carvalho, N. A. de; Martins, K. A.; Sousa, L. M. de; Díaz, M. E. P.",
+      "database": "scielo",
+      "source": "Revista de Nutrição",
+      "source_site": "https://www.scielo.br/",
+      "title": "Feeding in full-time public schools: do students adhere and accept?",
+      "url": "https://doi.org/10.1590/1678-98652017000300008",
+      "year": 2017
+    },
+    {
+      "authors": "Cervato-Mancuso, A. M.; Westphal, M. F.; Araki, E. L.; Bógus, C. M.",
+      "database": "scielo",
+      "source": "Revista Paulista de Pediatria",
+      "source_site": "https://www.scielo.br/",
+      "title": "School feeding programs role in forming eating habits",
+      "url": "https://doi.org/10.1590/S0103-05822013000300008",
+      "year": 2013
+    },
+    {
+      "authors": "Smith, S. L.; Cunningham-Sabo, L.",
+      "database": "cambridge university press",
+      "source": "Public Health Nutrition",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Food choice, plate waste and nutrient intake of elementary and middle-school students participating in the US National School Lunch Program",
+      "url": "https://doi.org/10.1017/S1368980013001894",
+      "year": 2014
+    },
+    {
+      "authors": "Llorens Ivorra, C.; Soler Rebollo, C.",
+      "database": "scielo",
+      "source": "Revista Española de Nutrición Humana y Dietética",
+      "source_site": "https://scielo.isciii.es/",
+      "title": "Acceptance of a school menu according to the valuation of waste using the visual estimation Comstock method",
+      "url": "https://doi.org/10.14306/renhyd.21.2.317",
+      "year": 2017
+    },
+    {
+      "authors": "Saha, S.; Dorling, J. L.; Apolzan, J. W.; Beyl, R. A.; Hawkins, K.; LeBlanc, M. M.; Martin, C. K.",
+      "database": "pubmed central",
+      "source": "Childhood Obesity",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Comparison of food selection with the National School Lunch Program meal pattern guidelines and assessment of childrens food intake and waste using digital photography in a school cafeteria",
+      "url": "https://doi.org/10.1089/chi.2024.0300",
+      "year": 2025
+    },
+    {
+      "authors": "Hoeken, H.; Hornikx, J.; Linders, Y. F. M.",
+      "database": "taylor francis",
+      "source": "Journal of Advertising",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Importance and Use of Normative Criteria to Manipulate Argument Quality",
+      "url": "https://doi.org/10.1080/00913367.2019.1663317",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A school lunch opinion article can sound certain and still prove very little. The headline declares that the lunch is bad. The first paragraph repeats the verdict with warmer adjectives. A photograph shows one tray with untouched beans. By the final line, the reader is asked to demand a new menu. Nothing in that sequence is necessarily false. Yet the argument may still be unfair, because nobody knows who tasted the food. Nobody knows how many students ate that day. Nobody knows whether the printed menu matched the tray. The opinion article genre invites a clear position, but clarity is not the same as evidence [1].\n\nThis article studies that gap between verdict and proof. Its problem is simple to state and hard to notice. When does a complaint about school lunch quality become a defensible argument? The question matters in Portuguese classes because argumentative writing is taught through position taking. Students learn sustentation, refutation and negotiation as named moves. A text can display all three moves and still hide its denominator. It can refute a straw opponent while ignoring the kitchen budget. It can negotiate politely while proposing no date, owner or review. The gap is therefore not a lack of opinion. The gap is a lack of fit between claim, sample and remedy.\n\nAll scenes, texts, counts and scores in this article are invented teaching materials. They form one declared composite scenario, not a report about a real school. No student, cook, teacher or family was observed or interviewed. The invented school serves lunch to 240 students present on the audit day. Of those students, 168 ate the school lunch. Of those who ate, 126 said they liked the main dish. The printed menu promised fruit on five days. Fruit actually appeared on two of those five days. These numbers are deliberately plain, because every later percentage must be checkable by hand.\n\nThe composite design is a strength for a theoretical audit. Real cafeterias differ in funding, staffing, transport and regional taste. A composite tray lets the reader isolate the writing problem. The food stays constant while the argument changes. Three opinion article versions judge the same invented lunch. Version A gives a bare verdict with one anecdote. Version B names the tasting sample and the menu served gap. Version C separates adhesion, acceptability and waste before proposing a review. Comparing the three versions shows which textual choices carry the argument. The comparison also shows which choices merely decorate it.\n\nPortuguese argumentation research treats modalization as negotiation with the reader [2]. Words such as certainly, perhaps, must and should mark commitment. Those markers can strengthen a thesis or expose its weakness. A writer who says certainly needs stronger grounds than a writer who says perhaps. A writer who says the school must act needs a feasible remedy. Modal verbs therefore create debts that the rest of the text must pay. The audit below tracks those debts sentence by sentence. It asks whether each strong word is backed by a named sample. It also asks whether each demand names a cost, a limit or a date.\n\nThe contribution of this article is a new approach to reading lunch opinion texts. The approach joins argument analysis with cafeteria measurement vocabulary. Adhesion asks who actually ate the meal. Acceptability asks who liked what was served. Plate waste asks what returned uneaten on the tray. Menu fidelity asks whether the promised dish reached the counter. An opinion article that mixes these four ideas can mislead without lying. An article that separates them can disagree with the kitchen and remain fair. That separation is the original move tested here.\n\nReaders should not mistake the audit score for a food safety judgement. A high scoring article does not prove that a lunch is nutritious. A low scoring article does not prove that a lunch is good. The score measures argumentative warrant, not flavour, hygiene or nutrient content. This limit protects both sides of the dispute. Students gain a way to complain without exaggerating. Cooks gain a way to answer without dismissing every criticism. School managers gain a text they can act on without guessing. The lunch tray becomes evidence only when the writing says how it was counted.\n\nA familiar school scene makes the problem tangible for any reader. The queue moves slowly past steaming trays and a printed menu. A student tastes the beans, frowns, and reaches for a phone. By evening, a short opinion text circulates among families. Its headline already knows the whole story. The cook reads it after washing the last large pot. The manager reads it before answering messages from parents. Each reader feels the force of the verdict differently. None of them can yet check the sample behind it. That missing check is where this audit begins its work. It slows the verdict down until the denominators appear. Only then does it ask whether the demand is proportionate. Slowing down is not the same as silencing protest. It is how protest becomes difficult to dismiss unfairly."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The opinion article is a genre built around a defended position. Textbook treatments present thesis, arguments and conclusion as its visible skeleton [1]. That skeleton is necessary, but it can hide weak joints. A thesis may claim more than its examples can carry. An argument may quote only students who already agree. A conclusion may demand a change that nobody costed. Genre knowledge therefore needs an evidence check beside the structure check. The present audit supplies that second check for one concrete theme. School lunch quality is concrete enough to expose every weak joint.\n\nSustentation, refutation and negotiation name three argumentative movements. Sustentation builds support for the writer position. Refutation answers an opposing position or its grounds. Negotiation relativizes both sides toward a workable agreement. These movements are relational, not decorative paragraph labels. A paragraph beginning with however does not automatically refute anything. It must state the opposing reason fairly before answering it. A final paragraph beginning with therefore does not automatically negotiate. It must concede something real and propose something testable. The audit scores the relation, not the connector word.\n\nModalizers show how strongly the writer stands behind each claim [2]. Epistemic markers grade certainty, from perhaps to without doubt. Deontic markers grade obligation, from could to must. In lunch writing, both axes matter at once. The claim that students reject the food is epistemic. The claim that the menu must change is deontic. Trouble begins when deontic force outruns epistemic grounds. A single cold tray cannot carry an unconditional must. A counted sample with a dated menu gap can carry a firmer demand. Fair writing keeps the two axes in visible proportion.\n\nToulmin model separates claim, grounds, warrant, backing, qualifier and rebuttal [3]. The model is useful here because lunch complaints often skip the warrant. Grounds might be one photograph of untouched vegetables. The claim might be that the whole lunch programme fails. The missing warrant would explain why one tray represents the programme. Without that warrant, the qualifier should shrink the claim. With counted grounds, the qualifier can honestly grow firmer. Rebuttal conditions also become visible in this model. Unless the fruit delivery failed that week is a rebuttal condition. Naming it does not weaken a good argument. Naming it shows where the argument stops.\n\nArgumentation schemes add critical questions for common reasoning patterns [4]. A lunch opinion article often argues from a sample to a population. The critical questions ask whether the sample was large and typical. It may argue from expert opinion, citing a nutritionist. The questions then ask about expertise, consistency and field relevance. It may argue from consequences, warning about waste or hunger. The questions ask whether the consequence is likely and proportionate. Each scheme therefore brings its own audit questions. A writer who answers them in advance writes a stronger text. A writer who ignores them leaves the reader to guess.\n\nArgument quality research warns against treating strength as a feeling [5]. A vivid anecdote can feel stronger than a dull denominator. Yet normative quality depends on how evidence changes justified belief. One angry quotation should move belief less than a counted tasting. A menu promise broken on three days should move belief more. The Bayesian spirit behind that framework suits this audit. Each textual feature either raises or lowers warranted confidence. Scores in this article are teaching proxies, not probability estimates. Still, the direction of each score follows that normative idea. Better grounds earn more points than louder adjectives.\n\nSchool feeding research supplies the measurement vocabulary that opinion writing needs. Brazilian studies distinguish adhesion from acceptability in school menus [6]. Adhesion concerns how many students actually eat the meal. Acceptability concerns how those who taste judge the dish. A dish can be liked by tasters and still reach few students. Another dish can reach many students and please few of them. Collapsing both ideas into quality erases the policy problem. Low adhesion may reflect queues, timing, competing snacks or habit. Low acceptability may reflect taste, temperature, texture or repetition. Each cause points to a different remedy and a different owner.\n\nFull time school research shows that acceptance can miss official thresholds [7]. That finding matters for opinion writing in two ways. First, a threshold gives the writer a public standard to cite. Second, missing a threshold does not identify the failing component. Temperature, utensils, refectory comfort and age can all matter. A fair article therefore names which component its evidence touches. It avoids blaming cooks for a queue design problem. It also avoids blaming students for disliking cold food. Precision about components is a form of respect. It directs criticism toward the part that can change.\n\nSchool feeding also forms eating habits over time, beyond one meal [8]. That longer horizon complicates a single day verdict. A new vegetable may score poorly in its first week. Repeated exposure can change acceptance across a term. An opinion article written after one tasting may freeze a moving process. Negotiation can handle this by proposing a review date. The writer can demand better seasoning now and retesting later. The kitchen can accept the retest without surrendering the menu. Time thus becomes an argumentative resource, not an excuse. A dated review turns disagreement into a shared experiment.\n\nPlate waste studies add a behavioural measure beside verbal approval [9]. Students may praise a dish and still leave half of it. They may complain loudly and finish every spoonful. Waste measurement catches that difference between saying and eating. Visual estimation methods can grade leftovers tray by tray [10]. Such methods are imperfect, but they discipline anecdote. One photographed tray cannot outweigh a counted return line. Opinion writers rarely weigh trays, and they need not start. They can, however, say whether waste was counted or merely seen. That single honesty marker changes the warrant of the claim.\n\nRecent cafeteria research still finds gaps between selection, intake and waste [11]. Children may select less than guidelines suggest. They may discard much of what they selected. Selection, consumption and disposal are three different events. Opinion writing often treats them as one event called rejection. The audit therefore rewards verbs that keep events apart. Chose, tasted, liked, finished and discarded should not swap places. Each verb implies a different denominator and a different remedy. Precise verbs are not pedantry in this genre. They are the smallest unit of argumentative honesty.\n\nPersuasion research likewise separates felt strength from normative strength [12]. Arguments pretested as strong may simply flatter prior beliefs. A lunch article read by hungry students feels convincing quickly. The same text read by cooks may feel unfair within seconds. Normative criteria give both audiences a shared checklist. Denominator, menu fidelity, fair refutation and dated remedy travel across audiences. That portability is exactly what a school dispute needs. The writer, the kitchen and the manager must read one text. A checklist they can all apply lowers the temperature. It also raises the chance of a menu that improves."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of three invented opinion article versions. Each version judges the same composite lunch on the same invented day. The school has 240 students present at lunch time. Exactly 168 students eat the school lunch that day. Exactly 126 of those eaters say they like the main dish. The printed menu promises fruit on five weekdays. Fruit is served on two of those five days. A return line count finds 42 trays with most vegetables uneaten. Every number in this paragraph is invented and declared. No number describes a real child, school or kitchen.\n\nVersion A is the bare verdict text. Its headline announces that nobody can eat this lunch. It quotes two students who dislike the beans. It shows one tray with vegetables untouched. It demands a completely new menu immediately. It never says how many students ate. It never mentions the printed menu or the fruit gap. It answers no objection from the kitchen. Its modal verbs are strong throughout, with must and certainly repeated. The text is vivid, short and easy to share. Its weakness is that vividness replaces counting at every step.\n\nVersion B is the denominator text. Its headline asks why the promised fruit keeps disappearing. It states that 168 of 240 present students ate lunch. It states that 126 of the 168 eaters liked the main dish. It notes fruit on two of five promised days. It concedes that the main dish pleased most eaters. It still demands a new menu, but without a date. It mentions cost only as an excuse to dismiss. The argument is narrower and better grounded than version A. Its remedy, however, remains larger than its evidence.\n\nVersion C is the separated measures text. Its headline proposes fixing fruit delivery before changing recipes. It reports adhesion, acceptability and vegetable waste separately. It distinguishes students present, students eating and students approving. It answers the delivery cost objection with a smaller trial. It proposes serving fruit on the three missing days for one month. It sets a review date and names who recounts the trays. It concedes that the main dish already pleases most eaters. Its demand is firm, dated and proportionate to the gap. The text criticizes a specific failure, not the whole kitchen.\n\nFive criteria score each version from 0 to 20 points. Thesis scope asks whether the claim fits the evidence shown. Denominator clarity asks who tasted, ate and answered. Menu served match asks whether promise and tray were compared. Refutation fairness asks whether the opposing reason was stated honestly. Negotiation proposal asks whether the remedy has owner, cost and date. The five criteria sum to a maximum of 100 points. Anchors were fixed before scoring the three versions. A score near 20 requires explicit textual evidence. A score near 0 marks absence, not disagreement with the position. The audit rewards warrant, whichever side the writer defends.\n\nSelection of criteria followed the theory reviewed above. Thesis scope and qualifier fit come from the Toulmin tradition [3]. Critical questions for sample arguments come from scheme theory [4]. Adhesion and acceptability separation comes from school feeding research [6]. Waste as behaviour beside approval comes from plate waste studies [9]. Modal proportion comes from Portuguese opinion article research [2]. No criterion rewards agreement with the auditor opinion. A defence of the kitchen could score 89 points as well. It would need the same denominator, fidelity check and dated proposal. Symmetry protects the audit from becoming a disguised verdict.\n\nThree arithmetic checks keep the composite scenario honest. Adhesion equals 168 divided by 240, which is 70 percent. Acceptability among eaters equals 126 divided by 168, which is 75 percent. Approval among all present students equals 126 divided by 240, or 52.5 percent. Fruit fidelity equals 2 divided by 5, which is 40 percent. Vegetable waste trays equal 42 divided by 168 eaters, or 25 percent. Each percentage uses a named denominator in the text. Readers can recompute every figure with pencil arithmetic. That recomputability is part of the method, not a decoration.\n\nA second invented exercise tests reader response to the three versions. Sixty imagined readers read each version in the exercise. Each reader either acts with a stated reason, hesitates, or misreads. Acting means naming a proportionate next step after reading. Hesitating means feeling persuaded but unable to state the evidence. Misreading means treating the verdict as total or dismissing it entirely. These reader counts are invented teaching counts, not survey data. They illustrate the expected direction of the audit. They must never be quoted as classroom or field results. The declaration travels with the table wherever it is used.\n\nLimitations are explicit and consequential for interpretation. Invented versions cannot prove how real students write or read. Scores are anchored judgements by one auditor, not interrater measurements. The composite lunch omits allergies, religious restrictions and transport failures. It also omits price, staffing ratios and supplier contracts. Those omissions are acceptable for a writing audit. They would be unacceptable for a menu policy decision. The article therefore claims a textual result, not a nutritional one. Its protocol can be reused on real texts with consent. Reuse would require real denominators and ethical approval where applicable.\n\nScoring anchors deserve one further note before results are read. A criterion score of 18, 19 or 20 marks explicit, checkable text. A score between 10 and 14 marks partial or implicit evidence. A score below 6 marks absence, contradiction or straw opposition. Intermediate scores record mixed performance across paragraphs. The anchors were applied to the invented versions as written. No credit was given for intentions the text did not show. No penalty was given for defending either side of the dispute. This discipline mirrors how a teacher should mark argumentative writing. The mark follows visible warrant, not agreement with the conclusion. Students can therefore predict their score before submitting a text. Predictability is a fairness property of the protocol itself."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep gradient across the three versions. Version A scored 15 of 100 points. Version B scored 53 of 100 points. Version C scored 89 of 100 points. The gain from A to B is 38 points. The gain from B to C is 36 points. Each gain comes from a different textual repair. Naming the denominator repairs the first weakness. Separating measures and dating the remedy repairs the second. Loudness contributes nothing to either gain. Indeed, version A is the loudest text and the weakest argument.\n\nThesis scope explains much of the gradient. Version A claims that nobody can eat the lunch. Its own composite facts refute that universal claim. Exactly 126 eaters liked the main dish. A universal nobody cannot survive 126 counterexamples. Version B narrows the claim to the missing fruit. That narrower thesis fits the menu served gap. Version C narrows further to a delivery and review proposal. Its claim can be tested within one month. Scope discipline thus converts rhetoric into a checkable promise. The finding supports qualifier training in opinion writing [3].\n\nDenominator clarity separates honest percentages from floating ones. Version A quotes two unhappy students without a base. Two of two quoted students sounds like unanimity. Two of 168 eaters is about 1.2 percent. The same quotation changes meaning with its denominator. Version B states 168 eaters among 240 present students. It also states 126 approvals among those eaters. Version C adds the third base, all 240 present students. Approval is then 75 percent of eaters but 52.5 percent overall. Both figures are true, and they answer different questions. Hiding either base would tilt the argument unfairly.\n\nAdhesion and acceptability point to different problems in the composite. Adhesion is 70 percent, leaving 72 present students not eating. Acceptability among eaters is 75 percent, a respectable approval level. The larger loss happens before tasting, not during it. A recipe change alone may not reach the 72 non eaters. Queue length, snack competition or lunch timing may matter more. Version A blames taste for a problem partly located elsewhere. Version C asks why non eaters stay away before changing recipes. That question follows directly from separating the measures [6]. Opinion writers who merge measures risk prescribing the wrong cure.\n\nMenu served fidelity is the sharpest factual gap in the scenario. Fruit was promised on five days and served on two. Fidelity is therefore 40 percent for that menu item. The missing three days are countable without tasting anything. A writer can photograph the printed menu and the counter. That evidence is stronger than any adjective about quality. Version A never mentions the promise, wasting its best ground. Version B mentions the gap but demands everything at once. Version C targets exactly the three missing fruit days. Proportionality between gap and remedy earns its high score.\n\nPlate waste adds a behavioural check that approval alone misses. Exactly 42 of 168 eaters left most vegetables uneaten. That waste rate is 25 percent of eaters. Approval of the main dish can coexist with vegetable rejection. The tray therefore contains two different verdicts at once. A headline about total rejection erases the approved main dish. A headline about total success erases the wasted vegetables. Component level writing preserves both facts for the kitchen. Cooks can adjust vegetable seasoning, cut size or serving order. They need not defend the whole lunch against a total claim. Waste evidence thus makes criticism more useful, not merely harsher [10].\n\nRefutation fairness improves only when the opposing reason is real. Version A invents an opponent who does not care about students. That straw opponent is easy to defeat and proves nothing. Version B mentions cost but dismisses it as an excuse. Dismissal without figures leaves the budget objection alive. Version C states the delivery cost concern in plain terms. It answers with a one month trial on three days. The trial limits cost while testing whether fidelity improves. Fair refutation therefore strengthens, rather than softens, the demand. Scheme theory predicts exactly this effect through critical questions [4].\n\nNegotiation quality depends on owner, date and recount. Version A demands a new menu immediately, with no owner. Nobody can comply with an ownerless demand. Version B demands change without a review date. Nobody can tell whether the change worked. Version C names a one month fruit trial. It sets a recount of adhesion, approval and waste. It states who recounts and when readers will hear results. Negotiation becomes a shared experiment instead of a truce slogan. Modal force also becomes proportionate in version C. Must attaches to the dated trial, not to total transformation [2].\n\nThe invented reader exercise follows the same gradient. With version A, 14 of 60 imagined readers act with a reason. Another 28 hesitate, and 18 misread the verdict as total. With version B, 33 act, 19 hesitate and 8 misread. With version C, 48 act, 9 hesitate and 3 misread. Acting with a reason rises from about 23 percent to 80 percent. Misreading falls from 30 percent to 5 percent. These counts are invented and prove nothing about real readers. They show what the audit predicts a teacher could test. A classroom replication would need consent and real denominators.\n\nSeveral counterexamples test whether the audit can be gamed. A writer could add denominators that nobody verified. Numbers alone would then earn points without honesty. The audit answers by requiring source and counting method. A writer could propose a dated trial that is unaffordable. The negotiation criterion therefore asks about cost limits. A writer could quote the kitchen fairly but selectively. Refutation fairness requires the strongest opposing reason, not a token. A writer could separate measures and still cherry pick days. Menu fidelity should therefore cover a full menu cycle. Each gaming route has a named textual countermeasure.\n\nThe audit also protects a defence of the existing lunch. Imagine a version defending the kitchen with the same facts. It would report 75 percent approval among eaters honestly. It would concede the 40 percent fruit fidelity gap. It would explain delivery failures with dated records. It would propose the same one month corrective trial. That defence could score near 89 points as well. The score rewards warrant symmetry across positions. Students learn that fairness is not surrender. Cooks learn that concession is not confession. Both sides gain a text the other side can answer.\n\nClassroom use follows naturally from the three version contrast. Students first underline every universal word in version A. They then rewrite its headline with a qualifier. Next, they insert the three denominators into version B. Finally, they add owner, cost limit and review date. Each edit corresponds to one audit criterion. The exercise teaches sustentation through counted grounds. It teaches refutation through the real cost objection. It teaches negotiation through a dated, recountable trial. Genre structure remains visible throughout the exercise [1]. Evidence discipline becomes part of genre competence, not an extra.\n\nPolicy use requires more caution than classroom use. A school council could audit opinion texts before a menu meeting. The audit would sort claims by denominator and component. Fruit fidelity claims would go to procurement and delivery. Vegetable waste claims would go to recipe and serving practice. Non eater claims would go to timetable and queue design. Each claim would reach the owner who can change it. That routing alone could lower conflict in the meeting. Still, real decisions need real counts and budgets. The composite numbers in this article must never enter a policy file. Only the protocol travels from this page to a real cafeteria.\n\nEvidence from school feeding studies supports this routing logic. Acceptance thresholds can be missed for several distinct reasons [7]. Habit formation unfolds over repeated exposure, not one tray [8]. Selection, intake and waste diverge in measured cafeterias [11]. Argument quality improves when normative criteria replace felt strength [12]. Together, these findings justify separating measures before judging quality. They also justify humility about any single day verdict. The opinion article remains a legitimate genre for protest. Protest becomes stronger when its grounds survive recounting. That is the central finding of this audit.\n\nOne more distinction deserves emphasis because it changes remedies. Non eaters are not the same group as dissatisfied eaters. In the composite, 72 present students did not eat lunch. Another 42 eaters disliked or wasted major components. Adding those groups into one rejection bloc would mislead. The first group may need time, queue or snack policy changes. The second group may need seasoning, temperature or portion changes. Version C keeps the groups apart in separate sentences. That separation lets each remedy find its correct owner. It also prevents double counting the same student twice. Denominator discipline is thus also a protection against inflated grievance. Honest counting can shrink a claim and strengthen it simultaneously.\n\nThe gradient also clarifies what revision teaching should prioritize first. Adding adjectives is the weakest available revision move. Adding a denominator is among the strongest moves available. Narrowing a universal claim costs the writer nothing in honesty. Answering the real objection costs a paragraph and gains trust. Dating the remedy costs one sentence and gains testability. Teachers can therefore sequence feedback by argumentative yield. First fix scope, then denominators, then refutation, then negotiation. Style polishing belongs after those structural repairs are complete. A polished verdict with hidden denominators remains a weak argument. A plain text with visible grounds can persuade a sceptical kitchen. That ordering is a concrete contribution to writing instruction."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit lunch quality opinion writing. The method compared three invented versions in a declared composite scenario. The results show a clear gradient from verdict to warrant. The bare verdict scored 15 of 100 points. The denominator version scored 53 points. The separated measures version scored 89 points. Each gain came from textual repairs, not louder adjectives. Denominator, menu fidelity, fair refutation and dated negotiation carried the argument. Those four repairs form the contribution of this new approach.\n\nThe conclusion is that claim scope must fit the tasting sample. Adhesion, acceptability and plate waste answer different questions. Approval among eaters was 75 percent in the composite. Approval among all present students was 52.5 percent. Fruit fidelity was only 40 percent of promised days. Vegetable waste touched 25 percent of eaters. A fair opinion article keeps those figures apart. It also answers the kitchen cost objection honestly. It proposes an owner, a cost limit and a review date. Sustentation, refutation and negotiation then become checkable moves.\n\nTeachers can use the audit without turning opinion into arithmetic. Students still choose a position and defend it with voice. They simply learn which debts strong modal words create. Certainly requires counted grounds. Must requires a feasible, dated remedy. Nobody requires a denominator that contains no counterexample. These rules protect student protest from easy dismissal. They also protect cooks from total claims based on one tray. Fairness and force rise together in the strongest version. That pairing is the practical promise of the protocol.\n\nFuture work should test the audit on real student texts. Consent, anonymization and interrater scoring would be required. Real denominators would replace every composite number used here. Menu cycles would replace the single invented audit day. Reader response would be measured rather than imagined. Until then, the result remains theoretical and textual. It shows how a school lunch opinion article earns belief. The tray persuades only when the writing says how it was counted.\n\nThe audit criteria can be memorized as five short questions. Does the thesis scope fit the evidence actually shown? Who tasted, who ate, and who answered the question? Did the served tray match the printed menu promise? Was the opposing reason stated in its strongest form? Does the remedy name an owner, a cost and a date? A text answering all five questions earns its modal force. A text answering none of them merely performs certainty. Between those poles, each repair adds measurable warrant. That gradient is the teaching value of the three versions. Students see exactly which sentence earns which point. Revision becomes targeted instead of vaguely encouraged by the teacher.\n\nNothing in this protocol requires students to love the lunch. A student may still reject the beans after fair counting. A family may still demand a different supplier or recipe. A cook may still explain constraints that students had not imagined. The protocol only insists that each position show its grounds. Grounds include denominators, menu records, waste counts and costs. With those grounds visible, disagreement can become negotiation. Without them, disagreement hardens into competing anecdotes. The strongest opinion article in this audit chose negotiation. It kept its criticism sharp and its remedy dated. That combination, not politeness alone, earned 89 points. Portuguese argumentative writing deserves that standard of fairness [1]. Modal proportion and dated negotiation keep the criticism honest [2]."
+    }
+  ],
+  "slug": "school-lunch-opinion-article-tasting-sample-menu-served-gap-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented school lunch opinion article versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A bare verdict",
+          "B denominator named",
+          "C separated measures"
+        ],
+        [
+          "Thesis scope",
+          "5",
+          "13",
+          "18"
+        ],
+        [
+          "Denominator clarity",
+          "2",
+          "9",
+          "18"
+        ],
+        [
+          "Menu served match",
+          "3",
+          "10",
+          "17"
+        ],
+        [
+          "Refutation fairness",
+          "2",
+          "11",
+          "17"
+        ],
+        [
+          "Negotiation proposal",
+          "3",
+          "10",
+          "19"
+        ],
+        [
+          "Total",
+          "15",
+          "53",
+          "89"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per opinion article version.",
+      "rows": [
+        [
+          "Outcome",
+          "A bare verdict",
+          "B denominator named",
+          "C separated measures"
+        ],
+        [
+          "Act with a stated reason",
+          "14",
+          "33",
+          "48"
+        ],
+        [
+          "Hesitate before deciding",
+          "28",
+          "19",
+          "9"
+        ],
+        [
+          "Misread as total or dismiss",
+          "18",
+          "8",
+          "3"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "School Lunch Opinion Article Quality: Tasting Sample Denominator and Menu Served Gap Audit"
+}

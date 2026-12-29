@@ -1,0 +1,241 @@
+{
+  "abstract": "The objective of this article is to audit how a missing denominator and a late concession weaken an opinion article about school lunch quality in Portuguese. The method compares three invented composite versions of the same student opinion article, scored on denominator clarity, concession fairness, refutation strength, evidence scope and proposal feasibility. In the composite scenario, eighteen complaints are heard in a lunch queue while two hundred and forty meals are served. Version A quotes the complaints without the served total, so a complaint share of seventy five percent among queue talkers can be misread as a whole school verdict. Version B adds the denominator, showing complaints as seven point five percent of meals served, but it still treats kitchen constraints as an afterthought. Version C adds the denominator, concedes cost and staffing limits early, refutes only the claim that nothing can change, and proposes a bounded tasting panel. The audit totals rise from twenty to fifty six and then to ninety two points out of one hundred. The conclusion is that denominator first writing and honest concession make criticism of school lunch sharper, fairer and easier to act on.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the audit, wrote the article, checked the arithmetic and approved the final text.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented article versions, counts, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the school, students, cooks, article versions, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: denominator clarity + concession fairness + refutation strength + evidence scope + proposal feasibility = 100 points maximum",
+    "Version A total: 2 + 3 + 4 + 5 + 6 = 20 points",
+    "Version B total: 16 + 7 + 9 + 14 + 10 = 56 points",
+    "Version C total: 19 + 18 + 18 + 18 + 19 = 92 points",
+    "Complaint share among queue talkers: 18 / 24 = 0.75, or 75 percent; complaint share among meals served: 18 / 240 = 0.075, or 7.5 percent",
+    "Denominator inflation ratio: 75 / 7.5 = 10, so the queue reading is ten times the served reading",
+    "Count check: 18 complaints + 96 praise + 126 neutral = 240 meals served",
+    "Correct denominator recall in version C: 54 / 60 = 0.90, or 90 percent; whole school verdict error reduction: 47 - 8 = 39 readers"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "opinion article argumentation",
+    "school lunch quality",
+    "queue complaint denominator",
+    "concession and refutation",
+    "Portuguese language teaching",
+    "base rate neglect"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:05:58Z",
+  "references": [
+    {
+      "authors": "Hilá, C. V. D.",
+      "database": "scielo",
+      "source": "Trabalhos em Linguística Aplicada",
+      "source_site": "https://www.scielo.br/",
+      "title": "O gênero artigo de opinião: diagnóstico e intervenção na formação inicial de professores de português",
+      "url": "https://www.scielo.br/j/tla/a/PhWX3BkvDLjhGjfSYRNJtxh/",
+      "year": 2008
+    },
+    {
+      "authors": "Silva Junior, L. D. da",
+      "database": "scielo",
+      "source": "Revista Brasileira de Linguística Aplicada",
+      "source_site": "https://www.scielo.br/",
+      "title": "O que propõe o livro didático de Língua Portuguesa quando didatiza o gênero Artigo de Opinião?",
+      "url": "https://doi.org/10.1590/1984-6398201913090",
+      "year": 2019
+    },
+    {
+      "authors": "Toulmin, S. E.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Uses of Argument",
+      "url": "https://doi.org/10.1017/CBO9780511840005",
+      "year": 2003
+    },
+    {
+      "authors": "van Eemeren, F. H.",
+      "source": "Springer",
+      "title": "Argumentation Theory: A Pragma-Dialectical Perspective",
+      "url": "https://doi.org/10.1007/978-3-319-95381-6",
+      "year": 2018
+    },
+    {
+      "authors": "Nussbaum, E. M.; Schraw, G.",
+      "source": "Journal of Experimental Education",
+      "title": "Promoting argument-counterargument integration in students' writing",
+      "url": "https://doi.org/10.3200/JEXE.76.1.59-92",
+      "year": 2007
+    },
+    {
+      "authors": "Kuhn, D.; Hemberger, L.; Khait, V.",
+      "database": "sage journals",
+      "source": "Written Communication",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Tracing the development of argumentive writing in a discourse-rich context",
+      "url": "https://doi.org/10.1177/0741088315617157",
+      "year": 2016
+    },
+    {
+      "authors": "Barbey, A. K.; Sloman, S. A.",
+      "database": "cambridge university press",
+      "source": "Behavioral and Brain Sciences",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Base-rate respect: From ecological rationality to dual processes",
+      "url": "https://doi.org/10.1017/S0140525X07001653",
+      "year": 2007
+    },
+    {
+      "authors": "Pennycook, G.; Trippas, D.; Handley, S. J.; Thompson, V. A.",
+      "source": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+      "title": "Base rates: Both neglected and intuitive",
+      "url": "https://doi.org/10.1037/a0034887",
+      "year": 2014
+    },
+    {
+      "authors": "Santana, S. A.; Batista, S. A.; Maynard, D. da C.; Ginani, V. C.; Zandonadi, R. P.; Botelho, R. B. A.",
+      "source": "International Journal of Environmental Research and Public Health",
+      "title": "Acceptability of school menus: A systematic review of assessment methods",
+      "url": "https://doi.org/10.3390/ijerph20032242",
+      "year": 2023
+    },
+    {
+      "authors": "Henriques, P.; Alvarenga, C. R. T. de; Menezes, M. M. S.; Ferreira, D. M.; Burlandy, L.; Soares, B. D.",
+      "source": "Nutrients",
+      "title": "Adequate food and nutrition in school: Acceptability and consumption by students of a Brazilian municipality",
+      "url": "https://doi.org/10.3390/nu17030528",
+      "year": 2025
+    },
+    {
+      "authors": "Pinto, R. L.; Souza, B. da S. N. de; Antunes, A. B. S.; Benthroldo, R. S.; Sichieri, R.; Cunha, D. B.",
+      "database": "scielo",
+      "source": "Physis: Revista de Saúde Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "Perceptions of schoolchildren and lunch ladies about school meals: A focus groups analysis",
+      "url": "https://doi.org/10.1590/S0103-7331202434017en",
+      "year": 2024
+    },
+    {
+      "authors": "Stengard, E.; Juslin, P.; Hahn, U.; van den Berg, R.",
+      "source": "Cognition",
+      "title": "On the generality and cognitive basis of base-rate neglect",
+      "url": "https://doi.org/10.1016/j.cognition.2022.105160",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A student opinion article about school lunch often begins in the queue, where complaints are loud, concrete and easy to quote. Someone says the rice arrived cold, another student rejects the beans, and a third complains that the fruit ran out before the last class arrived. Those voices feel like evidence because they are vivid and because they come from people who were actually there. Yet a queue is not a census, and the students who speak in it are rarely a fair sample of everyone who ate. The central problem of this article is therefore simple to state and easy to miss in school writing. When an opinion article reports complaints without reporting how many meals were served, the reader cannot tell whether dissatisfaction is widespread or concentrated. A missing denominator quietly turns a numerator into a verdict about the whole school.\n\nThis problem matters for Portuguese language teaching because the opinion article is a genre built on stance, support and negotiation with an opposing view. Research on the opinion article genre in Portuguese teacher education shows that students and trainee teachers often struggle to internalise its enunciative demands [1]. Textbook treatments can also fragment the genre, separating thesis, arguments and conclusion instead of teaching them as one negotiated movement [2]. A lunch quality article is an ideal training case because the topic is familiar, the stakes are real and the evidence is countable. Students can count meals, complaints, compliments and leftovers without needing a laboratory or a budget. They can also hear the kitchen staff side, which forces concession to become more than a decorative sentence near the end.\n\nThe objective of this article is to audit how denominator clarity and concession placement change the argumentative force of a school lunch opinion article. The audit compares three invented composite versions of one article about lunch quality at a fictional Brazilian public school. Version A quotes eighteen queue complaints and demands immediate menu replacement, without saying how many students were served. Version B keeps the same complaints but adds that two hundred and forty meals were served that day. Version C adds the denominator, concedes budget and staffing constraints early, refutes a narrower opposing claim and proposes a small tasting panel. All names, counts, scores and reader responses in this article are invented teaching materials in a declared composite scenario. No real school, student, cook or reader was studied, and no real lunch was judged.\n\nThe contribution claimed here is a new framework, namely a reusable audit routine for argumentative writing in Portuguese classes. The routine asks five questions in a fixed order, beginning with the denominator and ending with the feasibility of the proposal. It treats concession as a structural move that must arrive before refutation, not as politeness added after the attack. It also separates three different claims that lunch articles often merge into one angry sentence. The first claim concerns how many students complained, the second concerns how good the food was, and the third concerns what should change next. Keeping those claims apart is the difference between an opinion article and a complaint list with a headline. The sections that follow ground the routine in argumentation theory, describe the composite materials and scoring anchors, and then discuss what each version gains or loses.\n\nA reader may object that opinion articles are allowed to be partial, since taking a position is the point of the genre. That objection is partly right, and this article concedes it from the start rather than pretending neutrality. Partiality, however, does not license a hidden denominator, because the reader still needs to know the scope of the evidence. A writer may honestly argue that eighteen complaints are eighteen too many, even if they represent a small share of meals. That argument becomes stronger, not weaker, when the share is stated and the writer explains why the minority still matters. Fair concession works the same way, since naming a real constraint shows that the writer has listened before demanding change. The audit therefore rewards advocacy that survives its own numbers, instead of advocacy that depends on the reader not asking for them.\n\nThe lunch queue also has a social physics that writers rarely notice while collecting quotes. Students who are angry speak to neighbours, neighbours repeat the complaint, and repetition makes one cold tray sound like a school wide pattern. Students who ate happily usually leave for the courtyard, so satisfaction removes itself from the scene of reporting. A writer standing only in the queue therefore samples discontent at its point of maximum concentration. Naming that sampling point in the article is itself an act of honesty toward readers. It tells them where the evidence was gathered and where it was not gathered. Version C does this by locating complaints in the queue and praise at the tables. That small geography of evidence prevents a local mood from impersonating a whole institution.\n\nThere is also a fairness issue toward the people who cook and serve the lunch. Kitchen staff hear public criticism quickly, yet they rarely get a paragraph in student publications. When an article merges temperature, availability and taste into one accusation, staff cannot tell which practice to defend or adjust. A denominator and a concession together give staff a fairer object to respond to. They can accept the fruit distribution criticism while contesting the claim that students rejected the meal. That split response is exactly what a healthy school debate should make possible. Opinion writing taught this way becomes civic training, not merely exam preparation. Students learn that persuasion includes leaving the opponent a dignified way to agree in part."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Argumentation theory gives this audit its first distinction, between the claim a writer defends and the grounds offered for it. In the Toulmin model, data support a claim through a warrant, while qualifiers and rebuttals mark the conditions under which the claim holds [3]. A queue complaint is data, but it only supports a whole school claim through a warrant about representativeness. If the warrant is never stated, the reader supplies it silently and usually supplies the strongest version. Version A exploits that silence, because eighteen vivid complaints feel like the voice of the school. Version B weakens the exploit by adding the served total, which forces the warrant into the open. Version C goes further by qualifying the claim, so the rebuttal conditions become part of the argument rather than a threat to it.\n\nPragma dialectical theory adds a second distinction, between winning an exchange and resolving a difference of opinion reasonably [4]. An opinion article addressed to a school community is not a courtroom speech, even when it criticises a menu. Its readers include cooks, managers, families and students who may defend the current lunch for different reasons. A reasonable article anticipates those defences and answers the strongest one, not the weakest caricature. Concession is the textual trace of that anticipation, because it shows which opposing point the writer accepts. Refutation then has a precise target, namely the part of the opposing position that remains disputed after the concession. Without that sequence, refutation often attacks a claim nobody made, such as the idea that school lunch is perfect.\n\nStudies of student writing support teaching argument and counterargument as an integrated movement rather than separate blocks. Nussbaum and Schraw found that criteria instruction improved integration of argument and counterargument in opinion essays, with stronger rebuttals and more balanced reasoning [5]. Kuhn and colleagues traced how argumentive writing develops when students learn to weaken an opposing position and identify weaknesses in their own [6]. Both lines of research suggest that concession is a skill with observable textual markers, not a personality trait. A teacher can point to the sentence where the writer grants a point, the sentence where the grant is bounded, and the sentence where the thesis returns. The audit in this article turns those markers into scoring anchors so that feedback can name the missing move. That naming matters because vague advice to be more balanced rarely tells a student what to rewrite first.\n\nThe denominator problem has a parallel in judgement research, where people underweight base rates when a vivid case is available. Barbey and Sloman argue that base rate neglect eases when problems are presented in formats that make nested sets easy to represent [7]. Pennycook and colleagues likewise show that base rates are both neglected and intuitive, depending on how the judgement task is framed [8]. A lunch queue is a natural framing device for neglect, because complainers are present and satisfied eaters are silent. Writing the served total beside the complaint count is a format change, similar to presenting nested sets explicitly. The reader can then see complainers inside queue talkers, and queue talkers inside everyone served. That nesting is exactly what Version A hides and what Versions B and C restore in different degrees.\n\nSchool meal research supplies the content side of the audit, because lunch quality is not only a matter of taste. A systematic review of school menu acceptability found that numerical scales, questionnaires and consumption measures dominate assessment methods worldwide [9]. Brazilian studies of the national school feeding programme show that acceptability, adherence and dining conditions all shape whether students eat [10]. Focus group research with students and lunch staff identifies menu variety, utensils, distribution and environment as recurring themes [11]. Those findings warn opinion writers against reducing quality to a single flavour judgement. Cold rice may signal a distribution problem, while repeated rejection of one preparation may signal an acceptability problem. A good article names which problem its evidence actually shows, instead of letting one complaint stand for every dimension of quality.\n\nRecent work on base rate neglect also cautions against assuming that one format fixes every reader. Stengard and colleagues report large individual differences, with some participants ignoring base rates and others accounting for them almost fully [12]. That heterogeneity is useful for classroom auditing because it predicts disagreement about Version B. Some readers will correct their judgement as soon as the denominator appears, while others will keep quoting the eighteen complaints. The writer cannot control that difference, but the writer can repeat the denominator at the moment of the claim. Placement therefore matters as much as presence, a point the audit captures under denominator clarity. A denominator buried in a final paragraph arrives after the verdict has already formed in the reader mind. A denominator stated beside the first complaint count frames every later sentence in the article.\n\nTaken together, these sources define the five audit criteria used below. Denominator clarity comes from judgement research and from the representativeness warrant in argument structure. Concession fairness and refutation strength come from pragma dialectical reasonableness and from writing research on counterargument integration. Evidence scope comes from school meal studies, which separate taste, acceptability, adherence and dining conditions. Proposal feasibility comes from the opinion article genre itself, since a demand that ignores budget and staffing invites easy dismissal. Each criterion is scored from zero to twenty points, giving a maximum audit total of one hundred points. The anchors are deliberately plain, so that a student can apply them to a draft without specialist vocabulary. Plain anchors also make disagreement productive, because two auditors can point to the same sentence and argue about the same move.\n\nGenre theory adds one more caution, because the opinion article circulates among readers who know the writer personally. In a school newspaper, the author may sit beside the complainers in class and meet the cooks every day. That proximity raises the cost of exaggeration, since inflated claims are checked against shared experience at the next lunch. It also raises the value of precise counts, which travel well beyond the friendship group. A reader from another class cannot verify a mood, but can verify whether fruit ran out before the last serving. Verifiable detail is therefore a form of respect for readers who were not present. The audit rewards such detail under evidence scope, even when the detail complicates the thesis. Complication handled openly usually strengthens credibility more than a clean but fragile story.\n\nConcession markers in Portuguese deserve explicit teaching, because students often translate politeness instead of argument. Forms equivalent to although, it is true that and even if can open a concession, but the marker alone earns no credit in this audit. What matters is the content granted and the boundary drawn around the grant. Granting that budgets are fixed is substantive, while granting that cooking is hard work is merely courteous. Both sentences may sound kind, yet only the first changes what the proposal may reasonably demand. Teachers can train this distinction by asking what the concession forbids the writer to demand next. If the answer is nothing, the concession is decoration and should be rewritten or removed. If the answer names a real limit, the refutation can begin from solid ground.\n\nDenominator writing also interacts with headline and lead choices in ways students underestimate. A headline announcing rejection primes readers to interpret every later count as confirmation. Even a correct denominator in paragraph two must then fight the frame set by the headline. Version C avoids that fight by making the headline a question about how many lunches stand behind the complaints. Question headlines are not always appropriate, but they suit audit style opinion writing about countable evidence. The lead sentence carries the same responsibility, since many readers stop after the first paragraph. Placing the served total there is therefore a structural decision, not a stylistic preference. Editors of school publications can enforce it with a simple style rule for count based claims."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit of invented composite texts, not an empirical study of a real school. Three versions of one opinion article were constructed to differ only in denominator placement, concession timing and proposal scope. The shared scenario is a fictional Brazilian public school where two hundred and forty lunches were served on one day. Eighteen students complained in the queue, ninety six praised the meal when asked at the tables, and one hundred and twenty six gave neutral answers. Those three counts sum to the served total, so every later percentage can be checked by hand. Queue talkers numbered twenty four, of whom eighteen complained and six defended the lunch. That smaller set is the trap in Version A, because eighteen of twenty four sounds like three quarters of the school.\n\nVersion A opens with the cold rice complaint, stacks four quoted grievances, and declares that students have rejected the menu. It never states how many meals were served, how many students were asked, or whether anyone praised the food. Its only concession is a final sentence admitting that cooking for many people is hard. That sentence arrives after the demand for immediate menu replacement, so it cannot qualify the demand. The proposal asks the school to replace the supplier within a month, without mentioning cost, contract or staffing. Version A is therefore rhetorically energetic and argumentatively fragile at the same time. A single question from a manager, asking how many students ate, would collapse its central implication.\n\nVersion B keeps the same opening complaints but adds the denominator in the second paragraph. It states that eighteen complaints came from two hundred and forty meals served, and it mentions the ninety six positive answers. The thesis softens from total rejection to a narrower claim about temperature and fruit availability. Concession still arrives late, however, in a short paragraph before the conclusion. Kitchen constraints are acknowledged as real but are not connected to the proposal. The proposal now asks for a menu review meeting, which is feasible but vague about who decides what. Version B thus fixes the arithmetic frame while leaving the negotiation frame mostly untouched.\n\nVersion C states the denominator in the first paragraph, beside the first complaint count. It concedes early that the kitchen works with a fixed budget, two cooks and a short serving window. It then refutes only the claim that nothing can change within those constraints. The refutation points to serving order, holding temperature and fruit distribution as adjustable without new spending. The proposal asks for a monthly tasting panel of students, one cook and one manager, with published counts after each tasting. Each tasting would report meals served, complaints, praise and neutral answers in the same format. That reporting rule turns the denominator from a one time correction into a standing habit of the school newspaper.\n\nScoring used five criteria, each ranging from zero to twenty points. Denominator clarity rewards stating the served total beside the first count and repeating it at the claim. Concession fairness rewards granting a real opposing point early and bounding it precisely. Refutation strength rewards answering the strongest remaining opposing claim rather than a caricature. Evidence scope rewards separating taste, temperature, availability and dining conditions instead of merging them. Proposal feasibility rewards a next step that names actors, cost limits and a review date. Scores were assigned by applying those anchors to the composite texts, and every total is shown as an explicit sum. The reader exercise counts are also invented, with sixty fictional readers judging all three versions in rotation. Those counts illustrate the audit logic and must not be read as findings about real readers.\n\nThree checks guard the arithmetic and the interpretation. First, the complaint, praise and neutral counts sum to the served total, so no student is double counted. Second, each audit total equals the sum of its five criterion scores, with no hidden weighting. Third, every percentage in the discussion can be recomputed from the counts stated in this section. A limitation follows from the design, because invented versions cannot prove how real students write or read. The audit claims only that the scoring routine exposes differences that teachers and editors can discuss. Real classroom use would need student drafts, blind scoring and agreement checks between auditors. Those steps are proposed as future work rather than smuggled into the present theoretical claim.\n\nThe composite versions were also checked for accidental differences that could confound the audit. Each version uses the same four quoted complaints, the same menu items and the same school day. Reading level, paragraph count and headline length were kept broadly similar across versions. Differences in scores can therefore be attributed to denominator placement, concession timing and proposal scope. That control matters because a livelier Version A might otherwise win on style while losing on argument. The audit deliberately separates liveliness from argumentative quality, even though real editors value both. A future classroom version could add a sixth criterion for voice, provided it did not swamp the five structural criteria. For the present theoretical purpose, structure is isolated so that its effects remain visible.\n\nAnchor wording was kept plain enough for a student auditor to apply without a glossary. Denominator clarity asks whether a reader can recompute the complaint share from the first paragraph. Concession fairness asks whether the granted point would matter to a cook or manager reading the article. Refutation strength asks whether the answered claim is one a reasonable defender would actually make. Evidence scope asks whether taste, temperature, availability and conditions are kept apart. Proposal feasibility asks whether named people could start the proposal next month without new money. Each question can be answered by pointing to sentences, which keeps scoring discussions concrete. Disagreement then concerns interpretation of named sentences rather than taste about the whole text.\n\nThe procedure followed a fixed protocol in four steps, so that another auditor could repeat the analysis on a new draft. Step one selected the composite versions and recorded the sample counts as data before any scoring began. Step two applied the five criteria to each version in the same order, using the source sentences as evidence. Step three compared totals and reader counts across versions, checking every sum by hand. Step four reviewed borderline scores against the anchors, with inclusion of a point requiring a named sentence. This method mirrors the counterargument integration logic reported in writing research [5] and the reasonableness standard of pragma dialectical theory [4]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The audit totals separate the three versions sharply, even though they share the same complaints and the same school day. Version A scores twenty points, Version B scores fifty six points, and Version C scores ninety two points. The jump from A to B comes mostly from denominator clarity and evidence scope, which rise once the served total appears. The jump from B to C comes mostly from concession fairness, refutation strength and proposal feasibility. That pattern is the main result, because it shows that arithmetic repair and negotiation repair are different kinds of work. A teacher who only teaches students to add numbers will produce Version B, which is honest but still easy to dismiss. A teacher who only teaches concession phrases will produce polite articles whose counts still mislead.\n\nDenominator clarity shows the clearest contrast between the versions. In Version A, eighteen complaints float without a base, so readers can imagine any school size they like. Among queue talkers, complaints form seventy five percent, since eighteen divided by twenty four equals zero point seven five. Among meals served, complaints form seven point five percent, since eighteen divided by two hundred and forty equals zero point zero seven five. The ratio between those readings is ten to one, which is the inflation factor created by the missing denominator. Version B states the served total, so the seven point five percent reading becomes available to every reader. Version C states it beside the first complaint, so the inflated reading never gets a head start. Placement, not mere presence, explains why Version C scores higher than Version B on this criterion.\n\nThe invented reader exercise mirrors that placement effect in a simple way. Correct denominator recall rises from fourteen readers for Version A to forty three for Version B and fifty four for Version C. Treating the complaint share as a whole school verdict falls from forty seven readers to twenty one and then to eight. The reduction from Version A to Version C is thirty nine readers, which is large enough to discuss in class. These counts are illustrative, yet they encode a plausible mechanism grounded in the base rate literature. A denominator beside the numerator helps readers represent complainers as a nested subset of everyone served. A denominator two paragraphs later helps less, because the first impression has already organised the story. Writers should therefore treat the first count sentence as the most important sentence in the article.\n\nConcession fairness separates Version B from Version C more than any other criterion. Version B admits that cooking at scale is hard, but the admission changes nothing in the proposal. Version C concedes budget, staffing and serving window before making any demand. That early concession does three jobs at once for the writer. It signals fairness to kitchen staff, who are readers with power over the outcome. It narrows the dispute to adjustable practices, which makes refutation possible without fantasy spending. It also protects the writer from the easiest managerial reply, namely that critics ignore real constraints. Concession is thus not a weakening of stance, as students often fear when they first meet the genre. In this audit, concession is what allows the stance to survive contact with the institution it criticises.\n\nRefutation strength follows concession timing for a related reason. Version A refutes an imaginary defender who claims the lunch is perfect, a claim no cook or manager needs to make. Version B answers a slightly stronger opponent but still spends its force on general menu quality. Version C refutes the specific claim that nothing can change within current constraints. Serving order can change, holding time can shorten, and fruit can be reserved for later classes. Each of those replies is checkable by the tasting panel proposed in the same article. Strong refutation therefore depends on a bounded concession, because only a bounded dispute has testable edges. This is the practical meaning of counterargument integration in a school newspaper setting. The writer grants the hard parts, contests the movable parts, and shows readers how to tell the difference.\n\nEvidence scope matters because lunch quality is a bundle of separable problems. Cold rice points to holding and distribution, missing fruit points to portion planning, and rejected beans point to acceptability. Version A merges all three into a single verdict of rejection, which invites a single defensive reply. Version B separates temperature from availability but still treats praise as a mere counterweight. Version C uses the ninety six positive answers to locate the problem more precisely. If many students praised the meal while late classes missed fruit, distribution order becomes the prime suspect. That inference is modest, testable and fair to the cooks who prepared food that many students liked. School meal research supports this separation, since acceptability, adherence and environment respond to different interventions. An opinion article that respects those differences can demand targeted fixes instead of theatrical replacement.\n\nProposal feasibility completes the audit because opinion writing in school should end with an actionable next step. Version A demands supplier replacement within a month, ignoring contract, cost and the cooks who would absorb the disruption. Version B asks for a review meeting, which is feasible but assigns no decision rights or reporting rule. Version C proposes a monthly tasting panel with named members and published denominator based counts. The panel costs little, fits the conceded constraints and creates the evidence base for the next article. It also gives complainers a channel that is more representative than the queue. Over time, published counts would let readers see whether complaints fall after serving order changes. That feedback loop turns one opinion article into a small accountability routine for the school.\n\nSeveral objections deserve direct answers before the audit is used in teaching. One objection says that seven point five percent complaints could still signal a serious problem for a minority, such as students with dietary restrictions. The audit agrees, and Version C keeps the eighteen complaints visible instead of dissolving them into a reassuring percentage. Denominator clarity must never become a trick for minimising minority experience. The writer should state the share and then argue why the minority case matters, if it does. Another objection says that counting praise and neutral answers can be gamed by asking leading questions at tables. That risk is real, which is why the tasting panel proposal includes published counts and rotating student members. A third objection notes that fictional versions flatter the audit, since real drafts are messier. The reply is that anchors are meant for messy drafts, where each criterion can be scored and discussed separately.\n\nFor classroom use, the routine works best as a revision sequence rather than a grading rubric. Students first underline every count in their draft and write the denominator beside it. They then move the strongest concession before the first demand and bound it in one sentence. Next they rewrite the refutation so it answers the claim that remains after that concession. Finally they replace any grand demand with a proposal naming actors, cost limits and a review date. Each step produces a visible textual change that a peer auditor can verify. That visibility is the pedagogical advantage over general advice about balance or evidence. It also respects the genre, because the student keeps a clear stance throughout the revision. The stance simply becomes one that a fair reader, including a cook, must take seriously.\n\nThe tasting panel proposal deserves closer attention, because it converts a one day dispute into a repeated measurement habit. Each monthly tasting would publish meals served, complaints, praise and neutral answers in identical format. Identical format matters, since changing questions each month would break comparison across time. Rotating student members would reduce capture by one friendship group or one class. Including one cook would keep constraints visible when menus are discussed. Including one manager would connect findings to decisions about serving order and purchasing. Publishing counts in the school newspaper would close the loop between opinion and evidence. Over a term, readers could see whether complaint share falls after distribution changes. That visible trend would discipline future opinion articles far better than exhortation alone.\n\nA denominator can also protect a minority complaint from being dismissed too quickly, contrary to a common fear. Suppose the eighteen complaints came mostly from the last class served, which repeatedly missed fruit. Stating the served total would then reveal concentration, not insignificance. The writer could argue that a small share concentrated in one group signals unequal treatment. That argument is stronger than a vague claim of general rejection, because it names who bears the cost. Fairness analysis often begins exactly there, with a small numerator located precisely inside a known denominator. Version C leaves room for that move by separating availability from taste. Students should learn that percentages do not end arguments; they locate arguments more exactly. The ethical quality of the article depends on what the writer does after locating them.\n\nEditors can apply the same audit to opinion articles on other school topics with countable evidence. A petition about library hours needs signatures beside enrolled students, not signatures alone. A complaint about bus delays needs late arrivals beside total trips in the same week. A demand about sports equipment needs broken items beside items in use. In each case, concession should grant the strongest institutional constraint before refuting immobility. The lunch case is therefore a training instance of a general argumentative routine. Its familiarity helps students notice denominator and concession moves without specialist knowledge. Transfer should be tested explicitly, by asking students to audit a second topic unaided. Success on the second topic, not the lunch draft, would show that the routine was learned.\n\nThe numeric pattern can be restated compactly for editors who need the audit on one page. Version A scored 20 points, Version B scored 56 points and Version C scored 92 points out of 100. Complaints were 18 of 24 queue talkers but only 18 of 240 meals served, a 10 to 1 inflation ratio. Correct denominator recall reached 54 of 60 fictional readers for Version C, against 14 of 60 for Version A. Those figures align with base rate research showing that format changes judgement [7] and that nested sets help readers [8]. They also fit school meal evidence that acceptability and conditions must be assessed separately [9]. A monthly panel publishing the same 4 counts would let a real school replace these invented figures with its own."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit how a missing denominator and a late concession weaken a school lunch opinion article. The composite comparison shows that eighteen queue complaints can imply seventy five percent rejection or seven point five percent dissatisfaction, depending on the base. Adding the denominator repaired the arithmetic frame and raised the audit total from twenty to fifty six points. Adding early concession, bounded refutation and a feasible tasting panel raised the total further to ninety two points. The conclusion is that denominator first writing and honest concession make criticism sharper, fairer and easier to act on. Neither move requires the writer to abandon a stance about lunch quality. Both moves require the writer to show the scope of the evidence and the limits of the demand.\n\nThe routine proposed here is deliberately small enough for a Portuguese lesson or a school newspaper meeting. State the denominator beside the first count, concede the strongest constraint early, and refute only what remains disputed. Separate taste, temperature, availability and dining conditions instead of merging them into one verdict. End with a proposal that names actors, respects cost limits and sets a review date. Those five moves map directly onto the audit criteria, so revision and assessment speak the same language. Future work should test the routine on real student drafts with blind scoring by two auditors. Until then, the claim remains theoretical and the composite counts remain teaching materials, not findings. Even with that limit, the central lesson stands for any opinion writer counting complaints in a queue. A numerator without a denominator is an argument waiting to be corrected by its first careful reader.\n\nFor teachers, the practical sequence fits inside ordinary revision time. Underline counts, add denominators, move the concession, bound the refutation and shrink the proposal to a feasible step. Each move leaves a visible trace that peers can audit with the five criteria. For student editors, the same sequence becomes a style rule for count based opinion claims. No complaint count should appear without the total it came from. No demand should appear before the strongest constraint has been granted and bounded. Those two rules would have transformed Version A without silencing its criticism. They preserve the energy of the queue while giving readers the base and the balance needed to judge it.\n\nOne final caution concerns the difference between auditing an argument and judging a lunch. This article does not claim that the fictional meal was good, bad or fairly priced. It claims that readers deserve the denominator and the concession before they decide. A real school might discover, through its own panel, that complaints are concentrated, rising or tied to one preparation. That discovery would strengthen, not embarrass, the student writer who reported counts honestly. The new framework offered here therefore serves critics and defenders alike, because both sides gain a shared evidence base. Shared evidence does not end disagreement about taste, budgets or priorities. It does prevent disagreement from being manufactured by a missing base or a caricatured opponent. For Portuguese teaching, that prevention is a concrete form of argumentative literacy. Students who can state a denominator, grant a constraint and bound a refutation can write about far more than lunch. They can address any institution whose decisions affect them, in language that the institution must answer seriously [6]. That is the habit this audit asks every school opinion writer to practise, starting with the next complaint heard in any queue, corridor or classroom discussion about shared services."
+    }
+  ],
+  "slug": "school-lunch-opinion-article-queue-complaint-denominator-concession-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented school lunch opinion article versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A complaints only",
+          "B denominator added",
+          "C denominator and concession"
+        ],
+        [
+          "Denominator clarity",
+          "2",
+          "16",
+          "19"
+        ],
+        [
+          "Concession fairness",
+          "3",
+          "7",
+          "18"
+        ],
+        [
+          "Refutation strength",
+          "4",
+          "9",
+          "18"
+        ],
+        [
+          "Evidence scope",
+          "5",
+          "14",
+          "18"
+        ],
+        [
+          "Proposal feasibility",
+          "6",
+          "10",
+          "19"
+        ],
+        [
+          "Total",
+          "20",
+          "56",
+          "92"
+        ]
+      ],
+      "source": "Invented composite article versions and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise counts for sixty readers judging all three opinion article versions.",
+      "rows": [
+        [
+          "Reader answer",
+          "A complaints only",
+          "B denominator added",
+          "C denominator and concession"
+        ],
+        [
+          "Correct denominator recall",
+          "14",
+          "43",
+          "54"
+        ],
+        [
+          "Complaint share treated as whole school verdict",
+          "47",
+          "21",
+          "8"
+        ],
+        [
+          "Concession recalled",
+          "9",
+          "18",
+          "51"
+        ]
+      ],
+      "source": "Invented teaching counts stated in this article; sixty fictional readers judged all three versions in rotation."
+    }
+  ],
+  "title": "Eighteen Complaints, How Many Lunches? Queue Denominator and Concession in a School Lunch Opinion Article"
+}

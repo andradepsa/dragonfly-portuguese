@@ -1,0 +1,242 @@
+{
+  "abstract": "The objective of this article is to audit how source naming distance changes the force of a suspect conditional in Portuguese crime news. A conditional form equivalent to would have fled can mark reported information, yet readers still need to know who supplied that report. The method compares three invented versions of one declared composite news lead, scoring source naming, naming distance, conditional scope, verification status and suspect fairness. Version A keeps the conditional alone, version B adds an unnamed attribution after thirty four words, and version C names a responsible role four words away. Results show audit totals of twenty two, fifty four and ninety two points from one hundred. In an invented reader exercise with sixty readers, correct source identification rises from eleven to twenty nine and then fifty two readers. Treating flight as proven fact falls from forty one readers to twenty seven and then nine readers across the same versions. The conclusion is that modal caution without nearby attribution leaves an evidential gap. Naming the source beside the conditional, stating what remains unverified and giving the next check protect both accuracy and the suspect. This contribution offers editors and students a countable audit for modalization in crime reporting.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the audit, wrote the article, checked the arithmetic and approved the final text.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented lead versions, scores, distances and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the suspect, duty officer, news lead versions, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: source naming + naming distance + conditional scope + verification status + suspect fairness = 100 points maximum",
+    "Version A total: 2 + 1 + 7 + 3 + 9 = 22 points",
+    "Version B total: 9 + 8 + 12 + 10 + 15 = 54 points",
+    "Version C total: 19 + 18 + 18 + 18 + 19 = 92 points",
+    "Naming distance reduction: 34 words - 4 words = 30 words; distance ratio: 34 / 4 = 8.5",
+    "Correct source identification in version C: 52 / 60 = 0.867, or 86.7 percent",
+    "Proven fact error reduction: 41 readers - 9 readers = 32 readers"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "suspect conditional",
+    "source naming distance",
+    "epistemic modality",
+    "evidentiality in news",
+    "Portuguese language",
+    "crime reporting attribution"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:59:15Z",
+  "references": [
+    {
+      "authors": "Oliveira, T.",
+      "source": "Belgian Journal of Linguistics",
+      "title": "Between evidentiality and epistemic modality: The case of the future and the conditional in European Portuguese",
+      "url": "https://doi.org/10.1075/bjl.29.05oli",
+      "year": 2015
+    },
+    {
+      "authors": "Lourenço, F. P. C.",
+      "source": "Estudos Linguísticos",
+      "title": "O condicional de valor evidencial no domínio jornalístico",
+      "url": "https://doi.org/10.21165/el.v46i2.1684",
+      "year": 2017
+    },
+    {
+      "authors": "Duncan, M.; Culver, K. B.; McLeod, D.; Kremmer, C.",
+      "database": "taylor francis",
+      "source": "Journalism Practice",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Don't Quote Me: Effects of Named, Quoted, and Partisan News Sources",
+      "url": "https://doi.org/10.1080/17512786.2019.1588148",
+      "year": 2019
+    },
+    {
+      "authors": "Cornillie, B.",
+      "source": "Functions of Language",
+      "title": "Evidentiality and epistemic modality: On the close relationship between two different categories",
+      "url": "https://doi.org/10.1075/fol.16.1.04cor",
+      "year": 2009
+    },
+    {
+      "authors": "Aikhenvald, A. Y.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Evidentiality",
+      "url": "https://www.oup.com.au/books/higher-education/humanities-social-sciences/9780199263882",
+      "year": 2004
+    },
+    {
+      "authors": "Palmer, F. R.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mood and Modality",
+      "url": "https://doi.org/10.1017/CBO9781139167178",
+      "year": 2001
+    },
+    {
+      "authors": "Silva, A. S.",
+      "source": "Revista de Estudos Linguísticos da Universidade do Porto",
+      "title": "Evidencialidade/mediatividade, modalidade epistémica e (inter)subjetividade",
+      "url": "https://doi.org/10.21747/16466195/ling2022v1a11",
+      "year": 2022
+    },
+    {
+      "authors": "Móia, T.",
+      "source": "Diacrítica",
+      "title": "A polivalência das formas do modo condicional em português",
+      "url": "https://doi.org/10.21814/diacritica.6170",
+      "year": 2025
+    },
+    {
+      "authors": "Hyland, K.",
+      "database": "oxford academic",
+      "source": "Applied Linguistics",
+      "source_site": "https://academic.oup.com/",
+      "title": "Writing without conviction? Hedging in science research articles",
+      "url": "https://doi.org/10.1093/applin/17.4.433",
+      "year": 1996
+    },
+    {
+      "authors": "Botelho, J. S.; Martins, S.; Coura-Sobrinho, J.",
+      "database": "scielo",
+      "source": "Bakhtiniana",
+      "source_site": "https://www.scielo.br/",
+      "title": "Modalização autonímica na divulgação científica: um olhar sobre o fazer de jornalistas do site da Folha de S. Paulo e de agências de notícia internacionais",
+      "url": "https://doi.org/10.1590/2176-457323538",
+      "year": 2016
+    },
+    {
+      "authors": "Sundar, S. S.",
+      "database": "sage journals",
+      "source": "Journalism and Mass Communication Quarterly",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Effect of Source Attribution on Perception of Online News Stories",
+      "url": "https://doi.org/10.1177/107769909807500108",
+      "year": 1998
+    },
+    {
+      "authors": "Bailey, A.; Giangola, L.; Boykoff, M. T.",
+      "database": "taylor francis",
+      "source": "Environmental Communication",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "How Grammatical Choice Shapes Media Representations of Climate (Un)certainty",
+      "url": "https://doi.org/10.1080/17524032.2014.906481",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A short crime report can sound careful while still leaving its central claim ownerless. The problem appears when a suspect is said to would have fled through woodland after a police approach. That conditional wording signals distance from direct assertion, but distance from what, and according to whom? A reader who cannot answer those questions receives caution without accountability. The gap matters because flight suggests consciousness of guilt in many everyday readings. Yet an unproven escape route may rest on a neighbour, a patrol note, a camera gap or a rumour. Each origin carries a different weight, a different chance of error and a different route for correction. Grammar alone cannot carry all that information inside one verb ending.\n\nPortuguese journalistic prose offers a well described case of this tension. Research on European Portuguese shows future and conditional forms working as inferential or reportative markers in news texts [1]. Brazilian journalistic corpora likewise support an evidential reading of the conditional, where the form points toward how information reached the writer [2]. Those findings explain why would have fled feels less blunt than fled. They do not, by themselves, tell an editor where attribution must sit. A conditional can borrow authority from an unnamed elsewhere while the sentence keeps moving. The borrowed voice then shapes suspicion before any evidence is tested in public.\n\nThis article asks a practical question with a countable answer. How far can a named source stand from a suspect conditional before the modal hedge stops doing useful work? The question joins grammar to newsroom craft rather than treating either side alone. Named and unnamed sourcing can alter credibility judgements, especially when quotation and partisan connection enter the same story [3]. Distance adds a further variable that style guides rarely measure in words. A source named in paragraph six cannot easily govern a claim absorbed in the headline and lead. By the time attribution arrives, the suspect may already occupy a guilty role in the reader memory.\n\nThe contribution here is an original audit built around naming distance. Three invented versions of one composite lead keep the event constant while attribution changes. Version A uses the conditional with no source anywhere in a ninety six word lead. Version B adds according to investigators after thirty four intervening words and two other details. Version C places a named duty officer role four words from the conditional verb. Each version also differs in verification status and in the promise of a next check. Those linked choices mirror real editing, where one repair often travels with neighbouring repairs.\n\nFairness to the suspect forms part of the audit from the start. Calling someone a suspect already frames that person through an investigation rather than a verdict. Adding flight intensifies the frame, because running away invites a story about motive. Modal wording should slow that inference, not merely decorate it with grammatical caution. If the source is a frightened witness, the report should not sound like a tracked route. If officers lost sight of a person near trees, the report should not imply a confirmed path. Precision about origin therefore protects the public record and the named or unnamed person alike.\n\nStudents of Portuguese can use the same audit during close reading. They first underline every modal marker, including conditional verbs, adverbs and impersonal constructions. They then draw a line from each marker to the nearest explicit source phrase. Counting the words along that line turns an impression into evidence for discussion. A long line does not prove manipulation, just as a short line does not prove truth. It does show where a reader must hold an unattributed claim in suspension. That visible suspension is the educational point, because modalization concerns the position of the enunciator toward what is said.\n\nThe argument proceeds through theory, method and a worked comparison. Theoretical Background separates evidential source marking from epistemic commitment and from attribution practice. Approach defines the invented composite, the five scoring criteria and the reader exercise counts. Development and Discussion reads each version closely, tests rival explanations and states limits. Conclusion returns to the newsroom rule that follows from the numbers. Throughout, invented material stays declared as invented, while published scholarship supplies the concepts being applied. No real suspect, officer, witness or newsroom is described anywhere in the comparison.\n\nA further reason to measure distance is the speed of contemporary news consumption. Many readers meet a crime claim through a push alert, a search snippet or a shared card. Those surfaces preserve the most dramatic clause and discard the careful tail of the lead. If attribution sits in that discarded tail, the public version of the story has no source at all. Editors who audit only the full article may therefore approve a claim that travels without its guardrails. Naming distance inside the lead is a first defence, because early attribution survives more compression steps. The same logic applies to radio bulletins, where listeners cannot scroll back to find a late source phrase. A spoken according to investigators after the flight scene asks memory to rebuild what the ear already pictured. Early naming respects both the reader clock and the suspect right to be described through checked claims. It also helps other newsrooms that may quote the report, since they inherit the attribution with the claim instead of stripping it away during republication."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Evidentiality concerns the source of information behind a proposition. Epistemic modality concerns how strongly a speaker commits to that proposition being true. The two categories often touch, because an indirect source may invite weaker commitment. They remain distinct, since a reported claim can be relayed with complete confidence in the reporting chain [4]. A duty officer may state a route firmly while the journalist still marks that route as reported. Conversely, a writer may doubt a directly witnessed detail because light, distance or memory failed. Keeping source and commitment apart prevents a common classroom shortcut. That shortcut treats every hedge as uncertainty and every firm verb as knowledge.\n\nCross linguistic work shows many grammatical ways to mark information source. Some languages require speakers to specify seeing, hearing, inference or hearsay in ordinary statements [5]. Portuguese does not impose that same obligatory system across everyday clauses. Its conditional can nevertheless acquire reportative value inside journalistic genres [1]. The value depends on context, neighbouring attribution and the expectations attached to news writing. A conditional inside a hypothesis behaves differently from one inside a police report summary. Genre therefore helps readers decide whether would have fled means imagined, inferred or reported. Editors should not assume that every reader performs that genre calculation unaided.\n\nModality theory adds a second lens for the same sentence. Modal forms grammaticalize attitudes toward a proposition, including judgement about likelihood and obligation [6]. In crime news, the relevant attitude is usually epistemic rather than deontic. Would have fled does not order anyone to flee, nor does it grant permission. It places the flight inside a reported or inferred world that the writer has not fully endorsed. That placement can be honest, evasive or simply habitual, depending on the surrounding text. Habit is the quiet risk, because a house style may insert conditionals wherever police supplied the facts. Routine caution then stops signalling anything specific about this particular claim.\n\nRecent Portuguese scholarship sharpens the distinction between reliability and commitment. Evidential marking can indicate source and reliability without fixing a degree of speaker certainty [7]. A named camera operator with a timestamp offers one reliability profile. An unnamed investigator summarising a witness offers another profile, even if both use the same conditional. Readers deserve enough wording to separate those profiles without specialist training. Source naming distance becomes one visible proxy for that separation. When attribution sits beside the verb, the reliability profile enters working memory with the claim. When attribution arrives much later, the claim may settle first and acquire false solidity.\n\nThe conditional mood in Portuguese is notably polyvalent across temporal, modal and evidential values. Corpus description of newspaper Portuguese confirms several values for forms built with the same conditional morphology [8]. Polyvalence raises the editing burden rather than lowering it. If one form can point backward, hypothesize, soften or report, neighbouring words must narrow the reading. Attribution is the clearest narrowing device for a reportative reading. A nearby according to phrase tells readers that another voice stands behind the flight claim. Without that phrase, some readers may hear politeness, others doubt and others a disguised assertion. Ambiguity of that kind is not neutral when a suspect reputation is at stake.\n\nHedging research from academic writing offers a useful parallel about claim calibration. Writers hedge to state claims with precision, caution and deference toward readers who may disagree [9]. News hedging has a different social contract, because readers usually cannot inspect the underlying file. A scientist can point toward methods, samples and tables that support a cautious verb. A crime reporter often points toward an institution that controls access to the scene. That asymmetry makes attribution more important, not less, in the news sentence. The hedge should open a path toward checking, rather than closing discussion with professional tone. Source naming supplies the first step along that path.\n\nBrazilian studies of modalization in journalism show voices mixing inside apparently single authored texts. Autonymic modalization can display heterogeneity through quotation marks, glosses and reported speech devices [10]. A suspect conditional performs a quieter kind of voice mixing. The journalist voice carries the sentence, while an absent source voice supplies the flight. If that second voice stays unnamed, heterogeneity becomes hard for readers to audit. They cannot ask whether the source saw the woodland, heard a radio message or repeated a neighbour. Naming a role does not expose a private witness, yet it still locates responsibility. Duty officer, forensic technician and hospital spokesperson each imply different access to facts.\n\nAttribution research in online news shows that quoted sources can raise perceived credibility and quality. Identical stories without source attribution received lower credibility ratings in an early experiment [11]. That result warns against treating attribution as decoration added after the real writing. It also warns editors that credibility can rise for presentational reasons alone. A named source beside a conditional may make a weak claim feel stronger than its evidence warrants. The audit therefore rewards naming together with verification status, never naming by itself. Readers should learn who said it, what that person could know and what remains unchecked. Those three pieces form a small chain of custody for the claim.\n\nGrammatical choice can also manufacture or reduce uncertainty in public reporting. Studies of climate coverage show qualifying language shaping how certainty appears to newspaper readers [12]. Crime reporting faces the opposite temptation in some moments, where drama rewards certainty. A fleeing suspect supplies movement, pursuit and a clear visual scene. Conditional grammar may be the only brake on that scene becoming settled fact. Brakes work best when connected to the wheel, which here means the claim itself. Attribution placed far away resembles a brake pedal in another room. The metaphor is imperfect, but it captures why distance deserves measurement.\n\nThree principles follow for the audit design. First, source marking and commitment marking must be scored separately. Second, attribution must be judged by proximity as well as presence. Third, fairness requires language that keeps allegation, inference and verified movement apart. A version can score well on caution while failing on accountability. Another version can name a source yet still imply guilt through verb choice and ordering. The five criteria in Approach keep those failures visible instead of averaging them away. Totals help comparison, while the criterion pattern explains where repair should begin.\n\nAppraisal and engagement perspectives add one more distinction for editors. A conditional can open dialogic space by signalling that another voice may own the proposition. Attribution decides whether that space contains a recognisable participant or only a grammatical shadow. When the participant is a duty officer, readers can weigh institutional interest against operational access. When the participant is absent, readers may fill the shadow with the journalist, the police or an eyewitness at random. Each imagined filler changes the credibility of the flight claim in a different direction. The audit therefore treats unnamed openness as incomplete engagement, however elegant the verb form may look. Complete engagement names who is being engaged, what that voice could know and how the newsroom will test the claim next."
+    },
+    {
+      "title": "Approach",
+      "text": "The method uses one declared composite scenario and three controlled rewrites. A man approached by patrol officers near a warehouse is said to would have fled into woodland. No camera image has been released, no arrest has occurred and no injury is reported. Those fixed facts prevent drama from changing between versions. Only attribution, distance, verification wording and fairness cues vary across the three leads. The composite is invented for teaching and audit design, not drawn from a real case. Every score and reader count that follows belongs to that invented frame. Published studies supply concepts, while the numbers test whether the audit can discriminate.\n\nVersion A contains a ninety six word lead with no source phrase at all. Its key sentence reads, in English gloss, the suspect would have fled through the woodland behind the warehouse. Later sentences mention a search, a closed street and a request for witnesses. None of those sentences says who reported the flight or how that person knew. The conditional therefore floats above the paragraph as general caution. Readers meet movement, place and suspicion before meeting any accountable voice. This version represents a common failure mode rather than a caricature of bad faith. Deadline pressure and police summary habits can produce exactly this shape.\n\nVersion B keeps the same opening claim and adds attribution much later. After thirty four intervening words, the lead says according to investigators, without naming a unit or role. Two details about the street closure and search dogs arrive before that phrase. The attribution technically exists, so a checklist that only counts presence would pass the lead. A distance audit asks a harder question about when the reader learns the origin. By word seventy one, the flight scene has already organised the paragraph. Investigators also remains a collective label with unclear access to the woodland path. The phrase could summarise direct observation, radio traffic or a witness statement.\n\nVersion C rewrites the key sentence around nearby and specific attribution. Its gloss reads, according to the duty officer, the suspect would have fled toward the woodland. Only four words separate the source phrase from the conditional claim in the audit count. The next sentence states that no released image confirms the route yet. A further sentence promises an update after camera review at a stated hour. The suspect is described as a man sought for questioning, not as an escaping offender. Those choices keep allegation and verification in the same visual neighbourhood. The lead stays short enough for fast reading while carrying its own caution label.\n\nFive criteria structure the scoring, each worth twenty points. Source naming rewards a specific role or institution over a collective label or silence. Naming distance rewards attribution close enough to govern the conditional claim. Conditional scope rewards wording that limits the hedge to the reported flight. Verification status rewards an explicit statement of what has and has not been checked. Suspect fairness rewards language that preserves presumption, avoids motive invention and separates search from guilt. A perfect version would score one hundred, although real reporting rarely reaches that ceiling. The scale is an audit instrument, not a moral grade for a journalist.\n\nScoring anchors were fixed before the versions were compared. Silence on source naming earns at most three points, because the conditional still hints at a report. A collective label earns nine points when it appears inside the same lead. A named role with plausible access earns nineteen points, reserving one point for a fuller identifier. Distance scoring treats four words as excellent and thirty four words as weak. Missing attribution receives one distance point for the conditional signal alone. These anchors make the arithmetic inspectable and open to challenge by another editor. Disagreement can then target a criterion rather than dissolve into taste.\n\nAn invented reader exercise accompanies the textual audit. Sixty imagined readers see one version each in a balanced teaching design, twenty per version. They answer who reported the flight, whether flight is proven and what check comes next. Correct source identification means naming investigators for version B or the duty officer for version C. For version A, the correct answer is that the lead does not say. Treating flight as proven fact counts as an error in every version. Recalling the next check requires mentioning camera review or an equivalent promised update. These counts illustrate expected reading effects, not measured behaviour from real participants.\n\nCitation practice inside the article follows the same accountability rule. Concepts borrowed from scholarship carry numbered citations at the point of use [1] [4] [10]. Empirical claims about attribution and hedging cite the studies that support them [3] [11] [12]. The invented lead, scores and reader counts carry no citation, because no external source produced them. That separation keeps the evidence chain visible to students and editors. It also prevents a real study from lending false authority to a classroom number. Where a claim is theoretical, the wording says so through verbs such as suggests or can. Where a number is invented, the surrounding sentence names that status plainly.\n\nSelection criteria for references favoured direct relevance over general prestige. Portuguese conditional studies anchor the grammatical claim [1] [2] [7] [8]. Modality and evidentiality theory supply the conceptual separation [4] [5] [6]. Journalism studies supply attribution, credibility and uncertainty framing [3] [11] [12]. Hedging and modalization studies connect sentence craft to reader interpretation [9] [10]. Recent work appears alongside older foundations, because the conditional debate remains active. Exclusion removed general crime commentary that did not address language or sourcing. That boundary keeps the reference list aligned with the audit question.\n\nAnalysis proceeds in three steps for each version. First, the lead is read for voice, asking who speaks and who is spoken about. Second, the conditional is tested by substitution with a plain past tense. If fled changes the legal and evidential meaning, the conditional is doing real work. Third, attribution is moved mentally to the front of the sentence. If that move changes trust or suspicion, distance was carrying meaning. These steps are simple enough for a classroom and strict enough for a newsroom review. They also expose repairs that cost only a few words and one verification clause.\n\nTwo sensitivity checks accompany the main scoring. First, version B is rescored as if investigators were replaced by a named unit at the same late position. Source naming would rise, while naming distance would stay weak, showing that specificity cannot cure delay. Second, version C is rescored as if the duty officer phrase moved to the final sentence. Distance would collapse even though every fact remained present somewhere in the lead. Those mental variants keep the criteria independent and prevent a high total from hiding a single structural flaw. They also give students a precise vocabulary for revision, because each failed criterion points toward a different repair."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Version A scores twenty two points from one hundred in the audit. Source naming earns two points, because the conditional hints at a report without identifying its origin. Naming distance earns one point, since no attribution appears inside the ninety six word lead. Conditional scope earns seven points, because would have fled softens the flight claim itself. Verification status earns three points, because the search is mentioned without a checkable next step. Suspect fairness earns nine points, because suspect is used rather than offender or fugitive. The total is low, yet the pattern matters more than the sum. Caution exists, accountability does not, and fairness receives only partial support.\n\nReading version A closely shows how suspicion accumulates through order. The warehouse, the patrol approach and the woodland path create a pursuit scene. Each noun adds place and movement, while the conditional adds only a thin modal veil. Readers may remember the scene and forget the veil, especially under headline pressure. Research on reportative conditionals explains the veil as a source signal [1] [2]. A signal without a sender, however, asks readers to trust the newsroom by default. That trust may be deserved in a strong outlet and still remain unexamined in the sentence. The audit penalises the missing sender, not the conditional form itself.\n\nVersion B scores fifty four points, a clear improvement with a visible ceiling. Source naming earns nine points for investigators, a collective label with institutional weight. Naming distance earns eight points, because thirty four words separate claim and attribution. Conditional scope earns twelve points, since the later phrase partly governs the earlier flight. Verification status earns ten points, because a search is under way but no review time is promised. Suspect fairness earns fifteen points, helped by calmer wording after the attribution. The lead now contains the raw materials of accountability. Their placement still forces readers to revise an already formed scene.\n\nThat revision burden is the central finding about distance. A reader who reaches according to investigators must reassign the flight claim to an unnamed collective. Some readers will perform that reassignment, while others keep the first impression. Attribution experiments suggest that source cues influence credibility judgements during reading [11]. Timing should therefore matter, because a late cue arrives after judgement has begun. Named source research also shows that naming, quotation and connection can combine in audience response [3]. Version B names nobody, quotes nobody and specifies no connection to the woodland. Its attribution is present in the text and weak in the reading experience.\n\nVersion C scores ninety two points and shows what nearby naming repairs. Source naming earns nineteen points for the duty officer, a role with plausible operational access. Naming distance earns eighteen points, because only four words separate attribution and conditional. Conditional scope earns eighteen points, since the hedge clearly covers the reported route. Verification status earns eighteen points for the missing image and promised camera review. Suspect fairness earns nineteen points for sought for questioning and the absence of motive language. Eight points remain unearned, because a role is not a full name and camera review may still fail. The ceiling reminds editors that good wording cannot manufacture evidence.\n\nThe distance reduction from version B to version C is thirty words. Thirty four minus four equals thirty, and the ratio is eight point five to one. That arithmetic sounds mechanical, yet it captures a real editorial choice. Moving attribution forward costs no extra reporting and almost no extra space. Adding verification status costs one clause and a commitment to update. Those small costs buy a large change in how the claim enters memory. Modalization teaching often focuses on verb forms, adverbs and impersonal constructions. This audit adds layout inside the sentence as a modal resource. Position becomes part of meaning when readers process claims under time pressure.\n\nReader exercise counts follow the same gradient as the audit scores. Correct source identification rises from eleven of sixty readers in version A. It reaches twenty nine readers in version B and fifty two readers in version C. Those counts equal eighteen point three percent, forty eight point three percent and eighty six point seven percent. Treating flight as proven fact falls from forty one readers to twenty seven and then nine. Recalling the next check rises from eight readers to twenty four and then forty nine. Because the exercise is invented, these numbers demonstrate the instrument rather than prove behaviour. Their value lies in showing which questions a real classroom study should ask.\n\nA rival explanation deserves attention before the rule hardens. Perhaps version C performs better because it contains more information, not because attribution sits nearby. That objection is partly correct, since verification and fairness wording also improve. Real editing bundles repairs, and the audit intentionally mirrors that bundle. A stricter experiment would move only the attribution phrase while holding every other word constant. Another variant would name the duty officer late, separating specificity from distance. A third variant would place investigators early, separating distance from role specificity. Those comparisons would identify which ingredient carries the largest effect. The present audit still helps editors, because newsroom repair rarely changes one variable at a time.\n\nAnother rival reading treats the conditional as legal protection rather than information. Newsrooms may use would have fled to avoid asserting guilt while still publishing police claims. That practice can protect the outlet more than the suspect or the reader. If the source stays unnamed, legal caution and public accountability pull in opposite directions. Naming a role does not remove legal risk, but it clarifies whose claim is being repeated. Verification wording further separates repetition from endorsement. The distinction echoes evidentiality theory, where source indication need not equal speaker commitment [4] [7]. A report can faithfully relay a claim while openly withholding endorsement.\n\nHeadlines and social cards intensify every distance problem in the lead. A headline may drop the conditional entirely and announce a suspect fleeing into woodland. A social card may keep the conditional but lose the duty officer phrase. Each compression step moves attribution farther from the claim or deletes it. Editors should therefore audit the smallest public unit, not only the full article. If space allows only one caution device, nearby attribution may beat a bare conditional. According to police, man sought after warehouse approach carries source and status together. That wording loses the woodland detail, yet avoids turning a report into a scene. Trade offs of that kind belong in style guidance with worked examples.\n\nClassroom use can turn the audit into a rewriting exercise with immediate feedback. Students receive version A and must repair it with at most twenty added words. They may move attribution, name a role, add a verification clause or soften a noun. Each repair is scored against the five criteria and defended in one sentence. The word limit prevents students from hiding the problem inside a long explanation. It also teaches that modalization is an economy of attention, not a list of forbidden verbs. Portuguese examples should stay central, with English glosses supporting comparison [2] [8]. Assessment then rewards judgement about voice, distance and fairness together.\n\nLimits remain substantial and should travel with the conclusion. The composite lead is invented, the scores use proposed anchors and the reader counts are illustrative. No claim is made about how often Brazilian or European newsrooms publish version A. No claim is made about real readers, real suspects or real police communication. The audit also treats role naming as safe, although some roles could identify a person in a small town. Privacy, witness protection and ongoing operations may justify withholding a source. In those cases, the report should say why attribution is limited and what verification continues. Silence about the reason recreates the same evidential gap under a nobler motive.\n\nFuture work could test the distance hypothesis with real readers and real texts. A corpus study could measure words between reportative conditionals and nearest attribution in crime leads. A reading experiment could vary distance while holding source specificity constant. Eye tracking could show whether late attribution triggers rereading of the flight claim. Interviews with editors could reveal whether conditionals are chosen for grammar, law or habit. Each design would strengthen or revise the proposed anchors. Until then, the audit offers a transparent heuristic rather than a settled law. Heuristics still matter when they make a hidden choice countable before publication."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit source naming distance beside a suspect conditional in Portuguese crime news. The method compared three invented versions of one composite lead with five countable criteria. Results gave twenty two points for the conditional alone and fifty four for late unnamed attribution. Nearby naming of a duty officer, with verification status, reached ninety two points. Reader exercise counts moved in the same direction, from eleven to fifty two correct source identifications. Treating flight as proven fact fell from forty one readers to nine across those versions. The conclusion is therefore narrow, practical and tied to sentence design. Modal caution needs an accountable neighbour if readers are to judge a reported claim.\n\nEditors can apply the rule without waiting for a large study. Place attribution beside the conditional, name a role with plausible access and state what remains unverified. Give the next check and its timing whenever the report promises continuing coverage. Keep suspect language separate from motive, guilt and escape artistry. Audit headlines and social cards as independent claims, because compression often deletes attribution first. When a source must stay protected, explain the limit and the verification still under way [3]. Those steps respect the reportative value of the Portuguese conditional [1] [2]. They also stop that value from becoming a veil over an ownerless assertion.\n\nFor students, the lasting lesson concerns enunciator position. A conditional shows a stance toward what is said, but stance alone does not identify evidence. Counting words between claim and source makes that stance visible and discussable. The count will not settle truth, fairness or legal risk by itself. It will show where a reader must suspend judgement and where an editor can help. That help is the contribution of this audit to modalization teaching and crime reporting practice. Would have fled should always invite the companion question, according to whom, and checked how?\n\nThe wider implication reaches beyond one woodland, one warehouse and one invented suspect. Any reported claim with reputational cost deserves the same three part test before publication. Who supplied the claim, how close does that source stand to the modal verb, and what check comes next? Health scares, school accusations, workplace disputes and local politics all contain versions of the ownerless conditional. In each setting, a hedge can either open an evidence path or merely soften an institutional voice. Readers cannot tell which function dominates unless attribution and verification appear near the claim. Teaching that distinction strengthens Portuguese language education, because modalization becomes a civic reading skill rather than a grammar label. It also strengthens newsroom trust, since caution becomes visible as work performed for the reader.\n\nNo audit can replace reporting, legal review or editorial courage. A nearby source can still lie, err or repeat a mistaken radio message with complete confidence. A late source can still rescue a story when the lead honestly signals that confirmation is pending. The numbers here should therefore guide attention, not automate judgement. Their purpose is to make one neglected variable impossible to ignore during revision. Distance is easy to count, easy to repair and closely tied to how suspicion forms. For that reason, source naming distance belongs beside verb choice in every serious review of modalized crime news."
+    }
+  ],
+  "slug": "suspect-conditional-source-naming-distance-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented suspect conditional news lead versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A conditional alone",
+          "B late unnamed attribution",
+          "C nearby named role"
+        ],
+        [
+          "Source naming",
+          "2",
+          "9",
+          "19"
+        ],
+        [
+          "Naming distance",
+          "1",
+          "8",
+          "18"
+        ],
+        [
+          "Conditional scope",
+          "7",
+          "12",
+          "18"
+        ],
+        [
+          "Verification status",
+          "3",
+          "10",
+          "18"
+        ],
+        [
+          "Suspect fairness",
+          "9",
+          "15",
+          "19"
+        ],
+        [
+          "Total",
+          "22",
+          "54",
+          "92"
+        ]
+      ],
+      "source": "Invented composite lead versions and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise counts for sixty readers across the three lead versions.",
+      "rows": [
+        [
+          "Reader answer",
+          "A conditional alone",
+          "B late unnamed attribution",
+          "C nearby named role"
+        ],
+        [
+          "Correct source identification",
+          "11",
+          "29",
+          "52"
+        ],
+        [
+          "Flight treated as proven fact",
+          "41",
+          "27",
+          "9"
+        ],
+        [
+          "Next check recalled",
+          "8",
+          "24",
+          "49"
+        ]
+      ],
+      "source": "Invented teaching counts stated in this article; sixty readers in total, twenty per version in the balanced design."
+    }
+  ],
+  "title": "Would Have Fled, According to Whom? Source Naming Distance and the Suspect Conditional in Portuguese Crime News"
+}

@@ -1,0 +1,266 @@
+{
+  "abstract": "The objective of this article is to audit present-tense deixis and centre drift in a forwarded shoebox photograph caption. A caption written decades after a family photograph can say that grandma is here today. That sentence was warm and clear beside the shoebox. Forwarded years later, the same words can misdate the photograph, misplace the house and misidentify the speaker. The method compares three invented caption versions for one declared composite photograph. Version A keeps a bare present tense. Version B anchors the photograph in a named year and street. Version C separates photograph time, caption time and speaker identity in a layered caption. Five criteria score temporal anchoring, place anchoring, speaker identification, kinship stability and forwarding resilience. The results show a sharp contrast between the versions. Version A scores 16 of 100 points, version B scores 73 points and version C scores 93 points. In an invented reader exercise with sixty imagined readers per version, correct dating rises from 11 readers to 51 readers. The conclusion is that a durable caption must date its own act of writing. Present tense may stay, but only inside an explicit frame that survives forwarding.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented caption versions, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the family, photograph, captions, dates, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: temporal anchoring + place anchoring + speaker identification + kinship stability + forwarding resilience = 100 points maximum",
+    "Version A total: 3 + 4 + 2 + 5 + 2 = 16 points",
+    "Version B total: 17 + 16 + 12 + 13 + 15 = 73 points",
+    "Version C total: 19 + 18 + 19 + 18 + 19 = 93 points",
+    "Drift exposure, version A: 6 / 6 = 1.00; version B: 0 / 4 = 0; version C: 0 / 8 = 0",
+    "Correct dating gain, C minus A: 51 - 11 = 40 readers; 40 / 60 = 0.667, about 66.7 percentage points",
+    "Caption lag: 2019 - 1978 = 41 years; rereading lag: 2026 - 2019 = 7 years",
+    "Score gain, C minus A: 93 - 16 = 77 points; B minus A: 73 - 16 = 57 points"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "shoebox family photograph caption",
+    "deixis and present tense",
+    "deictic centre drift",
+    "caption forwarding",
+    "family memory and language",
+    "photograph caption audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:04:19Z",
+  "references": [
+    {
+      "authors": "Levinson, S. C.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Pragmatics",
+      "url": "https://doi.org/10.1017/CBO9780511813313",
+      "year": 1983
+    },
+    {
+      "authors": "Diessel, H.; Coventry, K. R.",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Demonstratives in Spatial Language and Social Interaction: An Interdisciplinary Review",
+      "url": "https://doi.org/10.3389/fpsyg.2020.555265",
+      "year": 2020
+    },
+    {
+      "authors": "Neves, H.; Lima, F. A. P. de B.",
+      "database": "scielo",
+      "source": "Gragoatá",
+      "source_site": "https://www.scielo.br/",
+      "title": "O tempo e o espaço políticos: a integração entre argumentos marcada por advérbios dêiticos em entrevistas eleitorais",
+      "url": "https://doi.org/10.22409/gragoata.v28i62.58341.pt",
+      "year": 2023
+    },
+    {
+      "authors": "Cavalcante, M. M.; Martins, M. A.",
+      "database": "revista de letras",
+      "source": "Revista de Letras",
+      "source_site": "https://periodicos.ufc.br/revletras/",
+      "title": "A relation between deixis and metadiscourse",
+      "url": "https://doi.org/10.36517/revletras.39.2.5",
+      "year": 2020
+    },
+    {
+      "authors": "Kuhn, A.",
+      "database": "verso books",
+      "source": "Verso",
+      "source_site": "https://www.versobooks.com/",
+      "title": "Family Secrets: Acts of Memory and Imagination",
+      "url": "https://www.versobooks.com/",
+      "year": 1995
+    },
+    {
+      "authors": "Rose, G.",
+      "database": "ashgate",
+      "source": "Ashgate",
+      "source_site": "https://www.routledge.com/",
+      "title": "Doing Family Photography: The Domestic, the Public and the Politics of Sentiment",
+      "url": "https://www.routledge.com/",
+      "year": 2010
+    },
+    {
+      "authors": "Hirsch, M.",
+      "database": "harvard university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.hup.harvard.edu/",
+      "title": "Family Frames: Photography, Narrative and Postmemory",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 1997
+    },
+    {
+      "authors": "Barthes, R.",
+      "database": "hill and wang",
+      "source": "Hill and Wang",
+      "source_site": "https://us.macmillan.com/",
+      "title": "Camera Lucida: Reflections on Photography",
+      "url": "https://us.macmillan.com/",
+      "year": 1981
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "parabola editorial",
+      "source": "Parábola Editorial",
+      "source_site": "https://www.parabolaeditorial.com.br/",
+      "title": "Produção textual, análise de gêneros e compreensão",
+      "url": "https://www.parabolaeditorial.com.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Dancygier, B.",
+      "database": "frontiers",
+      "source": "Frontiers in Communication",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Fictive Deixis, Direct Discourse, and Viewpoint Networks",
+      "url": "https://doi.org/10.3389/fcomm.2021.624334",
+      "year": 2021
+    },
+    {
+      "authors": "Wilson, J. C.; Westerman, D. L.",
+      "database": "springer",
+      "source": "Memory & Cognition",
+      "source_site": "https://link.springer.com/",
+      "title": "Framing the past (and future): Effects of generic photos on autobiographical judgments",
+      "url": "https://doi.org/10.3758/s13421-020-01132-3",
+      "year": 2021
+    },
+    {
+      "authors": "Çokal, D.; Sturt, P.; Ferreira, F.",
+      "database": "taylor francis",
+      "source": "Discourse Processes",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Deixis: This and That in Written Narrative Discourse",
+      "url": "https://doi.org/10.1080/0163853X.2013.866484",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A shoebox is a modest archive with strict habits. Prints slide against each other whenever the lid opens. Envelopes lose their order, and loose photographs migrate between birthdays, weddings and holidays. A caption written today for an old family photograph therefore enters an unstable neighbourhood. It may rest on the back of the print for years. It may also be photographed, copied into a message and forwarded without the box. The words travel more easily than the conditions that once made them obvious [1].\n\nConsider a sentence of disarming simplicity. In the invented case examined here, a daughter writes, in her own language, that today grandma is here at home with us. Beside the shoebox, nobody asks which today she means. Her mother is alive, the house still belongs to the family and the speaker is standing in the room. The caption performs affection before it performs documentation. Its present tense pulls a woman photographed in 1978 into the circle of people handling the print.\n\nThe problem begins when that circle disperses. A cousin forwards the image in 2021, after the caption has been detached from the shoebox. The grandmother dies in 2022, and the house is sold in 2023. Another relative forwards the same caption in 2024, now to younger readers who never entered that house. By 2026, today no longer points to the writing day, here no longer points to a family address, and grandma no longer identifies one stable relation for every reader. Nothing in the wording changed. Everything that anchored the wording changed around it.\n\nThis article asks a precise question about that drift. Which parts of a late caption depend on a deictic centre that forwarding silently replaces? A deictic centre, or origo, is the position from which words such as today, here, I and we take their reference [1]. Demonstratives and related expressions coordinate joint attention around such a centre [2]. In speech, the centre is usually supplied by the shared scene. In a forwarded caption, the scene is rebuilt by each new reader, often with the wrong date and the wrong speaker.\n\nThe gap matters because family captions are often treated as labels rather than utterances. A label seems to belong to the photograph itself, like a date printed by a laboratory. An utterance belongs to somebody who spoke at a particular moment for a particular audience. Research on deictic adverbs shows how time and place expressions can shift from pointing at a scene to organising an argument [3]. Work on deixis and metadiscourse likewise ties personal markers to the position a writer takes toward readers [4]. A caption is both label and utterance, and the second identity is the fragile one.\n\nThree clocks run inside every late caption. The first clock marks the photographed event, here an invented afternoon in 1978. The second marks the act of captioning, here an invented writing session in 2019. The third marks each later act of reading, including forwarding in 2021 and 2024 and rereading in 2026. A bare present tense collapses the three clocks into one glowing now. That collapse can feel like intimacy. It can also manufacture false facts, such as a grandmother alive in a house the family no longer owns.\n\nKinship words intensify the effect. Grandma is not a proper name, and its reference depends on who is speaking and to whom. For the caption writer, the woman is her mother, although she calls her grandma for the children in the room. For a grandchild reading later, grandma may be a great-grandmother. For an in-law, the same word may signal respectful distance rather than descent. Family photographs gather such layered relations rather than recording a single neutral tree [5]. Their meanings also change as prints move between domestic keeping, display and wider circulation [6].\n\nThe contribution of this article is a new audit framework for caption drift. The framework separates temporal anchoring, place anchoring, speaker identification, kinship stability and forwarding resilience. It then tests three caption versions against the same invented photograph and the same forwarding chain. The aim is not to ban present tense from family writing. A present tense can honour the continuing presence of a dead relative in family memory. The aim is to discover what frame that tense needs before it can travel safely.\n\nAll names, dates, scores and reader counts in the audit are invented teaching materials. They form a declared composite scenario, not field data from a real family. That declaration matters for honesty, and it also sharpens the analysis. Because every date is stipulated, each act of misreading can be traced to a specific word whose centre moved. The arithmetic is deliberately simple enough for a student to check by hand.\n\nThe stakes reach beyond one shoebox. School archives, community museums and family message groups all circulate old photographs with new captions. Each forwarding strips away some part of the original scene. Each new audience supplies fresh defaults for today, here and we. A caption that survives that journey must carry its centre with it, in words, rather than borrowing a centre from whichever room receives it next."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Deixis names the dependence of certain expressions on the situation of utterance. Levinson treats person, place and time as central deictic categories in pragmatics [1]. The speaker is the default centre for I, the place of speaking anchors here, and the moment of speaking anchors now and today. These defaults are efficient because interlocutors usually share enough of a scene. They become hazardous when a text is preserved, copied or forwarded into a different scene.\n\nDemonstratives show the same dependence in a visible form. Diessel and Coventry describe demonstratives as tools for coordinating attention between people [2]. This and that, here and there, instruct a hearer where to look relative to a shared focus. A photograph complicates that instruction because it offers two places at once. Here may mean the room where the print is being held. It may also mean the yard visible inside the image. A caption writer often intends both places warmly, without noticing that later readers must choose between them.\n\nDeictic adverbs can also acquire textual and argumentative jobs. Neves and Lima examine adverbs that begin by pointing to time and place in electoral interviews [3]. Their analysis shows movement from ostension toward the organisation of arguments. A family caption performs a smaller version of that movement. Today first points to the writing afternoon. Later, detached from that afternoon, today argues that the grandmother still belongs to the present household. The adverb stops reporting a date and starts defending a feeling.\n\nPersonal markers reveal the writer position inside a text. Cavalcante and Martins connect deixis with metadiscursive stance and engagement [4]. Pronouns, possessives and self-mentions show who claims responsibility for a statement. The phrase with us does quiet work of that kind. It draws a boundary around the family circle and places the reader either inside or outside it. When the caption is forwarded to a wider group, us expands without permission. People who were never in the room can read themselves into the scene, while the original writer disappears.\n\nFamily photography scholarship warns against treating prints as transparent windows. Kuhn reads family photographs as prompts for memory work, where recollection and imagination intertwine [5]. A caption written decades later is therefore not a recovery of a caption that the photograph always possessed. It is a new act of authorship layered over an older image. Honest captioning should mark that layering instead of disguising it as original information.\n\nRose similarly follows photographs as objects that are kept, shown, hidden, copied and sent [6]. Doing family photography is a practice, not merely a stock of images. The shoebox, the handwriting, the message thread and the forwarded screenshot are successive material states. Each state preserves some cues and destroys others. Handwriting may identify the writer to relatives who know her hand. A typed transcription removes that cue while looking cleaner and more authoritative.\n\nHirsch explores how family photographs mediate memory across generations [7]. Images can transmit a sense of belonging to people who did not live through the depicted event. That transmission is powerful precisely because it feels direct. Yet the feeling of directness can hide the mediating voices between event and viewer. A grandchild may feel addressed by grandma in the caption, although the speaking voice belongs to an aunt writing forty-one years after the photograph.\n\nBarthes distinguishes the studium of a photograph from the punctum that pricks a particular viewer [8]. A caption can direct the studium by naming people, places and dates. It cannot fully govern the punctum, because each reader brings a private history to the image. Present-tense wording tries to govern that private response by staging the scene as current. The strategy works while the writer controls the room. It misfires when a bereaved reader meets is here after the funeral.\n\nTextual genre theory adds the conditions of production and circulation. Marcuschi treats text production and comprehension as socio-interactive activities shaped by genre and situation [9]. A caption is a small genre with large expectations. Readers expect it to identify, date and place, usually in very few words. Because the genre is brief, every deictic word carries unusual weight. There is little surrounding text to repair a shifted centre.\n\nFictive deixis explains why displaced centres can still feel coherent. Dancygier examines viewpoint networks in which deictic expressions operate from an imagined or projected position [10]. Readers are skilled at adopting a viewpoint that is not their own. That skill helps them enter a caption written in 2019 while reading in 2026. It also lets them adopt the viewpoint uncritically, mistaking a projected today for their own calendar day. Fluency and error spring from the same ability.\n\nPhotographs can bias autobiographical judgement even when they are generic. Wilson and Westerman found that stock-like images influenced how people judged aspects of their own past [11]. A genuine family print, paired with an intimate caption, may exert a stronger pull. The image lends sensory credibility to the words, and the words lend narrative certainty to the image. Each medium vouches for the other, although neither vouches for the forwarding date.\n\nWritten narrative adds a further twist. Cokal, Sturt and Ferreira show that this and that in written discourse do not map simply onto near and far [12]. Readers track discourse focus and working memory, not only physical distance. In a caption, this photo can point to the attached image with complete success. The success of that one expression may create false confidence in neighbouring expressions. Because this photo still works after forwarding, readers assume today and here still work as well.\n\nThe theoretical synthesis is a three-clock model of caption reference. Photograph time fixes the depicted event. Caption time fixes the writing act and its deictic centre. Reading time supplies a rival centre whenever the first two are not stated. Centre drift occurs when expressions anchored at caption time are interpreted at reading time. Anchoring is any wording that blocks that substitution, such as a year, a street name, a named speaker or an explicit caption date.\n\nTwo kinds of anchoring must be distinguished. Event anchoring identifies the photographed scene, for example by year and address. Utterance anchoring identifies the captioning act, for example by writer and writing year. Version B in this audit supplies event anchoring without utterance anchoring. Version C supplies both. The comparison therefore tests a common repair, adding the photo date, against a fuller repair that also dates the voice. Theory predicts that the fuller repair will travel better, because forwarding attacks the voice first."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a controlled audit of three invented caption versions. One composite photograph anchors every comparison. The print shows a grandmother, Marta, seated in a yard with her children in 1978. The house stands on an invented street, Rua das Flores, in an unnamed Brazilian town. No real family, address or photograph is described. Every name and date is stipulated so that reference can be checked exactly.\n\nThe captioning scene is equally explicit. In 2019, Lucia, the daughter of Marta opens a shoebox at the family house. She writes a caption for younger relatives gathered around the table. The lag between photograph and caption is forty-one years, because 2019 minus 1978 equals 41. Lucia intends warmth, recognition and continuity. She does not intend to create an archival record, and nobody asks her to date her own sentence.\n\nVersion A preserves that first impulse. Its wording, in the language of the invented family, is Hoje a vovó esta aqui em casa com a gente. A faithful gloss is Today grandma is here at home with us. The sentence has nine words in its original form and eight in the gloss. It contains a time adverb, a kinship noun, a present-tense verb, a place adverb, a relative place noun and a group expression. Each element leans on the shared room.\n\nVersion B repairs the event reference only. Its wording is Em 1978, na casa da Rua das Flores, a vovó Marta estava com os filhos. The gloss is In 1978, at the house on Rua das Flores, grandma Marta was with the children. The year replaces today, the street replaces here, a proper name steadies the kinship noun and the past tense separates event from writing. Lucia and 2019 remain invisible, however, so the voice still floats.\n\nVersion C uses a layered frame. Its wording begins Legenda escrita em 2019 por Lucia, filha da Marta. The gloss of that opening is Caption written in 2019 by Lucia, the daughter of Marta. The caption continues, in gloss, In this 1978 photograph, on Rua das Flores, my mother is with the children. It ends by noting that today the house no longer belongs to the family. Present tense survives inside the photograph clause, while today is tied to the stated caption year.\n\nThe forwarding chain supplies the stress test. In 2021, a cousin photographs the print and sends version A to a family message group. In 2022, Marta dies. In 2023, the house on Rua das Flores is sold to strangers. In 2024, a younger relative forwards the image and caption to a new group with several in-laws and teenagers. In 2026, a student in the family rereads the caption for a school archive project. The rereading lag is seven years, because 2026 minus 2019 equals 7.\n\nFive criteria score each version from 0 to 20 points. Temporal anchoring asks whether a later reader can separate photograph year, caption year and reading year. Place anchoring asks whether here resolves to a named location rather than the reader room. Speaker identification asks whether the caption names or reliably implies who wrote it. Kinship stability asks whether grandma, mother and children keep one reference across generations. Forwarding resilience asks whether the wording survives copying without the shoebox, handwriting or original audience.\n\nThe scoring anchors are stated before the results. A score near 20 means the wording itself blocks the main misreading. A score near 10 means a careful reader can recover the reference with outside knowledge. A score near 0 means the default reading after forwarding is false. Scores are judgement calls, so the audit shows each criterion separately instead of hiding disagreement inside a total. Readers who dispute one score can substitute their own and recompute the sum.\n\nA deictic inventory complements the criteria. The audit counts expressions whose reference depends on a centre, then classifies each as anchored or unanchored after forwarding. Version A has six such expressions, and all six are unanchored once the room is gone. Version B has four, and none is unanchored with respect to the event. Version C has eight, because it names the caption act as well, and none is unanchored. Drift exposure is unanchored expressions divided by all deictic expressions.\n\nAn invented reader exercise illustrates consequences without pretending to be survey evidence. Sixty imagined readers see each version in the 2026 forwarding context. Each reader is assigned one outcome, namely correct dating, misdating the caption as the photograph date, misidentifying speaker or place, or uncertainty followed by a question. The counts are teaching numbers chosen to match the criterion analysis. They are declared as invented wherever they appear, and no classroom or field claim rests on them.\n\nSelection and exclusion rules keep the comparison clean. Only the caption wording changes between versions. The photograph, family, dates, deaths, house sale and forwarding chain stay constant. Emotional warmth is discussed but not scored, because a caption can be moving and still mislead. Brevity is reported but not rewarded directly, because the shortest caption is precisely the one that borrows most from context. The method therefore isolates anchoring as the variable under audit.\n\nThe procedure has four steps. First, each deictic expression is listed with its intended centre. Second, the expression is reread from the 2026 position, with Marta dead and the house sold. Third, the five criteria are scored against the stated anchors. Fourth, totals, gains and reader percentages are recomputed from the table values. This sequence follows the pragmatic account of deixis [1] and the practice account of family photographs [6]. It also respects the genre point that production and circulation conditions shape comprehension [9].\n\nLimitations are plain. One composite case cannot estimate how often real captions drift. Invented reader counts cannot measure real comprehension. Criterion scores compress qualitative judgement into numbers that look firmer than they are. The audit nevertheless proves a narrower point by construction. If today, here, grandma and us are left unanchored, then a later centre can capture them, and the resulting reading is false under the stipulated dates."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results separate the three versions with unusual clarity. Version A scores 16 points from a possible 100. Version B scores 73 points, and version C scores 93 points. The gain from A to B is 57 points, because 73 minus 16 equals 57. The further gain from B to C is 20 points, because 93 minus 73 equals 20. Event anchoring does most of the repair, while utterance anchoring completes it.\n\nTemporal anchoring drives the contrast. Version A receives 3 points, since today points to 2019 for the writer and to the reading day for everyone else. A reader in 2026 can easily place Marta alive in that year. Version B receives 17 points, because 1978 fixes the depicted afternoon. It loses points for hiding the caption year, which still matters for judging memory distance. Version C receives 19 points, because 1978 and 2019 appear as separate, labelled years.\n\nPlace anchoring follows a similar pattern. Version A receives 4 points for aqui em casa, here at home. In 2019, home is the house on Rua das Flores. In 2024, home may be the sender flat, the reader house or a building owned by strangers. Version B receives 16 points for naming the street, although it gives no house number. Version C receives 18 points, because the street is named and the later sale is acknowledged in the caption frame.\n\nSpeaker identification exposes the weakness of version B. Version A receives only 2 points, since a gente, we or us, hides Lucia inside a group. Handwriting might identify her beside the shoebox, but a typed forward removes that cue. Version B receives 12 points, because the third-person style sounds like a neutral label and invites trust. That trust is partly unearned, since the labeller remains anonymous. Version C receives 19 points for naming Lucia and stating her relation to Marta.\n\nKinship stability shows why proper names matter. Version A receives 5 points, because vovó, grandma, changes reference with each generation of readers. For Lucia, Marta is mother, although she says grandma for the children present. For a great-grandchild, the same word skips a generation. Version B receives 13 points for adding Marta, which fixes identity while leaving relation relative. Version C receives 18 points, because filha da Marta and minha mãe, my mother, state the relation from a named position.\n\nForwarding resilience summarises survival after copying. Version A receives 2 points, because every content word except grandma depends on the lost room. Version B receives 15 points, since year, street, name and past tense travel inside the sentence. Version C receives 19 points, because the caption carries its own provenance. A screenshot, a transcription or a printed school panel can move version C without changing its centre. The frame is part of the text, not part of the furniture.\n\nThe deictic inventory explains the scores mechanically. Version A contains hoje, vovó, esta, aqui, casa and a gente as centre-dependent expressions. That is six expressions, and all six become unanchored after forwarding. Drift exposure is therefore 6 divided by 6, which equals 1.00. Every deictic choice in the sentence is exposed to capture by a later centre. Brevity is achieved by outsourcing reference to context.\n\nVersion B contains four centre-dependent expressions, namely the year phrase, the street phrase, vovó Marta and the past-tense verb estáva. None is unanchored with respect to the event, so drift exposure is 0 divided by 4, which equals 0. Yet version B still scores only 73 points. The inventory measures event reference, while the criteria also judge voice and provenance. A caption can point correctly at 1978 and still conceal who is pointing.\n\nVersion C contains eight centre-dependent expressions, more than either rival. They include the caption year, the writer name, the daughter relation, this photograph, the photograph year, the street, my mother and today. None is unanchored, so drift exposure is 0 divided by 8, which equals 0. The lesson is not to minimise deixis. The lesson is to anchor each deictic expression to a stated centre. Rich reference with anchors beats sparse reference without them.\n\nThe invented reader exercise translates the mechanism into outcomes. With version A, 11 of 60 imagined readers date the caption correctly. Another 28 misdate it, treating today as the photograph moment or as their own day. A further 14 misidentify the speaker or the house, and 7 remain uncertain but ask a question. Correct dating is 11 divided by 60, about 18.3 percent. Uncertainty with a question is safer than confident error, a point the raw score hides.\n\nWith version B, 38 of 60 imagined readers date the caption correctly. Misdating falls to 9 readers, and speaker or place errors fall to 6 readers. Seven readers remain uncertain and ask who wrote the caption. Correct dating rises to about 63.3 percent. The residual questions cluster around provenance, exactly where version B is silent. Readers can place the yard in 1978, yet they cannot tell whether the label was written in 1979 or 2019.\n\nWith version C, 51 of 60 imagined readers date the caption correctly. Only 3 misdate it, only 2 misidentify speaker or place, and 4 ask a further question. Correct dating reaches 85.0 percent, because 51 divided by 60 equals 0.85. The improvement over version A is 40 readers, because 51 minus 11 equals 40. In percentage points, the gain is about 66.7, because 40 divided by 60 equals 0.667.\n\nClose reading shows why hoje is the most dangerous word. In 2019, hoje is honest and precise for the people at the table. In 2021, it already points two years too late for a reader who trusts the message date. In 2024, after the funeral and the house sale, hoje becomes painful as well as false. The adverb has not become vague. It has become precise about the wrong day. Deictic adverbs can organise feeling and argument after their pointing function fails [3].\n\nAqui performs a quieter deception. A photograph always shows a there that feels like a here when held in the hand. The yard in the print and the room around the shoebox merge during handling. Forwarding separates them, because the new reader holds a phone in a different home. Aqui then points to the phone room, the pictured yard or the sold house, with no grammatical signal to choose. Demonstratives coordinate attention only when a shared focus survives [2].\n\nThe verb está, is, carries the emotional charge. Present tense refuses to exile Marta to a closed past. That refusal is intelligible in family memory, where the dead remain present in stories, recipes and resemblances [5]. The audit does not ask Lucia to write was in every clause. Version C keeps is inside the photograph clause, where the frame dates it. Grammar can honour presence while the frame prevents a false claim of survival.\n\nA gente draws the boundary of belonging. In the shoebox scene, us means Lucia, the children at the table and perhaps Marta herself. In a forwarded group, us can swell to include cousins, in-laws and classmates. Some of those readers may welcome inclusion. Others may feel claimed by a family story that is not theirs. Personal markers position readers as well as writers [4], so an unanchored us is an ethical choice, not only a grammatical one.\n\nThe house sale reveals a material dimension of reference. Casa, home, is not a neutral container in the caption. It asserts possession, return and the right to gather. After 2023, that assertion belongs to strangers who bought the building. Rose's account of photographs as circulating objects helps explain the clash [6]. The print circulates inside the family while the house circulates outside it. Caption and building follow different property lines.\n\nGenerational transmission adds one more layer. Hirsch shows how images can create affiliation across generations that never met [7]. A teenager in 2026 may meet Marta first through this caption. If the caption says grandma is here today, the teenager receives a false contemporaneity. If the caption names Lucia writing in 2019, the teenager receives a chain of mediation. The second gift is less magical and more truthful. It teaches that memory arrives through people.\n\nBarthes's punctum explains why families resist repair. The bare caption can prick a reader with sudden presence [8]. A layered caption may feel bureaucratic beside that wound or warmth. Yet the punctum belongs to the reader's encounter, not to the caption wording alone. Dating the voice does not forbid tears. It prevents the caption from promising that Marta still waits in a sold house. Feeling survives honesty more often than families fear.\n\nGenre expectations support the layered form. Marcuschi's account of production and comprehension implies that readers use genre cues to fill gaps [9]. A caption cue tells readers to expect identification, so they treat anonymous wording as settled fact. Version C satisfies that expectation more completely by identifying event, writer and writing date. It is longer, but length is not the enemy. Unmarked borrowing from context is the enemy.\n\nFictive deixis clarifies the reader side of the repair. Dancygier shows that readers can adopt projected viewpoints in complex networks [10]. Version C asks for a double adoption, first Lucia viewpoint in 2019 and then the yard viewpoint in 1978. The labels make that double movement explicit. Version A asks for the same movement while pretending no movement is needed. Explicit viewpoint shifts are easier to audit than invisible ones.\n\nA practical protocol follows from the evidence. First, state the photograph year or an honest range. Second, state the caption year and the writer name or relation. Third, replace here and home with a street, town or named house when privacy allows. Fourth, pair every kinship noun with a proper name at first mention. Fifth, keep present tense only inside a dated frame. Sixth, reread the caption as a stranger will meet it after two forwards.\n\nPrivacy sets a boundary on the protocol. A full address may endanger living residents or expose a house to unwanted visits. Street and town, a neighbourhood, or the house of Marta may anchor enough without a number. Names of living children may need initials in public archives. Anchoring is a scale, not an all-or-nothing demand. The audit scores full anchoring highest for reference, while families may choose partial anchoring for safety.\n\nCounterarguments deserve a direct answer. One objection says that family captions are love notes, not records. The reply is that forwarding turns love notes into records whether the writer consents or not. Another objection says that everyone in the family already knows the dates. The reply is that families gain members, lose members and forget at different speeds. A third objection says that layered captions sound cold. Version C answers by keeping is, my mother and today, but placing each inside a dated frame.\n\nThe boundary conditions are equally clear. If a caption never leaves the shoebox and the writer remains available, version A may serve perfectly. If the photograph is recent and the house unchanged, drift risk stays low. Risk rises with time, death, sale, migration, transcription and audience expansion. The audit is therefore a forwarding audit, not a ban on intimate shorthand. Shorthand is safe only while the circle that understands it remains intact."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit present-tense deixis and centre drift in a forwarded shoebox photograph caption. The method compared three invented versions for one composite photograph from 1978, captioned in 2019 and reread in 2026. Version A kept today, here, grandma and us without anchors. Version B anchored the event with a year, a street, a proper name and past tense. Version C added the caption year, the writer Lucia and her relation to Marta.\n\nThe results are stark enough to guide practice. On the hundred-point scale, the bare caption reaches only 16, the event-anchored caption reaches 73 and the layered caption reaches 93. Drift exposure falls from 1.00 in version A to 0 in versions B and C. Correct dating in the invented reader exercise rises from 11 of 60 readers to 51 of 60 readers. That gain of 40 readers, about 66.7 percentage points, follows the anchoring rather than any change in the photograph.\n\nA caption built to travel must therefore carry the date of its own writing. Event anchoring alone leaves the voice anonymous and the memory distance hidden. Utterance anchoring names who speaks, when she speaks and how she is related to the people pictured. Present tense may remain, and today may remain, once the frame tells later readers which present and which day are meant. Warmth does not require a false centre.\n\nFor families, teachers and small archives, the protocol is short. State the photograph year, state the caption year, name the writer, pair kinship with a proper name and replace here with a place that can travel. Then reread the caption after imagining two forwards, one funeral and one house sale. If the sentence still points correctly, it is ready to leave the shoebox. If it points to the reader room, the centre has drifted and the caption needs its frame.\n\nThe audit also clarifies what each repair can and cannot do. Adding the photograph year repairs the event, and adding the street repairs the place. Those two additions explain most of the gain from version A to version B. They do not identify the speaker, and they do not reveal the forty-one-year distance between event and caption. A reader who cannot see that distance cannot judge how memory, grief or family storytelling shaped the wording. Provenance is therefore evidence, not decoration.\n\nKinship wording needs the same double care. Grandma expresses affection and position at once, which is why families prefer it to a bare proper name. The layered caption keeps that affection while adding Marta and my mother from Lucia's stated position. Later readers can then translate the relation into their own generation without guessing. Translation across generations is the normal work of family memory. The caption should assist that translation instead of freezing one generation's viewpoint as universal.\n\nForwarding should be treated as republication, even inside a family. Each forward selects a new audience, a new date and often a new device. The sender may add no words, yet the act of sending re-centres today, here and us. A responsible forwarder can therefore add one line of provenance when the caption lacks it. Caption written by Lucia in 2019 is enough to rescue version A from its worst misreading. Small frames, added early, prevent large corrections later.\n\nThis contribution extends caption writing from labelling to provenance. A shoebox photograph deserves more than a name under a face. It deserves a small record of the hands and years through which its meaning passed. Lucia's voice in 2019 is part of that record, not an intrusion upon 1978. Dating her voice protects Marta, protects later readers and protects the affection that made Lucia write in the first place. It also leaves the next relative a clear place to stand when the shoebox opens again in another house, another year and another pair of hands."
+    }
+  ],
+  "slug": "shoebox-photo-caption-present-tense-deictic-drift-forwarding-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented shoebox photograph caption versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A bare present tense",
+          "B event anchored",
+          "C layered caption"
+        ],
+        [
+          "Temporal anchoring",
+          "3",
+          "17",
+          "19"
+        ],
+        [
+          "Place anchoring",
+          "4",
+          "16",
+          "18"
+        ],
+        [
+          "Speaker identification",
+          "2",
+          "12",
+          "19"
+        ],
+        [
+          "Kinship stability",
+          "5",
+          "13",
+          "18"
+        ],
+        [
+          "Forwarding resilience",
+          "2",
+          "15",
+          "19"
+        ],
+        [
+          "Total",
+          "16",
+          "73",
+          "93"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per caption version in the 2026 forwarding context.",
+      "rows": [
+        [
+          "Outcome",
+          "A bare present tense",
+          "B event anchored",
+          "C layered caption"
+        ],
+        [
+          "Correct dating",
+          "11",
+          "38",
+          "51"
+        ],
+        [
+          "Misdating the caption",
+          "28",
+          "9",
+          "3"
+        ],
+        [
+          "Misidentifying speaker or place",
+          "14",
+          "6",
+          "2"
+        ],
+        [
+          "Uncertain and asking",
+          "7",
+          "7",
+          "4"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "Today Grandma Is Here: Present-Tense Deixis and Centre Drift in a Forwarded Shoebox Photograph Caption"
+}

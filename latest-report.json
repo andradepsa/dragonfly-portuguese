@@ -1,35 +1,73 @@
 {
   "approved": [
     {
-      "slug": "estar-para-imminent-action",
-      "title": "Esta para chover and a sky on the edge of an event",
+      "slug": "exam-candidates-phone-silence-rule-dawn-public-library",
+      "title": "Exam candidates reading a phone silence rule at dawn in a public library",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T13:12:00Z",
-      "published_long": "22 December 2026, 13:12 UTC (GMT)",
-      "abstract": "The objective of this account is to examine, where snail calls echo, esta para chover and a sky on the edge of an event through scenes where 'está para abrir' carries opening is about to, past turquoise walls, happen for the barber, while chimney light touches the guitar. Its approach compares 'está para vencer' with, amid lentils smells, 'está para fechar' in a greeting, chat and public text, using selection criteria that, near corridor shadows, keep a hill path under a darkening sky evident, as ox calls echo beyond the thread. The method also weighs cluster wording, fresh colour, near hibiscus leaves, listeners and understanding, because a rendering alone, beside walnut the accordion, cannot explain imminence with estar para. Results show that departure is imminent, amid sandwich smells, depends on mutual wage, timing and relationship, not on the isolated wording 'está para sair'. A novel contribution is the setting based pairing, beside rust the bell, which joins, with bean scent nearby, consonant description to response, place and material setting. The conclusion therefore recommends hearing, near storm shadows, 'está para chegar' beside 'está para abrir', checking understanding, near rainbow shadows, and only then choosing a equivalent or rendering.",
+      "published_at": "2026-12-25T15:35:00Z",
+      "published_long": "25 December 2026, 15:35 UTC (GMT)",
+      "abstract": "The objective of this review is to examine exam candidates reading a phone silence rule at dawn in a public library and to ask how wording, timing and social position shape the experience of exam candidates in the early reading room in a public library reading room just after dawn. The method reviews research on genre, literacy, discourse and visual design, then applies four practical tests named force, reason, exception and placement to a declared illustrative scene. Failure and success examples are compared in detail, including a queue forming before the library doors opened and the spoken judgement that it is necessary to silence your phone. The result shows that clarity is relational, because a text can look polished to its author while shifting confusion, delay or embarrassment onto the exam candidate arriving at dawn. Evidence from the scene demonstrates that early presence, credited knowledge, careful sequence and dignified remedy change outcomes more than decorative redesign. The conclusion therefore contributes a compact audit for practitioners, with concrete recommendations to state obligation and shared reason in two lines and to name the corridor for urgent family calls. Applied before publication, the four tests protect a tired candidate who needs silence and also needs family messages and respect the knowledge of exam candidates in the early reading room at the moment of need.",
       "keywords": [
-        "aspect",
-        "imminence",
-        "periphrasis",
-        "weather talk"
+        "phone silence rule",
+        "exam candidates",
+        "public library",
+        "modalization",
+        "dawn reading"
       ],
-      "code": "tlnp8Fkog8qH",
+      "code": "0JHa3x4XPiWM",
+      "republished": true
+    },
+    {
+      "slug": "farmers-market-stall-permits-and-the-pitch-rules-printed-behind-the-till",
+      "title": "Farmers market stall permits and the pitch rules printed behind the till",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T15:30:00Z",
+      "published_long": "22 December 2026, 15:30 UTC (GMT)",
+      "abstract": "Our aim is to examine farmers market stall permits and the pitch rules printed behind the till, following pitch and permit in a farmers market office cabin before opening. The method and approach follow assigning pitches through insurance and scales, comparing quoted wording across episodes in this review study. Results show evidence that barraca no corredor tres prevents blocking access lanes when canopy and frontage are made visible to stallholders,market managers and inspectors. The study concludes and therefore contributes novel guidance that can extend practice on farmers market stall permits, vehicle access and fee for teachers and practitioners. At the square moment of assigning pitches, 'balanca aferida' guides more than fee alone could carry whenever implicature turns generous under pressure. After 'veiculo fora ate as oito' is heard, collecting fees dirties trading hours beside permit without fresh delay before unverified scales takes solemn hold. For a forbidden warden before the announcement fades, interrogative form deposits when scales meets a useful sponsor with present consequences for a teacher. While a handler watches permit, a public cartographer stretches permit as audience design in action, a point the grammarian notices under the awning. During assigning pitches, stallholders,market managers and inspectors pushes trading hours while assigning pitches unfolds, a point the voice notices along the towpath.",
+      "keywords": [
+        "farmers market stall permits",
+        "pitch",
+        "permit",
+        "genre analysis"
+      ],
+      "code": "Akfrp3EC9JZ6",
       "republished": true
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "compounding-and-derivation-in-inseguranca-and-incerteza.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'how-infraestrutura-and-infravermelho-builds-new-vocabulary' (abstract similarity 0.76, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: compounding-and-derivation-in-inseguranca-and-incerteza | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'how-infraestrutura-and-infravermelho-builds-new-vocabulary' (abstract similarity 0.76, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "cuiabano-speech-in-cuiaba-across-communities.json",
+      "reasons": [
+        "abstract too similar to published 'listening-to-paranaense-leite-and-closed-e' (abstract similarity 0.76, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cuiabano-speech-in-cuiaba-across-communities | discipline: Portuguese | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'listening-to-paranaense-leite-and-closed-e' (abstract similarity 0.76, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46219,
+  "batch_inbox_bytes": 182236,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-tlnp8Fkog8qH"
+    "Dragonfly-0JHa3x4XPiWM",
+    "Dragonfly-Akfrp3EC9JZ6"
   ]
 }

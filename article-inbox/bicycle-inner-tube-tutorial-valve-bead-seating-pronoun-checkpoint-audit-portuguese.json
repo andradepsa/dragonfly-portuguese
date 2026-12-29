@@ -1,0 +1,269 @@
+{
+  "abstract": "The objective of this article is to audit pronoun reference and checkpoint placement in an invented bicycle inner tube tutorial. A compressed Portuguese command such as \"empurre ela, encaixe ela e encha ela\" leaves ela pointing toward tube, valve, bead or wheel. The method compares three invented versions of the same repair moment in a declared composite scenario. Version A relies on pronouns, Version B names the parts, and Version C adds a valve and bead seating checkpoint with a stop rule. Five criteria were scored out of twenty points each, pronouns were counted for ambiguity, and an invented exercise used sixty imagined readers per version. The results show a clear staircase: Version A totals 18 points, Version B totals 57 points, and Version C totals 91 points. Ambiguous pronouns fall from nine of fourteen to none of five, while inflation before checking falls from fifteen to two imagined readers. The conclusion is that stable part names and an explicit checkpoint do separate work. Naming identifies the part to move, and the checkpoint states when to stop before full inflation.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented tutorial versions, scores, counts and time costs described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the tutorial versions, scores, pronoun counts, reader counts and time costs are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: antecedent clarity + step order + valve anchoring + bead seating check + recovery and stop rule = 100 points maximum",
+    "Version A total: 5 + 8 + 2 + 1 + 2 = 18 points",
+    "Version B total: 16 + 17 + 11 + 7 + 6 = 57 points",
+    "Version C total: 18 + 18 + 19 + 19 + 17 = 91 points",
+    "Naming gain: 57 - 18 = 39 points",
+    "Checkpoint gain: 91 - 57 = 34 points",
+    "Ambiguous pronoun rate in Version A: 9 / 14 = 0.643, about 64.3 percent",
+    "Expected redo time avoided: (15 - 2) / 60 x 14 = 3.03 minutes, minus 2 minutes checkpoint = 1.03 minutes saved"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "bicycle inner tube tutorial",
+    "pronoun reference",
+    "textual cohesion",
+    "anaphoric ambiguity",
+    "bead seating checkpoint",
+    "procedural text"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:38:52Z",
+  "references": [
+    {
+      "authors": "Halliday, M. A. K.; Hasan, R.",
+      "database": "longman",
+      "source": "Longman",
+      "source_site": "https://www.routledge.com/",
+      "title": "Cohesion in English",
+      "url": "https://www.routledge.com/",
+      "year": 1976
+    },
+    {
+      "authors": "Koch, I. V.",
+      "database": "martins fontes",
+      "source": "Martins Fontes",
+      "source_site": "https://www.martinsfontespaulista.com.br/",
+      "title": "Introdução à linguística textual",
+      "url": "https://www.martinsfontespaulista.com.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Bruscato, A. M.; Baptista, J.",
+      "database": "scielo",
+      "source": "Alfa: Revista de Linguística",
+      "source_site": "https://www.scielo.br/",
+      "title": "Resolução de ambiguidade anafórica em português, inglês e espanhol (estudo-piloto)",
+      "url": "https://doi.org/10.1590/1981-5794-13626",
+      "year": 2021
+    },
+    {
+      "authors": "Mills, C. B.; Diehl, V. A.; Birkmire, D. P.; Mou, L.-c.",
+      "database": "taylor francis",
+      "source": "Discourse Processes",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Procedural text: Predictions of importance ratings and recall by models of reading comprehension",
+      "url": "https://doi.org/10.1080/01638539309544841",
+      "year": 1993
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "parabola editorial",
+      "source": "Parábola Editorial",
+      "source_site": "https://www.parabolaeditorial.com.br/",
+      "title": "Produção textual, análise de gêneros e compreensão",
+      "url": "https://www.parabolaeditorial.com.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Castanheira, D.; Cezario, M. M.",
+      "database": "scielo",
+      "source": "Gragoatá",
+      "source_site": "https://www.scielo.br/",
+      "title": "(Re)discutindo o estatuto informacional das anáforas encapsuladoras: para além da classificação dado e novo",
+      "url": "https://doi.org/10.22409/gragoata.v27i58.51804",
+      "year": 2022
+    },
+    {
+      "authors": "Ariel, M.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Accessing Noun-Phrase Antecedents",
+      "url": "https://www.routledge.com/",
+      "year": 1990
+    },
+    {
+      "authors": "Kintsch, W.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Comprehension: A Paradigm for Cognition",
+      "url": "https://www.cambridge.org/",
+      "year": 1998
+    },
+    {
+      "authors": "van Dijk, T. A.; Kintsch, W.",
+      "database": "elsevier",
+      "source": "Academic Press",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Strategies of Discourse Comprehension",
+      "url": "https://www.elsevier.com/",
+      "year": 1983
+    },
+    {
+      "authors": "Dixon, P.",
+      "database": "elsevier",
+      "source": "Journal of Memory and Language",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The processing of organizational and component step information in written directions",
+      "url": "https://doi.org/10.1016/0749-596X(87)90060-X",
+      "year": 1987
+    },
+    {
+      "authors": "Booher, H. R.",
+      "database": "sage",
+      "source": "Human Factors",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Relative comprehensibility of pictorial information and printed words in proceduralized instructions",
+      "url": "https://doi.org/10.1177/001872087501700306",
+      "year": 1975
+    },
+    {
+      "authors": "Dillon, B.; Grant, M.; Sloggett, S.",
+      "database": "doaj",
+      "source": "Glossa: A Journal of General Linguistics",
+      "source_site": "https://doaj.org/",
+      "title": "Processing ambiguities in attachment and pronominal reference",
+      "url": "https://doi.org/10.5334/gjgl.852",
+      "year": 2020
+    },
+    {
+      "authors": "Creemers, A.; Meyer, A. S.",
+      "database": "doaj",
+      "source": "Glossa Psycholinguistics",
+      "source_site": "https://doaj.org/",
+      "title": "The processing of ambiguous pronominal reference is sensitive to depth of processing",
+      "url": "https://doi.org/10.5070/G601166",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bicycle inner tube tutorial looks simple until the wheel is open. The tyre hangs loose on one side of the rim. The new tube waits in the reader's hand. The valve must pass through a small hole. The bead must later sit evenly around the rim. Only then should full inflation begin. A short instruction can hide every one of those distinctions. Consider the invented Portuguese line \"empurre ela, encaixe ela e encha ela\". Each verb sounds clear when spoken beside the wheel. Each pronoun, however, points toward several feminine nouns. Ela could resume a câmara, the inner tube itself. Ela could also resume a válvula, the valve stem. In a looser reading, ela might even suggest a roda, the wheel. The hands know more than the sentence says. A beginner does not yet have that embodied knowledge. This article audits that gap between fluent shorthand and usable instruction. Its catalogue theme is the step by step tutorial for changing a bicycle inner tube. The specific angle is narrower than general repair advice. It examines pronoun reference at the valve and bead seating checkpoint.\n\nThat checkpoint is the last cheap moment for correction. Before inflation, a crooked valve can still be straightened. Before inflation, a pinched tube can still be freed. Before inflation, an uneven bead can still be reseated. After strong inflation, the same faults become harder to undo. A tube trapped under the bead may burst. A valve pulled sideways may tear at its base. A bead seated unevenly may lift under pressure. The linguistic question therefore carries a practical cost. Which words keep each part distinct at the decisive moment? Which words tell the reader to stop and inspect? Which words merely assume that experience will fill the gaps? Cohesion research treats reference as a tie between expressions [1]. Portuguese text linguistics likewise links retomada to textual continuity [2]. A pronoun succeeds when its antecedent remains uniquely recoverable. It fails quietly when two candidates compete for the same form. Gender agreement helps, but it does not finish the job. Câmara, válvula and roda share feminine agreement in Portuguese. Number agreement also fails to separate those singular candidates. Recency may favour the last noun mentioned.\n\nSalience may favour the part currently in the hand. Neither cue guarantees the intended referent for a novice. Anaphoric ambiguity studies show that readers resolve such competition actively [3]. Procedural text research adds a second pressure, namely step order [4]. A reader must know both what to move and when. Moving the right part at the wrong time still fails. Inflating before seating is exactly that kind of failure. The tutorial genre therefore needs more than correct verbs. It needs stable names for parts that change state. It needs checkpoints placed before irreversible or costly actions. It needs a stop rule written in plain language. This audit compares three invented versions of the same tutorial passage. Version A relies on pronouns and compressed commands. Version B names the tube, valve, bead and rim. Version C names the parts and adds an explicit checkpoint. The checkpoint asks for valve alignment and bead inspection. It also forbids full inflation until both checks pass. Scores, counts and reader outcomes in this article are invented. They form a declared composite scenario for teaching and audit design.\n\nNo real tutorial, cyclist, classroom or repair shop was observed. The value lies in the transparent scoring logic, not in field evidence. Readers can replace the invented counts with their own materials. The criteria should still expose the same textual weaknesses. A good tutorial does not sound expert by sounding brief. It sounds expert by preventing predictable confusion at predictable places. Brevity remains welcome after reference has been secured. A pronoun is safe once only one candidate remains active. A checkpoint is brief when its two checks are named. The argument is therefore not against pronouns as such. It is against pronouns asked to carry too many referents. Nor is the argument for repeating every noun forever. Repetition without progression can bury the action sequence. The balance is deliberate naming at state changes. Name the tube when it enters the tyre. Name the valve when alignment becomes visible. Name the bead when seating must be inspected. Then let pronouns carry short, unambiguous movements. That rhythm joins cohesion, coherence and thematic progression. It also respects the reader whose hands are dirty.\n\nSuch a reader cannot scroll back easily during repair. The sentence in front of them must stand on its own. This requirement separates a tutorial from a memoir of repair. A memoir may rely on shared context and atmosphere. A tutorial must survive interruption, grease and fading light. The audit below makes that survival test explicit and countable. The scene deserves one more look before scoring begins. A puncture usually arrives at an inconvenient place and hour. Light may be weak, traffic may be near, patience may be thin. The reader may be kneeling beside a kerb with one knee wet. Under those conditions, textual clarity is not decoration. It is part of the tool kit, beside levers and pump. A missing referent behaves like a missing lever. Both force improvisation at the worst available moment. Portuguese offers rich resources for avoiding that improvisation. Demonstratives can point to the part just handled. Definite noun phrases can reactivate a named component. Locative phrases can anchor the valve at the rim hole. Temporal connectors can separate seating from inflation. Conditional clauses can state the stop rule without drama.\n\nThe tutorial writer therefore faces a choice, not a fate. Shorthand is chosen, and its costs can be audited. This article makes those costs visible through three versions. It also shows how small the repair to the text can be. Two named checks transform the ending of the passage. A handful of repeated nouns transform its middle. Nothing requires academic vocabulary inside the tutorial itself. The analysis uses technical terms so the tutorial need not. That division of labour is central to the argument. Scholars name cohesion, anaphora and thematic progression. Writers simply name the tube, valve and bead. Readers then act without translating theory into action. Good applied linguistics often ends in such plain sentences. The plain sentence is the achievement, not a simplification failure. Readers who repair bicycles regularly may smile at the problem. Their hands resolve ela before conscious reading finishes. That fluency is real, and this article respects it. Fluency, however, is the end of learning, not its beginning. A tutorial addresses the reader before fluency arrives. Judging it by expert ease repeats a common design error.\n\nThe relevant test is novice action under mild stress. By that test, every unnamed part is a small gamble. The audit counts those gambles instead of merely sensing them."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Halliday and Hasan describe cohesion as relations of meaning within a text [1]. Reference is one such relation, alongside substitution and ellipsis. A referring expression sends the reader elsewhere for interpretation. That elsewhere may be an earlier noun phrase. It may also be the surrounding situation of use. Tutorials lean heavily on the second source. The wheel, tyre and tube are physically present. Presence, however, does not label each part for a beginner. Several present objects can match one pronoun. Koch treats textual continuity as built through retomadas and progression [2]. A retomada reactivates a referent already introduced. Progression adds new information about that referent. Trouble begins when reactivation selects the wrong referent. The new information then attaches to the wrong part. Marcuschi connects genre, comprehension and textual production in a similar way [5]. A genre creates expectations about sequence and purpose. The tutorial reader expects actions in executable order. That expectation can mask a missing referent for a while. The reader keeps moving because the genre promises clarity. Only the physical result reveals the misunderstanding. Portuguese anaphora research gives this problem a precise vocabulary [3].\n\nAn anaphoric expression resumes an antecedent mentioned earlier. Ambiguity arises when more than one antecedent remains plausible. Bruscato and Baptista studied such resolution across three languages [3]. Their pilot work underlines that resolution is not automatic. Readers use grammatical cues, position and plausibility together. Encapsulating anaphors show another side of reference [6]. A nominal expression can summarise a whole preceding segment. That summary can help a tutorial mark a completed stage. Phrases such as \"esse encaixe\" can package the seating step. Packaging works when the packaged event is already clear. It cannot rescue a step whose parts were never distinguished. Conceptual anaphora research similarly warns against assumed antecedents. A reader may construct a referent that the text never named. Construction is creative, but a repair step needs constraint. Ariel's accessibility account explains why form choice matters [7]. Highly accessible referents can take reduced expressions such as pronouns. Less accessible referents need fuller noun phrases. Accessibility drops when competitors enter the discourse. Câmara, válvula, borda and roda create exactly such competition. Each new feminine noun lowers the safety of ela. The writer must therefore refresh the intended referent by name.\n\nKintsch's comprehension framework adds the situation model [8]. Readers build a model of objects, actions and goals. A tutorial succeeds when the model matches the physical task. Pronoun confusion corrupts the model at object level. Step disorder corrupts the model at action level. A checkpoint repairs the model before pressure tests it. Van Dijk and Kintsch distinguish textbase from situation model [9]. The textbase preserves propositions expressed by the wording. The situation model represents the world those propositions describe. \"Encha ela\" is a complete proposition on the surface. Its world counterpart remains unclear without a referent. Procedural text studies show that causal structure aids recall [4]. Mills and colleagues compared referential and causal models of procedures. Importance ratings followed causal links between steps. A checkpoint is a causal link made visible. Seating before inflation prevents pinching and uneven lifting. Naming that prevention helps the reader remember the order. Dixon showed that organisational information shapes direction reading [10]. General structure placed early changes how component steps are processed. A tutorial can announce its checkpoint before the detailed steps. Readers then file each action under a known goal.\n\nBooher found that pictures speed procedural performance [11]. Printed words, however, remained necessary for accuracy. A diagram of valve alignment would help this tutorial. The caption would still need to name valve and bead. Image and text must point to the same parts. Dillon and colleagues examined ambiguity in attachment and pronoun reference [12]. Their work shows that competing referents can impose processing costs. A repair reader pays that cost with hands occupied. Extra rereading is not a neutral inconvenience here. Creemers and Meyer link ambiguous pronoun processing to depth [13]. Deeper processing can expose an ambiguity penalty. A careful beginner may therefore hesitate more, not less. Hesitation signals that the text has under-specified the action. The audit treats hesitation as diagnostic information, not reader failure. Gender agreement deserves separate attention in Portuguese. Ela excludes pneu and aro, both masculine nouns. It does not exclude câmara, válvula, borda or roda. Writers may overestimate the disambiguating power of gender. They feel the intended noun because they wrote the sequence. Readers meet only the forms on the page. Zero subjects add another layer in imperative sequences.\n\nPortuguese imperatives often omit an explicit subject pronoun. That omission is normal and usually harmless. The object pronoun then carries more referential weight. In \"encaixe ela\", ela alone identifies the moved object. If ela is ambiguous, the whole command is ambiguous. Lexical cohesion can reduce that burden through part names. Repeating câmara, válvula and borda is not stylistic poverty. In a tutorial, repetition is a safety device. Variation through synonyms can even create new doubts. Calling the tube \"borracha\" may suggest a different object. Calling the bead \"beirada\" may blur its technical identity. Stable terminology supports both cohesion and learning. The reader learns the part name while using the part. Later steps can then shorten safely through pronouns. This sequence mirrors good teaching in any practical genre. Introduce, name, check, and only then abbreviate. The theoretical claim of this article follows directly. Reference clarity and checkpoint placement are independent virtues. A text can name every part yet inflate too early. A text can order steps well yet hide their objects. Version B in this audit illustrates the first risk. Version A illustrates the second risk in stronger form.\n\nVersion C combines naming, ordering and a stop rule. The scoring criteria keep those virtues separate for inspection. Thematic progression adds a further distinction worth keeping. A constant theme keeps returning to the same entity. A linear progression turns new information into the next theme. Tutorials need both movements in controlled alternation. The tube remains theme while it is positioned. The valve becomes theme when alignment is checked. The bead becomes theme when seating is inspected. Each shift should be announced by a full noun phrase. An unannounced shift invites the pronoun to mislead. Readers assume continuity unless the text signals change. That assumption is normally efficient and cooperative. It becomes a trap when the object changes silently. Signalling the shift costs one noun and saves rereading. Coherence also depends on goal continuity across steps. The goal is not merely to finish the listed actions. The goal is a wheel that holds air safely. A checkpoint reconnects local actions to that global goal. Without reconnection, readers may treat inflation as completion. Pressure then becomes a test instead of a finishing step.\n\nTests belong before commitment, not after it. Instructional design calls this principle error prevention. Text linguistics reaches the same point through progression. Both traditions agree on naming the decisive state. The agreement strengthens the audit criteria used here. They are not arbitrary preferences of one author. They join cohesion, comprehension and procedural safety in one profile. Register also shapes how much reference a text must carry. Spoken instruction beside the wheel can use gesture and gaze. A finger can identify the valve while ela is spoken. Written instruction loses that pointing channel entirely. Importing spoken shorthand into writing therefore changes its meaning. What was clear with a finger becomes ambiguous on screen. Tutorial writers must replace gesture with noun phrases. That replacement is the textual equivalent of pointing. Naming the valve points at the valve. Naming the bead points along the rim. The checkpoint then tells the pointing finger where to travel. First the stem, then both bead lines, then the pump. Sequence, reference and gesture finally describe the same path."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented materials. No real tutorial, bicycle, reader or repair outcome was used. The scene, wordings, scores and counts were constructed for analysis. They should not be read as survey or classroom evidence. The catalogue theme is a step by step inner tube tutorial. The audit angle is pronoun reference at the seating checkpoint. Three short versions were written for the same repair moment. Each version begins after the old tube has been removed. Each version ends at the decision to inflate fully. Version A uses compressed pronoun commands throughout the passage. Its invented wording is \"empurre ela, encaixe ela e encha ela\". A second invented line adds \"depois ajuste ela no aro\". No part is named after the opening context sentence. The middle version labels each component before moving it. Its wording tells the reader to insert the valve first. It then places the tube inside the tyre. It then seats the bead around the rim. It ends by ordering full inflation without inspection. Version C keeps those named steps in the same order.\n\nIt inserts a checkpoint before full inflation begins. The checkpoint requires a straight valve stem. It also requires an even bead line on both sides. It states a stop rule in explicit terms. Full inflation waits until both checks pass. Five criteria were scored from zero to twenty points. Antecedent clarity asks whether each pronoun has one candidate. Step order asks whether actions follow a safe sequence. Valve anchoring asks whether alignment is named and checked. Bead seating check asks whether even seating is inspected. Recovery and stop rule asks whether faults can be corrected. Anchors were fixed before scores were assigned. A score near twenty means explicit, local and executable guidance. A score near ten means guidance is present but incomplete. A score near zero means the reader must guess. The maximum total is therefore one hundred points. Pronouns were also counted in each invented passage. A pronoun counted as ambiguous under a strict rule. The rule required two plausible feminine antecedents in scope. Plausibility was judged from the repair action described. Counts are reported as textual properties of invented passages.\n\nThey are not observations of real reader behaviour. A separate invented reader exercise used sixty imagined readers per version. Outcomes were correct sequence, hesitation, or inflation before checking. The three outcomes sum to sixty in every version. Those counts illustrate how textual scores might translate into action. They do not estimate real frequencies in any population. Time costs were also invented for a break even calculation. The checkpoint was assumed to take two minutes. Redoing a failed seating was assumed to take fourteen minutes. Those values are round teaching numbers, not workshop measurements. Arithmetic is shown so readers can substitute local values. Citations support the linguistic and procedural framework only. They do not validate the invented scores or counts. Halliday and Hasan ground the cohesion criteria [1]. Koch and Marcuschi ground retomada and genre expectations [2][5]. Anaphora studies ground the ambiguity counting rule [3][6]. Procedural studies ground step order and checkpoint placement [4][10]. Picture and word research grounds the caption caution [11]. Ambiguity processing studies ground hesitation as a signal [12][13]. The audit deliberately excludes tyre removal and wheel refitting.\n\nThose stages raise separate reference problems worth separate audits. It also excludes patching, sealant and tubeless conversion. The chosen moment is the valve and bead checkpoint alone. Narrow scope keeps every score traceable to a wording choice. A reader can rewrite one line and rescore the passage. That reproducibility is the point of the composite design. Scoring discipline required two further safeguards during the audit. First, each criterion was scored before totals were computed. That order prevents a desired total from bending individual scores. Second, wording evidence was noted beside every low score. A low score had to point to a missing name or check. Impressions of elegance played no role in scoring. Sentence length was also inspected across the invented versions. Version C sentences remain short despite added checkpoints. Explicitness therefore does not require heavy syntax. A stop rule can fit inside one conditional sentence. \"Só encha de verdade se a válvula estiver reta\" is enough. A second clause can add the even bead condition. Plain conditionals carry the logic without technical terms. The audit counted such conditionals under recovery and stop rule.\n\nIt counted named checks under valve and bead criteria. Double counting was avoided by assigning each phrase once. A phrase naming the valve counted for anchoring. A phrase requiring straightness counted for the checkpoint. That separation keeps the profile interpretable for teachers. Students can locate exactly which phrase earned which points. They can also revise one phrase and rescore honestly. Revision exercises gain value from that traceability. The method thus serves writing instruction beyond this single theme."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results form a clear staircase across the three versions. Version A totals eighteen points from a possible hundred. Version B totals fifty seven points on the same scale. Version C totals ninety one points, the highest score. Naming the parts explains the first large gain. Adding the checkpoint explains the second large gain. Neither gain depends on longer or fancier prose. Version C is only modestly longer than Version B. Its advantage comes from placement and explicitness. Antecedent clarity rises from five to sixteen to eighteen. The pronoun count tells the same story numerically. Version A contains fourteen pronouns in the invented passage. Nine of those pronouns have two plausible feminine antecedents. That is an ambiguity rate of about sixty four percent. Version B contains six pronouns, two of them ambiguous. Its ambiguity rate falls to about thirty three percent. Version C contains five pronouns, none counted ambiguous. Each remaining pronoun follows a freshly named single candidate. The pattern confirms the accessibility argument from theory. Pronouns become safe after naming has narrowed the field. They become hazardous when several feminine parts compete.\n\nGender agreement alone cannot separate câmara from válvula. It cannot separate válvula from borda or roda. Writers who trust gender will underestimate Version A. Step order scores rise from eight to seventeen to eighteen. Version A implies an order without anchoring its objects. A reader may inflate before seating without noticing. Version B states the safer order in named steps. Version C preserves that order and guards its end. The checkpoint converts order from advice into a gate. Advice can be skimmed under time pressure. A gate demands a visible pass or fail judgement. Valve anchoring shows the sharpest single contrast. Scores move from two in A to eleven in B. They reach nineteen in C, near the maximum. Version B mentions inserting the valve through the rim. It never asks whether the stem stands straight. A crooked stem can therefore survive into inflation. Version C names straightness as a condition for proceeding. The reader gains a criterion, not just an action. Bead seating follows a similar pattern across versions. Scores move from one to seven to nineteen. Version A hides the bead inside an ambiguous pronoun.\n\nVersion B names seating but omits inspection. Version C requires an even bead line on both sides. Both sides matter because one side can hide a pinch. The phrase \"both sides\" is small but decisive. It turns a vague glance into a defined inspection. Recovery and stop rule scores complete the picture. They rise from two to six to seventeen. Version A offers no recovery path after a mistake. Version B allows correction only by reader initiative. Version C states when to stop and what to fix. Straighten the valve, free the tube, reseat the bead. Those three repairs map onto the three named faults. The invented reader exercise mirrors the textual scores. Correct sequence outcomes rise from twenty one to thirty eight. They reach fifty two of sixty in Version C. Hesitation falls from twenty four to fifteen to six. Inflation before checking falls from fifteen to seven to two. Each column sums to sixty imagined readers. These counts are illustrative, not empirical estimates. Their role is to show behavioural meaning of textual gaps. A fifteen reader error group is easy to visualise.\n\nIt represents one quarter of the imagined Version A group. Two readers in Version C represent a small residual risk. Residual risk matters because no wording removes all error. A tired reader can still skip a checkpoint. A damaged rim can still defeat careful seating. The audit claims improvement, not perfection or guarantee. Time arithmetic supports the checkpoint under invented costs. The checkpoint costs two minutes in the scenario. A failed seating costs fourteen minutes to redo. Inflation before checking drops by thirteen imagined readers. Thirteen sixtieths of fourteen minutes equals about three minutes. Subtracting the checkpoint cost leaves about one minute saved. That saving is modest and assumption dependent. Its real value lies in avoided bursts and torn valves. Those harms were not priced in the simple calculation. A burst tube also costs a replacement tube. A torn valve can end the repair entirely. The stop rule therefore protects materials as well as time. Several objections deserve direct answers here. First, experienced cyclists may prefer Version A brevity. Experience supplies the referents that pronouns omit. Tutorials, however, are written for readers without that supply.\n\nExpert shorthand belongs in notes between experts. Second, repetition of part names may seem inelegant. Elegance is not the governing virtue of a repair step. Stable names teach terminology while guiding action [2][5]. Third, a diagram might seem to solve reference alone. Booher's findings caution against that assumption [11]. Pictures speed performance, while words secure accuracy. A labelled diagram plus Version C would be stronger still. Labels must match the nouns used in the steps. Mismatched labels recreate ambiguity across modes. Fourth, the checkpoint may seem too cautious for simple repairs. Caution is cheapest before pressure rises. After inflation, correction requires deflation and reopening. The checkpoint simply moves inspection to the cheap moment. Fifth, Portuguese gender might seem sufficient to some writers. The candidate set shows why that confidence fails. Câmara, válvula, borda and roda are all feminine singular. Agreement narrows the field without closing it. Anaphora research predicts exactly this residual competition [3][12]. The audit also reveals a subtle progression effect. Version B improves reference but leaves the ending unguarded. Its total of fifty seven hides that uneven profile.\n\nCriterion level scores expose the weak ending clearly. A single total would invite false reassurance. Teachers should therefore report profiles, not only totals. A student tutorial can be cohesive yet unsafe. It can also be safe in order yet unclear in reference. Separate criteria keep those diagnoses apart. The same profile method suits other procedural genres. Recipes, assembly guides and laboratory protocols share the structure. Each has parts, state changes and costly moments. Each benefits from naming at state changes. Each benefits from a checkpoint before the costly moment. The bicycle case is small, concrete and inspectable. That makes it a good training ground for textual audit. Students can hold the parts while reading the versions. They can feel where ela stops pointing clearly. Embodied checking then reinforces the linguistic lesson. The BNCC skill behind this theme concerns cohesion and progression. This audit operationalises that skill in a practical genre. Coherence appears as a sequence that can actually be executed. Thematic progression appears as part, state and check. Nothing in the method requires specialised software. Paper, a wheel and three wording versions suffice.\n\nThat accessibility suits classroom replication with local materials. Teachers must still declare invented counts as invented. The honesty rule is part of the lesson itself. Composite scenarios teach audit logic without faking evidence. A classroom replication could test the profile without new equipment. Students would first underline every pronoun in Version A. Beside each pronoun, they would list plausible antecedents. Disagreement among students would itself become evidence. Where lists differ, the text has under-specified reference. Students would then rewrite the passage with named parts. A second group would add the checkpoint and stop rule. Groups would exchange texts and simulate the repair sequence. Simulation can use a real wheel or a labelled drawing. Errors during simulation would be recorded by step. Those records would be genuine classroom data, unlike counts here. Ethical care would still be simple and proportionate. No personal data need leave the classroom for the exercise. The teacher could report only aggregate step errors. Such replication would test whether scores predict performance. It might also reveal faults this audit missed. Handedness, rim type and tyre stiffness could matter.\n\nValve type could change the wording readers need. Presta and Schrader valves invite different handling phrases. A mature tutorial might branch by valve type. Branching, however, multiplies reference demands on the writer. Each branch must rename its parts before using pronouns. Otherwise the branch inherits ambiguity from the main sequence. The checkpoint principle survives that complication intact. Whatever the valve type, alignment precedes full inflation. Whatever the tyre, bead seating precedes full inflation. Universal checkpoints anchor variable procedural branches. That anchoring is another reason to state them explicitly. Readers entering mid-text can still find the gate. Searchable headings would help that re-entry further. A heading such as \"Confira antes de encher\" signals the gate. Headings are cohesion devices too, not mere decoration. They announce thematic shifts before pronouns resume entities. Version C would gain little score from a heading alone. Its checkpoint already performs that signalling work. In longer tutorials, headings would protect the same function. Length increases distance between naming and pronoun use. Distance weakens accessibility even without competitors. Periodic renaming counters that decay across long passages. Writers should therefore rename after interruptions and headings.\n\nThe rule is simple enough for student writers. Name it again when the reader may have lost it. Check it aloud when pressure is about to rise. Digital publication adds one more consideration for tutorial writers. Readers may arrive from a search result mid-page. They may read only the final steps before inflating. A checkpoint near the end protects those late arrivals. It restates the conditions that earlier steps established. Restatement is sometimes criticised as redundancy in prose. In safety relevant steps, restatement is a feature. The cost is a few words and a few seconds. The benefit is a last chance to catch misalignment. Search driven reading makes that benefit larger, not smaller. Writers should design for the reader who skips. That reader still deserves a straight valve and seated bead. Version C speaks to the skipper and the careful reader alike. Version A speaks only to the reader who already knows. The difference defines the audience each version truly serves."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion follows the staircase found in the audit. Pronoun heavy wording scored eighteen points in Version A. Named parts raised Version B to fifty seven points. A valve and bead checkpoint raised Version C to ninety one. Reference clarity and checkpoint placement did separate work. Naming told the reader which part to move. The checkpoint told the reader when to stop. Portuguese gender agreement could not replace either device. Câmara, válvula, borda and roda compete for ela. Stable part names narrow that competition at state changes. Pronouns then become safe, brief and genuinely cohesive [1][2]. Procedural order needs the same explicit protection [4][10]. Seating must precede full inflation, not merely accompany it. A stop rule turns that order into an inspectable gate. Straight valve, even bead, then inflation. Those six words summarise the recommended tutorial rhythm. Writers should name parts at every state change. They should place checkpoints before costly or irreversible actions. They should state recovery steps beside the checkpoint. They should keep diagram labels identical to step nouns [11]. Teachers can reuse the five criteria with local texts.\n\nScores and counts must remain declared when invented. Real classroom data would require its own ethical design. The present composite scenario claims audit logic, not field evidence. A tutorial earns trust by preventing predictable confusion. Brevity earns its place after reference is secure. The next repair text can be shorter because it is clearer. That is the practical meaning of cohesion in this genre. One final distinction protects the recommendation from exaggeration. This audit does not prove that Version C prevents punctures. It shows that Version C specifies reference and order better. Specification is a textual property open to inspection. Prevention is an outcome requiring field observation. Keeping those claims apart is basic scholarly honesty. It also makes the article useful without overclaiming. Teachers can adopt the criteria tomorrow with local texts. Researchers can test the criteria against observed performance later. Writers can apply the naming and checkpoint rules immediately. Each audience receives a claim matched to its evidence. That matching is the standard this audit sets for itself. The bicycle wheel will keep teaching the same lesson. Parts must be named before they can be resumed.\n\nStates must be checked before pressure makes them permanent. A pronoun is a promise that the reader knows the referent. A checkpoint is a promise that stopping is allowed. Tutorials should keep both promises in plain words. The recommended passage can now be stated in miniature. Insert the valve and keep its stem straight. Place the tube inside the tyre without twisting. Seat the bead evenly on both sides of the rim. Stop and inspect valve and bead before full inflation. Only then fill the tube to riding pressure. Five sentences carry naming, order, checkpoint and release. Nothing in them sounds technical or forbidding. That plainness is precisely the achievement worth copying. The contribution of this audit is a new framework for inspecting short procedural passages. It joins antecedent clarity, step order and checkpoint placement in one countable profile. Teachers can apply the framework to recipes, manuals and laboratory directions. Writers can apply it before publishing any step sequence. Each application should keep invented counts clearly declared. Each application should also report criterion profiles beside totals. A profile shows where revision will help most.\n\nThat guidance is more useful than a single grade. It turns quality judgement into a revision plan. The bicycle tutorial thus becomes a model beyond cycling. Its lesson travels wherever parts, pronouns and pressure meet."
+    }
+  ],
+  "slug": "bicycle-inner-tube-tutorial-valve-bead-seating-pronoun-checkpoint-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented bicycle inner tube tutorial versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A pronoun shorthand",
+          "B named parts",
+          "C named parts and checkpoint"
+        ],
+        [
+          "Antecedent clarity",
+          "5",
+          "16",
+          "18"
+        ],
+        [
+          "Step order",
+          "8",
+          "17",
+          "18"
+        ],
+        [
+          "Valve anchoring",
+          "2",
+          "11",
+          "19"
+        ],
+        [
+          "Bead seating check",
+          "1",
+          "7",
+          "19"
+        ],
+        [
+          "Recovery and stop rule",
+          "2",
+          "6",
+          "17"
+        ],
+        [
+          "Total",
+          "18",
+          "57",
+          "91"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per tutorial version.",
+      "rows": [
+        [
+          "Outcome",
+          "A pronoun shorthand",
+          "B named parts",
+          "C named parts and checkpoint"
+        ],
+        [
+          "Correct sequence",
+          "21",
+          "38",
+          "52"
+        ],
+        [
+          "Hesitate before deciding",
+          "24",
+          "15",
+          "6"
+        ],
+        [
+          "Inflate before checking",
+          "15",
+          "7",
+          "2"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "Push It, Seat It, Fill It: Pronoun Reference and the Valve and Bead Checkpoint in a Bicycle Inner Tube Tutorial"
+}

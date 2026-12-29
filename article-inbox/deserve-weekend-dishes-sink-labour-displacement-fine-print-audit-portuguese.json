@@ -1,0 +1,260 @@
+{
+  "abstract": "The objective of this article is to audit how entitlement modality shapes a weekend without dishes promise in advertising language. A slogan saying that you deserve rest grants moral permission, yet it can hide who washes, which meals count, and what the fine print excludes. The method compares three invented advertisement versions for one composite household of two adults and six weekend meals. Version A offers a bare deserve claim, version B adds meal scope and exclusions, and version C names the paid actor, price, fallback and protected rest. Each version receives scores for entitlement, labour visibility, scope, arithmetic and rest protection, alongside invented reader counts. The results show a rise through 25, 61 and 87 points, while correct actor identification rises through 16, 35 and 50 of 60 imagined readers. Sink labour displacement therefore matters as much as warm wording, because rest for one person may become work for a partner, a worker or Monday. The conclusion is that an honest rest promise should state actor, scope, exclusions, price per net minute and guest fallback before asking for payment.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented advertisement versions, scores, prices and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the household, advertisement versions, scores, prices and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: entitlement + actor visibility + scope + arithmetic + rest protection = 100 points maximum",
+    "Version A total: 14 + 2 + 3 + 2 + 4 = 25 points",
+    "Version B total: 13 + 10 + 15 + 12 + 11 = 61 points",
+    "Version C total: 16 + 18 + 18 + 17 + 18 = 87 points",
+    "Weekend sink time: 6 meals x 18 minutes = 108 minutes",
+    "Version A net saving: 44 - 8 = 36 minutes; 180 / 36 = 5.00 units per net minute",
+    "Version B net saving: 90 - 10 = 80 minutes; 180 / 80 = 2.25 units per net minute",
+    "Version C net saving: 108 - 12 = 96 minutes; 192 / 96 = 2.00 units per net minute"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "weekend without dishes",
+    "entitlement modality",
+    "advertising language",
+    "sink labour displacement",
+    "housework time",
+    "rest promise"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:16:34Z",
+  "references": [
+    {
+      "authors": "Cook, G.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "The Discourse of Advertising",
+      "url": "https://doi.org/10.4324/9780203978153",
+      "year": 2001
+    },
+    {
+      "authors": "Goddard, A.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "The Language of Advertising: Written Texts",
+      "url": "https://www.routledge.com/The-Language-of-Advertising-Written-Texts/Goddard/p/book/9780415145985",
+      "year": 1998
+    },
+    {
+      "authors": "Moreno-Colom, S.",
+      "database": "sage journals",
+      "source": "Time & Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The gendered division of housework time: Analysis of time use by type and daily frequency of household tasks",
+      "url": "https://doi.org/10.1177/0961463X15577269",
+      "year": 2017
+    },
+    {
+      "authors": "Palmer, F. R.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mood and Modality",
+      "url": "https://doi.org/10.1017/CBO9781139167178",
+      "year": 2001
+    },
+    {
+      "authors": "Portner, P. H.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Modality",
+      "url": "https://doi.org/10.1093/oso/9780199292424.001.0001",
+      "year": 2009
+    },
+    {
+      "authors": "Corbari, A. T.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://www.scielo.br/",
+      "title": "Modalizadores: a negociação em artigo de opinião",
+      "url": "https://doi.org/10.1590/1982-4017-160106-3715",
+      "year": 2016
+    },
+    {
+      "authors": "Souza, C. N. de",
+      "database": "scielo",
+      "source": "Alfa: Revista de Linguística",
+      "source_site": "https://www.scielo.br/",
+      "title": "O desenvolvimento da expressão modalizadora pode ser: um caso de (inter)subjetivização no português",
+      "url": "https://doi.org/10.1590/1981-5794-1502-2",
+      "year": 2015
+    },
+    {
+      "authors": "Pinto, R.; Macagno, F.",
+      "database": "scielo",
+      "source": "D.E.L.T.A.",
+      "source_site": "https://www.scielo.br/",
+      "title": "Argumentação verbo-visual no gênero textual anúncio publicitário: uma proposta de análise",
+      "url": "https://doi.org/10.1590/1678-460X202339253871",
+      "year": 2023
+    },
+    {
+      "authors": "Bittman, M.; England, P.; Sayer, L.; Folbre, N.; Matheson, G.",
+      "database": "university of chicago press",
+      "source": "American Journal of Sociology",
+      "source_site": "https://www.journals.uchicago.edu/",
+      "title": "When Does Gender Trump Money? Bargaining and Time in Household Work",
+      "url": "https://doi.org/10.1086/378341",
+      "year": 2003
+    },
+    {
+      "authors": "Sayer, L. C.",
+      "database": "oxford academic",
+      "source": "Social Forces",
+      "source_site": "https://academic.oup.com/",
+      "title": "Gender, Time and Inequality: Trends in Women's and Men's Paid Work, Unpaid Work and Free Time",
+      "url": "https://doi.org/10.1353/sof.2005.0126",
+      "year": 2005
+    },
+    {
+      "authors": "Knapková, M.; Považanová, M.",
+      "database": "mdpi",
+      "source": "Sustainability",
+      "source_site": "https://www.mdpi.com/",
+      "title": "(Un)Sustainability of the Time Devoted to Selected Housework—Evidence from Slovakia",
+      "url": "https://doi.org/10.3390/su13042069",
+      "year": 2021
+    },
+    {
+      "authors": "Hochschild, A. R.; Machung, A.",
+      "database": "penguin random house",
+      "source": "Penguin Books",
+      "source_site": "https://www.penguinrandomhouse.ca/",
+      "title": "The Second Shift: Working Families and the Revolution at Home",
+      "url": "https://www.penguinrandomhouse.ca/books/310593/the-second-shift-by-arlie-hochschild-with-anne-machung/9780143120339",
+      "year": 2012
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A weekend without dishes sounds like a small mercy. The sink stays empty, the counter stays dry, and Saturday lunch ends without the usual scrape, rinse and stack. Yet the slogan examined here does more than describe clean plates. It tells the reader that rest has been earned and that guilt should stand aside. Advertising language often compresses desire, identity and price into a handful of memorable words [1]. A deserve claim adds a moral judgement to that compression, because entitlement modality presents relief as something already owed [2]. The problem is not warmth itself. The problem begins when warm wording hides the hands that still wash, dry, carry, load or pay.\n\nConsider a composite household with two adults, one small kitchen and six weekend meals. Breakfast, lunch and dinner on Saturday and Sunday create six returns to the sink. Each invented meal uses 12 items, so the weekend produces 72 item uses before guests arrive. Hand washing, drying and putting away take an assumed 18 minutes per meal. Six meals therefore claim 108 minutes, almost the length of a film. That arithmetic gives the slogan real force. Nobody needs to invent exhaustion when 108 minutes stand between lunch and a walk. Still, a promise to remove those minutes must say where they go.\n\nSink labour displacement names that missing movement. Labour can move to a partner who quietly takes every pan. It can move to paid kitchen staff, a cleaner, a delivery rider or a dishwasher that still needs loading. It can also move forward to Monday morning, when soaked bowls wait beside the kettle. Each route protects rest differently and distributes cost differently. Housework time research shows that daily maintenance tasks resist equal sharing even when attitudes sound modern [3]. A slogan addressed to one deserving person may therefore solve a feeling while leaving the household roster untouched. The audit question is precise: whose rest grows, whose work grows, and which items remain outside the promise?\n\nFine print decides much of that answer. A weekend may mean Saturday dinner only, although the headline implies two full days. Dishes may mean plates and cutlery, while pans, glasses, lunchboxes and serving spoons stay with the buyer. Without may mean without washing by hand, even when loading, unloading and wiping still take 60 minutes. Such exclusions are not automatically dishonest. They become misleading when the headline sells complete rest and the small type quietly returns a third of the work. Written advertisements guide inference through selection, order and omission as much as through explicit claims [2]. Readers deserve the exclusions at the same size as the entitlement.\n\nThis article contributes a new approach for reading deserve advertising through labour accounting. The contribution is an audit that joins modality, actor visibility, meal scope, price arithmetic and fallback rules in one score. Earlier readings of persuasive wording can explain why deserve feels kind, recognising and just. They less often ask whether the promised rest survives a guest, a burnt pan or a Monday deadline. The present framework extends that reading by following every displaced minute to a named pair of hands. It also separates three different goods that slogans often blend: permission to rest, removal of washing, and fairness in who carries the remaining work.\n\nA second composite detail sharpens the stakes before any theory enters. Saturday dinner ends at 20:40 in the invented household, and friends invite both adults for a film at 21:15. The sink task needs 18 minutes, leaving 17 minutes for coats, keys, stairs and the walk to the corner. One adult can rest only if the other adult washes faster, skips drying, or accepts a pile until morning. That small timetable shows why entitlement modality feels urgent at night rather than abstract at noon. A weekend without dishes promise sells the film, the walk and the unhurried coat as much as the empty sink [1]. The audit therefore treats minutes after meals as protected rest, not as spare time waiting for chores.\n\nThree invented versions make the contrast visible. Version A says only that the reader deserves a weekend without dishes and should order now. Version B specifies six meals for two adults, excludes pans and glasses, and states a price of 180 monetary units. Version C names a paid service, includes pans and glasses, caps guest additions, and protects a rest block after each meal. None of these texts comes from a real campaign, and no reader was surveyed. The household, scores, prices and reader counts form a declared composite scenario for teaching and audit design. That boundary matters, because the article tests wording logic rather than market behaviour."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Modality concerns how language grades obligation, possibility, permission and commitment. Palmer treats mood and modality as a broad grammatical territory across languages, not as a short list of modal verbs [4]. Portner likewise separates modal meaning from any single surface form and examines how context supplies the relevant alternatives [5]. Deserve sits awkwardly inside that territory, which explains its persuasive strength. It does not say that rest might happen, as a possibility claim would. It does not command rest directly, as an imperative would. Instead, it judges that rest is fitting, earned and overdue, while leaving the seller free from a measurable guarantee.\n\nEntitlement modality blends at least three stances. The appreciative stance praises the reader as hardworking and worthy. The deontic stance implies that someone ought to repair an unfair load. The dynamic stance hints that rest is now possible through the advertised offer. None of these stances names a debtor, however, and that absence helps the brand. If the reader deserves rest, the seller can appear as the witness who finally noticed. The partner who never washes, the employer who consumed the week and the household habit that assigned the sink all fade behind the checkout button. Moral recognition arrives first, and practical responsibility arrives later, if at all.\n\nPortuguese language research on modalizers shows how stance markers negotiate position rather than merely decorate a sentence. Corbari examines modalizers as part of negotiation in opinion writing, where wording manages agreement, distance and pressure [6]. Souza traces the expression pode ser as a case of subjectivization, showing how a form can carry the speaker viewpoint more strongly over time [7]. Those studies concern different genres from advertising, so the transfer needs care. Their shared lesson still applies here: small stance forms reorganise who appears responsible, who appears certain and who must act next. Deserve performs similar work in one verb, assigning worth to the reader and urgency to the purchase.\n\nAdvertising discourse adds a second layer, because the text must be noticed before it can be believed. Cook describes advertisements as interactions among words, pictures, music, surroundings and audiences rather than isolated slogans [1]. Goddard shows how written advertising builds address, presupposition and implied shared values in very short spaces [2]. A photograph of an empty sink can therefore complete an argument that the words never state. Sunlight on a clear counter suggests freedom, while the excluded pan remains outside the frame. The audit must read headline, image, price panel and fine print as one promise, because readers meet them together on a phone screen.\n\nArgumentation research warns against treating that combined promise as a single claim. Pinto and Macagno propose reconstructing verbal and visual argument in advertisements through context, presupposition, implicature and dialogue functions [8]. Applied to the sink slogan, the reconstruction separates at least four claims. The reader has worked enough to merit relief. The offer will remove dish work for a weekend. The price is a fair exchange for that relief. Buying now is the right way to claim what is owed. Each claim needs different evidence, and strength in one claim cannot rescue weakness in another. A moving portrait of tiredness does not prove that pans are included.\n\nHousehold labour research supplies the missing denominator. Bittman and colleagues show that bargaining over household work cannot be reduced to earnings alone, because gender expectations shape whose time bends [9]. Sayer distinguishes paid work, unpaid work and free time, making visible how a gain in one category can hide a loss in another [10]. Moreno-Colom links the type and daily frequency of tasks to persistent inequality, with routine maintenance forming a stubborn limit [3]. Dish washing belongs to that routine class, since meals recreate it several times each day. A weekend promise therefore touches a repeated obligation, not a rare spring clean that can be postponed without consequence.\n\nAppliances complicate the story without ending it. Knapkova and Povazanova examine whether domestic appliances shorten time devoted to selected housework in Slovak households [11]. Their setting differs from the composite kitchen here, yet the caution travels well. A dishwasher changes the task from scrubbing to scraping, loading, waiting, unloading and storing. It may save minutes, water or effort, but it does not make labour vanish. Hochschild and Machung name the broader pattern the second shift, where paid work ends and household work begins again [12]. A rest promise that ignores loading time or a partner second shift sells the visible half of relief and leaves the other half unnamed.\n\nSecond person address intensifies every stance in the slogan. You deserve rest singles out one reader from a household that may contain two, three or five people who eat from the same plates. The singular address creates intimacy, because the brand seems to speak to a tired individual rather than a market segment. It also creates a quiet contest, since the partner reading over a shoulder receives no matching permission. The analysis of written advertising address by Goddard helps explain that intimacy and its exclusions [2]. A plural promise to a household would sound less personal, yet it would fit the shared sink better. The audit rewards wording that recognises the addressee without erasing everyone else at the table.\n\nThe theoretical frame can now be stated plainly. Entitlement modality grants permission, advertising language directs inference, and sink labour displacement decides whether rest is real. Fine print fixes scope, while arithmetic converts warm relief into minutes and monetary units. Fairness asks whether displaced work is paid, shared, mechanised or merely postponed. A strong advertisement should answer all five concerns without turning a poster into a contract. The audit that follows keeps those concerns separate, because a high score for kindness should not cancel a low score for hidden pans. Separation is the safeguard against a slogan that feels generous while returning work through the side door."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured audit of three invented advertisement versions, not a survey and not a market test. Version A contains 14 words of headline and call to action, with no actor, scope or price. Version B contains 46 words, adds six meals for two adults, excludes pans and glasses, and states 180 monetary units. Version C contains 71 words, names a paid washing service, includes every listed item, and states 192 monetary units. The rising word count is itself part of the design. Each added clause answers one question that the bare deserve claim leaves open, following the principle that advertising inference depends on selection and omission [2].\n\nThe composite household stays fixed across all three versions. Two adults eat breakfast, lunch and dinner on Saturday and Sunday, giving six meals in total. Each meal uses two plates, two bowls, two glasses, two forks, two knives, one pan and one serving spoon. That list totals 12 items per meal and 72 item uses across the weekend. Hand washing takes 11 minutes, drying takes 4 minutes, and putting away takes 3 minutes. The full sink task therefore takes 18 minutes per meal and 108 minutes across six meals. These figures are declared assumptions for audit arithmetic, not measurements from a real kitchen diary.\n\nFive criteria convert the theoretical frame into scores, with 20 points available for each criterion. Entitlement without guilt rewards recognition that does not shame the reader for resting or for refusing the offer. Actor and labour visibility rewards naming who washes, loads, carries or receives payment. Scope and exclusions rewards clear meal counts, item lists, guest limits and time windows. Price and time arithmetic rewards a stated price that readers can divide by net minutes saved. Rest protection and fallback rewards a protected pause after meals plus a rule for guests, breakage or delay. The five criteria sum to 100 points, and no criterion can borrow points from another.\n\nScoring anchors keep the judgement checkable rather than impressionistic. A criterion earns 0 to 4 points when the relevant fact is absent or contradicted by fine print. It earns 5 to 9 points when a hint appears but a reader must guess the actor, scope or price. It earns 10 to 14 points when the main fact is stated yet one common exception remains open. It earns 15 to 17 points when the fact and the likely exception both appear in plain words. It earns 18 to 20 points when actor, limit, price and remedy can be verified before payment. These anchors follow the argument reconstruction habit of separating claims before judging them [8].\n\nNet minutes saved form the central calculation. Gross minutes equal the sink time that the version actually removes, not the time implied by the headline. Coordination minutes cover ordering, messaging, handing over items, checking the result and storing returned pieces. Net minutes equal gross minutes minus coordination minutes, because a rest promise should not charge hidden management time to the buyer. Price per net minute equals the stated price divided by net minutes. That ratio lets readers compare a bare slogan, a scoped bundle and an accountable service on one scale. It also exposes offers that look cheaper only because their exclusions return work to the household.\n\nAn invented reader exercise adds a comprehension check beside the scores. Sixty imagined readers meet each version, giving 180 imagined readings in total. Each reader answers one question: who washes the pans and glasses after Sunday lunch? Answers fall into three groups, namely correct actor identification, hesitation before deciding, and misreading the promise as total disappearance of work. The counts are invented teaching numbers, declared here and in the table source. They illustrate what a real comprehension test could measure, without pretending that such a test took place. Housework research on daily task frequency explains why the Sunday lunch question matters more than a vague approval rating [3].\n\nFour displacement routes receive separate checks inside the audit. Partner transfer moves all 108 minutes to the other adult, leaving household labour unchanged. Paid service transfer moves washing to workers, so fairness depends on pay, timing and workload rather than invisibility. Appliance transfer converts scrubbing into loading and unloading, which the audit counts minute by minute. Monday deferral moves work across time, adding soaking, odour and a harder start to the working week. Each route can be legitimate in a particular home. The audit penalises only the refusal to name the route, because unnamed displacement lets entitlement language claim a miracle that arithmetic cannot support [10].\n\nA worked miniature example shows how an auditor applies the anchors without guessing. Suppose a fourth invented text promises six meals, names a cleaner, excludes baking trays and states 170 monetary units. Actor visibility might earn 16 points, because the cleaner and collection time appear in plain words. Scope might earn 14 points, because one common item remains excluded without a guest rule. If gross removal equals 102 minutes and coordination takes 10 minutes, net saving equals 92 minutes. Price per net minute then equals 170 divided by 92, or 1.85 monetary units. The miniature stays outside the three version comparison, serving only as a calibration exercise for consistent scoring [8].\n\nSensitivity checks test whether the ranking survives different sink speeds. If each meal took only 12 minutes, six meals would claim 72 minutes and version C would save 60 net minutes after coordination. Its unit price would rise to 192 divided by 60, or 3.20 monetary units per net minute. If each meal took 24 minutes, six meals would claim 144 minutes and version C would save 132 net minutes. The unit price would fall to 192 divided by 132, or 1.45 monetary units per net minute. Version B would move in the same direction under both speeds, because exclusions still return pans and glasses to the buyer. The ranking therefore stays stable, although the value judgement changes with household speed, item count and tolerance for a crowded counter [10]. That stability matters for teaching, since students can change one assumption and watch every ratio move without breaking the audit logic.\n\nSelection and exclusion rules bound the exercise tightly. Only the three invented versions enter the comparison, and only the six composite meals count toward the denominator. Restaurant travel, cooking time, grocery shopping and table setting stay outside the sink task, although the discussion notes where they could change a real decision. Children, disability, illness and shift work also stay outside the composite household, so the scores must not be read as universal advice. Those limits are stated rather than hidden, in line with the audit standard demanded from the advertisements themselves. A transparent boundary lets another reader rebuild the calculation with different meals, prices or household members [11]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep rise once fine print becomes visible. Version A scores 25 points from 14 for entitlement, 2 for actor visibility, 3 for scope, 2 for arithmetic and 4 for rest protection. Version B reaches 61 points from 13, 10, 15, 12 and 11 across the same five criteria. Version C reaches 87 points from 16, 18, 18, 17 and 18. The gap between A and C equals 64 points, although both versions use the same deserve headline. That finding separates moral permission from practical relief. Warm wording opens the door, but actor, scope and fallback decide whether rest actually enters the room.\n\nEntitlement without guilt changes least across the versions, which is exactly the point. Version A earns 14 points because recognition feels immediate and generous. Version B earns 13 points, since exclusions slightly cool the warmth without removing respect. Version C earns 16 points, because the reader can accept or refuse a clear offer without being cast as someone who rejects self care. The small range from 13 to 16 shows that honesty need not sound cold. The account of advertising as interaction offered by Cook helps explain the result, since clarity in the price panel can support rather than spoil the headline [1]. A kind slogan and a clear contract can share one screen.\n\nActor and labour visibility produces the largest single jump. Version A earns 2 points because nobody washes in its grammar; dishes simply vanish from the weekend. Version B earns 10 points by implying a service bundle, although pans and glasses still wait for an unnamed household member. Version C earns 18 points by naming a paid washing service, a collection time and a return time. That naming changes the moral picture. Rest no longer depends on magic, and the worker no longer hides behind the buyer relief. Visibility also lets readers ask about pay and workload, questions that a bare entitlement claim quietly discourages [12].\n\nScope and exclusions explain why version B improves yet remains fragile. Its six meal limit and two adult limit earn real credit, because a reader can test the offer against Saturday and Sunday. Excluding pans and glasses then returns the greasiest and most fragile items to the sink. Those excluded pieces account for 3 of the 18 minutes in each composite meal. Across six meals, the exclusion returns 18 minutes, exactly one full sink task. Version B therefore protects five meal equivalents while advertising a whole weekend. The arithmetic is simple: 108 minus 18 equals 90 gross minutes removed. Fine print has converted two days of rest into five sixths of the promised relief.\n\nPrice and time arithmetic sharpens the comparison further. Version A states no price in the invented text, so the audit assigns the same 180 monetary units for calculation and penalises the missing disclosure. Its fine print covers only four meals and only plates, bowls and cutlery, removing 11 minutes per covered meal. Gross removal equals 44 minutes, coordination takes 8 minutes, and net saving equals 36 minutes. Dividing 180 by 36 gives 5.00 monetary units per net minute. The bare slogan thus costs the most per minute while sounding the most generous. Entitlement language had hidden both the smaller scope and the higher unit price.\n\nVersion B removes 90 gross minutes and needs 10 coordination minutes for ordering, checking exclusions and washing the returned pans and glasses. Net saving equals 80 minutes, and 180 divided by 80 gives 2.25 monetary units per net minute. Version C removes all 108 gross minutes, needs 12 coordination minutes for handover and checking, and leaves 96 net minutes. Its price of 192 divided by 96 gives 2.00 monetary units per net minute. The accountable version costs 12 units more in total yet costs less for each minute of rest. Readers who compare only headline prices would miss that reversal, which is why unit arithmetic belongs beside the deserve claim.\n\nRest protection separates a pause from a postponement. Version A earns 4 points because the buyer may still face pans on Sunday night or bowls on Monday morning. Version B earns 11 points, since most washing leaves the weekend but excluded items interrupt two evenings. Version C earns 18 points by protecting 45 minutes after each lunch and dinner, with collection scheduled after that block. The protected block matters because rest fragmented by messages, doorbells and checking can feel like management rather than recovery. Sayer distinction among paid work, unpaid work and free time supports counting coordination as work, not as leisure with a phone in hand [10].\n\nThe invented reader counts mirror the scores without proving real behaviour. Correct actor identification rises from 16 of 60 readers for version A to 35 for version B and 50 for version C. Hesitation falls through 26, 17 and 7 across the same versions. Misreading the promise as total disappearance of work falls through 18, 8 and 3. In percentage terms, correct identification moves from 26.7 percent to 58.3 percent to 83.3 percent. Those invented proportions show what comprehension evidence could look like if a future study recruited real readers. They also warn against treating approval as understanding, since a reader can love a slogan and still name the wrong pair of hands.\n\nPartner transfer exposes the household politics behind the singular you. If one adult rests for 108 minutes because the other adult washes everything, household labour stays at 108 minutes. The buyer gains rest, the partner loses the same amount, and the advertisement can still claim success. Bittman and colleagues caution that bargaining power and gender expectation shape such transfers, so consent cannot be assumed from silence [9]. A fairer version might rotate the sink across weekends, giving each adult 54 minutes of washing and 54 minutes of protected rest. Rotation lacks the glamour of a purchase, yet it answers the actor question honestly. The audit scores that honesty even when no product changes hands.\n\nPaid service transfer raises a different fairness question. Version C protects 96 net minutes for the household by moving 108 gross minutes to paid workers. That movement can be fair when pay, travel time, protective equipment and workload limits are decent. It becomes troubling when the advertisement celebrates the buyer worth while treating worker time as worthless. Entitlement modality then creates a hierarchy of deserving people, with rest for the customer built on invisibility for the cleaner. Naming the service is only the first step, although it earns audit credit because it makes further questions possible. A mature rest promise should state who benefits, who works and under what conditions that work occurs [12].\n\nAppliance transfer offers a middle route with its own hidden minutes. Loading a dishwasher takes an assumed 6 minutes per meal, and unloading plus storing takes 4 minutes per meal. Six meals therefore need 60 minutes of handling, against 108 minutes of hand washing. The saving equals 48 minutes, or 44.4 percent of the original sink task. That saving is real, yet it falls far short of a weekend without dishes if dishes means every item and every touch. The finding by Knapkova and Povazanova that appliances do not simply erase housework time fits this composite calculation [11]. Honest appliance advertising would promise 48 minutes back, not a vanished sink.\n\nMonday deferral is the weakest route, although slogans rarely name it. Leaving all six meal loads to soak moves 108 minutes into Monday, then adds an assumed 12 minutes for scraping dried residue and clearing odour. The household pays 120 minutes later to buy the appearance of a clear weekend. Worse, the deferred pile taxes every trip to the kettle on Sunday evening, so rest leaks before Monday arrives. Disposable plates create another transfer, replacing washing with waste: four plates and bowls per meal across six meals equal 24 single use items, before cutlery enters the count. Each route solves one visible problem by moving cost across people, time or materials. The audit contribution is to force that movement into the open before payment.\n\nGuest fallback tests whether the promise survives ordinary hospitality. Two extra guests at Sunday lunch add two plates, two bowls, two glasses, two forks and two knives, totalling 10 extra items. At the composite pace, those items add 9 minutes of washing, drying and storing. Version A says nothing about guests, so the host either breaks the rest promise or asks guests to wash. Version B excludes the extra items silently, returning the 9 minutes to the buyer. Version C includes up to four guest place settings for a stated 24 monetary units, equal to 2.67 units per added minute. The fallback price is higher than the base unit price, yet its visibility protects both rest and hospitality.\n\nBreakage and delay provide another stress test for the rest promise. Suppose one glass breaks during Sunday lunch and collection arrives 40 minutes late. Version A offers no remedy, so the buyer sweeps glass, messages support and loses the protected pause. Version B excludes glasses, which makes the breakage the buyer problem even though the bundle sounded broad. Version C includes glasses, states a replacement cap and moves collection without charging a second fee. Those clauses sound mundane beside the deserve headline, yet they decide whether Sunday afternoon feels like rest or administration. Reliability language earns its points in the bad hour, not in the sunny photograph [2].\n\nWater, energy and detergent add a material ledger beside the labour ledger. Hand washing six meal loads in the composite kitchen uses an assumed 9 litres per load, totalling 54 litres across the weekend. A full dishwasher cycle after each day uses an assumed 11 litres, totalling 22 litres for two cycles. The appliance route saves 32 litres in this invented comparison, while still needing 60 minutes of loading and unloading. Paid service washing may centralise water use, although transport adds fuel and packaging that the slogan never mentions. Knapkova and Povazanova caution against judging appliances by one resource alone, and the same caution fits services [11]. A complete audit keeps minutes, litres, waste and pay in separate columns, because a gain in one column can hide a loss in another.\n\nSeveral limits qualify these findings. The composite household contains two adults, no children and no caring duties, so the 108 minute denominator will understate many real weekends. Prices in monetary units illustrate ratios rather than any actual market, currency or wage level. Scores depend on the stated anchors, and another auditor could weight fairness above arithmetic. Reader counts are invented, so they cannot support claims about real comprehension or sales. Even the meal list is simplified, since baking trays, baby bottles, pet bowls and lunchboxes would change both scope and exclusions. Those limits do not weaken the central distinction. They show why every real advertisement should publish its own denominator instead of borrowing the glow of deserve."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective stated at the start: entitlement modality can grant permission to rest, yet a weekend without dishes promise remains incomplete until sink labour displacement becomes visible. The method compared three invented versions for two adults and six weekend meals. Scores rose through 25, 61 and 87 points as actor, scope, exclusions, price and fallback entered the text. Correct actor identification in the invented reader exercise rose through 16, 35 and 50 of 60 readers. Those results show that fine print is not decoration around advertising language. Fine print is where the rest promise either keeps its word or quietly returns the pan.\n\nAn honest version needs only a few plain additions. Name who washes, loads, collects or receives payment for the work. State how many meals and people the weekend covers, and list excluded pans, glasses or guest settings beside the headline. Give the total price and the net minutes saved, so readers can divide one by the other before paying. Protect a rest block after meals, and state the fallback when guests arrive or collection runs late. Such wording preserves the kindness of deserve while refusing the fiction that labour disappears. Recognition and arithmetic can stand together, as the 87 point version demonstrates [8][1].\n\nHouseholds can use the same audit without buying anything. A partner rotation that splits 108 minutes into 54 minutes each may protect fairness better than a costly bundle with hidden exclusions. A dishwasher promise should claim the calculated 48 minutes saved, not a vanished sink. A paid service should make worker time visible enough for questions about pay and workload. Monday deferral should be named as borrowing rest at interest, since 108 deferred minutes became 120 minutes in the composite case. Each choice can suit a different home, budget or week. The audit contribution is a shared language for comparing those choices without guilt doing the arithmetic.\n\nTeachers and readers can reuse the five criteria on any rest promise that crosses a screen. Ask who washes, which meals count, what fine print excludes, how price divides by net minutes, and what happens when guests or breakage disturb the plan. Those five questions take less than one minute, yet they convert entitlement modality from a warm feeling into a checkable offer. A slogan that answers them respects the reader twice, first as a person who deserves rest and second as a buyer who deserves facts. That double respect is the standard this audit recommends for advertising language about housework time [1][3].\n\nOne final check keeps the recommendation modest and usable. A reader who finds actor, scope, exclusions, unit price and fallback in daylight may still decline the offer for budget, taste or household habit. Declining then becomes a choice among visible options, rather than a failure to accept deserved rest. That distinction protects both autonomy and fairness, because entitlement should open a decision instead of closing it with guilt. The sink may stay full on a given Sunday, and the household may still rest well by sharing the 18 minutes after lunch. What matters is that nobody disappears from the accounting while the headline celebrates freedom [9][10].\n\nFuture work could test real readers, real prices and households with children, disability or shift patterns. That research would need consent, transparent denominators and care not to turn tired people into marketing material. Until such evidence exists, the composite audit offers a disciplined way to read one common slogan. You deserve a weekend without dishes can remain a humane sentence. It becomes a trustworthy promise only when the actor, scope, exclusions, price per net minute and guest fallback stand in daylight. Rest that depends on hidden hands is not yet rest for the household. Rest that names its hands can finally be shared, bought or refused with open eyes [3][12]."
+    }
+  ],
+  "slug": "deserve-weekend-dishes-sink-labour-displacement-fine-print-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented weekend without dishes advertisement versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A bare deserve claim",
+          "B scoped bundle",
+          "C accountable service"
+        ],
+        [
+          "Entitlement without guilt",
+          "14",
+          "13",
+          "16"
+        ],
+        [
+          "Actor and labour visibility",
+          "2",
+          "10",
+          "18"
+        ],
+        [
+          "Scope and exclusions",
+          "3",
+          "15",
+          "18"
+        ],
+        [
+          "Price and time arithmetic",
+          "2",
+          "12",
+          "17"
+        ],
+        [
+          "Rest protection and fallback",
+          "4",
+          "11",
+          "18"
+        ],
+        [
+          "Total",
+          "25",
+          "61",
+          "87"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per advertisement version.",
+      "rows": [
+        [
+          "Outcome",
+          "A bare deserve claim",
+          "B scoped bundle",
+          "C accountable service"
+        ],
+        [
+          "Correct actor identification",
+          "16",
+          "35",
+          "50"
+        ],
+        [
+          "Hesitation before deciding",
+          "26",
+          "17",
+          "7"
+        ],
+        [
+          "Misreading as vanished work",
+          "18",
+          "8",
+          "3"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "You Deserve a Weekend Without Dishes: Entitlement Modality, Sink Labour Displacement and the Fine Print of Rest"
+}

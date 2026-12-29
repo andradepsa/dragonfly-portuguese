@@ -1,0 +1,259 @@
+{
+  "abstract": "The objective of this article is to audit how a neighbourhood fair poster should handle aisle renumbering when returning visitors still navigate by old landmarks. The method is a declared composite comparison of three invented poster versions: a landmark announcement from decades ago, a current numbered stall map without translation, and a revised poster with an old-to-new crosswalk, named entries, a dated change note, and a recovery line. Five criteria score landmark continuity, address clarity, entry-route orientation, change explanation, and return-visit recovery, supported by an invented reader exercise with sixty imagined readers per version. The results show scores of thirty-five, forty-six, and eighty-seven points, with confident stall finding rising from twenty-two to fifty of sixty readers and expected extra walking falling sharply. The conclusion is that numbers must be anchored to surviving landmarks during any address transition, because a fair that taught visitors the old addresses owes them a visible translation into the new system.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented poster versions, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the fair, posters, stallholders, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: landmark continuity + address clarity + entry-route orientation + change explanation + return-visit recovery = 100 points maximum",
+    "Version A total: 17 + 4 + 7 + 2 + 5 = 35 points",
+    "Version B total: 5 + 16 + 12 + 6 + 7 = 46 points",
+    "Version C total: 18 + 18 + 17 + 18 + 16 = 87 points",
+    "Crosswalk gain: 87 - 46 = 41 points",
+    "Stall continuity share: 31 / 48 = 0.646, about 64.6 percent",
+    "Extra walking saved, B to C: (10 - 2) x 140 = 1120 metres per 60 readers"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "neighbourhood fair poster",
+    "stall map and aisle renumbering",
+    "landmark continuity",
+    "textual genres and letramento",
+    "linguistic landscape",
+    "literacy in public space"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:26:09Z",
+  "references": [
+    {
+      "authors": "Guimarães, A. M. de M.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Linguística Aplicada",
+      "source_site": "https://www.scielo.br/",
+      "title": "Gêneros textuais e ensino de língua materna: entre o caminho e a pedra",
+      "url": "https://doi.org/10.1590/S1984-63982010000200008",
+      "year": 2010
+    },
+    {
+      "authors": "Miller, C. R.",
+      "database": "taylor francis",
+      "source": "Quarterly Journal of Speech",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Genre as social action",
+      "url": "https://doi.org/10.1080/00335638409383686",
+      "year": 1984
+    },
+    {
+      "authors": "Borges, F. G. B.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Linguística Aplicada",
+      "source_site": "https://www.scielo.br/",
+      "title": "Os gêneros textuais em cena: uma análise crítica de duas concepções de gêneros textuais e sua aceitabilidade na educação no Brasil",
+      "url": "https://doi.org/10.1590/S1984-63982012000100007",
+      "year": 2012
+    },
+    {
+      "authors": "Landry, R.; Bourhis, R. Y.",
+      "database": "sage journals",
+      "source": "Journal of Language and Social Psychology",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Linguistic landscape and ethnolinguistic vitality: An empirical study",
+      "url": "https://doi.org/10.1177/0261927X970161002",
+      "year": 1997
+    },
+    {
+      "authors": "Scollon, R.; Scollon, S. W.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Discourses in Place: Language in the Material World",
+      "url": "https://www.routledge.com/Discourses-in-Place-Language-in-the-Material-World/Scollon-WongScollon/p/book/9780415290494",
+      "year": 2003
+    },
+    {
+      "authors": "Street, B. V.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Literacy in theory and practice",
+      "url": "https://www.cambridge.org/",
+      "year": 1984
+    },
+    {
+      "authors": "Vergna, M. A.",
+      "database": "scielo",
+      "source": "Texto Livre: Linguagem e Tecnologia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Concepções de letramento para o ensino da língua portuguesa em tempos de uso de artefatos digitais",
+      "url": "https://doi.org/10.35699/1983-3652.2021.24366",
+      "year": 2021
+    },
+    {
+      "authors": "Macedo, M. do S. A. N.",
+      "database": "scielo",
+      "source": "Educação & Realidade",
+      "source_site": "https://www.scielo.br/",
+      "title": "Contribuições teórico-metodológicas para a pesquisa sobre letramento na escola",
+      "url": "https://doi.org/10.1590/2175-623699897",
+      "year": 2020
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "parabola editorial",
+      "source": "Parábola Editorial",
+      "source_site": "https://www.parabolaeditorial.com.br/",
+      "title": "Produção textual, análise de gêneros e compreensão",
+      "url": "https://www.parabolaeditorial.com.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Schneuwly, B.; Dolz, J.",
+      "database": "mercado de letras",
+      "source": "Mercado de Letras",
+      "source_site": "https://www.mercado-de-letras.com.br/",
+      "title": "Gêneros orais e escritos na escola",
+      "url": "https://www.mercado-de-letras.com.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Soares, M.",
+      "database": "autentica editora",
+      "source": "Autêntica Editora",
+      "source_site": "https://grupoautentica.com.br/",
+      "title": "Letramento: um tema em três gêneros",
+      "url": "https://grupoautentica.com.br/",
+      "year": 1998
+    },
+    {
+      "authors": "Resende, V. B. de; Maciel, F. I. P.",
+      "database": "scielo",
+      "source": "Educação em Revista",
+      "source_site": "https://www.scielo.br/",
+      "title": "Letramento escolar: reflexões sobre a produção escrita de adolescentes",
+      "url": "https://doi.org/10.1590/0102-4698133997",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A neighbourhood fair can keep its name and still become hard to find. The stalls return every Saturday, the church bell still marks the morning, and familiar sellers still call regular customers by name. Yet one closed street can renumber every aisle. A shopper who has bought cheese beside the fig tree for twenty years may suddenly face a poster that says only aisle four, stall twelve. Nothing about the cheese has changed. Everything about the address has changed. This article audits that small textual rupture. It compares an old fair announcement, written around landmarks, with a current poster written around numbers, and asks what a third version must add so that returning visitors can translate between the two systems without losing the fair they know.\n\nTextual genres are learned through the situations that repeatedly call for them [1]. A fair poster is not a miniature essay about commerce. It is a public instruction, a promise of presence, and a map compressed onto one sheet. Readers use it while standing, carrying bags, minding children, and deciding where to walk first. That production and circulation context shapes every wording choice. Large type matters because the poster competes with sunlight and crowd noise. A date matters because last month's sheet may still be taped to a bakery window. A landmark matters because memory often stores places as scenes, not as coordinates. When the poster changes its addressing system, it also changes who can use it confidently.\n\nGenre as social action helps explain why such a modest sheet deserves close reading [2]. The poster does not merely describe a fair that exists elsewhere. It gathers sellers and buyers into a shared Saturday routine. It tells a new resident where to enter, tells an older resident that the fair survived, and tells a stallholder that a pitch has been recognised. If the new numbering silently breaks the link with old landmarks, the poster performs only part of that action. It announces an event but weakens return. The audit therefore treats wayfinding wording as social wording. A clear crosswalk between old and new addresses is not decoration. It is continuity made visible.\n\nThe catalogue theme behind this study is the relation between a text, its production conditions, and its historical circulation. An announcement from decades ago and a poster printed this year may name the same fair while belonging to different streetscapes. In the older scene imagined here, stalls lined a church square and a short side street. Sellers were located by the fountain, the school gate, the fig tree, and the corner bakery. In the current scene, roadworks have closed one street, stalls occupy a longer block, and organisers have numbered six aisles for safety and inspection. Neither system is foolish. Landmarks are memorable but imprecise when stalls multiply. Numbers are precise but meaningless until a reader knows where counting begins.\n\nThe practical problem appears at the moment of return. A returning visitor carries an old mental map into a renumbered space. She looks for the herb stall near the fountain, but the fountain now sits outside the fair boundary. He looks for the fish stall at the end of the second row, but the second row has become aisle three. A grandchild sent to buy flowers receives directions in the old language and a poster in the new language. The errand then requires translation before it requires walking. Good poster wording can perform that translation once, publicly, for everyone. Bad wording leaves each family to improvise it at the entrance, blocking the flow it was meant to organise.\n\nThis article makes three contributions through a new framework for address transition in public texts. The framework is original in separating memory anchors from numeric addresses. It also extends genre analysis toward the walking decisions readers make at an entrance. First, it separates landmark continuity from address clarity, two qualities that poster designers often confuse. A poster can be perfectly numbered and still feel foreign to loyal visitors. Second, it treats aisle renumbering as a textual event that must be explained, dated, and given an expiry for the old system. Third, it offers a classroom-ready audit that Portuguese language students can apply to real public texts near their homes. Students can photograph posters, interview no one, invent no data about neighbours, and still analyse how wording guides bodies through space. The invented scenario used here protects real people while keeping the linguistic problem concrete.\n\nThree versions structure the comparison. Version A reconstructs the landmark style of an old announcement, with warm references to the fountain, the fig tree, and the bakery corner. Version B presents a plausible current poster, with a neat stall map, six numbered aisles, entry arrows, and no mention of the old layout. Version C keeps the current map but adds an old-to-new crosswalk, two surviving landmarks, a dated change note, and a recovery instruction for stalls that moved or are absent. The question is not which version looks most modern. The question is which version lets a first-time visitor, a returning visitor, and a visitor sent by someone else all reach the same stall with a stated reason.\n\nThe argument can be stated plainly before the evidence. Numbers should not erase landmarks; they should be anchored to them during any transition. A fair poster that changes addresses owes readers a translation table, however small. That obligation follows from the poster's own history, because the fair invited people to learn the old addresses. Renumbering without a crosswalk quietly taxes memory, age, and local knowledge. Renumbering with a crosswalk turns the same change into a lesson in reading public space. The sections that follow ground that claim in genre and literacy research, define a transparent composite audit, and then test the three versions against five criteria and an invented reader exercise with checkable arithmetic."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Research on textual genres in mother tongue teaching warns against treating genre as a fixed form with empty slots [1]. A fair poster has recognisable moves, such as naming the event, giving the day, and inviting attendance. Those moves, however, answer to a recurring social situation. When the situation changes, the moves must change intelligently. Roadworks, inspection rules, and a longer block are new production conditions. They justify numbered aisles. They do not justify pretending that readers arrive without history. Genre knowledge includes knowing what the audience already knows. For a neighbourhood fair, audience knowledge is unusually deep, because the same families return across years and generations.\n\nTwo conceptions of genre in Brazilian education sharpen this point [3]. One conception lists formal features and asks students to reproduce them. Another asks how texts act inside social practices and how readers respond. The second conception fits the fair poster better. A student who copies a tidy map has learned layout, but not necessarily address translation. A student who asks where a grandmother would enter, which landmark she trusts, and what happens when her stall moved has learned genre as action. The audit criteria in this article follow that second conception. Each criterion names a reader task, not a decorative feature. Visibility on the page counts only when it helps someone decide, walk, or recover from error.\n\nLinguistic landscape research studies language displayed in public space, including commercial signs and place names [4]. A fair poster belongs to that landscape even when it is printed on cheap paper. It competes with shop signs, bus stop notices, church announcements, and hand-painted price boards. Its authority comes partly from placement: the bakery window, the school fence, and the health post door each lend a different trust. The old announcement in this scenario gained credibility from being read aloud and remembered. The current poster gains credibility from the municipal logo and the printed map. Version C must combine both sources of trust. It should sound official enough to settle disputes and local enough to honour memory.\n\nGeosemiotics adds that signs mean through their material placement in the world [5]. A stall number printed on a poster means little until the same number appears on the stall, at the aisle entrance, and in the direction a visitor is walking. Emplacement also affects landmarks. The fig tree is a strong anchor only if visitors can still see it from an entry point. The fountain becomes a weak anchor after the boundary moves, unless the poster explains the new relation. This is why the audit scores entry-route orientation separately from address clarity. A correct address inside a map can still fail at the gate. Readers need to know where counting starts, which end is aisle one, and what they will see first.\n\nLiteracy as social practice prevents a narrow reading of poster competence [6]. A visitor who cannot decode a dense map may still navigate brilliantly by smell, sound, kinship, and routine. Another visitor may read every word and still walk the wrong way because the map is rotated. The audit therefore avoids blaming readers for hesitation. Hesitation is treated as evidence about the text and its placement. If imagined readers pause at the entrance, the poster has left a translation undone. If they choose the wrong aisle, the numbering origin or the landmark anchor is probably unclear. This stance matters in school, where students should learn to revise texts rather than mock the people who struggle with them.\n\nDigital artefacts change, but do not abolish, these literacy practices [7]. A photograph of the current poster can travel through family message groups within minutes. That speed helps, yet it also freezes one version and strips away its date. An old screenshot of version B may circulate after version C has corrected the crosswalk. The poster therefore needs a visible date, a version cue, and wording that survives cropping. The change note should sit beside the map, not in a footer that photographs often cut off. Students can test this by cropping a poster image on a phone. If the aisle numbers remain but the explanation disappears, the digital circulation has recreated the original problem in a faster medium.\n\nMethodological work on school literacy research stresses attention to real practices around texts [8]. For this theoretical article, that lesson becomes a design rule rather than a fieldwork claim. No real fair was observed, and no visitor was counted. Instead, the scenario borrows plausible practices: returning by habit, sending a grandchild with oral directions, photographing a poster, and asking a seller where a neighbour stall went. Those practices define the reader tasks. The audit then asks whether each poster version supports them. This keeps the analysis honest about invention while avoiding a purely formal checklist. A criterion earns its place only if a named practice would fail without it.\n\nText production and genre comprehension require purpose, audience, and organisation to be considered together [9]. In the fair poster, organisation is spatial before it is verbal. The eye must move from fair name to day, from day to entry, from entry to aisle, and from aisle to stall. If the crosswalk interrupts that path with a dense paragraph, readers may skip it. Version C therefore places three short translation lines directly under the map title. Each line pairs an old landmark phrase with a new address. The wording stays parallel, so the eye can scan it like a small table. Organisation here is not tidiness for its own sake. It is the order in which a standing reader can act.\n\nOral and written genres at school are learned through situated production and revision [10]. Students can draft a fair poster, simulate a returning visitor, discover the renumbering trap, and revise the sheet. The simulation gives revision a consequence that grammar exercises rarely provide. A missing crosswalk sends the imagined visitor down the wrong aisle. A rotated map sends every visitor to the mirrored end. A missing date keeps an old screenshot alive. Each failure points to a specific textual repair. Assessment can then reward the reasoning behind the repair. That reasoning is Portuguese language learning in a strong sense, because students must explain how wording, layout, memory, and place interact.\n\nLetramento across genres reminds teachers that school writing enters wider social uses [11]. A poster written in class may be read by a parent at a gate, photographed by an aunt, and quoted by a child giving directions. The text must survive those reuses. Short landmark phrases survive quotation better than long explanations. Numbers survive copying better than vague references to the far end. Version C combines both survival strategies. It gives each key stall cluster a number for copying and a landmark for remembering. It also states what to do when a stall is absent, because absence is where oral directions and printed addresses most often collide. The theoretical background thus yields five audit criteria, each tied to a reader task.\n\nSchool literacy research with adolescents shows announcement and note genres mediating real interaction [12]. That finding supports using the fair poster as a serious classroom object. Adolescents already read announcements that allocate duties, invite participation, and mark belonging. A renumbered fair poster allocates movement and recognition. It can recognise old stallholders by naming their new places, or it can make them disappear behind numbers. Students are well placed to notice that difference, because they often act as translators for older relatives. The audit gives them language for that experience: landmark continuity, address clarity, entry orientation, change explanation, and recovery. Naming the tasks turns everyday translation work into analysable language knowledge."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented materials [8]. No real fair, poster, stallholder, visitor, street, or municipal office was used. The old announcement, the current poster, the improved poster, the scores, and the reader counts were constructed for teaching. Every number in this article can be checked from the tables and equations. This declaration matters because the scenario feels familiar. Familiarity is the point of the exercise, but it must not borrow authority from invented fieldwork. Readers should treat the results as a demonstration of an instrument. A class or neighbourhood association can later apply the same instrument to a real poster, with permission, photographs, and counts gathered openly.\n\nThe invented fair has forty-eight stalls on a longer block after one street closes. Six aisles replace the old church square rows. Thirty-one stalls keep the same family and product in a recognisable cluster. Nine stalls move to a different aisle because of shade, water access, or inspection spacing. Eight stalls are new. Those figures sum to forty-eight, and the continuity share is thirty-one divided by forty-eight, about sixty-five percent. The scenario therefore contains real continuity and real disruption at the same time. A poster that celebrates only novelty would misdescribe the fair. A poster that promises that nothing changed would also misdescribe it. Version C must say both things briefly.\n\nVersion A is the landmark announcement in the old style. It invites neighbours to the Saturday fair, names the church square, and locates sellers by the fountain, the fig tree, the school gate, and the bakery corner. It gives no aisle numbers, no stall numbers, no entry arrow, and no date beyond the weekday. Its warmth is genuine, and its landmark memory is strong. Its weakness appears when a reader must distinguish two cheese stalls near the same tree. Version A also cannot explain the current layout, because it belongs to the old production conditions. It is included as a baseline for memory, not as a candidate for reprinting unchanged.\n\nVersion B is the current numbered poster without a crosswalk. It shows a clean map with six aisles, stall numbers, two entry arrows, opening hours, and a municipal notice about the closed street. It does not mention the fountain, the fig tree, or where familiar clusters went. Counting begins at the avenue end, but the poster never says so in words. A first-time visitor with good map skills can use version B reasonably well. A returning visitor must silently convert old directions into new numbers. A visitor sent by a relative faces the hardest task, because the oral instruction and the printed instruction use different addressing languages with no bridge between them.\n\nVersion C keeps the numbered map and adds four repairs. First, three crosswalk lines pair old landmark phrases with new aisle ranges. Second, two surviving landmarks, the bakery corner and the school gate, are drawn on the map and named at the entries. Third, a dated change note states that aisles were renumbered this month because of roadworks. Fourth, a recovery line tells readers where to ask if a stall moved or is absent, naming the information point at aisle one. Version C is not longer by much. Its extra wording is short, parallel, and placed beside the map. The audit tests whether those few lines carry disproportionate practical value.\n\nFive criteria score each version from zero to twenty points. Landmark continuity asks whether familiar place references survive and remain truthful. Address clarity asks whether aisle and stall numbers form a complete, copyable address. Entry-route orientation asks whether readers can tell where counting begins and what they will see first. Change explanation asks whether renumbering is named, dated, and given a reason. Return-visit recovery asks whether the poster helps when a stall moved, is absent, or cannot be found. The maximum total is one hundred points. Anchors are stated before scoring: zero means absent, ten means partly usable with guessing, and twenty means explicit enough for a standing reader to act without asking.\n\nThe invented reader exercise imagines sixty readers per version. Each reader must find the herb stall formerly described as near the fountain. Outcomes are finding it with a stated reason, hesitating before choosing an aisle, or entering the wrong aisle. Counts are invented and must not be quoted as survey results. Their function is arithmetic transparency. Each row sums to sixty, so rates can be compared without hidden denominators. A wrong-aisle detour is set at one hundred forty metres, the invented length of walking one aisle and returning. Expected extra distance is then wrong-aisle count multiplied by one hundred forty. The exercise translates hesitation and error into walking cost, which students can recalculate with local aisle lengths.\n\nThe procedure followed a fixed protocol in four steps. Step one was selection of the catalogue variant and exclusion of any real fair, seller, or visitor from the scenario. Step two was construction of the three poster versions from the same forty-eight stall sample, so that wording remained the only changing source of difference. Step three was analysis of each version against the five criteria, with inclusion of a point only when a standing reader could see the evidence on the sheet. Step four was a compare and review pass over the tables, equations, and reader counts, checking every total against its parts. This protocol keeps the invented data auditable. Another teacher can repeat the method with a different fair, a different sample of stalls, and locally measured aisle lengths, then compare the pattern rather than copying the numbers."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear ordering with an instructive middle. Version A scores thirty-five points, version B scores forty-six, and version C scores eighty-seven. The move from landmark announcement to numbered poster gains only eleven points. That small gain surprises readers who equate modern layout with clarity. Numbers help address clarity and entry orientation, but the loss of landmarks and the silence about change cancel much of the benefit. The move from version B to version C gains forty-one points. Those points come from translation, not from a new map. The same six aisles become usable by returning visitors once old phrases are paired with new addresses. Evidence from the criterion pattern matters more than the totals alone [9].\n\nLandmark continuity separates memory from nostalgia. Version A receives seventeen points because its fountain, fig tree, school gate, and bakery corner phrases match how regulars speak. It loses points because the fountain no longer sits inside the boundary, so one beloved reference has become misleading. Version B receives five points because only the street names survive, and street names are not how the herb stall was remembered. Version C receives eighteen points because it keeps the bakery corner and school gate on the map and explains the fountain relation in the crosswalk. The two missing points reflect a hard truth. Some landmarks cannot be saved by wording alone once the boundary moves. Honest wording must retire them gently.\n\nAddress clarity shows the opposite staircase. Version A receives four points because near the fig tree cannot distinguish neighbouring stalls or be copied into a message. Version B receives sixteen points because aisle and stall numbers are complete and legible. It loses points because the counting origin is only implied by the drawing. Version C receives eighteen points because the crosswalk repeats the new address in words beside the old phrase. A grandchild can now carry both forms: herbs, formerly near the fountain, now aisle three, stall seven. That doubled address survives oral relay and phone copying. It also lets the seller confirm arrival without either party feeling corrected. Precision and memory stop competing.\n\nEntry-route orientation is where map rotation quietly ruins good intentions. Version A receives seven points because regulars know the square, but a newcomer receives no entry guidance. Version B receives twelve points for two entry arrows, yet the arrows do not say which end holds aisle one. A visitor entering from the school gate may count from the wrong end and mirror the whole fair. Version C receives seventeen points because each entry is named by a surviving landmark and the avenue entry is labelled as the counting start. The remaining gap is physical. If the printed poster is taped facing the opposite direction, even version C needs an on-site aisle sign to confirm orientation [5].\n\nChange explanation is the criterion that version B most conspicuously fails. Version A receives two points because it cannot explain a change that had not happened. Version B receives six points because the closed street is mentioned, but renumbering itself is never named. Readers are left to discover that their memory is outdated and may blame themselves. Version C receives eighteen points because it states what changed, why it changed, and from which Saturday the new numbers apply. The date also disciplines screenshots. A photograph without the dated note can be recognised as incomplete. This is production-condition literacy in miniature [1]. The poster tells readers how its own wording came to differ from the wording they remember.\n\nReturn-visit recovery decides whether an error becomes a small detour or an abandoned errand. Version A receives five points because asking around the fountain once worked, but the fountain cluster has dispersed. Version B receives seven points because numbers help staff answer, yet the poster never tells readers where to ask. Version C receives sixteen points because the information point at aisle one is named, and the recovery line covers moved and absent stalls separately. That distinction matters. A moved stall needs a new address. An absent stall needs a substitute suggestion or a return date. One vague instruction to ask for help cannot do both jobs. Recovery wording is therefore part of the address system, not customer service decoration.\n\nThe invented reader exercise mirrors the audit pattern. With version A, twenty-two of sixty imagined readers find the herb stall with a stated reason, twenty-five hesitate, and thirteen enter the wrong aisle. With version B, thirty-one find it confidently, nineteen hesitate, and ten choose wrongly. With version C, fifty find it confidently, eight hesitate, and only two choose wrongly. Each row sums to sixty. The confident rate rises from about thirty-seven percent with version A to about eighty-three percent with version C. Hesitation falls because the crosswalk answers the translation question before walking begins. Wrong choices fall because counting origin and landmark anchors agree with each other.\n\nWalking arithmetic makes the cost of silence visible. At one hundred forty metres per wrong-aisle detour, version A produces one thousand eight hundred twenty extra metres across sixty readers. Version B produces one thousand four hundred extra metres. Version C produces two hundred eighty extra metres. The saving from version B to version C is one thousand one hundred twenty metres per sixty readers. Per reader, the expected extra distance falls from about twenty-three metres to under five metres. Those figures are invented, but the mechanism is not exotic. Every untranslated address risks a repeated aisle walk. For an older shopper carrying bags in heat, that repetition is the real price of a poster that omitted three lines.\n\nContinuity arithmetic should appear in classroom discussion beside the walking cost. Thirty-one of forty-eight stalls keep family and product in a recognisable cluster, about sixty-five percent. Nine stalls moved aisle, and eight are new. A poster that says the fair is all new would insult the thirty-one continuing families. A poster that says nothing changed would strand visitors looking for the nine moved stalls. Version C wording can hold both truths in one sentence: most familiar stalls remain, some moved, and the crosswalk shows where. That sentence performs recognition as well as direction. It tells stallholders that the organisers remember who they are. Genre as social action is visible in that recognition [2].\n\nPrivacy and dignity require care when naming stalls in a crosswalk. The poster should name product clusters and stall numbers, not rank families by popularity or expose why a stall moved. A move caused by debt, illness, or dispute must never be explained on a public sheet. The crosswalk can say herbs moved to aisle three without saying whose herbs or why. New stalls should be welcomed without implying that absent families failed. Absence wording should stay neutral, such as not present this Saturday. Students should discuss this boundary explicitly. Public text can guide movement without auditing private lives. That restraint is part of ethical genre production, especially in a neighbourhood where everyone knows everyone.\n\nDigital circulation can strengthen version C if the date travels with the image. A photograph that includes the map, the crosswalk, and the dated note is a portable address system. A cropped photograph that keeps only numbers recreates version B on every phone. Organisers can reduce cropping risk by placing the date inside the map border and repeating the counting start at both entries. Students can test survival by shrinking the poster to phone width. If the crosswalk lines become unreadable, the poster needs larger type or fewer competing announcements. Literacy with digital artefacts includes designing for the copy, not only for the original sheet [7]. The copy is often the text that actually reaches the visitor.\n\nAlternative explanations deserve consideration before the framework is adopted. A very small fair may need no numbers at all, because every stall is visible from the entrance. A fair inside a hall may rely on fixed doors rather than street landmarks. A community with strong oral networks may translate addresses faster than any poster. A long-running renumbering may also fade, so the crosswalk can shrink after some months and finally disappear. The audit does not demand permanent translation tables. It demands translation while two addressing systems coexist in readers' memories. Teachers should ask students when the crosswalk may retire. That question teaches historical circulation better than any definition, because the text must change as its audience changes.\n\nThe classroom sequence that follows is straightforward to run. Students first read version A and give oral directions to the herb stall. They then receive version B and discover that their directions no longer match the map. Next they draft crosswalk lines and test them on a partner playing a returning visitor. Hesitation and wrong turns in the simulation point to specific repairs. Finally, students produce version C with date, entries, and recovery line. Assessment can reward the explanation of each repair. That explanation is the Portuguese language learning, not merely the final tidy poster. Production conditions, genre action, and audience memory become observable in student decisions [10][12].\n\nLimitations must stay attached to the findings. The fair is invented, the readers are imagined, and the walking cost is illustrative. No claim is made that real visitors would hesitate in these exact proportions. The audit scores reflect stated anchors, and another teacher might weight recovery more heavily where many visitors are older. Landmark continuity might matter less in a new suburb with no shared fair history. The framework should therefore be treated as a starting instrument, not a law. Its value lies in forcing explicit discussion of translation between addressing systems. A class can revise the weights and defend the revision with local knowledge. That defence itself is an argumentative and linguistic exercise."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article audited a neighbourhood fair poster at the moment when aisle renumbering breaks returning visitors' mental maps. The objective was to separate landmark continuity from address clarity and to test whether a short old-to-new crosswalk could restore both. The composite method compared a landmark announcement, a numbered poster without translation, and a numbered poster with crosswalk, dated change note, named entries, and recovery line. The results were thirty-five, forty-six, and eighty-seven points respectively. The invented reader exercise showed the same ordering in confident finding, hesitation, wrong-aisle choices, and expected extra walking distance.\n\nThe central conclusion is that numbers should be anchored, not substituted, during any address transition. A fair that taught visitors to find stalls by the fountain and the fig tree owes those visitors a translation when it renumbers aisles. Three parallel lines, two surviving landmarks, a counting-start label, and a recovery instruction carried most of the gain. None of those repairs requires expensive design. All of them require respecting audience memory as part of the text's production conditions [1][6]. Silence about change is also a wording choice, and its cost is paid in hesitation, detours, and quiet self-blame by loyal visitors.\n\nFor Portuguese language teaching, the fair poster offers a compact and humane object of study. Students can analyse genre, linguistic landscape, geosemiotic placement, digital copying, and ethical restraint on one sheet of paper. They can simulate readers, count outcomes honestly as simulation, revise wording, and defend each repair. That sequence joins reading, writing, speaking, and number work without inventing data about real neighbours. It also honours the translation labour adolescents already perform for their families. Naming that labour as language knowledge may be the most durable contribution of the audit.\n\nFuture classroom work can apply the instrument to a real poster with permission and open counting. Students should photograph the sheet, record its placement, note the date, and ask consent before quoting any seller or visitor. They should also revisit the poster after some months to judge whether the crosswalk can shrink. A text that once needed translation may later need only numbers, and recognising that moment is historical reading. Until then, the safest poster is the one that remembers with its readers. Same fair, new aisle numbers, and a visible bridge between the two: that is continuity a visitor can walk on.\n\nA final practical recommendation concerns timing. The crosswalk should appear on the first poster that uses the new numbers, not after complaints accumulate at the entrance. Early translation prevents the old and new systems from hardening into rival camps, one spoken by regulars and one printed by organisers. It also protects new stallholders, who should not be blamed for confusion created by renumbering. After several Saturdays, organisers can shorten the crosswalk to the clusters that still generate questions. After a season, they can retire it and keep only the surviving landmarks. That staged retirement respects both memory and change. It treats the poster as a living public text whose wording follows its audience through time, which is exactly the historical circulation that Portuguese language students are asked to analyse [3][11]. Readers who can translate between landmark memory and numbered addresses carry that skill to bus stops, clinics, schools, and every other public text that changes its signs."
+    }
+  ],
+  "slug": "neighbourhood-fair-poster-stall-map-aisle-renumbering-landmark-continuity-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented neighbourhood fair poster versions after aisle renumbering.",
+      "rows": [
+        [
+          "Criterion",
+          "A landmark announcement",
+          "B numbered poster",
+          "C poster with crosswalk"
+        ],
+        [
+          "Landmark continuity",
+          "17",
+          "5",
+          "18"
+        ],
+        [
+          "Address clarity",
+          "4",
+          "16",
+          "18"
+        ],
+        [
+          "Entry-route orientation",
+          "7",
+          "12",
+          "17"
+        ],
+        [
+          "Change explanation",
+          "2",
+          "6",
+          "18"
+        ],
+        [
+          "Return-visit recovery",
+          "5",
+          "7",
+          "16"
+        ],
+        [
+          "Total",
+          "35",
+          "46",
+          "87"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined returning visitors per fair poster version.",
+      "rows": [
+        [
+          "Outcome",
+          "A landmark announcement",
+          "B numbered poster",
+          "C poster with crosswalk"
+        ],
+        [
+          "Find stall with a stated reason",
+          "22",
+          "31",
+          "50"
+        ],
+        [
+          "Hesitate before choosing an aisle",
+          "25",
+          "19",
+          "8"
+        ],
+        [
+          "Enter the wrong aisle",
+          "13",
+          "10",
+          "2"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "Same Fair, New Aisle Numbers: Landmark Continuity and the Stall Map in a Neighbourhood Fair Poster"
+}

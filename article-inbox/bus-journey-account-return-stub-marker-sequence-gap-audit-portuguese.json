@@ -1,0 +1,268 @@
+{
+  "abstract": "The objective of this article is to audit the return stub gap in a bus journey account. The gap appears when time and place markers carry the outward trip but abandon the return. A narrator reaches the destination, mentions a ticket stub, and then appears back home. The method compares three invented versions of one declared composite journey. Each version receives scores for sequence, time anchoring, place anchoring, return closure and retelling. An invented reader exercise with sixty imagined readers per version checks the same contrast. Results show a clear staircase across the three versions. The outward-only version scores thirty points from one hundred. Adding loose return markers raises the total to fifty six points. Pairing every return marker with a clock time, a named place and the stub raises it to eighty nine. Findings also show ordered retelling rising from nineteen to fifty one imagined readers. The conclusion is that cohesion in a journey account needs paired anchors, not merely more connectors. Therefore, writers should close the return leg with the same care given to departure. This contribution offers a small audit routine for revising travel narratives in Portuguese classes.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented journey versions, scores, timeline and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the bus journey, ticket stub, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: sequence order + time anchoring + place anchoring + return closure + retelling ease = 100 points maximum",
+    "Version A total: 8 + 6 + 9 + 2 + 5 = 30 points",
+    "Version B total: 12 + 11 + 12 + 10 + 11 = 56 points",
+    "Version C total: 18 + 18 + 17 + 19 + 17 = 89 points",
+    "Anchoring gain over loose markers: 89 - 56 = 33 points",
+    "Ordered retelling in version C: 51 / 60 = 0.85, or 85 percent",
+    "Route minutes: 340 outward + 290 visit + 320 return = 950 minutes"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "bus journey account",
+    "time and place markers",
+    "textual cohesion",
+    "discourse markers",
+    "narrative sequence",
+    "return ticket stub"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:21:13Z",
+  "references": [
+    {
+      "authors": "Halliday, M. A. K.; Hasan, R.",
+      "database": "taylor francis",
+      "source": "Longman",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Cohesion in English",
+      "url": "https://books.google.com/books/about/Cohesion_in_English.html?hl=hu&id=719QAAAAMAAJ",
+      "year": 1976
+    },
+    {
+      "authors": "Labov, W.; Waletzky, J.",
+      "database": "john benjamins",
+      "source": "Journal of Narrative and Life History",
+      "source_site": "https://www.jbe-platform.com/",
+      "title": "Narrative analysis: oral versions of personal experience",
+      "url": "https://doi.org/10.1075/jnlh.7.02nar",
+      "year": 1997
+    },
+    {
+      "authors": "Schiffrin, D.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Discourse Markers",
+      "url": "https://doi.org/10.1017/CBO9780511611841",
+      "year": 1987
+    },
+    {
+      "authors": "Levinson, S. C.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Pragmatics",
+      "url": "https://doi.org/10.1017/CBO9780511813313",
+      "year": 1983
+    },
+    {
+      "authors": "Sousa, M. M. F. de; Oliveira, F. C. C. de",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://www.scielo.br/",
+      "title": "Organizadores temporais e pronomes na construção do texto narrativo",
+      "url": "https://www.scielo.br/j/ld/a/6LWQ67CRWMgHPJqmS6dmrYD/?lang=pt",
+      "year": 2014
+    },
+    {
+      "authors": "Koch, I. V.; Elias, V. M.",
+      "database": "editora contexto",
+      "source": "Editora Contexto",
+      "source_site": "https://www.santoandre.sp.gov.br/",
+      "title": "Ler e compreender: os sentidos do texto",
+      "url": "https://www.santoandre.sp.gov.br/pesquisa/con_detalhe.asp?ID=163283&",
+      "year": 2006
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "parabola editorial",
+      "source": "Parábola Editorial",
+      "source_site": "https://periodicos.unemat.br/",
+      "title": "Produção textual, análise de gêneros e compreensão",
+      "url": "https://periodicos.unemat.br/index.php/recs/article/download/8200/6265",
+      "year": 2008
+    },
+    {
+      "authors": "Fraser, B.",
+      "database": "brill",
+      "source": "International Review of Pragmatics",
+      "source_site": "https://brill.com/",
+      "title": "An account of discourse markers",
+      "url": "https://doi.org/10.1163/187730909X12538045489818",
+      "year": 2009
+    },
+    {
+      "authors": "Barros, C. A.",
+      "database": "semantic scholar",
+      "source": "Working Papers em Linguística",
+      "source_site": "https://pdfs.semanticscholar.org/",
+      "title": "A corpus approach towards narrative analysis of tense and aspect",
+      "url": "https://doi.org/10.5007/1984-8420.2020v21n1p278",
+      "year": 2020
+    },
+    {
+      "authors": "Pita, S. T. de O.",
+      "database": "scielo",
+      "source": "DELTA: Documentação de Estudos em Linguística Teórica e Aplicada",
+      "source_site": "https://www.scielo.br/",
+      "title": "Plano de texto de mensagens de natal na cena política luso-brasileira",
+      "url": "https://doi.org/10.1590/1678-460X202339253754",
+      "year": 2023
+    },
+    {
+      "authors": "Graesser, A. C.; McNamara, D. S.; Louwerse, M. M.; Cai, Z.",
+      "database": "springer",
+      "source": "Behavior Research Methods, Instruments, & Computers",
+      "source_site": "https://link.springer.com/",
+      "title": "Coh-Metrix: Analysis of text on cohesion and language",
+      "url": "https://doi.org/10.3758/BF03195564",
+      "year": 2004
+    },
+    {
+      "authors": "Filho, A. H.; Nau, J.; do Prado, H. A.; Ferneda, E.",
+      "database": "journal of universal computer science",
+      "source": "Journal of Universal Computer Science",
+      "source_site": "https://lib.jucs.org/",
+      "title": "Exploring discourse markers for automated argument mining in student essays",
+      "url": "https://doi.org/10.3897/jucs.143553",
+      "year": 2025
+    },
+    {
+      "authors": "McNamara, D. S.; Graesser, A. C.; McCarthy, P. M.; Cai, Z.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Automated Evaluation of Text and Discourse with Coh-Metrix",
+      "url": "https://doi.org/10.1017/cbo9780511894664",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bus journey account can sound complete while quietly losing half the trip. The narrator leaves before dawn, crosses a bridge, passes a toll and arrives by noon. Then one short sentence places the same narrator back home at night. Nothing announces the return departure, the road back or the second arrival. The reader feels a small jolt, even when every sentence is grammatical. That jolt is the problem examined in this article. It is not a spelling problem or a vocabulary problem. It is a cohesion problem created by an unfinished sequence. The return ticket stub remains in a pocket, but the text never uses it. A physical object promises a return that the markers never deliver [1].\n\nThe scene is ordinary enough to hide the flaw. Students often write travel accounts from memory, in the order memories return. The outward road feels vivid because anticipation sharpens every landmark. The return road feels dull because the traveller is tired and the places repeat. So the outward leg receives bridges, cafés, rivers and clock times. The return leg receives a tired summary and a final doorstep. Yet a reader who never made the trip cannot fill that silence safely. Did the narrator return the same day or the next morning? Was the stub checked, lost, exchanged or simply forgotten? Each unanswered question weakens trust in the whole account [2].\n\nThis article asks three questions about that weakness. First, which markers actually carry a reader through a journey sequence? Second, why does a missing return leg disturb coherence more than a missing detail? Third, what revision routine can close the gap without flattening the narrative voice? The questions matter because journey accounts appear in school writing, family messages and local chronicles. They also appear in oral retelling, where listeners interrupt when sequence breaks. A written account has no listener to ask for the missing road. The text itself must therefore supply the bridges between episodes. Time markers and place markers are those bridges, when they are paired well [1].\n\nThe central claim is simple, but it has a sharp edge. Cohesion in a journey account is not produced by connector quantity alone. A text can repeat then, later and afterwards many times and still confuse. What readers need is a recoverable chain of anchored positions. Each new episode should answer where the narrator is and when. It should also show how that position follows the previous one. The return leg tests this chain because places repeat in reverse order. A bridge crossed twice needs two different temporal frames. Without those frames, the second crossing collapses into the first [3].\n\nThe ticket stub gives this audit a concrete anchor. A stub is small, dated and tied to one seat, one route and one departure. In the invented account, the stub first appears at the outward boarding. It reappears in a pocket during the afternoon visit. In the weakest version, it never reappears again. In the strongest version, a conductor checks it before the return departure. That small check tells the reader that the return has truly begun. Objects can therefore do cohesive work when the text reactivates them. The stub is not decoration; it is a sequence witness [4].\n\nThe contribution of this article is a return-leg audit for journey narratives. The audit is novel in treating the return stub as a cohesion checkpoint. It extends familiar work on connectors toward paired time and place anchoring. It also gives teachers a revision routine that students can apply quickly. The routine asks writers to list every episode in order. Then writers mark the clock, the place and the object carried forward. Any episode lacking two of those supports receives a repair sentence. The repair stays short, so narrative rhythm survives the correction [5].\n\nA declared composite scenario keeps the argument honest and checkable. No real traveller, school, bus company or ticket was studied here. The journey, the three versions, the scores and the reader counts are invented. They were built so that every number can be verified from stated anchors. This design cannot prove how real readers behave in general. It can show, with unusual clarity, what changes when markers change. That clarity suits a theoretical article about textual cohesion. The invented materials act like a diagram, not like field evidence [6].\n\nThe stakes extend beyond one imaginary bus ride. Readers judge credibility through sequence long before they judge style. A missing return makes them doubt dates, motives and even the visit itself. By contrast, a closed return lets evaluation land with full force. The narrator can say the trip was worth it, and the reader believes the cost. That final judgement needs the whole road behind it. The sections that follow build the theory, state the method and test the versions. They end with a practical rule for writers and teachers [2].\n\nA classroom example makes the gap easier to see. A student writes three lively paragraphs about leaving home and arriving. The visit receives one paragraph of food, relatives and photographs. Then the final line announces sleep in the student's own bed. The teacher praises the vocabulary, yet asks how the student returned. That question is not pedantry about buses or tickets. It reveals that the reader's route map has a blank half. Revision can begin exactly at that blank, with one anchored sentence. The sentence need not be beautiful; it must be placed [5].\n\nPortuguese journey accounts offer rich marker resources for this repair. Expressions equivalent to at dawn, after the bridge and before nightfall do heavy work. Place phrases equivalent to at the platform and past the toll do the same. Verb forms can separate completed travel from background description. Pronouns can keep the narrator, the driver and the conductor distinct. The problem is rarely a lack of linguistic resources. The problem is distribution, because resources cluster on the outward leg. An audit redistributes attention toward the neglected return [5]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cohesion begins where interpretation depends on another part of the text. Halliday and Hasan treated reference, substitution, ellipsis, conjunction and lexical ties as such dependencies. A pronoun points backward, a repeated noun holds a topic, and a conjunction names a relation. In a journey account, those ties carry a moving body through space. The word there means little until a place has been anchored. The word later means little until a clock or event has been fixed. Markers therefore work as instructions for building a mental route. When the instruction lacks an anchor, the reader must guess [1].\n\nNarrative structure adds a second demand beyond local ties. Labov and Waletzky described orientation, complicating action, evaluation, resolution and coda in personal narratives. Orientation tells who travelled, where and when. Complicating action moves the traveller through events that matter. Resolution closes the disturbance that made the story worth telling. A journey account without a return has orientation and complication, but weak resolution. The narrator is simply home, as if distance had dissolved. That missing resolution explains why the ending feels abrupt [2].\n\nDiscourse markers operate on several planes at once. Schiffrin showed that small items can bracket units and connect ideas, actions and participation. A marker such as then can order events, resume a topic or invite agreement. In travel writing, then often does all three jobs silently. That silence becomes risky when the route reverses direction. Then after the bridge could mean outward morning or return evening. The marker needs a paired anchor to choose between those readings. Pairing is the theoretical heart of the present audit [3].\n\nDeixis explains why anchors must reset when direction changes. Levinson placed time deixis and place deixis inside the wider study of pragmatics. Words such as here, there, now and later depend on a speaking position. In a journey account, that position moves with the narrator. Here can mean the home platform at dawn and the destination square at noon. Later can mean twenty minutes or two days, depending on the frame. A careful writer resets the deictic centre at each major turn. The return departure is the largest turn in the whole account [4].\n\nResearch on temporal organizers in school narrative supports this view. Sousa and Oliveira analysed temporal adverbs, subordinating conjunctions and pronouns in student folk tales. They found that such categories help construct narrative when teaching makes them visible. The journey account needs the same visibility, but with a spatial partner. A temporal organizer without a place can float above the route. A place name without a time can repeat without advancing. Together, they form a coordinate that readers can store. The audit therefore scores time anchoring and place anchoring separately [5].\n\nText linguistics in Brazil has long treated reading as active sense construction. Koch and Elias argue that readers mobilize strategies to fill gaps and build meaning. That generosity is real, but it has limits and costs. A reader can infer a return trip from a final doorstep. The inference, however, consumes attention that evaluation should receive. It also creates rival versions that the writer never chose. Good cohesion does not eliminate inference; it directs inference toward intended meanings. The return stub directs inference because it belongs to one dated departure [6].\n\nGenre knowledge shapes what readers expect from a journey account. Marcuschi treats textual genres as socially recognizable forms of communication. A travel account promises departure, displacement, encounter and some form of closure. Readers bring that promise to the first sentence. When closure arrives without displacement, the genre contract feels broken. The break is subtle because no rule of grammar has failed. Still, the reader senses that a promised stage was skipped. Revision should therefore check genre stages, not only sentence links [7].\n\nFraser classified temporal discourse markers among the signals that relate discourse segments. Such markers can order events, mark simultaneity or close a sequence. Their value depends on the segments they connect. A closing marker attached to an unbuilt return segment cannot close much. Finally back home sounds conclusive, but the conclusion is unearned. The marker performs closure while the route remains open. This mismatch between signal and structure is easy to teach. Students can underline every closing marker and ask what it closes [8].\n\nTense and aspect also mark narrative foreground and background. Barros studied tense and aspect in spontaneous Brazilian Portuguese narratives. Complication tends toward completed past forms, while orientation and evaluation use other forms. A return leg written only in summary often loses that foreground texture. The narrator was home, the bag was heavy, the day was over. No completed action carries the body across the road back. One checked stub, one boarding verb and one arrival verb restore foreground. Sequence becomes visible again through verb choice [9].\n\nTextual organization studies show how organizers segment and connect larger blocks. Pita analysed textual plans, organizers, markers and reference chains in political messages. The same machinery appears, at smaller scale, in a student travel account. Organizers open blocks, markers articulate them and chains keep referents alive. The stub belongs to a reference chain that must not die early. If the chain ends at the destination, the return block opens orphaned. Reactivating the chain at boarding reconnects the blocks. Cohesion is thus architectural, not merely local [10].\n\nReference chains deserve separate attention from single connectors. A chain survives when each mention can be linked to an earlier mention. The stub, the seat, the platform and the bridge all form chains. Outward chains usually receive several links, because the writer is attentive. Return chains often receive one weak link or none. Readers then treat repeated places as new places, or as the same moment. Both errors disturb sequence, although in opposite directions. Anchored repetition solves both by naming place and time together [1].\n\nCoherence is broader than cohesion, and the distinction matters here. A text may be cohesive sentence by sentence, yet incoherent as a route. Version A illustrates that split with unusual clarity. Its outward sentences link smoothly, and its final sentence sounds conclusive. Still, the global route cannot be reconstructed without invention. Coherence asks whether the whole makes sense as one journey. Cohesion asks whether local ties point to recoverable antecedents. The return gap fails the first test while passing parts of the second [6].\n\nEvaluation also depends on completed displacement. A narrator who says the trip changed everything asks for reader trust. That trust grows when costs, hours and roads have been shown. The return leg often carries the reflective mood of the account. Evening light, tired passengers and familiar streets invite judgement. Cutting the return therefore cuts the natural home of evaluation. What remains is a verdict without the journey that earned it. Restoring the return restores the place where meaning settles [2]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented materials. No real journey, ticket, classroom or reader sample was used. One imaginary route was written in three versions for comparison. The route runs from a home town to a neighbouring town and back. Outward departure is fixed at five forty in the morning. Arrival at the destination is fixed at eleven twenty. The visit lasts until the return departure at four ten. Final arrival home is fixed at nine thirty at night [11].\n\nVersion A tells the outward leg in detail and skips the return. It names the platform, the bridge, the toll and the destination square. It mentions the ticket stub during boarding and again at lunch. Then it jumps from the afternoon visit to the home doorstep. No return departure, conductor, road or arrival time appears. Version A therefore tests whether vivid outward cohesion can carry an absent return. The prediction is that it cannot, despite its local fluency. Its closing sentence must perform work that no marker supports [12].\n\nVersion B adds return markers, but leaves them loose and unordered. It says later, then there, afterwards and finally back home. The stub appears once more, but nobody checks it. Places repeat without clock times, so the bridge could be either crossing. The return departure has no hour, and the final arrival has no hour. Version B tests the common belief that more connectors mean more cohesion. The prediction is partial improvement with persistent confusion. Marker quantity rises, while anchor quality stays weak [3].\n\nVersion C pairs every major return marker with time, place and object. The narrator reaches the destination platform at four ten. A conductor checks the return stub before boarding. The bus crosses the same bridge at six twenty in the evening. It passes the toll at seven fifty, now lit by lamps. Arrival home occurs at nine thirty, with the stub folded inside a notebook. Version C tests paired anchoring rather than decorative detail. Each return episode receives a coordinate and a carried object. The sequence can be retold without inventing a leg [13].\n\nFive criteria score each version, with twenty points available per criterion. Sequence order asks whether episodes follow a recoverable chronological chain. Time anchoring asks whether major turns carry clock times or clear durations. Place anchoring asks whether episodes name places in route order. Return closure asks whether departure, road back and arrival are all present. Retelling ease asks whether a reader could repeat the route without invention. The five criteria sum to one hundred points at most. Anchors for low, middle and high scores were fixed before scoring [11].\n\nAn invented reader exercise complements the criterion scores. Sixty imagined readers are assigned to each version, giving one hundred eighty in total. Each imagined reader either retells the route in order, hesitates, or invents a missing leg. These counts are teaching numbers, not survey results. They translate the scoring contrast into a classroom-friendly picture. Their value lies in arithmetic transparency, not empirical authority. Every row sums to sixty, so readers can check the table quickly. The exercise also prevents scores from floating without consequences [12].\n\nSelection and exclusion rules were fixed to keep the comparison fair. All three versions keep the same narrator, route, visit and final judgement. Only marker pairing and return-leg completeness change across versions. Weather, dialogue and scenery stay nearly constant, so they cannot explain the contrast. Sentences remain short, because readability is not the variable under study. Portuguese examples are discussed through English glosses, keeping the article in English. The analysis compares versions, then checks the arithmetic, then draws the rule. This protocol can be repeated with any invented route [6].\n\nThe limits of the design deserve explicit statement. Invented scores cannot measure real comprehension or real teaching effects. A single route cannot represent every journey genre or culture. Some narratives deliberately omit a return for artistic reasons. Ellipsis can create longing, shock or dreamlike suspension when signalled well. The audit targets accidental gaps in accounts that promise ordinary sequence. Within that scope, the comparison is exact and replicable. Outside that scope, writers should judge the omission as a chosen effect [7].\n\nScoring anchors were written in plain language before any version was judged. A low score means the reader must invent the missing information. A middle score means the information exists, but remains ambiguous. A high score means the information is explicit and ordered. These anchors keep the five criteria from drifting during scoring. They also let another teacher repeat the audit with a different route. Exact scores may vary, but the staircase should remain visible. That repeatability is the methodological claim, not numerical precision [11].\n\nThe three versions were kept close in length and scenery. Version C is slightly longer, because anchored return episodes need words. That extra length is part of the treatment, not a hidden advantage. The audit asks what those extra words buy for the reader. If they bought only decoration, scores would rise slowly. Instead, they buy sequence, closure and retelling ease together. A fair critic could still ask for a length-matched control. Such a control would add scenery to Version A without adding return anchors [13]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep staircase across the three versions. Version A totals thirty points from a possible one hundred. Version B totals fifty six points on the same scale. Version C totals eighty nine points, near the ceiling. The first gain, twenty six points, comes from adding loose return markers. The second gain, thirty three points, comes from pairing those markers with anchors. This ordering matters for teaching. Repairing anchor quality beats merely increasing connector quantity [11].\n\nSequence order explains much of the staircase. Version A earns eight points because the return episodes are absent. Its outward chain is clear, but the whole route is broken. Version B earns twelve points because return episodes exist in a foggy order. Readers know a return happened, yet cannot sort bridge and toll confidently. Version C earns eighteen points because each episode follows the previous coordinate. The chain can be drawn as a line with no missing segment. Drawing the line is itself a useful classroom test [2].\n\nTime anchoring separates loose markers from usable coordinates. Version A earns six points, all from the outward morning. Its final night has no hour, so duration cannot be reconstructed. Version B earns eleven points through later, afterwards and finally. Those words order vaguely, but they do not measure the day. Version C earns eighteen points through four ten, six twenty, seven fifty and nine thirty. The return leg lasts three hundred twenty minutes by those anchors. Readers can feel the evening length instead of guessing it [5].\n\nPlace anchoring shows why repeated landmarks need new frames. Version A earns nine points for platform, bridge, toll and square. Those places belong only to the outward direction. Version B earns twelve points because the same names return without direction. The bridge becomes ambiguous, since both crossings share one name. Version C earns seventeen points by attaching evening times to repeated places. The bridge at six twenty cannot be confused with the morning bridge. Repetition then becomes recognition, not confusion [4].\n\nReturn closure is the criterion where Version A collapses. It earns two points, only for the final doorstep sentence. No departure, checking, road back or arrival is narrated. Version B earns ten points because a return is at least asserted. Assertion, however, is weaker than enactment through episodes. Version C earns nineteen points because the stub is checked and the arrival is timed. The object chain and the route chain close together. That double closure produces the feeling of a completed trip [10].\n\nRetelling ease translates cohesion into a reader task. Version A earns five points, since retellers must invent the return. Version B earns eleven points, since retellers hesitate over order. Version C earns seventeen points, since retellers can follow coordinates. The invented reader exercise mirrors this pattern exactly. Ordered retelling rises from nineteen to thirty five to fifty one imagined readers. Hesitation falls from twenty six to seventeen to seven. Invented missing legs fall from fifteen to eight to two [12].\n\nThe proportions sharpen the contrast without exaggerating it. Fifty one ordered retellings from sixty imagined readers equal eighty five percent. Nineteen from sixty equal about thirty two percent. The difference is thirty two imagined readers, or about fifty three percentage points. These are invented counts, so the percentages describe the diagram only. Still, the diagram shows where revision effort should go. A writer gains more from anchoring the return than from polishing scenery. The cheapest repair is also the most structural one [13].\n\nThe timeline arithmetic confirms that the route is internally consistent. The outward leg runs from five forty to eleven twenty, or three hundred forty minutes. The visit runs from eleven twenty to four ten, or two hundred ninety minutes. The return leg runs from four ten to nine thirty, or three hundred twenty minutes. The three blocks sum to nine hundred fifty minutes. Travel alone sums to six hundred sixty minutes. Version A narrates only the first three hundred forty travel minutes. It silently drops three hundred twenty minutes, almost half the travel [9].\n\nThat dropped half explains the reader jolt better than style talk does. A missing adjective rarely breaks trust in a narrator. A missing three hundred twenty minutes breaks the contract of sequence. Readers may not calculate the minutes, but they feel the proportion. The outward road took pages, while the return took a clause. Proportion itself becomes a cohesion signal. When proportion collapses without warning, readers search for a reason. If no artistic reason appears, they blame the telling [8].\n\nThe stub deserves attention as more than a prop. In Version A, the stub chain dies at lunch, before the return begins. In Version B, the stub reappears but performs no action. In Version C, a conductor checks it, and the narrator folds it into a notebook. Those two actions open and close the return block. The object therefore marks both boarding and memory after arrival. Teachers can ask students to track one carried object across episodes. A dead object chain often reveals a dead sequence chain [1].\n\nCounterexamples keep the rule from becoming mechanical. A poem may omit the return to keep the traveller suspended. A memoir may cut the road back because grief erased it. A joke may jump home because the punchline needs speed. In each case, the omission is signalled by genre, tone or framing. The audit condemns only the accidental gap in an ordinary account. Writers may break sequence, but they should know they are breaking it. Conscious ellipsis differs from forgotten displacement [7].\n\nThe practical routine follows directly from the evidence. First, list the episodes in the order the reader meets them. Second, write the clock and place beside every episode. Third, track one carried object, such as the return stub. Fourth, draw the route line and mark any missing segment. Fifth, add one short repair sentence for each missing segment. The repair should name departure, place and time together. Finally, retell the route aloud without looking at the text. Hesitation during retelling locates the remaining gap [6].\n\nA length-matched control clarifies the mechanism further. Imagine Version A gaining sunset colours, snack details and platform noise. Its outward leg would grow richer, but the return would stay absent. Sequence order and return closure would barely move. Retelling would still require inventing three hundred twenty minutes. This thought experiment separates vividness from cohesion. Vividness decorates episodes that already exist in the text. Anchoring creates the episodes that the route requires. Teachers should praise vividness, but repair anchoring first [12].\n\nThe middle version warns against a common revision habit. Students told to add connectors often sprinkle then and later everywhere. The text sounds smoother, yet the route remains foggy. Version B gains twenty six points, so the habit is not useless. Still, it leaves thirty three points available through anchoring. Those points hide in clock times, named places and checked objects. Revision advice should therefore name the missing coordinate, not just demand links. Specific advice produces specific repairs [8].\n\nThe stub also protects against a subtle pronoun problem. On the return, he could mean the driver, the conductor or a relative. She could mean the narrator, a sister or the woman at the café. A checked stub introduces the conductor through an action, not a pronoun. After that introduction, later pronouns have a stable antecedent. Object actions thus support reference chains for people as well. Small concrete scenes solve several cohesion problems at once. That economy makes the repair attractive for school writing [3].\n\nDigital messages show the same gap in miniature. A traveller sends a photograph from the destination square at noon. Hours later, another message says home at last, with a moon symbol. Friends reply with relief, because they know the traveller personally. Strangers reading a public chronicle lack that shared background. They need the departure hour and the road back. Genre and audience therefore change how much anchoring is required. The audit applies most strongly when readers cannot ask questions [7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion restates the audit in one chain. The objective was to examine the return stub gap in a bus journey account. The method compared three invented versions of one composite journey. Results show thirty, fifty six and eighty nine points across those versions. Findings show ordered retelling rising to fifty one imagined readers. Time and place markers therefore need pairing, not mere multiplication. The return leg must receive departure, road and arrival anchors. A checked stub can close the object chain and the route chain together [10].\n\nFor writers, the rule is short enough to remember. Never let the outward road carry the whole journey. Give the return its own clock, its own places and its own boarding action. Repeat landmarks with new temporal frames, so recognition replaces confusion. Let a carried object witness the turn toward home. Then the final judgement rests on a completed route. The reader arrives with the narrator, instead of teleporting beside the narrator. That shared arrival is the quiet reward of cohesion [3].\n\nFor teachers, the audit offers a fast revision routine. Students list episodes, mark coordinates, track the stub and draw the route. Missing segments become visible before style correction begins. Repair sentences stay short, so voice and rhythm survive. The routine contributes a concrete check for narrative progression in Portuguese classes. It also extends connector teaching toward paired anchoring and closure. Future classroom work could test the routine with real student texts. Until then, the invented staircase remains a clear theoretical diagram [5].\n\nThe return stub gap is small, concrete and repairable. It appears when time and place markers abandon the second half of a journey. The audit compared outward-only, loose-marker and paired-anchor versions of one route. Scores rose from thirty to fifty six to eighty nine points. Ordered retelling rose from nineteen to fifty one imagined readers. Those invented numbers diagram a real textual mechanism. Paired anchors close sequence, closure and retelling together. Writers should therefore audit the return before polishing the departure [11].\n\nA final image can carry the rule into memory. The outward ticket opens the road, but the return stub closes it. A journey account should show both pieces of paper. Between them lie bridges, tolls, platforms and hours that readers can follow. When those coordinates are present, evaluation feels earned. When they are absent, even fluent sentences leave a blank half. Close the return, and the whole journey becomes one route. That is the contribution this audit offers to Portuguese narrative teaching [5].\n\nThe method behind this conclusion should not be overstated. Three invented versions cannot settle how every reader processes every journey. They can isolate one mechanism with unusual clarity. When markers lack anchors, readers invent or hesitate. When markers carry clock, place and object, readers retell in order. That contrast held across sequence, time anchoring, place anchoring and closure. It also held in the invented reader exercise. A theoretical diagram earns its keep by making such contrasts inspectable [13].\n\nSeveral limits remain open for later work. Real student texts may mix return gaps with tense shifts and pronoun ambiguity. Oral accounts may repair gaps through gesture, intonation and listener questions. Regional routes may carry landmarks that local readers know without naming. Each variation changes how much explicit anchoring a text needs. The audit should therefore be used as a diagnostic, not as a law. Diagnosis asks where the route breaks for a specified reader. Repair then matches the audience, genre and purpose [7].\n\nThe contribution can be stated without exaggeration. This article names the return stub gap and gives it a checkable audit. It shows why connector quantity alone cannot close a journey account. It separates loose markers from paired time and place anchors. It treats a carried object as a sequence witness, not as decoration. Those moves extend cohesion teaching toward route architecture. They also respect narrative voice, because repairs stay short and concrete. A single anchored sentence can rescue half a journey [1].\n\nFor the next writer facing a blank return, the advice is practical. Find the moment where the narrator leaves the destination. Name the platform, the hour and the person who checks the stub. Cross the familiar bridge again under a new temporal frame. Pass the toll, enter the home town and arrive at a stated hour. Fold the stub into a notebook, a pocket or a drawer. Then write the final judgement about the trip. The reader will believe it, because the road is complete [10]."
+    }
+  ],
+  "slug": "bus-journey-account-return-stub-marker-sequence-gap-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented bus journey account versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A outward only",
+          "B loose return markers",
+          "C paired anchors"
+        ],
+        [
+          "Sequence order",
+          "8",
+          "12",
+          "18"
+        ],
+        [
+          "Time anchoring",
+          "6",
+          "11",
+          "18"
+        ],
+        [
+          "Place anchoring",
+          "9",
+          "12",
+          "17"
+        ],
+        [
+          "Return closure",
+          "2",
+          "10",
+          "19"
+        ],
+        [
+          "Retelling ease",
+          "5",
+          "11",
+          "17"
+        ],
+        [
+          "Total",
+          "30",
+          "56",
+          "89"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per bus journey account version.",
+      "rows": [
+        [
+          "Outcome",
+          "A outward only",
+          "B loose return markers",
+          "C paired anchors"
+        ],
+        [
+          "Retell route in order",
+          "19",
+          "35",
+          "51"
+        ],
+        [
+          "Hesitate before deciding",
+          "26",
+          "17",
+          "7"
+        ],
+        [
+          "Invent a missing leg",
+          "15",
+          "8",
+          "2"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "The Return Stub Gap: Time and Place Markers in a Bus Journey Account"
+}

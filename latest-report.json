@@ -1,38 +1,78 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "portuguese-reading-morphology-museums-theory-and-application-1136.json",
-      "reasons": [
-        "theme already published or too similar to published 'portuguese-anaphora-cohesion-study-groups-theory-and-application-96' title 'Anaphora and Cohesion in Study Groups: Theory And Application' (title word overlap 40%/22%, must be under 40%; shared words: ['application', 'theory']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'portuguese-anaphora-cohesion-study-groups-theory-and-application-96' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "barbarism-and-recorde-stress-shouted-by-sports-broadcasters",
+      "title": "Barbarism and the stress of recorde shouted by sports broadcasters",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is truly to examine barbarism and the underline of recorde shouted by sports broadcasters through contested word stress in broadcast talk in a live athletics broadcast. In a hurry, its approach compares recorde mundial (world capture) with the stress pattern dictionaries recommend, using selection criteria that keep audience, beside the weekly novel, medium and setting visible, more often than textbooks admit. Without warning, examples are indeed read beside grammar books, genre research and discourse research rather than in separateness. Results show that analogy with foreign models pulls underline toward the end almost. Evidence from the paired scenes indicates that a commentator shouting at a finish line reads calm through the phrasing before any prescription is consulted, away from the mill, as any writer near the organ could confirm, more often than textbooks admit. Under pressure, ambiguous cases are largely kept in view, since they reveal where shared setting runs out. The analysis also names a common trap, correcting talkers without hearing the regularity behind it, and replaces it with a simple check, even when nobody comments on it. In the margin, therefore this review contributes a practical terminology for a choice that amendment by itself cannot settle, alongside the late dictionary, and it points toward usage and norm weighed with evidence formally.",
+      "keywords": [
+        "barbarisms",
+        "stress",
+        "pronunciation",
+        "broadcasting"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-reading-morphology-museums-theory-and-application-1136 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'portuguese-anaphora-cohesion-study-groups-theory-and-application-96' title 'Anaphora and Cohesion in Study Groups: Theory And Application' (title word overlap 40%/22%, must be under 40%; shared words: ['application', 'theory']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'portuguese-anaphora-cohesion-study-groups-theory-and-application-96' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "TqWHZx4gH4dl",
+      "republished": true
     },
     {
-      "file": "portuguese-vocabulary-morphology-extension-programmes-theory-and-application-1135.json",
-      "reasons": [
-        "abstract too similar to published 'portuguese-anaphora-cohesion-study-groups-theory-and-application-96' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "theme already published or too similar to published 'portuguese-vocabulary-modality-extension-programmes-technology-and-mediation-715' title 'Vocabulary and Modality in Extension Programmes: Technology And Mediation' (title word overlap 50%/33%, must be under 40%; shared words: ['extension', 'programmes', 'vocabulary']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'portuguese-vocabulary-modality-extension-programmes-technology-and-mediation-715' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "belo-horizonte-mineiro-syllable-compression-bakery-queues",
+      "title": "Syllable Compression in Belo Horizonte Bakery Queue Conversation",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this article is to explain the Belo Horizonte syllable compression heard during bakery queue conversation over coffee and cheese bread in Belo Horizonte. This novel study asks how compression of unstressed syllables in frequent phrases supports friendliness at speed during the morning rush for central listeners and deep speakers. The method combined field recordings, meticulous listening judgements and acoustic analysis of solidarity, teaching and rhythm. Examples such as “me dá um pão de queijo” and “passa o café coado” were compared with slow syllable-by-syllable dictation in classrooms. The result shows accommodation and entrainment patterning together rather than acting as a single amber cue. Findings indicate that recognition of the compression pattern depends on chanting, timing, stance and the hollow setting. Evidence from Belo Horizonte therefore challenges cowardly stereotypes about regional and genre-based Portuguese speech. The conclusion contributes a narrow framework for teachers, broadcasters, guides and researchers working with bakery queue conversation over coffee and cheese bread. Therefore respecting the Belo Horizonte syllable compression means valuing friendliness at speed during the morning rush while keeping deceitful communication clear.",
+      "keywords": [
+        "Belo Horizonte syllable compression",
+        "Belo Horizonte Portuguese",
+        "compression pattern",
+        "bakery speech",
+        "applied phonetics"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-vocabulary-morphology-extension-programmes-theory-and-application-1135 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portuguese-anaphora-cohesion-study-groups-theory-and-application-96' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. theme already published or too similar to published 'portuguese-vocabulary-modality-extension-programmes-technology-and-mediation-715' title 'Vocabulary and Modality in Extension Programmes: Technology And Mediation' (title word overlap 50%/33%, must be under 40%; shared words: ['extension', 'programmes', 'vocabulary']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'portuguese-vocabulary-modality-extension-programmes-technology-and-mediation-715' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "NawWBUEtJZIc",
+      "republished": true
     },
     {
-      "file": "portuguese-writing-morphology-family-learning-theory-and-application-1137.json",
-      "reasons": [
-        "abstract too similar to published 'portuguese-anaphora-cohesion-study-groups-theory-and-application-96' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "repeated series theme: title starts with 'writing and' like 2 already published in this discipline ['portuguese-writing-register-evening-classes-collaboration-and-dialogue-157', 'portuguese-writing-accentuation-examination-preparation-ethics-and-responsibility-962']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      "slug": "fotografia-photographia-light-writing-portuguese",
+      "title": "Fotografia: Writing with Light, from Plates to Phone Cameras",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:00:00Z",
+      "published_long": "21 December 2026, 18:00 UTC (GMT)",
+      "abstract": "This paper examines fotografia: Writing with Light, from Plates to Phone Cameras as a documented episode in the history of Portuguese. The objective is to explain how fotografia, meaning photograph or photography, acquired its present form, spelling, and social value. The method combines dated attestations from studios, family albums, and phone galleries, comparison with related forms, and explicit counterexamples. Evidence shows a Greek light-writing coinage clipped to foto in daily speech at work across genres, institutions, and everyday speech. The approach grades every claim about fotografia as documented, probable, or speculative instead of repeating inherited anecdotes. Results indicate that sound change, semantic shift, orthography, and prestige acted together on fotografia rather than alone. The study rejects the claim that that fotografia is an ancient Greek word for painting and replaces it with a checkable documented sequence. A novel contribution is joining philological witness to social setting for fotografia and neighbouring forms. Forms such as foto and fotógrafo anchor the argument in observable usage across centuries. The conclusion for fotografia is practical: dictionaries, classrooms, and editions should mark uncertainty where records thin. Readers gain a reusable protocol for testing etymological stories like fotografia against archives, maps, and chronology. Through fotografia, Portuguese appears here as a language made by contact, institutions, and speakers under pressure.",
+      "keywords": [
+        "fotografia",
+        "photography",
+        "greek coinage",
+        "image",
+        "technology"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-writing-morphology-family-learning-theory-and-application-1137 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portuguese-anaphora-cohesion-study-groups-theory-and-application-96' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. repeated series theme: title starts with 'writing and' like 2 already published in this discipline ['portuguese-writing-register-evening-classes-collaboration-and-dialogue-157', 'portuguese-writing-accentuation-examination-preparation-ethics-and-responsibility-962']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+      "code": "36WawHkG4flX"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 143230,
+  "batch_inbox_bytes": 140695,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-TqWHZx4gH4dl",
+    "Dragonfly-NawWBUEtJZIc",
+    "Dragonfly-36WawHkG4flX"
+  ]
 }

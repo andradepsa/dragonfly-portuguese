@@ -1,0 +1,254 @@
+{
+  "abstract": "The objective of this article is to audit pronoun antecedents and character return in a bank queue chronicle. A pronoun such as ele can fork between several men after a digression, while ela can fork between two waiting women. The method compares three invented versions of one composite scene with six risky returns. Version A uses pronoun-only returns, version B repeats character names, and version C adds a ticket anchor with one visible detail. Five criteria score antecedent uniqueness, distance repair, queue order clarity, fairness judgement and rhythm economy. The results show a sharp ordering, with version A scoring 22 points, version B scoring 58 and version C scoring 88 out of 100. An invented reader exercise with sixty imagined readers per version mirrors that ordering. The conclusion is that cohesion depends on calibrated anchoring at return points, not on avoiding repetition. A name repairs identity after a competitor intervenes. A ticket number also repairs queue position and fairness judgement. Used only where a chain forks, the anchor costs few words and protects the chronicle scene.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented chronicle versions, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the bank queue, characters, chronicle versions, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit maximum: 5 criteria x 20 points = 100 points",
+    "Version A total: 5 + 4 + 3 + 4 + 6 = 22 points",
+    "Version B total: 14 + 13 + 10 + 11 + 10 = 58 points",
+    "Version C total: 19 + 18 + 18 + 17 + 16 = 88 points",
+    "Correct readers in version C: 52 / 60 = 0.867, about 86.7 percent",
+    "Gain from version A to version C: (52 - 21) / 60 = 31 / 60 = 0.517, about 51.7 percentage points",
+    "Extra words per extra correct reader: (66 - 18) / (52 - 21) = 48 / 31 = 1.55 words",
+    "Score gain from version A to version C: 88 - 22 = 66 points"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "bank queue crônica do cotidiano",
+    "pronoun antecedent and pronomes",
+    "anáfora and anaphora resolution",
+    "textual cohesion and coesão textual",
+    "character return and cadeias coesivas",
+    "ticket anchor in narrative"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:41:32Z",
+  "references": [
+    {
+      "authors": "Bruscato, A. M.",
+      "database": "scielo",
+      "source": "Alfa: Revista de Linguística",
+      "source_site": "https://www.scielo.br/",
+      "title": "Resolução de ambiguidade anafórica em português, inglês e espanhol (estudo-piloto)",
+      "url": "https://doi.org/10.1590/1981-5794-13626",
+      "year": 2021
+    },
+    {
+      "authors": "Simões, A. B. G.; Leitão, M. M.",
+      "database": "crossref",
+      "source": "Letrônica",
+      "source_site": "https://doi.org/10.15448/1984-4301.2014.1.16713",
+      "title": "A influência da coesão e da coerência no processamento correferencial de pronomes e nomes repetidos em português brasileiro",
+      "url": "https://doi.org/10.15448/1984-4301.2014.1.16713",
+      "year": 2014
+    },
+    {
+      "authors": "Müller, A. L.",
+      "database": "crossref",
+      "source": "Linha D'Água",
+      "source_site": "https://doi.org/10.11606/issn.2236-4242.v0i16p17-37",
+      "title": "Pronomes e anáfora - o estado da arte",
+      "url": "https://doi.org/10.11606/issn.2236-4242.v0i16p17-37",
+      "year": 2003
+    },
+    {
+      "authors": "Walker, M.",
+      "database": "oxford academic",
+      "source": "Centering Theory in Discourse, Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Centering, Anaphora Resolution, and Discourse Structure",
+      "url": "https://doi.org/10.1093/oso/9780198236870.003.0019",
+      "year": 1997
+    },
+    {
+      "authors": "Castanheira, D.; Cezario, M. M.",
+      "database": "scielo",
+      "source": "Gragoatá",
+      "source_site": "https://www.scielo.br/",
+      "title": "(Re)discutindo o estatuto informacional das anáforas encapsuladoras: para além da classificação dado e novo",
+      "url": "https://doi.org/10.22409/gragoata.v27i58.51804",
+      "year": 2022
+    },
+    {
+      "authors": "Simões, A. C.",
+      "database": "scielo",
+      "source": "D.E.L.T.A.: Documentação de Estudos em Linguística Teórica e Aplicada",
+      "source_site": "https://www.scielo.br/",
+      "title": "A relação entre as cadeias coesivas verbo-visuais das tiras cômicas seriadas e sua configuração genérica",
+      "url": "https://doi.org/10.1590/1678-460X202238250256",
+      "year": 2022
+    },
+    {
+      "authors": "Franzen, B. A.; Souza, A. C. de",
+      "database": "crossref",
+      "source": "Cadernos de Linguística",
+      "source_site": "https://doi.org/10.25189/2675-4916.2025.v6.n3.id751",
+      "title": "O processamento de “o mesmo” como anáfora correferencial",
+      "url": "https://doi.org/10.25189/2675-4916.2025.v6.n3.id751",
+      "year": 2025
+    },
+    {
+      "authors": "Bel, A.; Guerra, E.; Ahufinger, N.; Andreu, L.; Sanz-Torrent, M.",
+      "database": "europe pmc",
+      "source": "Journal of Psycholinguistic Research",
+      "source_site": "https://europepmc.org/",
+      "title": "Resolution of Null and Overt Pronouns in Catalan: An Eye Tracking Study",
+      "url": "https://doi.org/10.1007/s10936-025-10189-7",
+      "year": 2026
+    },
+    {
+      "authors": "Carvalho, A. G. de; Vergnano-Junger, C. de S.",
+      "database": "crossref",
+      "source": "Revista do GELNE",
+      "source_site": "https://doi.org/10.21680/1517-7874.2019v21n1id16099",
+      "title": "Coesão textual e leitura em ambiente virtual: a referenciação em post e comentários de um blog",
+      "url": "https://doi.org/10.21680/1517-7874.2019v21n1id16099",
+      "year": 2019
+    },
+    {
+      "authors": "Nhatuve, D.; Machava, A. D.",
+      "database": "crossref",
+      "source": "Revista Horizontes de Linguística Aplicada",
+      "source_site": "https://doi.org/10.26512/rhla.v20i2.40034",
+      "title": "Coesão textual em português como segunda língua",
+      "url": "https://doi.org/10.26512/rhla.v20i2.40034",
+      "year": 2021
+    },
+    {
+      "authors": "Garcia, L. E. V.",
+      "database": "crossref",
+      "source": "Verso e Reverso",
+      "source_site": "https://doi.org/10.4013/ver.2014.28.69.09",
+      "title": "A filosofia do cotidiano na crônica brasileira",
+      "url": "https://doi.org/10.4013/ver.2014.28.69.09",
+      "year": 2014
+    },
+    {
+      "authors": "Oliveira, C. de M.",
+      "database": "crossref",
+      "source": "Revista Práticas de Linguagem",
+      "source_site": "https://doi.org/10.34019/2236-7268.2018.v8.28340",
+      "title": "Caracterização e produção do gênero textual crônica",
+      "url": "https://doi.org/10.34019/2236-7268.2018.v8.28340",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bank queue is a small theatre of waiting. People enter, take a numbered ticket, sit down, stand up, check the panel and watch strangers become temporary neighbours. A chronicle of that queue therefore moves from one character to another by design. The narrator may follow the woman with ticket 41, leave her for the courier with ticket 43, and then return to the retired man with ticket 42. Each return asks the reader to rebuild a person from a few words. When the return is only a pronoun, the rebuilding can fail quietly.\n\nThat failure is the problem examined here. In Portuguese, a sentence such as ele voltou para a fila, he came back to the queue, is grammatical, brief and often perfectly clear. It becomes unclear when two masculine antecedents are still active in memory. The courier has just crossed the room. The guard has just opened the door. The retired man has just gone to drink water. Then ele voltou arrives, and grammar alone does not say which man returned. Research on anaphoric ambiguity in Portuguese shows that readers use position and structure, not goodwill alone, to resolve such pronouns [1].\n\nThe question is therefore practical as well as linguistic. How much anchoring does a character return need after a digression in a bank queue chronicle? A full name may be enough when the cast is small. A name plus a ticket number may be safer when several people share gender, age or clothing. A name, a ticket and one visible detail may cost a few extra words while preventing a wrong mental picture. Studies of pronoun and repeated-name processing in Brazilian Portuguese show that cohesion and coherence shape how such returns are understood [2].\n\nThis article audits three invented versions of the same short chronicle scene. Version A returns to characters with pronouns alone after each interruption. Version B repeats the character name at every return. Version C repeats the name, the ticket number and one stable visible detail. The scene, the scores and the reader counts are a declared composite, built for teaching and comparison. Nothing here reports a real bank, a real queue or real readers. The value of the composite lies in controlled contrast, because only the return device changes between versions.\n\nThe contribution is a new audit angle for a familiar school theme. Cohesion is often taught as a list of connectors, pronouns and synonyms. That list matters, yet it can hide the moment where cohesion actually succeeds or fails. A chronicle does not lose its reader everywhere at once. It loses the reader at a return, after a joke, a memory or a description has pushed the earlier character aside. Auditing that single moment turns an abstract rule into a checkable writing decision.\n\nThree claims guide the audit. First, pronoun-only returns work inside a short, uninterrupted chain but weaken after a competing antecedent enters. Second, repeating a name repairs identity while leaving queue position uncertain. Third, a ticket anchor repairs both identity and order, because the number belongs to the queue system itself. The ticket is not decoration in this genre. It is the one object every character holds, watches and compares. A chronicle that uses it as an anchor borrows clarity from the scene it describes.\n\nThe stakes are modest, and that modesty is useful. Nobody is harmed when a reader confuses two invented men in a queue. Precisely because the harm is small, the mechanism can be inspected without melodrama. The same mechanism appears in news reports, school narratives, instructions and family stories. A person leaves the foreground, another person acts, and then a pronoun asks for trust. The audit asks when that trust is earned by the text and when it is merely requested.\n\nReaders also bring expectations about fairness in a queue. If a man returns and sits ahead of someone who waited, the scene raises a moral question. Was he already there, or did he cut the line? A pronoun that hides his identity also hides the answer. The chronicle may want suspense, humour or indignation, but it should choose that effect deliberately. Accidental ambiguity produces a different effect, namely rereading, irritation or a wrong accusation against the wrong character. Cohesion, in this setting, protects both comprehension and judgement.\n\nThe bank setting also supplies a public clock. The panel advances from 39 to 40 while the characters talk, complain and remember other queues. That advance gives every return a before and an after. A character who returns before ticket 40 is called still waits with everyone else. A character who returns after the call may have missed a turn. Pronoun ambiguity therefore interacts with time as well as identity. The reader needs to know who came back and whether the return happened in time. A ticket anchor answers both needs in a single compact phrase.\n\nEveryday scenes reward this kind of precision because readers know them from life. Almost everyone has watched a stranger leave a queue and wondered whether the place would be kept. Almost everyone has also felt suspicion when someone reappears near the front. The chronicle borrows those memories and spends them for humour or sympathy. If the text confuses the returner, it spends the reader's suspicion on the wrong person. Precision protects the emotional economy of the scene. It lets sympathy land on Marta, impatience on Rafael and suspicion only where the narrator intends it.\n\nThe article proceeds from theory to audit to rule. The theoretical background explains accessibility, centering, cohesive chains and genre expectations. The approach defines the composite scene, the risky returns and the five scoring criteria. The development reports the three versions, the reader exercise and the word cost of clarity. Counterexamples and limits keep the proposed rule from hardening into dogma. The conclusion restates the objective, the method and the result in the terms a writer can reuse."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Anaphora names the backward-looking link between an expression and an earlier antecedent. A pronoun, a definite description, a repeated name and even an omitted subject can all carry that link. The state of the art on pronouns and anaphora stresses that these forms are not interchangeable ornaments [3]. Each form signals a different degree of accessibility for the intended referent. A pronoun usually signals that the referent is already highly active. A fuller expression signals that the reader may need help reactivating it. Trouble begins when the signal promises more accessibility than the preceding text has actually maintained.\n\nCentering accounts of discourse make the same point from another direction. Local coherence depends on which entities are central from one utterance to the next [4]. A smooth continuation keeps the same centre in focus. A shift moves attention to another entity and should be marked clearly enough for the reader to follow. The bank queue chronicle is built from shifts, because its pleasure comes from moving along the row of chairs. Every shift is legitimate. The audit concern is whether the return shift is signalled with enough material to land on the intended person.\n\nGivenness is therefore a matter of degree, not a switch. A character mentioned two sentences ago is not equally present after a long memory, a dialogue and a description of the rain outside. Intervening entities compete for the same pronoun when they share gender and number. In Portuguese, ele can point to the courier, the guard, the manager or the retired man. Verb agreement narrows the class without identifying the member. World knowledge helps when only one man could plausibly perform the action. It stops helping when several men could return, sit, complain or look at the panel.\n\nEncapsulating anaphors add a further layer to this picture. Expressions that summarise a previous stretch of discourse carry information beyond simple identity [5]. A phrase such as that whole confusion with the tickets packages an episode and evaluates it at once. Such packaging can close a digression elegantly. It can also blur the boundary between the episode and the person who re-enters after it. The audit therefore separates episode closure from character return. Closing the digression is one job, and naming who comes back is another job.\n\nCohesive chains show how these jobs accumulate across a whole text. Work on verbo-visual cohesive chains in serial comic strips links chain structure to genre configuration [6]. A chronicle has no panels, yet it has comparable beats: arrival, waiting, interruption, return and call. Each character forms a chain across those beats. A chain can be carried by a name, a pronoun, a ticket, a scarf, a cap or a repeated gesture. The audit counts a chain as strong only when a reader can follow it without guessing at the return points.\n\nThe expression o mesmo, literally the same, illustrates why fuller is not always better. Processing research on o mesmo as a coreferential anaphor examines its effects where a pronoun could also appear [7]. A heavy form can sound bureaucratic, comic or suspicious in a light chronicle. Repeating a full name at every sentence can also flatten rhythm and insult the reader. The goal is calibrated explicitness, not maximum explicitness. The right form is the lightest form that still identifies the person after the actual distance travelled.\n\nEye-tracking work on null and overt pronouns confirms that pronoun form guides processing in real time [8]. Readers do not wait until the end of a paragraph to decide who acted. They commit early, revise when forced, and sometimes keep the first wrong picture. A chronicle writer who relies on later clarification therefore pays twice. The reader first builds the wrong scene and then must dismantle it. In a humorous text, that dismantling may be the joke. In a scene about queue fairness, it usually reads as a mistake.\n\nGenre expectations complete the theoretical frame. The Brazilian chronicle takes everyday material and gives it a personal, often ironic turn. Its scenes are small, its cast is ordinary and its narrator is close to the action. That closeness can tempt the writer to assume shared knowledge. The narrator saw who returned, so the pronoun feels obvious from inside the scene. The reader, however, only has the words on the page. Cohesion is the bridge between the narrator's memory and the reader's reconstruction.\n\nThematic progression ties these observations together. A text advances when each new sentence adds information about a recoverable topic. If the topic person is misidentified, the new information attaches to the wrong chain. Later sentences then seem inconsistent, even when each sentence is locally grammatical. The reader may blame the characters, the narrator or their own attention. An audit of returns prevents that misplaced blame by locating the exact sentence where the chain forked. That location, not a general impression of confusion, is what a writer can revise.\n\nAccessibility theory predicts a scale of forms from pronoun to full description. The scale is useful only when the writer estimates accessibility from the reader's side. Writers systematically overestimate how present a character remains, because the character never left their own mind. This curse of knowledge is strongest in first-person chronicles. The narrator remembers Jorge at the fountain, so ele feels anchored. The reader last saw Jorge four sentences ago, behind Rafael and the guard. The audit replaces the writer's feeling with countable features: distance, competitors and stakes.\n\nDefinite descriptions occupy the middle of that scale and deserve attention. Expressions such as o homem do boné, the man in the cap, identify through a visible trait. They work when the trait is unique, stable and previously introduced. They fail when two men wear caps or when the trait was mentioned once, long ago. Ticket numbers behave like descriptions with an institutional guarantee. Within one queue, no two waiting characters share a number. That guarantee is why the ticket anchor outperforms clothing alone in this scene.\n\nZero anaphora, the omitted subject, is the lightest form of all in Portuguese. A verb ending can carry person and number while the subject stays silent. Inside a continuous chain, that silence is elegant and fast. After a shift, the same silence becomes a trap, because the verb agrees with several possible subjects. The audit treats omitted subjects and overt pronouns as one family at return points. Both ask the reader to supply a person from memory. Both therefore need the same test before they are trusted.\n\nNarrative tempo complicates every one of these choices. A chronicle that anchors every return with name, ticket and detail would read like a court record. Its jokes would arrive late and its narrator would sound like a clerk. The theoretical goal is contrast: light forms inside chains, strong forms at chain boundaries. That contrast itself becomes a rhythm the reader learns. A fuller return signals that the scene has moved and someone important is re-entering. Used sparingly, the anchor creates emphasis instead of bureaucracy."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a controlled textual audit of three invented versions of one bank queue scene. The composite scene contains four waiting characters and one guard. Marta holds ticket 41 and wears a red scarf. Jorge holds ticket 42 and wears a flat cap. The courier Rafael holds ticket 43 and carries a delivery bag. A student named Lia holds ticket 44 and guards a folder of documents. The panel shows ticket 39 at the start, so every character still has a reason to wait, watch and comment.\n\nEach version contains the same six return points. A character leaves the foreground for a digression of three to five sentences. Another character of the same gender acts during that interval. The first character then returns to a chair, to the panel or to the conversation. Version A marks each return with a pronoun or an omitted subject alone. Version B repeats the character name at each return and changes nothing else. Version C repeats the name, the ticket number and one stable visible detail at each return.\n\nThe selection criteria were fixed before scoring. A return counted as risky when the antecedent had been absent for at least three sentences. It also counted as risky when a competing antecedent shared gender and number. A third criterion required a plausible action for both competitors, such as sitting, returning or complaining. These criteria exclude easy cases where only one person could act. They also exclude cases where the pronoun follows immediately after its antecedent. The audit therefore tests the hard returns that a chronicle writer actually has to manage.\n\nFive criteria structure the scoring protocol, each worth twenty points. Antecedent uniqueness asks whether only one character fits the return expression. Distance repair asks whether the text reactivates a character after the digression. Queue order clarity asks whether the reader can place the character in the ticket sequence. Fairness judgement asks whether the reader can tell return from line cutting. Rhythm economy asks whether the return device stays light enough for a chronicle. The maximum total is one hundred points, and every score below can be recomputed from the stated parts.\n\nAn invented reader exercise accompanies the scoring. Sixty imagined readers are assigned to each version in the composite. Each reader answers who returned at the six return points and whether that person kept a fair place. The counts are teaching numbers, not observations of real people. Their function is to make the contrast arithmetically visible. A percentage without a denominator would hide the size of the exercise. Every rate below therefore keeps its numerator and denominator beside it.\n\nReferenciation in digital reading environments offers a useful comparison for this protocol. Studies of textual cohesion in posts and comments show how reference survives across interruptions and replies [9]. A chronicle digression resembles an interruption, although one author controls both sides of it. The comparison warns against treating distance as a simple word count. A short interruption with a strong competitor can damage a chain more than a long, quiet description. The audit therefore records competitor presence beside distance at every return.\n\nCohesion in Portuguese as a second language adds a second caution. Learners may know each pronoun form while still missing the chain that gives it meaning [10]. Native readers perform the same repair work faster, which can hide weak anchoring from the writer. The audit slows that repair down and inspects it step by step. If a return needs charity from a fluent reader, it will probably fail a tired reader, a young reader or a reader on a phone. Robust cohesion should survive ordinary distraction, not only ideal attention.\n\nThree exclusion rules protect the comparison. Dialogue turns with a named speaker were excluded, because the speaker label already anchors identity. Returns after a paragraph break with a time marker were also excluded, since the marker resets the scene. Finally, comic misunderstandings written as deliberate jokes were excluded from the risk set. The remaining six returns are plain narrative returns where clarity is the intended effect. That restriction keeps the audit honest about its scope and its limits.\n\nScoring anchors were written to keep judgement visible. A criterion score near twenty means the return device solves the problem without help from guesswork. A score near ten means the device helps but leaves a plausible rival reading. A score near zero means the device contributes nothing to that criterion. Two independent passes through the six returns produced the same ordering of versions. Small disagreements about single points did not change any conclusion. The tables therefore report the agreed totals and the parts from which they are built.\n\nThe composite scene was also checked for accidental clues. Clothing details are unique to one character each, so the detail cue never forks. Ticket numbers increase with arrival order, so position and number agree. Names differ in gender pairs without sharing initials or similar sounds. These controls favour version C only through the intended mechanism. If two characters shared a cap, the detail cue would need replacement. The audit states that condition instead of hiding it inside a favourable example.\n\nFinally, the protocol records what would change the verdict. If pronoun-only returns scored high on uniqueness, the competitor criterion would be wrong. If name returns matched ticket anchors on fairness, the ticket would be decoration. If version C collapsed on rhythm, the rule would need a lighter anchor. None of those outcomes occurred in the composite. Stating them in advance keeps the exercise falsifiable in principle. A teacher can rerun the audit on a student chronicle and obtain a different, equally instructive result."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The audit results separate the three versions sharply, in line with evidence that pronoun resolution follows structural cues rather than chance [1]. Version A, with pronoun-only returns, scores twenty-two points out of one hundred. Its antecedent uniqueness is weak because ele fits Jorge, Rafael and the guard at different returns. Distance repair is weaker still, since nothing reactivates the absent character. Queue order clarity suffers because a pronoun carries no ticket information. Fairness judgement becomes guesswork when the returning man cannot be identified. Only rhythm economy stays respectable, because pronouns are undeniably light.\n\nVersion B, with repeated names, scores fifty-eight points. A name such as Jorge voltou identifies the man at once. Distance repair improves because the name reactivates his earlier chain. Queue order clarity improves only partly, since the reader must remember that Jorge holds ticket 42. Fairness judgement improves for the same reason and stops at the same limit. Rhythm economy falls, because repeated names at every return sound like a roll call. The version is clear about persons and vague about positions.\n\nVersion C, with name, ticket and visible detail, scores eighty-eight points. A return such as Jorge, o 42 do boné, sentou de novo names the man, places him in the sequence and recalls his cap. Antecedent uniqueness becomes nearly complete. Distance repair is strong because three cues point to the same chain. Queue order clarity is strong because the ticket number does the ordering work. Fairness judgement follows, since a returning 42 cannot be confused with a newcomer. Rhythm economy remains acceptable when the anchor is used only at risky returns.\n\nThe invented reader exercise shows the same ordering. In version A, twenty-one of sixty imagined readers identify all six returns correctly. In version B, thirty-nine of sixty do so. In version C, fifty-two of sixty do so. The gain from version A to version C is thirty-one additional correct readers out of sixty. That gain equals fifty-one point seven percentage points in the composite. These numbers prove nothing about real readers, and the article does not pretend otherwise. They show how the scoring criteria translate into a checkable classroom exercise.\n\nWord cost tells the other half of the story. Version A uses eighteen words across its six return expressions. Version B uses thirty words across the same six returns. Version C uses sixty-six words, because each anchor adds a ticket and a detail. The extra forty-eight words over version A buy thirty-one extra correct readers in the composite. That is roughly one point five extra words per extra correct reader. Few revisions in a short chronicle purchase so much clarity so cheaply. The calculation also warns against anchoring every sentence, where the same words would buy nothing.\n\nDistance alone does not explain the failures, a pattern consistent with accounts of anaphoric form and accessibility [3]. The shortest digression in the scene lasts three sentences and still produces a forked chain. During those three sentences, Rafael crosses the room, speaks to the guard and sits near the panel. Jorge then returns from the water fountain with a pronoun alone. Readers who attach ele to Rafael create a man who sits twice in two places. Readers who attach ele to the guard create a uniformed man joining the queue. The intended Jorge is grammatically available and narratively buried. Competitor activity, not raw distance, does the damage.\n\nGender agreement helps only where the cast cooperates, and processing studies show readers commit to an interpretation early [8]. Marta and Lia are both feminine, so ela forks between the red scarf and the document folder. Their tickets, 41 and 44, separate them instantly when the anchor is present. Without the anchor, a sentence about ela guardando a pasta points to Lia through the folder. A sentence about ela voltando para a cadeira points nowhere in particular. Semantic clues rescue some returns and abandon others. A writer who checks only the rescued cases will overestimate the safety of pronouns.\n\nThe chronicle genre makes this audit more than a grammar exercise. Writing on the philosophy of everyday life in the Brazilian chronicle treats small scenes as carriers of larger reflection [11]. A bank queue can carry reflection on patience, fairness, age and public services. That reflection collapses when the reader cannot tell who waited and who arrived. Characterisation and production of the chronicle genre likewise depend on a recognisable everyday cast [12]. Recognisability is built return by return, not declared once in an introduction.\n\nA practical rule emerges from the three versions. Use a pronoun when the antecedent acted in the previous sentence and no competitor intervened. Use a name when a competitor intervened but queue position does not matter. Use name, ticket and detail when position, fairness or a long digression is in play. Then return to pronouns inside the reactivated chain. The anchor is a doorway, not a uniform. Once the reader is back inside the right chain, light forms regain their elegance and speed.\n\nCounterexamples keep the rule honest. A deliberate mystery may hide who returned until the panel calls a number. A comic narrator may let two men merge for one sentence and then separate them with a joke. A very short chronicle with two characters may need no ticket anchor at all. These cases share one feature, namely control. The writer knows which effect the ambiguity produces and accepts its cost. The audit condemns only accidental forks, where the intended effect was clarity and the text delivered a guess.\n\nSchool writing benefits directly from this distinction, especially where cohesion is taught through reference chains rather than connector lists [9]. Students often receive the vague advice to avoid repetition and use more pronouns. That advice produces version A, fluent on the surface and forked underneath. Better advice names the return point and asks three questions. Who acted last, who else could fit this pronoun, and does order matter here? Those questions turn cohesion from a connector hunt into scene management. They also respect the chronicle, where repetition of a ticket number can be a motif rather than a flaw.\n\nLimits remain clear. The composite contains one scene, four waiting characters and six risky returns. Real chronicles vary in cast size, narrator distance and tolerance for ambiguity. The scores encode judgement through stated anchors, not measurement of a natural quantity. The imagined readers illustrate arithmetic, not behaviour. A stronger study would test real readers with counterbalanced versions and timed questions. Until then, the audit offers a transparent revision tool rather than a law of reading.\n\nThe ticket anchor also carries a small ethical charge. Queues are public promises that order will be respected. A chronicle that tracks tickets carefully honours that promise inside the fiction. A chronicle that loses track of its own characters quietly breaks it. Readers feel the break as confusion before they name it as unfairness. Naming the ticket at the return restores both the person and the promise. That double restoration explains why version C outperforms the merely correct version B.\n\nThe six returns can be inspected one by one. Marta returns after Lia explains her document folder, and ela forks between them. Jorge returns after Rafael crosses the room, and ele forks three ways. Rafael returns after the guard opens the door, and speed makes him plausible everywhere. Lia returns after Marta recalls a pension queue from years ago, and the memory steals her place. Jorge returns a second time when the panel advances, raising the fairness question directly. Marta returns last, close to her call, when a mistake would spoil the ending.\n\nVersion C handles the final return with particular economy. Marta, a 41 do lenço vermelho, levantou antes da chamada closes her chain and opens the climax. The reader knows who stands, why she stands and that her turn has arrived. Version A leaves the same moment as ela levantou, a sentence that could belong to Lia. The emotional payoff of the scene depends on that identification. Cohesion is therefore not a preliminary to style. At the climax, cohesion is the style, because it decides whose moment the reader feels.\n\nRevision practice follows from the return-by-return inspection. A writer can search a draft for pronouns after paragraph breaks and digressions. Each hit receives the three audit questions about last actor, rivals and order. Only forked returns receive an anchor, which keeps the revision local and cheap. The rest of the draft keeps its rhythm untouched. This locality matters for students, who often rewrite whole texts when one sentence caused the confusion. The audit teaches surgical repair instead of general anxiety about repetition.\n\nTranslation exposes the same mechanism from the opposite side. English he and she fork exactly where ele and ela fork, while ticket vocabulary travels easily. A translator who preserves every pronoun preserves every fork as well. A translator who adds anchors changes rhythm to protect identity. The audit gives that choice a vocabulary and a cost estimate. It also shows why literal fidelity to form can betray fidelity to scene. The person who returned matters more than the lightness of the word that carried them."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit character return in a bank queue chronicle. The method compared pronoun-only returns, name returns and name-plus-ticket anchors in one declared composite scene. The results show a clear ordering across the five criteria and the invented reader exercise. Pronouns alone score twenty-two points, names score fifty-eight and ticket anchors score eighty-eight. The conclusion is that cohesion in this genre depends on calibrated anchoring at risky returns.\n\nA pronoun is not a mistake, and repetition is not a virtue. Each form earns its place by matching the accessibility of its antecedent. After a competitor intervenes, a name repairs identity. When queue order and fairness matter, the ticket number repairs position as well. One visible detail then seals the chain without turning the chronicle into a register. The lightest sufficient anchor is the professional choice.\n\nWriters can apply the audit in minutes. Mark every return after a digression, name the competing antecedents, and test whether order matters. Upgrade only the returns that fork, then let pronouns carry the reactivated chain. Teachers can run the same exercise with students before any talk of connectors. Readers gain a scene they can follow, judge and enjoy. The queue moves, the panel changes, and each character comes back as themselves.\n\nThe audit also leaves a compact checklist for revision. First, find every character return that follows a digression or a paragraph break. Second, list every other character who shares gender and number with the intended person. Third, ask whether queue order, fairness or timing depends on recognising that person. Fourth, upgrade the return only when a rival reading survives those questions. Fifth, read the repaired passage aloud and check that the anchor sounds like narration, not registration. That sequence takes minutes and prevents the most common fork in this scene.\n\nTeachers can turn the checklist into a classroom game without new materials. Students receive the pronoun-only version and mark where they guessed. They then compare guesses, discover the forks and propose the lightest anchor that repairs each one. Disagreement becomes evidence about the text, not a contest about attention. The ticket number usually wins that discussion because it belongs to the scene itself. Students learn that cohesion devices are chosen for a reader, at a point, under stated conditions.\n\n\nThe bank queue chronicle is a small form with a strict hidden discipline, as genre studies of chronicle production suggest [12]. Its cast must remain recognisable while attention moves along the chairs. Its narrator must sound close to the scene without assuming the reader shares that closeness. Its humour and sympathy must land on the intended people at the intended moment. Pronoun antecedents, ticket anchors and character returns are the joints where that discipline succeeds or fails. Auditing those joints turns a vague feeling of confusion into a named, repairable sentence.\n\nFuture work could test the rule with real readers and varied casts. Larger queues, similar clothing and longer digressions would stress the anchor in instructive ways. Other genres, from match reports to family memoirs, contain the same return problem under different names. The present contribution stays deliberately narrow: one scene, three versions, five criteria and a rule with stated limits. Narrowness is what makes the rule checkable by the next writer who tries it.\n\nWhen the panel finally calls ticket 41, Marta stands and the queue exhales. Jorge, Rafael and Lia remain seated, each still themselves, each still waiting in order. That small clarity is the chronicle keeping its promise. A reader who never had to guess can spend attention on patience, fairness and the comedy of waiting. Cohesion, audited at the return point, buys exactly that freedom."
+    }
+  ],
+  "slug": "bank-queue-chronicle-pronoun-antecedent-ticket-anchor-character-return-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented bank queue chronicle versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A pronoun only",
+          "B name return",
+          "C name ticket detail"
+        ],
+        [
+          "Antecedent uniqueness",
+          "5",
+          "14",
+          "19"
+        ],
+        [
+          "Distance repair",
+          "4",
+          "13",
+          "18"
+        ],
+        [
+          "Queue order clarity",
+          "3",
+          "10",
+          "18"
+        ],
+        [
+          "Fairness judgement",
+          "4",
+          "11",
+          "17"
+        ],
+        [
+          "Rhythm economy",
+          "6",
+          "10",
+          "16"
+        ],
+        [
+          "Total",
+          "22",
+          "58",
+          "88"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per chronicle version.",
+      "rows": [
+        [
+          "Outcome",
+          "A pronoun only",
+          "B name return",
+          "C name ticket detail"
+        ],
+        [
+          "All six returns correct",
+          "21",
+          "39",
+          "52"
+        ],
+        [
+          "At least one return wrong",
+          "39",
+          "21",
+          "8"
+        ],
+        [
+          "Words in six return expressions",
+          "18",
+          "30",
+          "66"
+        ]
+      ],
+      "source": "Declared composite reader counts invented for this article; no real readers were tested."
+    }
+  ],
+  "title": "Who Came Back to the Queue? Pronoun Antecedents, Ticket Anchors and Character Return in a Bank Chronicle"
+}

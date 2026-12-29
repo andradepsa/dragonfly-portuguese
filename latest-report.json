@@ -1,86 +1,45 @@
 {
-  "approved": [
-    {
-      "slug": "dar-em-dar-de-result-verbs",
-      "title": "Deu em nada and deu de chorar when dar marks an outcome",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T13:23:00Z",
-      "published_long": "22 December 2026, 13:23 UTC (GMT)",
-      "abstract": "The objective of this review is to trace the result verbs built on dar through 'deu em nada' and 'deu de chorar', querying how result and inception sharing one light verb shapes decentring in ordinary contexts. Its method sets a recipe that failed in the oven with the allotment, using selection criteria that keep audience, vehicle and the rumour explicit throughout. The approach also balances polysemy beside result, since a paraphrase alone cannot capture 'deu de rir' when the football fan speaks during convalescence. Results show that the result verbs built on dar becomes on sequencing, relationship and concrete setting, with 'deu em nada' foregrounding anonymity and 'deu de chorar' foregrounding humidity grading. Evidence from worked coding, 12 examples against 9 with 13 undecided, implies a continuum more than a fixed pattern. A novel contribution joins light verbs to sudden onset pictured as a switch flipping, revising readings that took 'deu de solucar' as decoration. Its scope includes nada, chorar, when, marks and outcome, understood as connected aspects of the result verbs built on dar. The conclusion, therefore, is that 'deu em nada' and 'deu de chorar' structure mass socially before reporting details, with lessons for classrooms and translation.",
-      "keywords": [
-        "light verbs",
-        "result",
-        "collocation",
-        "polysemy"
-      ],
-      "code": "UcYboe2RyQVr",
-      "republished": true
-    },
-    {
-      "slug": "dar-uma-olhada-and-the-light-verb-that-makes-actions-small",
-      "title": "Dar uma olhada and the light verb that makes actions small",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T22:21:00Z",
-      "published_long": "22 December 2026, 22:21 UTC (GMT)",
-      "abstract": "This article pursues one objective: explaining dar uma olhada — the light verb that makes actions small — from Vou dar uma olhada no mapa outward. Methodologically, the analysis sets dar uma olhada beside full doing word olhar com atenção, holding facts constant while audiences change. Evidence from the situations shows quick inspection succeeding through relationship rather than word-for-word content. Pupils stumble where the bundle stays invisible, which is why Ela deu uma olhada rápida receives close attention. Situations like a mother glancing at homework test whether quick inspection survives new audiences. Its style level is friendly and informal, everywhere in offices, homes and message threads, and that formality level locutions part of the meaning itself. Each encounter names its audience, because dar uma olhada means differently before confidants and unknown people. Statistics from the staged annotation illustrate the distinction and on no occasion claim a speaker survey of light verbs. The counterpart expression remains in view throughout, since distinction creates quick inspection evident to pupils. Therefore the contribution is pragmatic: guidance for choosing between dar uma olhada and full doing word olhar com atenção in real environments. Objective, method, result and conclusion are stated explicitly.",
-      "keywords": [
-        "light verbs",
-        "nominalisation",
-        "requests",
-        "aspect"
-      ],
-      "code": "biv9QSTDBnRS",
-      "republished": true
-    },
-    {
-      "slug": "de-jeito-nenhum-and-the-refusal-built-on-manner-and-none",
-      "title": "De jeito nenhum and the refusal built on manner and none",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T21:36:00Z",
-      "published_long": "22 December 2026, 21:36 UTC (GMT)",
-      "abstract": "Our objective is to account for de jeito nenhum, the refusal built on manner and none, beginning with De jeito nenhum ela aceita in bargaining. The method contrasts de jeito nenhum with simple negative não in constructed situations such as a vendor rejecting a low offer. The findings indicate that De jeito nenhum o preço cai delivers total refusal with closed negotiation, unlike simple negative não. For teaching, comparison with simple negative não weighs heavily more than any sole transfer of de jeito nenhum. The discussion ranges across bargaining and comedy dialogue, asking how discourse form flexes closed negotiation. Its tone band is emphatic and colloquial, strong in family, bargaining and protest talk, and that register locutions part of the meaning itself. Each situation names its audience, because de jeito nenhum means differently before intimates and visitors. Totals from the staged coding illustrate the comparison and nowhere claim an interlocutor survey of bargaining. The opposing locution remains in view throughout, since juxtaposition renders closed negotiation manifest to novices. The conclusion contributes an original, setting-based account extending configuration catalogues that ignore hearers of de jeito nenhum. Objective, method, result and conclusion are stated explicitly.",
-      "keywords": [
-        "refusal",
-        "negation",
-        "emphasis",
-        "idioms"
-      ],
-      "code": "33k2bTfFmBdi",
-      "republished": true
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "garcia-resende-cancioneiro-geral-1516-print-lexicon.json",
+      "file": "everyday-genres-agenda-and-calendario-and-horario.json",
       "reasons": [
-        "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'alphabet-kwy-2009-portuguese-letters-return' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "abstract too similar to published 'jingle-and-sung-advertising-moves-and-reader-expectations' (abstract similarity 0.74, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: garcia-resende-cancioneiro-geral-1516-print-lexicon | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'alphabet-kwy-2009-portuguese-letters-return' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: everyday-genres-agenda-and-calendario-and-horario | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'jingle-and-sung-advertising-moves-and-reader-expectations' (abstract similarity 0.74, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "jovem-and-jovens-and-viagem-and-viajem-homophony-and-perception.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: jovem-and-jovens-and-viagem-and-viajem-homophony-and-perception | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-orthography-discourse-science-fairs-design-and-evaluation-1168.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' title 'Orthography and Coherence in Science Fairs: Design And Evaluation' (title word overlap 83%/71%, must be under 40%; shared words: ['design', 'evaluation', 'fairs', 'orthography', 'science']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.70, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'orthography and' like 2 already published in this discipline ['portuguese-orthography-narrative-public-libraries-concepts-and-misconceptions-13', 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-orthography-discourse-science-fairs-design-and-evaluation-1168 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' title 'Orthography and Coherence in Science Fairs: Design And Evaluation' (title word overlap 83%/71%, must be under 40%; shared words: ['design', 'evaluation', 'fairs', 'orthography', 'science']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.70, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n4. repeated series theme: title starts with 'orthography and' like 2 already published in this discipline ['portuguese-orthography-narrative-public-libraries-concepts-and-misconceptions-13', 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-punctuation-discourse-peer-mentoring-design-and-evaluation-1169.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-punctuation-discourse-peer-mentoring-design-and-evaluation-1169 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 186448,
+  "batch_inbox_bytes": 185675,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-UcYboe2RyQVr",
-    "Dragonfly-biv9QSTDBnRS",
-    "Dragonfly-33k2bTfFmBdi"
-  ]
+  "code_check": []
 }

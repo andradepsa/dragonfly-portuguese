@@ -1,67 +1,45 @@
 {
   "approved": [
     {
-      "slug": "arm-touch-attention-elderly-portuguese",
-      "title": "Touching the Arm to Request Attention From Elders in Brazil",
+      "slug": "atestado-medical-certificate-excuse-genre-portuguese",
+      "title": "The Atestado on the Desk: Medical Certificates as an Excuse Genre",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine touching the arm to request attention from elders in brazil and to explain how gentle arm touch as an attention-getting device works as social action in Brazilian Portuguese. The approach is comparative sequence analysis of routines in a noisy family party where an elder wears hearing aids, contrasting embodied conduct with calling the name louder, which can sound like scolding and coding preparation, peak, uptake and repair. Examples such as “vó, olha aqui, é a foto do casamento” show how grandchildren, elders and relatives competing with music coordinate voice, gaze, posture, objects and timing. The findings show that success depends less on the size of a movement than on its placement relative to speech and to the other person's displayed understanding. Evidence from failure and repair, especially when the touch startles an elder who did not see the approach, reveals the norms that smooth performance hides. The conclusion is that gentle arm touch as an attention-getting device belongs inside the description of Portuguese, not outside it as decoration. Therefore the article contributes a novel four-move framework for teachers, designers and researchers of oral and multimodal interaction, with attention to region, generation, accessibility and the unequal distribution of monitoring work in everyday encounters across Brazil today.",
+      "published_at": "2026-12-21T17:17:00Z",
+      "published_long": "21 December 2026, 17:17 UTC (GMT)",
+      "abstract": "This article examines the medical certificate atestado presented to justify an absence at school or work, taking a secretary desk on Monday morning, with a stamped paper unfolded from a backpack as its guiding scene. The objective is to explain how the student, the school secretary, the doctor who signed and the teacher who must accept recognise the act, judge its timing and decide what response it obliges. Key terms from the title, atestado, desk, medical, certificates, excuse, genre, frame an analysis of form, force and audience. The method pairs a spoken excuse that invites doubt with a stamped document that transfers trust to an institution, varying wording, witnesses and delay while holding the scene steady. Examples such as “Segue atestado médico em anexo” (medical certificate attached) show the formula working under ordinary social pressure. Results show that the genre borrows medical authority so the bearer need not argue about the body at all, so success depends less on vocabulary than on uptake. Evidence from the contrasts indicates that refusal, repair and laughter reveal the hidden rule most clearly. The study therefore contributes a teachable account in which students learn how stamps, letterheads and formulas distribute credibility across people. In conclusion, the analysis offers classroom moves and a habit of asking who witnesses, who pays and who may refuse.",
       "keywords": [
-        "conversation analysis",
-        "multimodality",
-        "Brazilian Portuguese",
-        "oral interaction",
-        "hand approaching within the visual field"
+        "genre",
+        "excuses",
+        "institutional documents",
+        "school discourse",
+        "authority"
       ],
-      "code": "yw4VOvYfSu7h",
-      "republished": true
-    },
-    {
-      "slug": "ate-agora-and-the-road-travelled-without-a-wrong-turn",
-      "title": "Ate agora and the road travelled without a wrong turn",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T02:30:00Z",
-      "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "This review examines ate agora and the road travelled without a wrong turn through scenes where até agora carries the stretch from the past up to this moment. The objective is explaining até agora by caution kept inside good news, set against até aqui and the same stretch with a spatial colour. The method stages examples such as Até agora, o plano deu certo in a plan succeeding so far, holding facts constant while audience and register change. Comparison, inclusion criteria, and scenario records keep success claimed before the end visible instead of forcing every token into one class. Results show that até agora foregrounds patience named without drama where até aqui would suggest the same stretch with a spatial colour. Evidence from staged scenes indicates that pause, audience, and setting decide the reading more than a bare gloss. The conclusion is that the stretch from the past up to this moment is learned scene by scene, with evidence gathered up to today checked against named risks. The novel contribution is a teachable vocabulary of scenes, signs, risks, and rival forms for até agora. Therefore learners can compare até agora and até aqui, predict silence read as refusal, and choose wording with steadier confidence.",
-      "keywords": [
-        "time",
-        "adverbs",
-        "aspect",
-        "discourse"
-      ],
-      "code": "S3AD6pAQ1eVX",
+      "code": "pma3geHJNMi8",
       "republished": true
     }
   ],
   "rejected": [
     {
-      "file": "portuguese-vocabulary-morphology-extension-programmes-theory-and-application-1135.json",
+      "file": "ve-and-vem-in-verb-listening-between-spelling-and-pronunciation.json",
       "reasons": [
-        "abstract too similar to published 'portuguese-anaphora-cohesion-study-groups-theory-and-application-96' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "theme already published or too similar to published 'portuguese-vocabulary-modality-extension-programmes-technology-and-mediation-715' title 'Vocabulary and Modality in Extension Programmes: Technology And Mediation' (title word overlap 50%/33%, must be under 40%; shared words: ['extension', 'programmes', 'vocabulary']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'portuguese-vocabulary-modality-extension-programmes-technology-and-mediation-715' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'sarau-escolar-and-poetry-performance-between-activity-and-assessment' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-vocabulary-morphology-extension-programmes-theory-and-application-1135 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portuguese-anaphora-cohesion-study-groups-theory-and-application-96' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. theme already published or too similar to published 'portuguese-vocabulary-modality-extension-programmes-technology-and-mediation-715' title 'Vocabulary and Modality in Extension Programmes: Technology And Mediation' (title word overlap 50%/33%, must be under 40%; shared words: ['extension', 'programmes', 'vocabulary']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'portuguese-vocabulary-modality-extension-programmes-technology-and-mediation-715' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ve-and-vem-in-verb-listening-between-spelling-and-pronunciation | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sarau-escolar-and-poetry-performance-between-activity-and-assessment' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 141393,
+  "batch_inbox_bytes": 86934,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-yw4VOvYfSu7h",
-    "Dragonfly-S3AD6pAQ1eVX"
+    "Dragonfly-pma3geHJNMi8"
   ]
 }

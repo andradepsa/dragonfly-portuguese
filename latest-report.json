@@ -1,86 +1,37 @@
 {
-  "approved": [
-    {
-      "slug": "capovilla-libras-trilingual-dictionary-signs",
-      "title": "The Trilingual Libras Dictionary: Recording Signs in Print",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-19T11:40:00Z",
-      "published_long": "19 December 2026, 11:40 UTC (GMT)",
-      "abstract": "Reference tools look neutral until their decisions are compared entry by entry, as this study of sign recording in the trilingual Libras dictionary demonstrates. Its objective is to uncover the principles, stated and unstated, governing treatment of items such as sinal. The approach reads six difficult cases closely and checks them against a wider audit of comparable entries. Analysis covers definitions, labels, examples, cross-references and the presence or absence of usage notes. Results reveal systematic preferences for tidy categories, written evidence and metropolitan norms. Evidence also reveals that users are seldom told when description shades into prescription. The article concludes that dated revisions, named sources and honest notes are achievable reforms. It consequently contributes criteria that deaf students, interpreters and hearing families learning to sign can apply to dictionaries, corpora and termbases alike. The discussion also separates what the resource states openly from what its routines merely imply. The article is written for readers who use lexical resources daily and want to use them critically. Keywords such as Libras, sign dictionary and Capovilla organise the comparison throughout.",
-      "keywords": [
-        "Libras",
-        "sign dictionary",
-        "Capovilla",
-        "gloss",
-        "deaf education"
-      ],
-      "code": "uo8CGfTRHrev",
-      "republished": true
-    },
-    {
-      "slug": "catraca-baldeacao-integracao-transit",
-      "title": "Catraca baldeacao and integracao moving bodies through a city system",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T14:04:00Z",
-      "published_long": "22 December 2026, 14:04 UTC (GMT)",
-      "abstract": "The objective of this review is to examine the transit words of turnstile and transfer through 'passar a catraca' and 'fazer baldeacao', wondering how the body counted one click at a time shapes tabulating in ordinary settings. Its method contrasts a bus terminal transfer corridor with the hillside, using selection criteria that keep readers, medium and the turnstile explicit throughout. The approach also weighs transport lexicon beside city life, as a paraphrase alone cannot cover 'cartao de integracao' when the station attendant speaks at curtain rise. Results show that the transit words of turnstile and transfer hinges on moment, bond and tangible context, with 'passar a catraca' stressing introduction warmth and 'fazer baldeacao' foregrounding attention. Evidence from worked classification, 24 tokens against 14 with 11 uncertain, shows a continuum rather than a rigid pattern. A novel contribution links metaphor to the turnstile as a small border post, extending accounts that treated 'passar a catraca' as decoration. Its reach spans catraca, baldeacao, integracao, moving, bodies, city and system, understood as related aspects of the transit words of turnstile and transfer. The conclusion, therefore, is that 'passar a catraca' and 'fazer baldeacao' organise anger relationally before naming details, with implications for classrooms and translation.",
-      "keywords": [
-        "transport lexicon",
-        "institutions",
-        "city life",
-        "metaphor"
-      ],
-      "code": "V7sSKa0IqwJI",
-      "republished": true
-    },
-    {
-      "slug": "cemetery-bloom-sellers-and-the-phrases-that-console-without-prying",
-      "title": "Cemetery bloom sellers and the phrases that console without prying",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T12:00:00Z",
-      "published_long": "22 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Our aim is to explain cemetery bloom sellers and the phrases that console without prying, following flower symbolism and grave directions wherever the flower seller meets pastor. The approach reviews cases from a cemetery gate flower stall and codes condolence formulas against grave directions before any wider objective claim. Evidence found in worked checks shows a brief formula lets strangers acknowledge grief while choosing flowers in peace, provided asking how the person died does not undo the gain. In conclusion, a novel framework for condolence phrases at the gate emerges, one that teachers can appreciate without specialist equipment. The spoken version of condolence formulas adapts accidentally to faces in a cemetery gate flower stall, while the written version must perceive strangers it will never meet. Under inclusive pressure, what the flower seller calls common sense is often flower symbolism plus a convenient context, learned slowly and defended laboriously when challenged. Within this clock, sound carries part of condolence phrases at the gate, because tone around price talk can shell a obvious track into warmth, warning, or understated gentle mockery. Good practice replaces forgetting water for vases with a secondary routine: check flower symbolism, name price talk, and let veterinarian confirm the meaning aloud.",
-      "keywords": [
-        "flower sellers",
-        "condolence",
-        "cemetery gate",
-        "grief language"
-      ],
-      "code": "QpUvdcNbjUUy",
-      "republished": true
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "school-practices-around-consciencia-fonologica-and-syllable-play.json",
+      "file": "portuguese-discourse-genre-summer-schools-design-and-evaluation-1160.json",
       "reasons": [
-        "abstract too similar to published 'sarau-escolar-and-poetry-performance-between-activity-and-assessment' (abstract similarity 0.74, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: school-practices-around-consciencia-fonologica-and-syllable-play | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'sarau-escolar-and-poetry-performance-between-activity-and-assessment' (abstract similarity 0.74, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-discourse-genre-summer-schools-design-and-evaluation-1160 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-genre-discourse-secondary-schools-design-and-evaluation-1161.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-genre-discourse-secondary-schools-design-and-evaluation-1161 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-narrative-discourse-urban-neighbourhoods-design-and-evaluation-1162.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-narrative-discourse-urban-neighbourhoods-design-and-evaluation-1162 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'portuguese-orthography-coherence-science-fairs-design-and-evaluation-118' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 182643,
+  "batch_inbox_bytes": 142418,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-uo8CGfTRHrev",
-    "Dragonfly-V7sSKa0IqwJI",
-    "Dragonfly-QpUvdcNbjUUy"
-  ]
+  "code_check": []
 }

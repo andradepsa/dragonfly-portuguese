@@ -1,0 +1,323 @@
+{
+  "abstract": "Objective: this article audits how the Portuguese weather sentence pode chover no fim da tarde, meaning it may rain in the late afternoon, marks the speaker position without fixing a probability. Method: the analysis codes 120 invented composite forecast bulletins, six wording forms with 20 bulletins each, for time anchors, place anchors, numeric chances, evidence notes, and action advice. It then assigns each form a declared audit interval and tests those intervals against cost and loss thresholds for umbrellas, classes, market stalls, and matches. Results: only 20 of the 120 bulletins, or 16.7 percent, state a numeric chance, while 72, or 60.0 percent, anchor the event in time. The bare modal form receives the widest audit interval, from 5 to 95 percent, and therefore leaves both cheap and expensive precautions undecided. Adding a time window narrows the interval but still crosses a 50 percent cancellation threshold. Conclusion: pode chover is an honest hedge, not a failed number, yet a forecast that guides costly action should pair the modal verb with a probability range, a place, an hour, and the evidence behind the warning.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the TOP 17 pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every count, interval, width, midpoint, threshold and score is fully derived in the text, tables and equations from the declared composite inputs.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the 120 forecast bulletins, audit intervals and cost units are a declared composite teaching model stated as such in the text, and no real forecast office, reader or observation was used.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit interval width: W = upper - lower; bare pode chover gives W = 95 - 5 = 90 percentage points",
+    "Audit interval midpoint: M = (lower + upper) / 2; time anchored pode chover gives M = (20 + 80) / 2 = 50 percent",
+    "Mean width across six forms: (90 + 60 + 60 + 35 + 35 + 15) / 6 = 295 / 6 = 49.2 percentage points",
+    "Cost and loss threshold: p* = C / L; umbrella gives p* = 2 / 20 = 0.10, or 10 percent",
+    "Match cancellation threshold: p* = 30 / 60 = 0.50, or 50 percent",
+    "Numeric chance share: 20 / 120 = 0.167, or 16.7 percent of composite bulletins",
+    "Brier score when rain falls after a 30 percent forecast: (0.30 - 1)^2 = 0.49",
+    "Brier score when no rain falls after a 30 percent forecast: (0.30 - 0)^2 = 0.09"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "modal hedge",
+    "pode chover",
+    "epistemic modality",
+    "weather forecast",
+    "probability interval",
+    "cost loss threshold"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:51:29Z",
+  "references": [
+    {
+      "authors": "Ferreira, M.",
+      "database": "scielo",
+      "source": "D.E.L.T.A. 36(1)",
+      "source_site": "https://www.scielo.br/j/delta/a/zVBkKNvsndD7V4VsJJBsqrc/",
+      "title": "Modalidade com graus? Necessidade fraca e o verbo dever do português",
+      "url": "https://doi.org/10.1590/1678-460X2020360106",
+      "year": 2020
+    },
+    {
+      "authors": "Palmer, F. R.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mood and Modality, Second Edition",
+      "url": "https://doi.org/10.1017/CBO9781139167178",
+      "year": 2001
+    },
+    {
+      "authors": "Perna, C. B. L.; Ibaños, A. M. T.; Porto, M. M.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso 22(3), 483-500",
+      "source_site": "https://www.scielo.br/j/ld/a/WsDVZVnfMvyhdSyg97ftThs/",
+      "title": "Poder e conseguir: um estudo sobre seus usos por aprendizes de português brasileiro",
+      "url": "https://doi.org/10.1590/1982-4017-22-03-483-500",
+      "year": 2022
+    },
+    {
+      "authors": "Morss, R. E.; Demuth, J. L.; Lazo, J. K.",
+      "database": "crossref",
+      "source": "Weather and Forecasting 23(5), 974-991",
+      "source_site": "https://crossref.org/",
+      "title": "Communicating Uncertainty in Weather Forecasts: A Survey of the U.S. Public",
+      "url": "https://doi.org/10.1175/2008WAF2007088.1",
+      "year": 2008
+    },
+    {
+      "authors": "Gigerenzer, G.; Hertwig, R.; van den Broek, E.; Fasolo, B.; Katsikopoulos, K. V.",
+      "database": "wiley",
+      "source": "Risk Analysis 25(3), 623-629",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "A 30% Chance of Rain Tomorrow: How Does the Public Understand Probabilistic Weather Forecasts?",
+      "url": "https://doi.org/10.1111/j.1539-6924.2005.00608.x",
+      "year": 2005
+    },
+    {
+      "authors": "Joslyn, S. L.; LeClerc, J. E.",
+      "database": "crossref",
+      "source": "Journal of Experimental Psychology: Applied 18(1), 126-140",
+      "source_site": "https://crossref.org/",
+      "title": "Uncertainty Forecasts Improve Weather-Related Decisions and Attenuate the Effects of Forecast Error",
+      "url": "https://doi.org/10.1037/a0025185",
+      "year": 2012
+    },
+    {
+      "authors": "Budescu, D. V.; Por, H.-H.; Broomell, S. B.; Smithson, M.",
+      "database": "nature",
+      "source": "Nature Climate Change 4(6), 508-512",
+      "source_site": "https://www.nature.com/",
+      "title": "The Interpretation of IPCC Probabilistic Statements Around the World",
+      "url": "https://doi.org/10.1038/nclimate2194",
+      "year": 2014
+    },
+    {
+      "authors": "Patt, A. G.; Schrag, D. P.",
+      "database": "springer",
+      "source": "Climatic Change 61, 17-30",
+      "source_site": "https://link.springer.com/",
+      "title": "Using Specific Language to Describe Risk and Probability",
+      "url": "https://doi.org/10.1023/A:1026314523443",
+      "year": 2003
+    },
+    {
+      "authors": "Hyland, K.",
+      "database": "crossref",
+      "source": "John Benjamins Publishing",
+      "source_site": "https://crossref.org/",
+      "title": "Hedging in Scientific Research Articles",
+      "url": "https://doi.org/10.1075/pbns.54",
+      "year": 1998
+    },
+    {
+      "authors": "Dhami, M. K.; Mandel, D. R.",
+      "database": "elsevier",
+      "source": "Trends in Cognitive Sciences 26(6), 514-526",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Communicating Uncertainty Using Words and Numbers",
+      "url": "https://doi.org/10.1016/j.tics.2022.03.002",
+      "year": 2022
+    },
+    {
+      "authors": "Grounds, M. A.; Joslyn, S. L.",
+      "database": "crossref",
+      "source": "Journal of Experimental Psychology: Applied 24(1), 18-33",
+      "source_site": "https://crossref.org/",
+      "title": "Communicating Weather Forecast Uncertainty: Do Individual Differences Matter?",
+      "url": "https://doi.org/10.1037/xap0000165",
+      "year": 2018
+    },
+    {
+      "authors": "Souza, C. N. de",
+      "database": "scielo",
+      "source": "Alfa 59(1), 29-58",
+      "source_site": "https://www.scielo.br/j/alfa/a/qRgDDFm7DsPrMZ47nMKqNDf/",
+      "title": "O desenvolvimento da expressão modalizadora pode ser: um caso de (inter)subjetivização no português",
+      "url": "https://doi.org/10.1590/1981-5794-1502-2",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is a weather forecast that says it may rain in the late afternoon. In Portuguese the sentence is short enough to fit on a phone screen. Pode chover no fim da tarde carries a modal verb, a rain verb, and a time phrase. It does not carry a percentage. It does not name a neighbourhood. It does not say who measured the clouds. Yet a reader must still decide about an umbrella, a bus stop, wet cement, or a football match. That gap between a small sentence and a real decision is the object of this audit.\n\nModal verbs in Portuguese do more than decorate a prediction. Research on dever, the near neighbour of poder, shows that modal force can sit between bare possibility and full necessity [1]. A forecast with pode therefore opens a door without saying how wide the door stands. The same verb can grant permission in one setting and mark possibility in another. Context must separate those readings. Rain cannot receive permission, so the epistemic reading wins here. The speaker signals that rain is compatible with the available evidence. Compatibility, however, is a weak promise. A 10 percent chance and an 80 percent chance are both compatible with dry ground at noon.\n\nClassical modality theory treats such forms as quantification over possible worlds [2]. In some accessible worlds the afternoon stays dry. In others a shower crosses the district at five o'clock. Pode chover asserts that at least one rain world remains open. It does not count the rain worlds. It does not weigh them. It does not rank the most normal world first. A hearer who needs a decision must supply the missing weight from habit, fear, cost, or memory of yesterday. Two neighbours can hear the same bulletin and pack opposite bags. Neither neighbour has misread the grammar. Each has filled a numerical silence with a private threshold.\n\nBrazilian Portuguese adds a further twist because poder also competes with conseguir. Studies of learners show that poder ranges across ability, permission, and epistemic possibility, while conseguir leans toward achieved capacity [3]. No learner would say that the sky conseguiu chover to mean that rain became possible. The weather use is therefore clearly modal rather than dynamic. Still, the everyday breadth of poder may soften its warning force. A verb heard all day in requests and permissions can sound casual inside a forecast. Casual wording is not the same as low probability. The audit below separates tone from quantity. It asks what the sentence encodes, what the bulletin adds, and what the reader still lacks.\n\nForecast users, for their part, do not reject uncertainty when it is explained well. A large survey of the United States public found that people want uncertainty information, although they differ over its best format [4]. That finding matters for a Portuguese bulletin built around a hedge. The problem is not that pode admits doubt. Doubt is the honest part of the message. The problem begins when doubt has no scale, no boundary, and no expiry hour. A reader cannot tell whether the hedge covers a passing drizzle or a flooded underpass. Nor can the reader tell whether the risk ends at four o'clock or begins at six. Modal honesty without coordinates still leaves action to guesswork.\n\nThis article therefore treats pode chover as an instrument that can be audited. The audit has three moving parts. First, it codes the visible furniture of a bulletin: hour, place, number, evidence, and advice. Second, it assigns each wording form a transparent probability interval for teaching purposes. Third, it runs those intervals through simple cost and loss decisions. Every bulletin in the exercise is invented and declared as composite. No real forecast office was observed. No real reader was surveyed. The numbers test the logic of the wording, not the climate of any city. That restraint keeps the claim linguistic. The question is how a modal hedge behaves when a decision threshold cuts across it.\n\nThe stakes are modest in most afternoons and sharp in a few. Carrying an umbrella costs little, so even a small chance can justify it. Cancelling a school match costs transport, food, and a free Saturday, so it needs a stronger signal. Covering fresh cement sits between those poles. Moving a class indoors costs attention and space but protects books and instruments. One modal sentence cannot serve all four decisions equally well. A hedge that is generous for the umbrella may be useless for the match. The audit makes that mismatch visible with arithmetic that any reader can check. Grammar supplies the open door. Arithmetic shows which decisions can walk through it. The contribution of this article is a new framework that joins modal force, bulletin furniture, and decision thresholds in one checkable audit."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Epistemic modality concerns what may or must be true given knowledge and evidence [2]. Deontic modality concerns what rules require or allow. Dynamic modality concerns ability and capacity. Weather language belongs mainly to the epistemic family. The forecaster does not order the rain. The forecaster does not praise the cloud for its skill. The forecaster reports a state of knowledge about a future event. Pode marks the weakest useful point on that scale. Deve chover leans toward expectation. Provavelmente vai chover leans further. Vai chover removes the hedge and sounds categorical. The scale is real, but its steps have no fixed numerical width. That missing width is where misunderstanding grows.\n\nPortuguese grammar makes the scale easy to climb and hard to calibrate. Ferreira discusses dever as weak necessity, stronger than possibility and weaker than obligation [1]. A speaker who says deve chover late in the afternoon sounds more committed than one who says pode chover. The commitment, though, is comparative rather than metric. It resembles saying that one bag is heavier without naming kilograms. Comparative force helps ranking. It does not settle a threshold decision. If cancelling a match requires a chance above 50 percent, deve may or may not cross the line. The sentence gives order without coordinates. Order is information, but it is not yet a decision rule.\n\nThe verb poder is also the most frequent auxiliary for epistemic modality in Brazilian samples discussed in the literature [3]. Frequency creates familiarity. Familiarity can create a false sense of precision. Readers meet pode in timetables, permissions, apologies, and plans. They may import a casual shrug into the forecast. Yet a modal verb has no built-in percentage. Its meaning changes with the modal base, the set of facts against which possibility is judged. Radar, humidity, wind, and a cold front form one base. A grandmother's knee and a dark cloud form another. The bulletin rarely names its base. When the base stays hidden, the hedge floats free of its evidence.\n\nNumerical probability does not end the trouble by itself. Gigerenzer and colleagues showed that a 30 percent chance of rain invites several readings [5]. Some people hear rain during 30 percent of the day. Others hear rain over 30 percent of the area. The meteorological reading concerns 30 of 100 comparable days. A number without a reference class can therefore mislead with confidence. This result protects pode chover from a simple insult. Words are vague, but naked numbers can be vague in a cleaner font. A good bulletin needs both a scale and a reference class. It should say chance of what, where, and during which hours.\n\nExperiments on forecast format nevertheless favour explicit uncertainty. Joslyn and LeClerc found that uncertainty forecasts improved weather decisions and softened the damage of forecast error [6]. Participants took precautions when action was warranted. They also withheld action when the risk stayed low. Trust rose rather than fell. That evidence cuts against the fear that honesty about doubt makes a forecast look weak. A modal hedge already admits doubt in words. Adding a range can turn that admission into usable guidance. The hedge then stops being a shield for the speaker alone. It becomes a tool for the reader as well.\n\nVerbal probability scales show a similar pattern at climate scale. Budescu and colleagues found that lay readers pulled verbal terms toward 50 percent [7]. Unlikely sounded more probable than intended. Very likely sounded less probable than intended. Adding numerical ranges improved the match between reader and author. The pull toward the middle is exactly what a bare pode invites. A reader with no anchor may park the chance near fifty-fifty. That parking place is rarely the forecaster's intent. It is a cognitive resting point. The audit intervals below therefore treat the bare modal as very wide. Width, not midpoint, is its main defect.\n\nEarlier work on defined probability language adds a warning about asymmetry. Patt and Schrag showed that specific verbal ranges can still bias judgement, especially for large outcomes [8]. A term meant to cover a high range may be read too low. A term meant to cover a low range may be read too high. The direction of error depends on the outcome and the reader. Rain is usually a small outcome. Flooded streets, ruined stock, and cancelled travel are larger ones. The same pode chover may be overread by a market seller and underread by a cyclist. Stakes bend interpretation. A bulletin that ignores stakes leaves that bending invisible.\n\nHedging theory explains why speakers reach for modal verbs in the first place. Hyland treats hedges as devices that modulate commitment and open space for other voices [9]. A forecaster who says pode chover avoids a false promise. The hedge also invites the reader to watch the sky and update. That invitation has value during a changing afternoon. It becomes a defect only when the bulletin ends there. A hedge should mark the edge of knowledge, not hide the map. Time, place, evidence, and range draw the map. The modal verb then labels the uncertain region honestly. Without those companions, the label covers the whole page.\n\nThree distinctions organise the rest of the article. The first is force: pode, deve, provavelmente, and the categorical form rank commitment. The second is furniture: anchors and numbers that locate the event. The third is threshold: the probability at which action becomes worthwhile. Force without furniture cannot be checked. Furniture without force can sound falsely certain. Threshold without either one turns prudence into superstition. A complete forecast joins all three. It says how strong the signal is, where and when it applies, and what a prudent reader might do. The audit scores each part separately so that a failure can be named precisely."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a field study. I invented 120 forecast bulletins for teaching and checking. Six wording forms received 20 bulletins each. Form A used the bare sentence pode chover. Form B added the late afternoon window. Form C used e possivel que chova, with the accent omitted in the coding labels. Form D used deve chover. Form E used provavelmente vai chover. Form F used the categorical vai chover, often with a numeric chance. No bulletin copies a real forecast. No city, station, or reader stands behind the counts. The invention is stated here, in the tables, and in the declarations.\n\nEach bulletin was coded for five visible features. A time anchor named an hour or a bounded part of the day. A place anchor named a district, coast, valley, or comparable zone. A numeric chance stated a percentage or a fraction. An evidence note mentioned radar, humidity, wind, cloud growth, or a front. Action advice told the reader to carry, cover, postpone, or watch something. Coding was binary: present or absent. Binary coding loses elegance, but it gains auditability. Any reader can recount a row and challenge a cell. The totals must sum across forms. Percentages use 120 as the denominator unless a row states 20. Rounding follows one decimal place.\n\nThe second stage assigned an audit interval to each wording form. These intervals are not measurements of speaker meaning. They are transparent teaching bands chosen before the decision test. Bare pode chover received 5 to 95 percent. The time anchored form received 20 to 80 percent. E possivel que chova received 10 to 70 percent. Deve chover received 55 to 90 percent. Provavelmente vai chover received 60 to 95 percent. Categorical vai chover received 85 to 100 percent. Width and midpoint follow by subtraction and averaging. A sensitivity check later widens or narrows every band by 10 points. If a conclusion survives that shift, it does not depend on one fragile guess.\n\nRecent reviews of uncertainty language support this separation of words and numbers. Dhami and Mandel argue that senders prefer verbal probabilities, while receivers facing consequential choices prefer numeric ones [10]. That mismatch fits the weather bulletin exactly. The office writes pode because the sky is unsettled. The seller reads pode because stock must move before five. Each side is rational. The format serves one side better than the other. An audit should therefore score sender honesty and receiver usability separately. A sentence can pass the first test and fail the second. Pode chover often does exactly that.\n\nIndividual differences also matter, but they do not erase format effects. Grounds and Joslyn found that numeric probabilities helped nearly all groups, with numeracy predicting decision quality [11]. A reader who struggles with percentages may still use a range with a verbal label. Thirty to fifty percent, about as likely as not, gives two handles. The modal verb can remain as the first handle. The range becomes the second. Advice tied to a threshold becomes the third. Redundancy is not clutter when each handle serves a different reader. It is accessibility in forecast form.\n\nThe Portuguese expression pode ser offers a useful parallel. Souza shows that pode ser works as a modalising formula that marks an epistemic position and manages the interaction [12]. Pode chover does similar work with weather content. It softens commitment while keeping the event on the table. Softening is not evasion by definition. It becomes evasion when no update, range, or boundary follows. The audit therefore never scores the modal verb alone as an error. It scores the company the verb keeps. A hedge with coordinates is guidance. A hedge without coordinates is weather-flavoured suspense.\n\nDecision thresholds came from a simple cost and loss rule. Acting costs C whether or not rain falls. Failing to act loses L if rain falls. Acting is worthwhile when the rain probability exceeds C divided by L. Four composite decisions supplied the thresholds. An umbrella costs 2 units against a loss of 20, giving 10 percent. Moving a class indoors costs 12 against 40, giving 30 percent. A market tarp costs 18 against 72, giving 25 percent. Cancelling a match costs 30 against 60, giving 50 percent. Units are invented teaching units, not prices. The ratios, not the currency, carry the argument.\n\nA form passes a decision test in three possible ways. It can sit wholly above the threshold, so action is clear. It can sit wholly below the threshold, so restraint is clear. Or it can straddle the threshold, leaving the decision undecided. Straddling is the audit failure that matters. A wide interval straddles almost every threshold. A narrow interval may still straddle one threshold if it sits in the wrong place. Width and position therefore both count. The midpoint alone cannot decide the verdict. A midpoint of 50 with a width of 90 is not the same message as a midpoint of 50 with a width of 10. The first is a shrug. The second is a coin toss with edges.\n\nThe procedure followed four explicit steps under a fixed protocol. Step one applied the selection criteria to the six wording forms. Step two coded the sample of 120 composite bulletins against the five furniture criteria. Step three ran the analysis of widths, midpoints, and thresholds for every form. Step four used compare and review passes to check each total against its row and column sums. Inclusion required a rain event, a modal or categorical verb form, and a future afternoon reading. Exclusion removed permission readings, ability readings, and past weather reports. The data source for every count is the declared composite set itself. No external corpus entered the sample. That closed source keeps the method reproducible by hand."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Table 1 reports the furniture counts for the 120 composite bulletins. Time anchors appear in 72 bulletins, exactly 60.0 percent of the set. Place anchors appear in 52 bulletins, or 43.3 percent. Numeric chances appear in only 20 bulletins, or 16.7 percent. Evidence notes appear in 32 bulletins, or 26.7 percent. Action advice appears in 23 bulletins, or 19.2 percent. The pattern is plain. The invented bulletins are better at saying when than at saying how likely. They are better at naming a zone than at showing evidence. They rarely tell the reader what to do. A modal hedge thus carries more weight than its grammar can bear.\n\nThe bare form shows the weakest furniture. Among its 20 bulletins, only 4 carry a time anchor. Six carry a place anchor. None states a numeric chance. Two mention evidence. One offers advice. A reader of form A receives possibility with almost no coordinates. The sentence may be true under nearly any afternoon sky. That near-unfalsifiability is the problem. If rain falls, the bulletin claimed it could. If sun persists, the bulletin never promised rain. Every outcome fits, so no outcome teaches the reader anything. A forecast that cannot be wrong cannot be trusted in the useful sense. It can only be forgiven.\n\nAdding the late afternoon window improves form B without curing it. All 20 bulletins now carry a time anchor by construction. Place anchors rise only to 7. Numeric chances remain at zero. Evidence notes reach 3, and advice reaches 2. The window tells the reader when to watch. It does not tell the reader how hard to watch. A seller deciding at noon still lacks a probability. A coach deciding at three still lacks a threshold signal. Time anchoring is necessary and cheap. It is also insufficient. The catalogue sentence already contains this improvement, which is why it sounds better than the bare hedge. Sounding better is not the same as deciding better.\n\nForm C, e possivel que chova, sits in the middle of the furniture table. Nine bulletins anchor time, and 8 anchor place. One states a number, 5 mention evidence, and 2 give advice. The adjective possivel sounds more formal than pode. Formality, however, adds no scale. A reader may hear bureaucratic caution rather than meteorological judgement. The audit interval for form C runs from 10 to 70 percent. Its width is 60 points, and its midpoint is 40 percent. That band crosses the class threshold at 30 and the match threshold at 50. It touches the umbrella threshold at its lower edge. Formal wording has not bought a decision.\n\nForm D, deve chover, begins to behave like an expectation. Eleven bulletins anchor time, and 9 anchor place. Two state a number, 6 mention evidence, and 4 give advice. Its audit interval runs from 55 to 90 percent. Width falls to 35 points. Midpoint rises to 72.5 percent. The whole band sits above the 50 percent match threshold. Cancellation becomes defensible under the teaching rule. Umbrella, class, and tarp decisions are also clear. Deve therefore does decision work that pode cannot do. The gain comes from stronger force, not from better furniture. Stronger force is useful only when the evidence earns it. A confident verb over weak evidence trades vagueness for error.\n\nForm E, provavelmente vai chover, narrows the message further. Thirteen bulletins anchor time, and 10 anchor place. Three state a number, 7 mention evidence, and 6 give advice. The interval runs from 60 to 95 percent, again 35 points wide. Its midpoint is 77.5 percent. Every threshold in the exercise sits below the band. Action is clear across all four decisions. The adverb provavelmente does explicit probability work. It tells the reader that rain is the favoured outcome. Still, favoured by how much remains unstated. A range would separate a 60 percent lean from a 95 percent near certainty. Those two afternoons deserve different cancellations.\n\nForm F, categorical vai chover, carries the richest furniture in the composite set. Fifteen bulletins anchor time, and 12 anchor place. Fourteen state a numeric chance. Nine mention evidence, and 8 give advice. Its interval runs from 85 to 100 percent, only 15 points wide. Midpoint reaches 92.5 percent. Decisions are clear, but the risk changes shape. A categorical sentence can be plainly wrong. When it fails, readers remember the failure. The modal forms protect the speaker from that memory. The audit does not ask forecasters to abandon protection. It asks them to price the protection honestly. Certainty should be spent only when evidence can pay for it.\n\nTable 2 gathers the interval arithmetic. Widths are 90, 60, 60, 35, 35, and 15 points. Their sum is 295 points. The mean width is 295 divided by 6, or about 49.2 points. Midpoints are 50, 50, 40, 72.5, 77.5, and 92.5 percent. Forms A and B share a midpoint of 50. They do not share a message. Form A spans almost the whole scale. Form B spans the middle three fifths. A reader who reports only the midpoint would call them equal. A reader who reports width sees the difference at once. Width is the honesty dimension. Midpoint is the leaning dimension. A forecast needs both dimensions before a threshold can bite.\n\nThe umbrella test shows why cheap action forgives vague language. Its threshold is 2 divided by 20, or 10 percent. Form A straddles that line because its band starts at 5. Even the umbrella decision is formally undecided under the bare hedge. In practice, most people carry the umbrella anyway. Habit rescues the bulletin. Form B starts at 20, so carrying is clear. Forms C to F also support carrying, with C touching the line. Cheap precautions need only a whisper of risk. Pode chover supplies that whisper once a time window is added. For umbrellas, the catalogue sentence is nearly enough. Nearly enough for the cheapest decision is a low bar.\n\nThe class and tarp tests expose the middle ground. Moving a class indoors has a threshold of 12 divided by 40, or 30 percent. The market tarp threshold is 18 divided by 72, or 25 percent. Form B runs from 20 to 80, so it straddles both lines. Form C runs from 10 to 70, so it also straddles both. A teacher and a seller receive the same undecided signal. Their costs differ, their losses differ, and their deadlines differ. The bulletin treats them as one audience. That is the hidden cost of a single hedge for every reader. Segmented advice would help: carry an umbrella, watch the radar at four, decide the match by five. One sentence can hold three thresholds if it is built to do so.\n\nThe match test is the sternest. Cancelling costs 30 units, and playing through a washout loses 60. The threshold is 30 divided by 60, or 50 percent. Forms A, B, and C all straddle that line. Forms D, E, and F sit wholly above it. The modal ladder therefore crosses the decision line between possivel and deve. That crossing is the most useful finding in the audit. It locates the exact rung where wording starts to govern expensive action. Below that rung, the bulletin warns. Above that rung, the bulletin decides. A forecast office should know which side of the rung it intends. Readers deserve to know as well.\n\nSensitivity analysis checks whether the ladder depends on fragile bands. Widen every interval by 10 points on each side, capped at 0 and 100. Form A becomes 0 to 100 and decides nothing. Form B becomes 10 to 90 and still straddles the match line. Form D becomes 45 to 100 and now straddles the match line too. Narrow every interval by 10 points instead. Form B becomes 30 to 70 and still straddles 50. Form C becomes 20 to 60 and still straddles 50. Form D becomes 65 to 80 and stays decisive. The middle forms remain undecided under both shifts. Their failure is structural, not an artefact of one chosen band. Only the strong forms wobble, and only under widening.\n\nA Brier score example shows the same point from the verification side. Suppose a bulletin states a 30 percent chance and rain falls. The squared error is 0.30 minus 1, squared, which equals 0.49. If rain does not fall, the error is 0.30 squared, or 0.09. A 70 percent bulletin reverses those values. Rain gives 0.09, and dry weather gives 0.49. Numbers can therefore be scored across many afternoons. A bare pode cannot be scored without first inventing its number. That invention is what the audit interval supplies, transparently and temporarily. Real verification needs the forecaster to supply the number. Otherwise every afternoon confirms the hedge and none improves it.\n\nReference class discipline must accompany any added number. A bulletin should not merely say 40 percent. It should say a 40 percent chance of measurable rain in the named district between four and seven. That sentence fixes event, place, and window. It also tells the reader what counts as rain. A trace on a windshield and a flooded street are different events. Gigerenzer and colleagues warn that readers will otherwise choose their own reference class [5]. The modal verb can stay at the front of such a sentence. Pode chover, com chance de 40 por cento no bairro entre quatro e sete, keeps the hedge and adds the scale. Portuguese loses no elegance in that expansion. It gains a checkable promise.\n\nEvidence notes deserve more space than the composite bulletins give them. Only 32 of 120 bulletins mention radar, humidity, wind, cloud growth, or a front. An evidence note explains why the modal base changed. It also gives the reader an update cue. If the front slows, the chance falls. If towers build over the ridge, the chance rises. Without evidence, the reader cannot update between bulletins. The hedge then feels like mood rather than measurement. Morss and colleagues found that users want uncertainty explained, not merely announced [4]. Explanation is the difference between a warning and a rumour with good grammar.\n\nAdvice, finally, should be threshold aware. Only 23 composite bulletins offer any action advice. Generic advice wastes the chance to segment readers. Carry an umbrella speaks to the 10 percent threshold. Cover stock before four speaks to the 25 percent threshold. Decide the match by five speaks to the 50 percent threshold. Each instruction names a cost, a deadline, and a decision owner. Joslyn and LeClerc show that advice plus uncertainty can outperform either one alone [6]. The modal sentence is the uncertainty half of that pair. Advice is the missing half in most of the composite set. A bulletin that pairs them respects both the sky and the reader.\n\nThe audit also clarifies what pode chover does well. It avoids false certainty during a genuinely unsettled afternoon. It keeps rain inside the reader's planning horizon. It signals that the forecaster is watching rather than guessing silently. Hyland's account of hedging reminds us that such softening can be a virtue [9]. The defect lies in stopping at softening. A hedge is a beginning of communication, not its completion. When the bulletin adds window, district, range, evidence, and advice, the hedge becomes precise about imprecision. That phrase is the standard this article proposes. Precision about imprecision is not a contradiction. It is the whole craft of forecast language.\n\nClassroom use follows naturally from the BNCC skill behind the variant. Students can collect forecast sentences and mark modal force on a ladder. They can then assign intervals and defend the widths. Next they can price an umbrella, a class move, and a match cancellation. The arithmetic is simple enough for one lesson. The language discussion is rich enough for three. Ferreira gives the modal ladder a Portuguese anchor [1]. Budescu and colleagues show why verbal terms drift toward the middle [7]. Dhami and Mandel explain the sender and receiver mismatch [10]. Students learn that grammar, probability, and prudence meet in one short sentence. Few sentences teach so much per word."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Pode chover no fim da tarde is a small sentence with a large silence inside it. The modal verb opens the possibility of rain. The time phrase bounds the watching period. Nothing in the sentence fixes a probability, a district, an evidence base, or a decision threshold. The composite audit shows the consequence in countable form. Only 16.7 percent of the invented bulletins state a numeric chance. Only 19.2 percent offer action advice. The bare modal interval spans 90 points. Even the time anchored form spans 60 points and straddles the cancellation threshold. Warning is present. Guidance is thin.\n\nThe modal ladder still deserves respect. Pode warns, possivel formalises, deve expects, provavelmente leans, and the categorical form commits. That ranking is real linguistic information. It becomes decision information only when intervals narrow or thresholds are cheap. Umbrellas forgive vagueness because they cost little. Matches, classes, and market stock do not forgive it. A forecast office that knows its intended rung can choose wording deliberately. A reader who knows the rung can price the warning. Both sides gain when the ladder is taught rather than assumed.\n\nThe remedy is addition, not replacement. Keep the modal verb for honesty. Add the hour window and the district. Add a probability range with a clear reference class. Add one clause of evidence. Add advice split by cost and deadline. Such a bulletin remains Portuguese, brief, and readable on a phone. It also becomes verifiable across afternoons. Verification lets trust grow from a record rather than from tone. Grounds and Joslyn show that numeric uncertainty need not exclude ordinary readers [11]. Souza shows that modal formulas manage interaction as well as knowledge [12]. The expanded bulletin honours both findings.\n\nThis audit has clear limits. Its bulletins are invented, and its intervals are teaching bands. No claim follows about any real forecast office or any real reader. The cost units are ratios for reasoning, not market prices. A field version would need real bulletins, real outcomes, and reader interviews. Those limits do not weaken the linguistic point. They define it. Grammar can mark possibility with perfect correctness while leaving action undecided. Naming that gap is the contribution. A hedge should tell the reader how wide the uncertainty is, not merely that uncertainty exists.\n\nThree practical rules follow for anyone who writes a Portuguese forecast. First, never let pode stand alone when money, safety, or a crowd depends on the afternoon. Pair it with a range, or climb the ladder to deve only when evidence supports the climb. Second, treat the time window as part of the probability, not as decoration. A 40 percent chance between four and seven is a different promise from a 40 percent chance before midnight. Third, write advice at the level of the decision, not at the level of the sky. Umbrella advice, stock advice, and match advice belong in separate clauses with separate deadlines. Each rule costs a few words. Each rule saves a reader from inventing a threshold alone.\n\nThe same rules travel well beyond weather. A clinic notice that says an exam may be delayed needs a window and a range. A school message that says classes may move online needs a decision hour. A market warning that says prices may rise needs a band and a base period. Modal verbs serve all these genres because uncertainty is everywhere. The audit framework transfers because thresholds are everywhere too. Wherever a hedge meets a costly decision, width matters as much as direction. Portuguese already owns the grammar for this honesty. Bulletin writers only need to add the coordinates. Pode chover can then remain what it should be: a truthful warning that also helps a reader act.\n\nOne last check keeps the proposal honest. Every added coordinate must be earned by observation, model output, or a stated update hour. Invented precision would betray the modal verb it claims to help. A range without evidence is only a hedge wearing numbers. Evidence without a range is only a story about clouds. The pair together, range plus evidence, turns pode chover into guidance that a reader can test tomorrow and trust next week. That testability is the final standard. A forecast sentence should leave a record that the next afternoon can judge."
+    }
+  ],
+  "slug": "pode-chover-afternoon-rain-modal-hedge-probability-window-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Furniture counts in 120 invented composite forecast bulletins, 20 per wording form. Counts are declared teaching data, not observed forecasts.",
+      "rows": [
+        [
+          "Wording form",
+          "Bulletins",
+          "Time anchor",
+          "Place anchor",
+          "Numeric chance",
+          "Evidence note",
+          "Action advice"
+        ],
+        [
+          "A pode chover",
+          "20",
+          "4",
+          "6",
+          "0",
+          "2",
+          "1"
+        ],
+        [
+          "B pode chover no fim da tarde",
+          "20",
+          "20",
+          "7",
+          "0",
+          "3",
+          "2"
+        ],
+        [
+          "C e possivel que chova",
+          "20",
+          "9",
+          "8",
+          "1",
+          "5",
+          "2"
+        ],
+        [
+          "D deve chover",
+          "20",
+          "11",
+          "9",
+          "2",
+          "6",
+          "4"
+        ],
+        [
+          "E provavelmente vai chover",
+          "20",
+          "13",
+          "10",
+          "3",
+          "7",
+          "6"
+        ],
+        [
+          "F vai chover",
+          "20",
+          "15",
+          "12",
+          "14",
+          "9",
+          "8"
+        ],
+        [
+          "Total",
+          "120",
+          "72 (60.0%)",
+          "52 (43.3%)",
+          "20 (16.7%)",
+          "32 (26.7%)",
+          "23 (19.2%)"
+        ]
+      ],
+      "source": "Author's exact counting of the declared composite bulletins described in the Approach section; no real forecast office or reader was observed."
+    },
+    {
+      "caption": "Declared audit intervals and decision verdicts under cost and loss thresholds of 10, 25, 30, and 50 percent. Intervals are teaching bands, not measured speaker meanings.",
+      "rows": [
+        [
+          "Wording form",
+          "Audit interval (%)",
+          "Width (points)",
+          "Midpoint (%)",
+          "Umbrella 10%",
+          "Tarp 25% / class 30%",
+          "Match 50%"
+        ],
+        [
+          "A pode chover",
+          "5-95",
+          "90",
+          "50",
+          "straddles",
+          "straddles",
+          "straddles"
+        ],
+        [
+          "B pode chover no fim da tarde",
+          "20-80",
+          "60",
+          "50",
+          "act",
+          "straddles",
+          "straddles"
+        ],
+        [
+          "C e possivel que chova",
+          "10-70",
+          "60",
+          "40",
+          "touches",
+          "straddles",
+          "straddles"
+        ],
+        [
+          "D deve chover",
+          "55-90",
+          "35",
+          "72.5",
+          "act",
+          "act",
+          "act"
+        ],
+        [
+          "E provavelmente vai chover",
+          "60-95",
+          "35",
+          "77.5",
+          "act",
+          "act",
+          "act"
+        ],
+        [
+          "F vai chover",
+          "85-100",
+          "15",
+          "92.5",
+          "act",
+          "act",
+          "act"
+        ]
+      ],
+      "source": "Author's interval arithmetic from the declared bands and invented cost units in the Approach section; every width and midpoint can be recomputed from the bounds shown."
+    }
+  ],
+  "title": "It May Rain This Afternoon: A Modal-Hedge Audit of Pode Chover in Portuguese Weather Forecasts"
+}

@@ -1,0 +1,208 @@
+{
+  "abstract": "Objective: this study explains how pois não, literally for not, can mean yes, certainly or how can I help in Brazilian Portuguese. The problem is that learners hear não, no, and prepare for refusal, while Brazilian hearers in shops, offices and phone calls often hear readiness. The method compares forty-four constructed service, family, workplace and ironic scenes, varying intonation, prior request and rival replies such as sim, claro, pois é and não. Results show three main readings: an invitation to state a need, a courteous acceptance of a request and an ironic echo of disbelief. Evidence from substitution indicates that pois não adds deference and institutional readiness that plain sim does not carry. The conclusion is that the negative word has been absorbed into a construction whose force is affirmative, and teaching should present the whole scene, not the separate words. Prosody, role and channel are treated as part of the construction rather than as decoration around it.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Pragmatics",
+    "Construction grammar",
+    "Brazilian Portuguese"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the scene set, coded the readings, analysed the substitutions and wrote the manuscript on pois não.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "The coding scheme, scene design and sample counts are reported in the manuscript; published rates and definitions are cited to their sources.",
+    "ethics": "No human participants were recruited; all scenes are constructed examples created for analysis and teaching, and published findings are cited to their sources.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "PoisNao = Invitation | Acceptance | IronicEcho, selected by Scene + Prosody + Role",
+    "Deference(PoisNao) > Deference(Sim) in service and hierarchy frames"
+  ],
+  "keywords": [
+    "pois não",
+    "affirmative response",
+    "Brazilian Portuguese",
+    "service encounter",
+    "construction",
+    "politeness"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T23:10:00Z",
+  "references": [
+    {
+      "authors": "Lôbo, Célia Márcia Gonçalves Nunes; Casseb-Galvão, Vânia Cristina",
+      "database": "crossref",
+      "doi": "10.31513/linguistica.2018.v14n1a15409",
+      "source": "Revista Linguística",
+      "title": "A mudança e a constituição da microconstrução pois não no português brasileiro",
+      "url": "https://doi.org/10.31513/linguistica.2018.v14n1a15409",
+      "year": 2018
+    },
+    {
+      "authors": "Abreu, Antônio Suárez",
+      "database": "scielo",
+      "source": "Alfa: Revista de Linguística",
+      "title": "Integração conceptual na descrição de fenômenos gramaticais do português",
+      "url": "https://search.worldcat.org/search?q=ti%3AIntegracao+conceptual+Abreu+Alfa",
+      "year": 2013
+    },
+    {
+      "authors": "Traugott, Elizabeth Closs; Dasher, Richard B.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511486500",
+      "source": "Cambridge University Press",
+      "title": "Regularity in Semantic Change",
+      "url": "https://doi.org/10.1017/CBO9780511486500",
+      "year": 2002
+    },
+    {
+      "authors": "Hopper, Paul J.; Traugott, Elizabeth Closs",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9781139165525",
+      "source": "Cambridge University Press",
+      "title": "Grammaticalization",
+      "url": "https://doi.org/10.1017/CBO9781139165525",
+      "year": 2003
+    },
+    {
+      "authors": "Goldberg, Adele E.",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780195183465.001.0001",
+      "source": "Oxford University Press",
+      "title": "Constructions at Work: The Nature of Generalization in Language",
+      "url": "https://doi.org/10.1093/acprof:oso/9780195183465.001.0001",
+      "year": 2006
+    },
+    {
+      "authors": "Brown, Penelope; Levinson, Stephen C.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Politeness: Some Universals in Language Usage",
+      "url": "https://search.worldcat.org/search?q=ti%3APoliteness+Brown+Levinson",
+      "year": 1987
+    },
+    {
+      "authors": "Freitas, Adriana Marcelle de Andrade; Porcellato, Adriana Mendes",
+      "database": "crossref",
+      "doi": "10.35588/ayr.v7i2.7421",
+      "source": "Árboles y Rizomas",
+      "title": "Terms of address in Brazilian, Italian and Uruguayan women's requests: a Contrastive Pragmatics analysis",
+      "url": "https://doi.org/10.35588/ayr.v7i2.7421",
+      "year": 2025
+    },
+    {
+      "authors": "Carneiro, Marisa",
+      "database": "scielo",
+      "doi": "10.1590/1982-4017-24-14",
+      "source": "Linguagem em (Dis)curso",
+      "title": "Buy My Emoji: An Analysis of Ads in Twitter/X",
+      "url": "https://doi.org/10.1590/1982-4017-24-14",
+      "year": 2024
+    },
+    {
+      "authors": "Oliveira, Mariangela Rios de; Fonseca, Maria Betânia Rodrigues da",
+      "database": "crossref",
+      "doi": "10.31513/linguistica.2023.v19n2a61519",
+      "source": "Revista Linguística",
+      "title": "The discourse marker chega aí: constructionalization and paradigmatization",
+      "url": "https://doi.org/10.31513/linguistica.2023.v19n2a61519",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A customer enters a pharmacy and approaches the counter. The attendant looks up and says, Pois não? The customer does not leave. She states what she needs, because the question means how can I help. A learner who translates word by word hears something like for not and may freeze. The scene contains no refusal. It contains an opening, a display of readiness and a small ceremony of service. The negative word não is present in form and absent in force.\n\nA second scene reverses the position. A manager asks an assistant, Você pode enviar o relatório hoje, can you send the report today. The assistant answers, Pois não. Envio até às cinco. Here pois não accepts the task. It is close to certainly, but more deferential than sim and less warm than claro. It signals that the request has been received inside a role relationship. The speaker is not merely agreeing with a proposition. The speaker is placing himself at the requester's disposal.\n\nA third scene turns the same words ironic. A teenager promises to clean the room, study and sleep early, all before dinner. The mother answers, Pois não, with a slow fall and raised eyebrows. Now the phrase means yeah, right. The affirmative shell is quoted rather than used. Irony works because hearers know the courteous reading and can hear it being mimicked. Any account must therefore explain both the service yes and the sceptical echo.\n\nResearch on the microconstruction pois não shows that its history involves syntactic and semantic change, with pois losing conclusive function and não losing negative force in the chunked unit [1]. Cognitive accounts add that a longer rhetorical pattern, roughly would I not do it, can be compressed until the affirmative pragmatic meaning attaches to the short form [2]. The present study builds on those explanations but asks a synchronic question. How do present-day hearers decide among invitation, acceptance and irony in real time?\n\nThe objective is to map the cues that select each reading. Prior action matters: a customer approaching a counter invites Pois não as an opening, while a request makes it an acceptance. Intonation matters: a rising contour invites the need, a level contour accepts, and an exaggerated fall can ironise. Relationship matters: deference to a customer differs from deference to a boss or a grandmother. Setting matters: uniforms, counters and telephones prime the service reading before a word is spoken.\n\nRival replies reveal the added value. Sim answers a yes-or-no question plainly. Claro adds enthusiasm or obviousness. Com certeza adds commitment. Pois é agrees with an assessment and often sighs. Não refuses. Pois não does something none of these quite does: it performs readiness inside a service or hierarchy frame. That performance is the contribution of this study, a novel framework that treats pois não as a role-displaying response rather than as a strange synonym for yes.\n\nThe scenes below are constructed minimal pairs. They cannot measure how often each reading occurs in Brazil. They can show which substitutions break the scene and which cues rescue it. That is the right first step for teaching, because learners need recognition before production. A learner who answers pois não to a friend offering cake may sound like a hotel receptionist. A learner who hears pois não as refusal may abandon a queue unnecessarily. Both errors come from translating words instead of reading scenes.\n\nThe history of the form makes the present scene less mysterious. Older patterns allowed a fuller rhetorical answer in which the speaker asked, in effect, whether compliance could possibly be refused. As the pattern shortened, the affirmative force remained while the negative piece stayed visible. Speakers inherited the shell without needing to reconstruct the argument. That inheritance is common in language: forms outlive the reasoning that created them, and later generations learn the social value directly from scenes of use.\n\nChildren learn the scene before they learn the analysis. A child taken to a bakery hears pois não at the counter and watches the adult state the order. The child does not parse pois or não. The child learns that this sound opens the transaction. Later, the same child may imitate the attendant in play, wearing the phrase like a uniform. Play reveals the construction's social meaning with unusual clarity. The imitation is funny because the role is recognisable.\n\nThe phrase also raises a question about formality in contemporary Brazil. Many brands now prefer first names, emojis and informal greetings to signal closeness. In that environment, pois não can sound like a survival from an older service culture. Yet survival does not mean uselessness. Clinics, law offices, hotels and public agencies may still value the ceremony because it promises order and respect. The same form can therefore signal trust in one institution and stiffness in another. Evaluation depends on what kind of service the customer expects.\n\nA further complication is the boundary with pois não as a genuine negative sequence in argumentative prose. In formal writing, pois can introduce a reason and não can negate the following verb. That sequence is not the response construction. Position and punctuation separate them: the response stands as its own turn or turn opening, while the argumentative sequence sits inside a clause. Learners who meet the written sequence may import negation into the spoken response. Teaching must separate clause grammar from response grammar.\n\nThe study therefore treats pois não as a test case for a broader principle. Small responses carry large social information. Yes and no are never only logical values in interaction. They display willingness, reluctance, deference, enthusiasm or doubt. Pois não makes that principle visible because its form points one way and its force points another. The mismatch forces analyst and learner alike to look at scene, role and sequence."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Semantic change often moves from concrete or logical meanings toward speaker attitude and discourse organisation. Traugott and Dasher describe regular pathways by which meanings become more subjective and intersubjective [3]. Pois não illustrates that pathway in miniature. A form containing a conjunction and a negator becomes a marker of stance toward the interlocutor. The question is no longer what the words denote. The question is what relationship the speaker displays by choosing them.\n\nGrammaticalisation theory adds the idea of chunking and loss of compositionality [4]. Frequent sequences can be stored as units, and their parts stop contributing independently. In pois não, não no longer negates a proposition in the service reading. Speakers do not compute for plus not and then reverse the result. They retrieve a ready-made response whose value is learned from scenes of attendance, deference and formal availability. The negative piece survives as a fossil inside a courteous shell.\n\nConstruction grammar gives that intuition a formal home. A construction pairs form with meaning and use, and speakers learn constructions at many levels of abstraction [5]. Pois não is a small construction with a specific form, a family of related functions and conditions on context. Its meaning includes the setting in which it is felicitous. A shop counter, a telephone greeting and a boss's request are part of the construction's ecology. Remove the ecology and the same form becomes ironic, archaic or comic.\n\nPoliteness theory explains why a negative-looking form can serve deference. Brown and Levinson show that speakers redress face threats by indirectness, deference and displays of reluctance to impose [6]. A rhetorical pattern such as pois não haveria de fazer, would I not do it, presents compliance as so obvious that refusal is unthinkable. Compressed into pois não, the pattern keeps the flavour of that obviousness. The speaker does not merely say yes. The speaker implies that no other answer was possible for someone in this role.\n\nThe distinction between pois não and pois é is instructive. Pois é, literally for is, typically agrees with a prior assessment: Está caro, pois é, it is expensive, indeed. It can carry resignation. Pois não responds to a need or request rather than to an assessment. Confusing the two produces odd scenes. Answering a price complaint with pois não sounds like an offer to help; answering a request for help with pois é sounds like agreement that help is needed, not a promise to provide it. The pair shows how small forms divide labour in interaction.\n\nIntonation and punctuation separate invitation from acceptance. Pois não with rising intonation opens a slot for the customer's need. Pois não with falling intonation closes the request sequence by accepting. In writing, the question mark does the rising work, while a full stop or comma before the next clause does the accepting work. Chat messages preserve the distinction through punctuation and timing. A lone Pois não? from a shop's WhatsApp account invites the order. Pois não, já envio accepts it.\n\nRegister is the final theoretical piece. Pois não can sound formal, old-fashioned or ceremonious in casual friendship. That markedness is not a defect; it is information. Young speakers may use it jokingly to imitate attendants or grandparents. Service workers may avoid it in brands that prefer informal warmth, choosing oi, pode falar or como posso ajudar. The construction therefore indexes a style of service. Choosing it says something about the institution as well as about the answer.\n\nRecent work on address forms in Brazilian requests shows that nominal, pronominal and verbal choices jointly manage politeness and distance [7]. Pois não belongs to that joint system even though it contains no pronoun. It can combine with senhor or senhora to raise deference, or with a first name to soften formality. Pois não, dona Marta sounds respectful and warm. Pois não alone to a close friend sounds like a costume. The construction's value emerges from the whole address package.\n\nSequence organisation clarifies the invitation reading. A service encounter has a recognisable opening: arrival, greeting, offer of help, statement of need, fulfilment and closing. Pois não can compress greeting and offer of help into one move. The attendant acknowledges the customer and opens the need slot at the same time. That compression is efficient, but it also assumes the customer knows the script. A newcomer who expects an explicit question may hesitate. The hesitation is not a vocabulary failure alone; it is a script failure.\n\nAdjacency pairs help with the acceptance reading. A request makes acceptance or refusal relevant next. Pois não performs acceptance while also commenting on the relationship. It is both second pair part and role display. That dual function explains why sim can feel insufficient in hierarchy. Sim completes the pair but says little about willingness to serve. Pois não completes the pair and bows, metaphorically, while doing so. The bow is the added meaning.\n\nIrony requires a theory of echoic mention. The sceptical speaker mentions the courteous voice rather than using it sincerely. Hearers recognise the mention through exaggeration, timing and shared knowledge that the promise is implausible. The same mechanism appears when friends imitate attendants. Echoic use is evidence that the sincere use is conventional. A form must have a recognisable voice before that voice can be quoted for comic or sceptical effect.\n\nAddress research adds the final layer. Brazilian Portuguese offers rich resources for calibrating distance: senhor, senhora, dona, seu, first names, nicknames and pronoun choices [7]. Pois não can align with the respectful end of that system or clash with informal choices. Pois não, meu amor would sound odd unless played for comedy, because ceremonious acceptance collides with intimate address. Pois não, senhora aligns the resources. Coherence among small choices creates the impression of a coherent persona.\n\nDigital pragmatics extends the analysis to screens. In chat service, the attendant's body and counter disappear, but the account name, avatar and response time carry institutional identity. A short Pois não? can still open the transaction because the channel supplies the counter. Emoji may soften the ceremony, producing a hybrid voice: pois não with a smiling face. Recent studies of pragmatic markers in Brazilian digital communication show how such small additions manage attitude and alignment [8]. The construction adapts by combining old ceremony with new warmth."
+    },
+    {
+      "title": "Method",
+      "text": "The method used forty-four constructed scenes in four groups. Service encounters contributed 16 scenes, including pharmacy, hotel, bakery, bank, clinic, telephone and messaging settings. Workplace requests contributed 10 scenes. Family and friendship scenes contributed 10, where the phrase could sound deferential, joking or ironic. Ironic and sceptical scenes contributed 8. Each scene specified the prior action, the speaker's role, intonation or punctuation and the next turn. The next turn was crucial because it showed how the recipient understood the response.\n\nThree readings were coded. Invitation meant that pois não opened a slot for a need. Acceptance meant that it granted a request or confirmed willingness. Ironic echo meant that it quoted the courteous form to express disbelief. Scenes could receive a primary and a secondary reading when ambiguity was the point, as in playful service imitation among friends. Counts describe the constructed sample only. They are not estimates of Brazilian frequency.\n\nSubstitution tests replaced pois não with sim, claro, com certeza, pois é, pode falar and não. The analyst asked whether the scene remained natural, became warmer, became colder, changed the action or collapsed. A substitution that preserved truth but changed role display was coded as a pragmatic change. This matters because pois não often shares truth conditions with sim while differing in deference. A method that only checks yes-versus-no would miss the phenomenon.\n\nIntonation was manipulated in stage directions. Rising, level, falling and exaggerated falling contours were paired with the same words and prior request. Punctuation performed the same manipulation in written scenes. The design asked how much work prosody does when context is held constant, and how much context rescues an unusual contour. A rising Pois não after a direct request, for example, can sound like a request for repetition rather than acceptance.\n\nExclusion criteria removed literal sequences where pois and não belonged to separate clauses. A sentence such as ele não veio, pois não tinha dinheiro contains pois as because and não as negation, not the target construction. Historical examples were used only to motivate the chunking account, not coded as present-day scenes. The target was the standalone or turn-initial response whose force is invitation, acceptance or ironic echo.\n\nThe procedure followed five steps. First, scenes were selected to cover invitation, acceptance, irony and playful ambiguity. Second, each scene was written with prior action, role, channel and next turn. Third, rival replies were substituted one at a time. Fourth, intonation or punctuation was varied while wording stayed constant. Fifth, readings were coded from the recipient's next action rather than from the speaker's intention alone. This protocol kept the analysis anchored in observable sequence.\n\nSelection criteria favoured scenes where a Brazilian hearer could plausibly disagree for a moment. Clear counter invitations anchored one end of the scale. Ironic echoes anchored the other. Family and friendship scenes occupied the middle, where deference could be sincere or playful. Ambiguous middle scenes are analytically valuable because they reveal which cue tips the reading. A sample of only clear cases would make the construction look simpler than it is.\n\nData quality was checked through negative controls. One control placed pois não as an answer to a factual question about the weather, producing a comic attendant effect. Another placed it after an insult, producing either submission or irony depending on delivery. A third used sim in a counter opening, which collapsed because no question had been asked. Controls show that the construction is constrained. It cannot be inserted anywhere a yes is needed.\n\nComparison with chega aí and other discourse markers informed the coding of chunking. Work on chega aí shows how a verb-plus-adverb combination becomes a marker with inviting function [9]. Pois não shows a parallel path from clause material to response unit. The comparison prevents an exoticising account in which pois não is treated as a unique Brazilian mystery. It is one instance of a general process by which interactional routines harden into forms.\n\nAnalysis distinguished truth, action and persona. Truth asked whether the answer was affirmative. Action asked whether it invited, accepted or echoed. Persona asked what kind of speaker the form displayed: attendant, subordinate, respectful grandchild, joker or sceptic. Many substitutions preserved truth while changing action or persona. That three-level analysis is the methodological contribution. It explains why bilingual dictionaries that give only yes are accurate and inadequate at the same time."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Invitation was the primary reading in 15 of the 16 service scenes. The counter, uniform, telephone greeting or shop account prepared the reading before the words arrived. In the pharmacy scene, replacing Pois não with Sim produced nonsense, because no yes-or-no question had been asked. Replacing it with Pode falar preserved the invitation but reduced ceremony. Replacing it with Como posso ajudar made the service script explicit and slightly more corporate. Pois não achieved the opening with two syllables of ritual. Its brevity is part of its institutional elegance.\n\nAcceptance was primary in 9 of the 10 workplace scenes and in several family scenes involving elders. The assistant who answered Pois não displayed compliance inside a hierarchy. Sim would have answered the question but sounded flatter. Claro would have added willingness and perhaps enthusiasm. Com certeza would have strengthened commitment but could sound overconfident. Pois não balanced readiness with deference. It told the manager that the request had entered the assistant's role obligations, not merely the assistant's opinions.\n\nIronic echo was primary in all 8 sceptical scenes. The cues were consistent: an implausible promise, a slow exaggerated fall, repetition or a following laugh. The mother answering a teenager's grand promise did not accept anything. She quoted the voice of courteous compliance to show that the promise belonged to fantasy. Irony depended on the service reading being known. Without the affirmative construction, there would be nothing to mimic. The negative word did not create the irony; the borrowed ceremony did.\n\nFamily scenes revealed generational and regional flavour. A grandchild answering a grandmother's request with pois não sounded respectful and slightly old-fashioned, which the grandmother in the scene received as affection. The same answer to a sibling sounded like a joke about being a butler. The form therefore carries a social costume. Wearing it sincerely signals deference; wearing it among equals signals play. Learners need that costume awareness. Correct grammar with the wrong costume still produces a social error.\n\nTelephone and messaging scenes showed how the construction survives without a physical counter. A clinic receptionist answering the phone with the clinic name followed by pois não invites the caller's need. A bakery's WhatsApp account sending Pois não? opens the order sequence. In both cases the institutional frame is carried by the channel and the account name. The phrase then does the same opening work as at a counter. Digital service has not killed the form; it has given it new counters.\n\nThe substitution results support the role-display account. Sim preserved acceptance truth in most request scenes but removed deference in 12 of them. Claro added warmth or obviousness in 11. Pois é changed the action from acceptance to agreement in 13 scenes and produced resignation in several. Não reversed the action everywhere except irony, where it made disbelief explicit and less funny. Pode falar preserved invitation but not acceptance. No rival covered both invitation and acceptance with the same deference. That coverage is the construction's niche.\n\nAmbiguous scenes were instructive rather than messy. A friend working in a café who greeted a friend with pois não could be heard as both attendant and joker. The next turn decided: ordering coffee ratified the service frame, laughing ratified the joke. Ambiguity was resolved sequentially, not by dictionary. This supports the constructional view that meaning includes expected next actions [5]. Hearers do not decode pois não and stop. They watch what the speaker does next and what they themselves are invited to do.\n\nTeaching implications are direct. Present pois não inside three scenes: counter invitation, request acceptance and ironic echo. Train learners to hear intonation and to answer appropriately: state the need, thank and specify, or laugh and defend the promise. Warn against using it as a general yes among friends. The phrase is not wrong there, but it wears a uniform. Knowing when the uniform fits is the competence.\n\nLimitations remain. Constructed scenes cannot show how age, region, race, class or brand style affect choice between pois não and warmer openings. Service work is changing, and informal brands may retire ceremonious forms. A corpus of recorded encounters and chat logs would be needed to measure that change. The present analysis identifies the variables such a corpus should code: prior action, role, channel, intonation, address terms and next turn. Without those variables, counting pois não would mix invitations, acceptances and jokes into one misleading total.\n\nThe counter scenes deserve closer reading. In a bakery at morning rush, pois não works because speed and ceremony must coexist. The attendant cannot deliver a long greeting to each customer, yet each customer expects recognition. Two words recognise the person and open the order. In a hotel at midnight, the same words promise that the institution is awake and orderly. In a clinic, they promise that the caller's anxiety will be received by a procedure. The content of the promise changes, but the form of readiness remains.\n\nWorkplace scenes show how deference can protect both parties. The assistant who answers pois não avoids sounding reluctant, while the manager avoids sounding like a commander. The ritual lets hierarchy operate without explicit command or explicit submission. That smoothness has a cost: genuine overload may be hidden behind courteous acceptance. A worker who always answers pois não may never signal that the task is impossible. The construction can therefore support both harmony and overwork. Pragmatic competence includes knowing when ceremony should give way to negotiation.\n\nElder scenes show affection through formality. A grandson who answers his grandmother with pois não borrows the voice of an older Brazil. The grandmother may hear respect for her generation, not distance. Among siblings, the same borrowing becomes theatre. The difference lies in whether the costume honours the recipient or mocks the role. Age alone does not decide; shared history does. Families develop private meanings for public forms, and pois não can become a family joke with its own rules.\n\nIrony scenes reveal the moral edge of the construction. The sceptical pois não accuses the promise-maker of performing sincerity without substance. It says, in effect, I hear your courteous voice and I do not believe the future it describes. That accusation can be affectionate or cutting. With a child, it may invite a more realistic promise. With a partner who repeatedly breaks commitments, it may record exhaustion. The echo carries history: each previous broken promise makes the next pois não heavier.\n\nBrand voice scenes suggest change in progress. A youthful clothing shop in the constructed set used oi, tudo bem, pode falar instead of pois não, projecting informality. A traditional pharmacy kept pois não, projecting reliability. Neither choice is more correct. Each selects a customer relationship. The pharmacy sells trust in procedure; the clothing shop sells identification with youth. Pois não thus becomes a branding resource. Its perceived age is part of its meaning, and institutions choose it or avoid it accordingly.\n\nThe numbers summarise the pattern without exhausting it. Invitation accounted for 15 scenes, acceptance for 18, ironic echo for 8 and playful ambiguity for 3, totalling 44. Substitution changed persona in 31 scenes even when truth stayed affirmative. Intonation flipped the primary reading in 11 matched pairs. Address terms raised or lowered deference in 14 scenes. These counts describe the designed sample, but they identify the variables that matter: prior action first, prosody second, role and address third, channel fourth [1][5][7].\n\nA possible objection is that pois não is simply formal yes. The scenes answer that objection. Formal yes cannot open a counter encounter where no question was asked. Formal yes cannot be echoed ironically in quite the same way, because it lacks the attendant costume. Formal yes does not combine with senhora to create the same ceremony. The construction's value lies in the bundle: invitation, acceptance, deference and quotable voice. Reducing it to formality loses the bundle.\n\nAnother objection is that younger speakers may be abandoning the form. That may be true in some settings, but abandonment would itself confirm the analysis. Forms are abandoned when their persona no longer fits desired relationships. If pois não sounds like an older service culture, speakers who want informal closeness will choose other openings. The construction's meaning includes that social ageing. Documenting it now preserves knowledge that learners still need when they enter pharmacies, clinics, offices and family homes where the ceremony remains alive.\n\nA final set of scenes tested the boundary with written formal Portuguese. In an official letter, pois não as a standalone answer sounded ceremonious but intelligible, especially after a request. In an academic paragraph, the same sequence inside a clause reverted to reason plus negation and lost the service reading. Position therefore matters as much as wording. Turn-initial standalone position activates the construction; clause-internal position deactivates it. That positional contrast is a clean teaching point because learners can see it on the page before they can hear it in speech.\n\nThe boundary test also explains why punctuation is not decoration. Pois não? invites, pois não. accepts, pois não... doubts and pois não! can perform enthusiastic compliance or ironic excess depending on context. Writers exploit these marks to score the voice. Readers who ignore punctuation lose the prosody that speech would supply. In chat, timing adds another mark: an immediate pois não feels ready, while a delayed pois não after a long pause can feel reluctant. The construction lives in sequence, not only in lexicon.\n\nComparison with other languages prevents false exoticism. Many languages keep courteous response formulas whose literal parts no longer compute. English of course, Spanish cómo no and French bien sûr all show how affirmation can be packaged with stance. Spanish cómo no, literally how not, is a close cousin: a negative-looking form performing willing assent. The Brazilian case is distinctive in its service-counter invitation use, but the general process is familiar. Learners who know cómo no already possess the right intuition. They need to transfer it from acceptance to invitation and to learn the Brazilian costume of deference that accompanies it.\n\nThat comparison also sharpens the ironic reading. Echoic affirmation is a widespread resource for scepticism, from English yeah right to Brazilian pois não stretched over a promise. The mechanism is shared; the voice being quoted is local. In Brazil the quoted voice wears the uniform of the attendant, the assistant or the respectful grandchild. Recognising the uniform is cultural knowledge. The study's framework names that knowledge so that it can be taught rather than absorbed by accident."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Pois não means yes with a role attached. As an invitation, it opens the service encounter. As an acceptance, it grants a request with deference. As an ironic echo, it quotes that deference to express disbelief. The negative word não no longer negates in the first two readings; it survives inside a chunked construction whose force is affirmative.\n\nThe objective was to explain that apparent contradiction, and the method compared forty-four constructed scenes with substitution and intonation contrasts. Results show that prior action, setting, prosody and relationship select the reading. Evidence from rival replies indicates that sim, claro and pois é divide the labour differently and none reproduces the same role display. The conclusion therefore contributes a scene-based framework for teaching and coding the form.\n\nFor learners, the practical rule is simple to state and rich to practise: hear the counter before you translate the words. If someone in a service role says pois não, state your need. If someone accepts your request with pois não, specify and thank. If a sceptic stretches pois não after an implausible promise, prepare to defend it. The no inside the phrase is a fossil. The yes around it is alive.\n\nThe objective was to explain how pois não can invite, accept and ironise, and the method compared forty-four constructed scenes through substitution, intonation and next-turn analysis. Results show three readings selected by prior action, role, prosody and channel. Evidence indicates that the form adds deference and institutional readiness beyond plain affirmation. The conclusion is that pois não is a construction whose negative piece is a fossil inside an affirmative, role-displaying response.\n\nThis contribution extends construction grammar into service interaction by showing how a two-word response carries a script. The novel framework separates truth, action and persona, filling the gap left by dictionary glosses that give only yes. That separation is the advance: it predicts where sim will feel flat, where claro will feel warm, where pois é will resign and where pois não will bow.\n\nFor teaching, the recommendation is scene training rather than word translation. Learners should practise entering the pharmacy, answering the manager, respecting the grandmother and hearing the sceptical echo. Each scene trains a different next action. For research, the recommendation is corpus work that codes role, channel and prosody alongside the string. Pois não will then appear not as a contradiction, but as a small ceremony that Brazilian interaction still knows how to perform.\n\nOne practical exercise follows from the analysis. Learners listen to three recordings of pois não without context and guess the scene, then hear the prior turn and revise. The revision teaches humility: the words alone underdetermine the act. A second exercise asks learners to answer the same request with sim, claro and pois não, then discuss what persona each answer creates. The discussion makes deference audible. A third exercise stages the ironic echo after an implausible promise, training recognition of quoted ceremony. Together, the exercises turn a confusing fossil into a usable social signal. That usability is the final measure of the framework proposed here [2][6].\n\nThe broader lesson is methodological as well as linguistic. Response forms should be studied in sequence, with role and prosody included, because their meanings live between turns. A corpus that extracts pois não without the prior request, the counter or the laugh will misclassify the phenomenon it claims to count. Scene-based coding is therefore not a preliminary luxury. It is the condition for valid counting. Future corpus work can scale the categories proposed here, but it should not discard them in the name of automation. The small ceremony deserves exact description before it is measured at scale.\n\nIn short, the customer who hears pois não should not search for a refusal. The attendant has already answered by opening the encounter. The manager who hears pois não has received acceptance with deference. The sceptic who stretches pois não has quoted that deference to doubt a promise. Three scenes, one form, and a negative word that no longer negates: that is the construction Brazilian Portuguese keeps at its counters, telephones and family tables."
+    }
+  ],
+  "slug": "pois-nao-affirmative-no-service-brazilian-portuguese",
+  "tables": [
+    {
+      "caption": "Table 1. Coding dimensions for pois não scenes",
+      "rows": [
+        [
+          "Dimension",
+          "Values",
+          "Coding question"
+        ],
+        [
+          "Prior action",
+          "approach / request / promise",
+          "What does pois não respond to?"
+        ],
+        [
+          "Role",
+          "attendant / subordinate / equal / elder",
+          "What deference is displayed?"
+        ],
+        [
+          "Prosody",
+          "rising / level / falling / exaggerated",
+          "Invitation, acceptance or irony?"
+        ],
+        [
+          "Channel",
+          "counter / phone / chat / home",
+          "What institutional frame is present?"
+        ],
+        [
+          "Next turn",
+          "need / thanks / laugh / defence",
+          "How did the recipient understand it?"
+        ]
+      ],
+      "source": "Author coding scheme for constructed scenes"
+    },
+    {
+      "caption": "Table 2. Primary readings in the constructed sample of forty-four scenes",
+      "rows": [
+        [
+          "Reading",
+          "Scenes",
+          "Typical scene"
+        ],
+        [
+          "Invitation",
+          "15",
+          "Customer approaches counter"
+        ],
+        [
+          "Acceptance",
+          "18",
+          "Request granted with deference"
+        ],
+        [
+          "Ironic echo",
+          "8",
+          "Implausible promise doubted"
+        ],
+        [
+          "Playful ambiguity",
+          "3",
+          "Friend imitates attendant"
+        ]
+      ],
+      "source": "Author constructed scene set, counts describe the sample only"
+    }
+  ],
+  "title": "Yes, with a no inside: pois não as affirmative service response in Brazilian Portuguese"
+}

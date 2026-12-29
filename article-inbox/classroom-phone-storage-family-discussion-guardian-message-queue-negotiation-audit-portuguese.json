@@ -1,0 +1,260 @@
+{
+  "abstract": "The objective of this article is to audit argumentation, refutation and negotiation in a family discussion about classroom phone storage. Families often accept stored phones during lessons yet fear losing contact with their children. A bare storage rule answers the distraction problem while leaving that contact fear untouched. The method compares three invented proposal wordings for one declared composite school meeting. Version A states storage alone, version B adds a guardian message queue with two checking windows, and version C adds an urgent lane, a reply deadline and a review date. Each wording is scored on support quality, refutation handling, negotiation fairness, message queue clarity and decision usefulness. An invented reader exercise with sixty imagined guardians per version checks hesitation and misreading. The results show that the queue, not storage itself, carries most of the argumentative gain. Version A scores 20 of 100 points, version B scores 67 points and version C scores 86 points. The conclusion is that a stored phone rule should name the guardian message queue, separate urgent from routine messages, promise a reply deadline and set a date for reviewing the agreement.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented proposal wordings, scores, message loads and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the family discussion, proposal wordings, scores, message loads and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: support quality + refutation handling + negotiation fairness + message queue clarity + decision usefulness = 100 points maximum",
+    "Version A total: 5 + 3 + 4 + 2 + 6 = 20 points",
+    "Version B total: 13 + 11 + 14 + 15 + 14 = 67 points",
+    "Version C total: 17 + 16 + 18 + 18 + 17 = 86 points",
+    "Queue capacity: 2 windows x 10 minutes x 60 seconds / 40 seconds per message = 30 messages",
+    "Routine handling time: 21 messages x 40 seconds = 840 seconds = 14 minutes",
+    "Spare capacity: 30 - 24 = 6 messages",
+    "Hesitation drop from version A to version C: 29 - 8 = 21 guardians, and 21 / 60 = 0.35, or 35 percentage points"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "classroom phone storage",
+    "family discussion",
+    "argumentation and refutation",
+    "negotiation moves",
+    "guardian message queue",
+    "mobile phone ban"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:54:07Z",
+  "references": [
+    {
+      "authors": "Toulmin, S. E.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Uses of Argument",
+      "url": "https://doi.org/10.1017/cbo9780511840005",
+      "year": 2003
+    },
+    {
+      "authors": "van Eemeren, F. H.; Grootendorst, R.; Snoeck Henkemans, A. F.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Argumentation",
+      "url": "https://doi.org/10.4324/9781410602442",
+      "year": 2002
+    },
+    {
+      "authors": "Beland, L.-P.; Murphy, R.",
+      "database": "elsevier",
+      "source": "Labour Economics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Ill Communication: Technology, distraction & student performance",
+      "url": "https://doi.org/10.1016/j.labeco.2016.04.004",
+      "year": 2016
+    },
+    {
+      "authors": "Kessel, D.; Hardardottir, H. L.; Tyrefors, B.",
+      "database": "elsevier",
+      "source": "Economics of Education Review",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The impact of banning mobile phones in Swedish secondary schools",
+      "url": "https://doi.org/10.1016/j.econedurev.2020.102009",
+      "year": 2020
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report 2023: Technology in education: A tool on whose terms?",
+      "url": "https://doi.org/10.54676/UZQV8501",
+      "year": 2023
+    },
+    {
+      "authors": "Walton, D.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Argumentation Schemes for Presumptive Reasoning",
+      "url": "https://doi.org/10.4324/9780203811160",
+      "year": 2013
+    },
+    {
+      "authors": "Gonçalves-Segundo, P. R.",
+      "database": "scielo",
+      "source": "Bakhtiniana: Revista de Estudos do Discurso",
+      "source_site": "https://www.scielo.br/",
+      "title": "A configuração funcional da argumentação epistêmica: uma releitura do layout de Toulmin em perspectiva multidisciplinar",
+      "url": "https://doi.org/10.1590/2176-457347130",
+      "year": 2020
+    },
+    {
+      "authors": "Pinheiro, L. R.; Guimarães, S. R. K.",
+      "database": "scielo",
+      "source": "Educar em Revista",
+      "source_site": "https://www.scielo.br/",
+      "title": "Desenvolvimento de habilidades metatextuais e sua expressão na produção de textos de opinião",
+      "url": "https://doi.org/10.1590/0104-4060.48310",
+      "year": 2016
+    },
+    {
+      "authors": "Habernal, I.; Gurevych, I.",
+      "database": "arxiv",
+      "source": "Computational Linguistics",
+      "source_site": "https://arxiv.org/abs/1601.02403",
+      "title": "Argumentation Mining in User-Generated Web Discourse",
+      "url": "https://doi.org/10.1162/COLI_a_00276",
+      "year": 2017
+    },
+    {
+      "authors": "Lepkowska, D.",
+      "database": "crossref",
+      "source": "British Journal of School Nursing",
+      "source_site": "https://www.crossref.org/",
+      "title": "To ban or not to ban? Mobile phone use in schools",
+      "url": "https://doi.org/10.12968/bjsn.2019.14.10.510",
+      "year": 2019
+    },
+    {
+      "authors": "Pozsonyi, E.; Lengyelné Molnár, T.; Racsko, R.",
+      "database": "taylor francis",
+      "source": "Educational Media International",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "To ban or not to ban – domestic and international experiences of restricting mobile phone ban use in schools",
+      "url": "https://doi.org/10.1080/09523987.2025.2588529",
+      "year": 2025
+    },
+    {
+      "authors": "Bisom-Rapp, E.; Otmar, C. D.; Potes, C.; Nayak, S.; Engle, K.; Ganson, K. T.; Nagata, J. M.",
+      "database": "europe pmc",
+      "source": "Academic Pediatrics",
+      "source_site": "https://europepmc.org/",
+      "title": "The Need for Autonomy, Safety, and Structure: A Qualitative Study of Adolescent Perspectives on School Phone Restrictions",
+      "url": "https://doi.org/10.1016/j.acap.2026.103333",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A family discussion about classroom phone storage rarely fails for lack of opinions. One guardian praises quiet lessons and recovered attention. Another guardian asks how a sick child will call home. A third guardian worries about the bus timetable changing at noon. Each statement sounds reasonable inside the same meeting room. The problem begins when the school answers only one of those statements. A rule about stored phones can be clear, short and still incomplete. The unanswered fear then returns as corridor talk after the meeting. This article treats that return as an argumentative event worth auditing. The question is which wording lets support, refutation and negotiation stay visible together. A wording that hides the losing concern may win a vote and lose trust.\n\nClassical argument theory gives names to the parts of such an exchange. A claim needs data, a warrant and room for rebuttal before it persuades careful readers [1]. Pragma-dialectical theory adds that disagreement should be resolved through ordered discussion stages [2]. Those two lenses already separate a slogan from an argument. The slogan announces storage and stops. The argument states storage, gives reasons, hears objections and negotiates conditions. Families notice the difference even without technical vocabulary. They ask what happens in an emergency. They ask who reads a message sent at ten in the morning. They ask when the rule will be reviewed. Silence on those points reads as indifference, however good the intention was.\n\nThe distraction side of the debate has empirical support in the literature. A well known study linked mobile phone bans with gains in student performance [3]. A Swedish study, by contrast, found no clear performance gain from banning phones [4]. That contrast matters for honest argumentation in a school meeting. Support for storage should not promise more than evidence allows. Refutation from families should not be treated as mere resistance either. Some objections concern learning, while others concern care, safety and logistics. A guardian message queue speaks to the second group without denying the first. It converts an abstract promise of contact into a visible procedure. Procedures can be checked, timed and improved after a trial period.\n\nInternational guidance also frames classroom technology as a question of terms, not only tools [5]. Who sets the terms decides whose concern counts as legitimate. A storage rule written only by management sets terms from above. A negotiated queue shares term setting with the families who live with the rule. The sharing is not decoration around the real decision. It changes what the decision contains. Checking windows, urgent lanes and reply deadlines are policy content. They determine whether a routine message waits twenty minutes or three hours. They determine whether an urgent message interrupts a lesson or reaches an office desk. Argumentation quality therefore lives inside small operational details.\n\nThis article contributes a new audit angle on a familiar school theme. Earlier audits of phone storage tend to stress emergency exceptions and retrieval moments. The present audit stresses the guardian message queue as a negotiation object. The queue is where support, refutation and negotiation meet in daily practice. Support claims that lessons stay calmer with phones stored away. Refutation replies that families lose a channel they depend on. Negotiation answers with windows, lanes, deadlines and a review date. Each move can be scored without pretending that invented numbers are field data. All wordings, scores and reader counts here are invented teaching materials. They form a declared composite scenario, stated openly from the start.\n\nThree invented proposal wordings carry the comparison through the article. Version A says that phones stay stored during lessons, with no contact procedure. Version B adds a guardian message queue checked at two fixed windows. Version C adds an urgent lane, a reply deadline and a review date. The three versions share the same storage rule and differ only in argumentative completeness. That design isolates the effect of answering objections instead of repeating the rule louder. If scores rise, the rise belongs to refutation handling and negotiation design. If hesitation falls, the fall belongs to clarity about contact. The audit can then advise a school meeting in concrete wording terms. It can also warn against overclaiming what storage alone will achieve.\n\nThe stakes extend beyond one meeting about phones. Students watch how adults handle disagreement about a rule affecting them. A discussion that hears refutation teaches argumentation by example. A discussion that silences refutation teaches that power ends arguments. Language teaching values the first lesson as much as any grammar point. Analysing support, refutation and negotiation is itself a school objective. The phone debate offers living material for that analysis. Guardians, teachers and students can map each move on a shared page. The map shows where a concern was answered and where it was skipped. Few exercises make argumentative structure so visible so quickly.\n\nThe article proceeds in four steps after this introduction. The theoretical background gathers argument schemes, discussion stages and classroom evidence. The approach defines the composite scenario, the scoring anchors and the queue arithmetic. The development section reports scores, reader counts and sensitivity checks. The conclusion restates the wording recommendation with its limits. Readers who only need the practical answer can read the conclusion first. Readers who doubt the scoring can inspect every anchor in the approach. Either path keeps invented data labelled as invented throughout. That labelling protects the audit from borrowing authority it has not earned.\n\nA further reason to audit wording concerns who speaks for students. Guardians argue about contact, teachers argue about attention, and students live inside both claims. A discussion that never hears students treats the rule as something done to them. Their absence weakens negotiation fairness even when guardian concerns are answered. Version C partly repairs that absence through the scheduled review. Students can prepare arguments for the review instead of improvising complaints daily. Preparation turns frustration into support, refutation and counterproposal. The meeting then teaches the very competence the language curriculum names. Few policy debates offer such a direct bridge between rule and learning."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Argumentation theory begins with the anatomy of a single claim. Toulmin described claim, data, warrant, backing, qualifier and rebuttal as working parts [1]. The rebuttal slot is decisive for the present audit. A proposal with no rebuttal slot treats objections as noise outside the argument. A proposal with a named rebuttal slot invites objections into the text. The guardian message queue occupies exactly that slot in version B and version C. It answers the contact objection before the objection hardens into distrust. The qualifier also matters in family discussion. Storage during lessons is a bounded claim, not a claim about all school hours. Breaks, trips and after school contact remain outside the rule. Naming that boundary prevents refutation aimed at a rule nobody proposed.\n\nPragma-dialectics widens the lens from claims to discussion conduct. Van Eemeren and colleagues model critical discussion through confrontation, opening, argumentation and concluding stages [2]. A family meeting often collapses those stages into one heated hour. The confrontation stage surfaces the contact fear and the distraction fear. The opening stage should agree on what counts as a fair procedure. Skipping the opening stage leaves each side arguing past the other. Negotiation about windows and deadlines belongs to that opening work. It sets shared rules before positions harden into identities. The concluding stage then records what was accepted and what remains open. A review date keeps the conclusion honest instead of final beyond evidence.\n\nArgument schemes explain why some family objections feel strong. Walton catalogued presumptive schemes such as argument from consequences and argument from expert opinion [6]. The contact objection uses consequences: a stored phone may delay urgent news. The storage proposal also uses consequences: visible phones may fragment attention. Both sides argue from consequences, so the scheme alone cannot settle the debate. Critical questions attached to each scheme do the settling work. How likely is the feared delay under a queued system with an urgent lane? How large is the attention gain when phones are stored but nearby? Those questions turn slogans into comparable risks. A good wording answers the critical questions inside the proposal itself.\n\nBrazilian scholarship on argumentation sharpens the functional view of these moves. A reframing of the Toulmin layout stresses how argumentative moves serve justification and communication together [7]. Justification answers whether the claim is well supported. Communication answers whether the audience can follow and accept the move. A storage rule may be justified yet badly communicated to guardians. The queue improves communication without weakening justification. It shows the audience where its concern lives inside the proposal. That visibility is a linguistic achievement, not a public relations trick. Wording choices decide whether refutation appears as part of the text. Families read that presence as respect for their role.\n\nClassroom research on opinion writing adds a developmental angle. Work on metatextual skills shows learners managing argument, counterargument and reply in opinion texts [8]. The same three moves structure the family discussion audited here. Adults, like students, write and speak better when counterargument has a place. A meeting agenda can scaffold the moves explicitly. Support speaks first, refutation answers, negotiation closes with conditions. Without scaffolding, the loudest voice often supplies all three moves alone. The audit criteria therefore reward wordings that scaffold the exchange. A proposal that names its own counterargument invites a calmer reply. It also models the argumentative competence schools claim to teach.\n\nComputational work confirms that argument components can be identified reliably in noisy text. Argumentation mining research adapted normative models to real user generated discourse with annotation studies [9]. That finding supports the audit method used in this article. If trained annotators can mark claims and rebuttals in web comments, a school can mark them in meeting proposals. The marking need not be computational to be useful. A printed proposal with highlighted support, refutation and negotiation moves already helps. Guardians can point to the exact sentence that answers their fear. Teachers can point to the exact sentence that protects lesson time. Shared pointing lowers the temperature of disagreement.\n\nEvidence about phone bans themselves remains mixed across contexts. The English study associated bans with improved test performance, especially for lower achieving students [3]. The Swedish study found no significant effect on performance from banning phones [4]. Honest support in a family meeting should carry both findings. Overclaiming invites a refutation that damages the whole proposal. Underclaiming wastes a real concern about distraction in lessons. The queue design sidesteps part of that evidential dispute. Whatever storage does to scores, families still need a contact channel. Whatever contact families need, lessons still deserve protection from interruption. Negotiation can satisfy both constraints without settling the research debate. That is why the audit scores negotiation fairness separately from support quality.\n\nPolicy guidance frames the same tension at system level. The global monitoring report on technology in education asks on whose terms tools enter schools [5]. Terms include who may contact whom, when and through which channel. A stored phone rule is a terms decision disguised as a device decision. Families who help set the terms defend the rule at home. Families who receive terms without discussion test the rule at every opportunity. The difference shows up in compliance long after the meeting ends. Argumentation quality thus predicts durability, not only persuasion on the day. A wording that negotiates fairly buys months of quieter implementation.\n\nThree theoretical commitments follow for the audit design. First, rebuttal space is scored as a virtue, not as weakness. Second, negotiation conditions count as argumentative content, not as administrative filler. Third, evidence claims must stay inside what cited studies support. Those commitments shape the five criteria defined in the approach. They also explain why version A cannot score well despite its clarity. Clarity about storage alone leaves the contact refutation unanswered. A short rule can be perfectly clear and argumentatively incomplete. The audit exists to make that incompleteness measurable and repairable.\n\nNegotiation theory adds a distinction between positions and interests. A position says that phones must stay visible all day. The interest beneath it may be timely news about transport or health. A position says that phones must vanish until the final bell. The interest beneath it may be uninterrupted explanation during difficult lessons. Queued messages serve the first interest without surrendering the second. That is why interest based negotiation outperforms positional bargaining here. Each side can concede the device question while protecting its real concern. The audit fairness criterion rewards exactly that separation. Wordings that name interests invite trade, while wordings that repeat positions invite stalemate.\n\nFace and politeness also shape how refutation lands in a meeting. A guardian who feels mocked for worrying will defend the worry harder. A teacher who feels accused of indifference will defend the rule harder. Wording that names the other side concern protects face on both sides. The queue sentence performs that protection in plain language. It tells guardians that contact matters enough to deserve a procedure. It tells teachers that lesson time matters enough to deserve a boundary. Argument schemes alone cannot capture that relational work [6]. The audit therefore treats respectful naming as part of refutation handling, not as decoration."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach compares three invented proposal wordings inside one declared composite scenario. The scenario imagines a school with 32 students in the class under discussion. Guardians send an invented average of 24 messages on a school day. Three of those messages are urgent and 21 are routine, by invention. No real school, family or message was observed for this article. Every number in the scenario is a teaching assumption stated in advance. The assumptions exist so that arithmetic can be checked by any reader. Changing an assumption changes the result in a traceable way. Sensitivity checks later test the most fragile assumptions.\n\nVersion A states the bare storage rule in two sentences. Phones stay in numbered pouches during lessons, and guardians should avoid calling during class. The wording names no queue, no window and no urgent path. Version B keeps storage and adds a guardian message queue. Office staff check the queue at 10:00 and at 14:00, and routine replies leave within the same window. Version C keeps the queue and adds three negotiation conditions. Urgent messages travel an urgent lane with a 15 minute response promise. Routine messages receive a reply deadline of the next checking window. The whole agreement returns for review after 40 school days.\n\nFive criteria score each wording from 0 to 20 points. Support quality rewards reasons tied to evidence without overclaiming. Refutation handling rewards naming and answering the contact objection. Negotiation fairness rewards conditions that share term setting with families. Message queue clarity rewards windows, lanes and deadlines a guardian can repeat. Decision usefulness rewards a wording that lets a family act without extra questions. Anchors fix the meaning of low, middle and high scores before scoring begins. A score near 0 means the element is absent from the wording. A score near 10 means the element appears without operational detail. A score near 20 means a guardian could act on the element unaided. The same anchors apply to all three versions without exception.\n\nThe scoring follows the discussion stage model described earlier [2]. Confrontation quality appears inside refutation handling. Opening quality appears inside negotiation fairness and queue clarity. Argumentation quality appears inside support quality. Concluding quality appears inside decision usefulness and the review date. This mapping keeps theory and scoring visibly connected. It also prevents double counting the same sentence under many criteria. Each sentence in a wording earns points mainly where its function belongs. A deadline sentence earns queue clarity points, not support points. A distraction reason earns support points, not fairness points. Discipline in mapping keeps totals interpretable for a school meeting.\n\nQueue arithmetic checks whether the promised procedure can carry the invented load. Two windows of 10 minutes give 20 minutes of checking time. Handling one message takes an invented 40 seconds of office attention. Capacity therefore reaches 30 messages across the two windows. The invented daily load of 24 messages fits inside that capacity. Routine messages alone need 14 minutes of handling time. Spare capacity equals 6 messages before the promise breaks. Those figures matter because a queue promise without capacity is rhetoric. Families discover broken promises quickly and argue from the breach. Arithmetic protects negotiation from promising what staffing cannot deliver.\n\nAn invented reader exercise complements the criterion scores. Sixty imagined guardians read each version and choose one of three responses. They act with a stated reason, hesitate before deciding, or misread the rule. Misreading means treating storage as total silence or as no real rule. The counts are invented to illustrate direction, not to estimate population rates. No survey, classroom test or field observation stands behind them. Their role is to show what hesitation and misreading would look like if wording mattered as theorised. Readers should treat the exercise as a worked example. The criterion scores carry the main argumentative weight.\n\nLiterature on phone restrictions informed the criterion wording. A nursing journal discussion asked whether schools should ban phones at all [10]. International experiences of restricting phone use show wide variation in family involvement [11]. Recent qualitative work reports adolescent needs for autonomy, safety and structure under phone restrictions [12]. Those sources shaped the fairness and clarity criteria in particular. Safety language from adolescents mirrors guardian contact fears. Structure language supports fixed windows over vague availability. Autonomy language warns against rules that feel like pure confiscation. The audit translates those themes into scoreable wording features.\n\nSeveral safeguards limit invention from masquerading as evidence. Invented materials are labelled in the abstract, tables and declarations. Arithmetic uses only stated assumptions and simple operations. Scores follow anchors fixed before the versions were compared. Sensitivity checks vary message load and handling time after the main result. Limitations name what the audit cannot show about real families. Those safeguards follow the rebuttal discipline of the theory section [1]. A claim with stated limits invites targeted refutation instead of blanket distrust. The method therefore practises the argumentation it recommends.\n\nScoring was performed criterion by criterion across the three versions. Each version was read once for support, once for refutation and once for negotiation. Queue clarity and decision usefulness were scored from a guardian perspective. That rotation reduces halo effects from an overall impression. A version that feels modern cannot borrow points across criteria. The anchors were consulted whenever a score sat between two values. Borderline cases received the lower score, keeping totals conservative. Conservatism matters because version C is the recommended wording. An audit that inflates its own recommendation persuades nobody careful.\n\nVersion wordings were kept short enough to fit one printed page. A proposal that needs annexes to explain contact will lose guardians at the door. Brevity also forces choices about which conditions truly matter. Windows, lanes, deadlines and review survived that forced choice. Decorative promises about partnership did not survive it. The surviving elements are exactly the scoreable ones. That overlap between brevity and auditability is deliberate. A school meeting needs a text that fits both the noticeboard and the argument map."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep gain when the contact refutation receives a procedure. Version A scores 20 of 100 points under the five criteria. Version B scores 67 points after adding the guardian message queue. Version C scores 86 points after adding the urgent lane, deadline and review date. The first gain of 47 points belongs mainly to answering the objection. The second gain of 19 points belongs to negotiation detail. Storage itself stays constant across all three versions. Nothing in the gain comes from stricter confiscation or louder wording. The audit therefore credits refutation handling and negotiation, not rule severity. That finding is the centre of the article.\n\nCriterion scores reveal where version A fails most clearly. Support quality reaches only 5 points because distraction reasons appear without evidence limits. Refutation handling reaches 3 points because the contact fear is never named. Negotiation fairness reaches 4 points because families receive terms without sharing them. Message queue clarity reaches 2 points because no queue exists in the wording. Decision usefulness reaches 6 points because guardians still lack a contact path. The pattern matches the theory of rebuttal space [1]. A claim without a rebuttal slot leaves the strongest objection outside the text. Families then supply the missing slot in corridor conversation. Corridor refutation rarely improves the original proposal.\n\nVersion B repairs the largest holes with two checking windows. Support quality rises to 13 points as reasons gain operational backing. Refutation handling rises to 11 points because the queue names the contact concern. Negotiation fairness rises to 14 points because windows share term setting. Message queue clarity rises to 15 points because guardians can repeat the times. Decision usefulness rises to 14 points because routine contact now has a path. The remaining weakness is urgency. A guardian with urgent news still cannot tell where the message goes. That single gap explains much of the distance to version C. Discussion stage theory predicts exactly this residue [2]. The confrontation stage ends only when the sharpest objection is answered.\n\nVersion C closes the urgency gap and adds temporal fairness. Support quality reaches 17 points with evidence limits stated beside the rule. Refutation handling reaches 16 points through the urgent lane promise. Negotiation fairness reaches 18 points through the review date after 40 school days. Message queue clarity reaches 18 points through lanes and deadlines. Decision usefulness reaches 17 points because each message type has a known fate. No criterion reaches the ceiling of 20 points. The wording still depends on office staffing that families cannot see. It also leaves student voice thinner than guardian voice. Those residues keep the score honest instead of triumphant. An audit that awards perfection teaches nothing about repair.\n\nThe invented reader exercise moves in the same direction as the scores. With version A, 16 of 60 imagined guardians act with a stated reason. Hesitation captures 29 guardians and misreading captures 15 guardians. With version B, acting rises to 35 guardians and hesitation falls to 17. Misreading falls to 8 guardians once windows are named. With version C, acting rises to 48 guardians and hesitation falls to 8. Misreading falls to 4 guardians under lanes and deadlines. Hesitation drops by 21 guardians between version A and version C. That drop equals 35 percentage points of the imagined group. The counts are invented, so the exact sizes carry no evidential weight. The direction illustrates what queue clarity is supposed to buy.\n\nQueue arithmetic supports the promise inside version C under stated assumptions. Capacity reaches 30 messages across two 10 minute windows. The invented load of 24 messages leaves spare capacity of 6 messages. Routine handling needs 14 minutes, inside the 20 minute window total. Urgent messages bypass the queue through the urgent lane. Three urgent messages a day remain plausible for an office desk. The arithmetic also shows where the promise would break. At 31 routine messages, capacity ends and deadlines slip. At 60 seconds per message, capacity falls to 20 messages. Either change would require a third window or extra staffing. Negotiation should therefore include a load trigger for revisiting windows. A trigger converts a future breach into a planned adjustment.\n\nSensitivity checks test whether the ranking survives changed assumptions. If daily messages double to 48, version C still outscores version A on argumentative completeness. Its queue clarity score would fall, because deadlines would slip without new windows. If handling time halves to 20 seconds, capacity rises to 60 messages. Version B then looks stronger, yet urgency remains unanswered inside it. If urgent messages rise to 10 a day, the urgent lane needs its own staffing rule. None of these changes rescues version A. The bare rule fails on refutation handling under every tested assumption. Ranking stability across assumptions strengthens the wording recommendation. Exact scores move, while the order of versions stays fixed.\n\nThe findings align with the wider phone restriction literature. Debates about banning phones often stall on safety and contact objections [10]. International restriction experiences differ mainly in how families are involved [11]. Adolescents under restrictions ask for autonomy, safety and structure together [12]. Version C answers safety with the urgent lane and structure with fixed windows. Autonomy receives a partial answer through the review date. Students can argue for changed terms at a known moment. That scheduled argument teaches negotiation better than daily rule testing. The audit thus connects guardian wording to student argumentative learning. A family discussion becomes curriculum material without extra lesson time.\n\nEvidence discipline remains essential when presenting version C to families. Support should cite performance findings with their mixed character intact [3][4]. Promising score gains that research does not guarantee invites damaging refutation. The stronger support claim concerns attention, calm and predictable contact. Those claims match what the queue procedure can actually deliver. Qualifiers from argument theory protect the claim boundary [1]. Storage during lessons, contact through the queue, review after 40 days: each part is bounded. Bounded claims survive refutation better than sweeping ones. Families trust proposals that state their own limits first.\n\nSeveral limitations bound what this audit can claim. All wordings, scores, loads and reader counts are invented teaching materials. Real guardians may weight fairness, clarity and urgency differently. Real offices may lack staff for two daily checking windows. Cultural expectations about school contact vary across communities. The audit also scores wording, not implementation fidelity over months. A beautiful queue promise can decay without supervision. Future work with real meetings could test whether hesitation truly falls. Such work would need consent, privacy protection and careful message handling. Until then, the contribution stays theoretical and practical at once. It offers a scoring language for wording repair before conflict hardens.\n\nImplementation detail decides whether version C survives contact with a real week. Someone must own the queue at each checking window by name. A named owner prevents the diffusion of responsibility that kills procedures. The urgent lane needs a definition that guardians can apply without legal training. Illness, injury and changed collection arrangements belong in that lane. Forgotten homework and lunch money questions belong in the routine queue. Publishing examples beside the rule prevents lane inflation. If everything becomes urgent, the lane collapses into constant interruption. Lane discipline is therefore an argumentative norm, not only an office habit. Guardians who respect the lane protect their own urgent access.\n\nThe review after 40 school days should examine numbers, not impressions. Message counts per window show whether capacity assumptions held. Response times show whether deadlines were met in practice. Lane misuse counts show whether definitions need sharper examples. Teacher reports show whether lesson interruption actually fell. Student reports show whether storage felt fair or merely imposed. Each measure answers a claim made during the original negotiation. Support claims meet attention evidence, refutation claims meet contact evidence. Negotiation then restarts from shared facts instead of competing memories. That cycle is the long term prize of the queue design.\n\nEquity deserves separate attention inside the fairness discussion. Guardians with flexible jobs can visit the school office in person. Guardians with rigid shifts depend entirely on the written queue. A vague contact promise therefore favours families with spare time. Fixed windows equalise access across different working lives. The urgent lane likewise protects families who cannot negotiate by presence. Fairness here is measurable in minutes and deadlines, not only in tone. That measurability strengthens the negotiation criterion considerably. It also gives the review meeting an equity question to examine. Whose messages waited longest, and did the pattern track working hours?"
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective stated at the start. This audit examined argumentation, refutation and negotiation in a family discussion about classroom phone storage. The method compared three invented wordings under five anchored criteria. The results gave 20 points to storage alone, 67 points to storage with a guardian message queue and 86 points to the queue with an urgent lane, a reply deadline and a review date. The queue carried most of the gain because it answered the contact refutation. Negotiation detail carried the rest because families helped set the terms. Storage severity carried none of the gain. That distribution is the practical lesson for school meetings.\n\nA stored phone rule should therefore be written as an argument, not as an announcement. Support should state distraction reasons inside evidence limits [3][4]. Refutation should be named in the text, especially the fear of lost contact. Negotiation should fix checking windows, an urgent lane and a reply deadline. A review date should close the agreement without pretending finality. Each element corresponds to a scored criterion in this audit. Each element can be checked by a guardian without specialist help. Wording that passes those checks earns trust before implementation begins. Wording that skips them borrows trust it must later repay.\n\nThe guardian message queue deserves emphasis as the negotiation object. Windows make routine contact predictable for families and offices alike. The urgent lane separates true urgency from everyday logistics. Deadlines convert waiting from uncertainty into a bounded interval. Capacity arithmetic keeps the promise inside staffing reality. Together, those features answer the strongest family objection procedurally. They also protect lessons from constant interruption. Few school rules satisfy both sides of a debate so directly. The queue is small, concrete and revisable, which is why it works.\n\nLimits must accompany the recommendation into any real meeting. Scores and counts here are invented and declared as such. Real families, staffing and message loads will differ from the composite scenario. The audit supplies a language for comparing wordings, not a guarantee of harmony. Schools should adapt windows and deadlines to local capacity. They should also include student voice more fully than version C does. A review meeting after a trial period can correct early mistakes. Argumentation improves when correction has a scheduled home.\n\nThe wider contribution concerns how schools discuss contested rules. Support, refutation and negotiation are learnable moves with visible structure [1][2]. A phone storage debate lets students watch those moves in adult practice. Guardians who see their refutation answered model democratic discussion. Teachers who negotiate terms model authority without arbitrariness. The rule about devices then teaches more than device discipline. It teaches that disagreement can be organised, answered and reviewed. That lesson outlasts any particular phone policy. Schools seeking calm lessons and trusting families should write the queue into the rule.\n\nSchools with little office capacity can still borrow the structure at smaller scale. One checking window beats a vague promise of availability. A written urgent definition beats an unspoken hope of common sense. A review date beats a rule presented as permanent and untouchable. Each element scales down without losing its argumentative function. Support, refutation and negotiation remain visible at every scale. Families forgive small capacity more easily than invisible procedure. Visibility is the cheapest fairness a school can offer. The queue makes that visibility concrete in daily practice.\n\nThe final wording advice can be stated in one breath for a meeting chair. Store the phones, queue the messages, separate the urgent lane, promise the deadline and review the agreement together. Each clause answers a named concern from the discussion. No clause asks families to trust what they cannot check. That checkability is the difference between announcement and argument. Schools that write rules this way teach argumentation while enforcing discipline."
+    }
+  ],
+  "slug": "classroom-phone-storage-family-discussion-guardian-message-queue-negotiation-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented classroom phone storage proposal wordings.",
+      "rows": [
+        [
+          "Criterion",
+          "A storage alone",
+          "B guardian message queue",
+          "C queue, urgent lane, deadline, review"
+        ],
+        [
+          "Support quality",
+          "5",
+          "13",
+          "17"
+        ],
+        [
+          "Refutation handling",
+          "3",
+          "11",
+          "16"
+        ],
+        [
+          "Negotiation fairness",
+          "4",
+          "14",
+          "18"
+        ],
+        [
+          "Message queue clarity",
+          "2",
+          "15",
+          "18"
+        ],
+        [
+          "Decision usefulness",
+          "6",
+          "14",
+          "17"
+        ],
+        [
+          "Total",
+          "20",
+          "67",
+          "86"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined guardians per proposal wording version.",
+      "rows": [
+        [
+          "Outcome",
+          "A storage alone",
+          "B guardian message queue",
+          "C queue, urgent lane, deadline, review"
+        ],
+        [
+          "Act with a stated reason",
+          "16",
+          "35",
+          "48"
+        ],
+        [
+          "Hesitate before deciding",
+          "29",
+          "17",
+          "8"
+        ],
+        [
+          "Misread the rule",
+          "15",
+          "8",
+          "4"
+        ],
+        [
+          "Total imagined guardians",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "Stored Phones, Queued Messages: Argumentation, Refutation and Negotiation in a Family Discussion about Classroom Phone Storage"
+}

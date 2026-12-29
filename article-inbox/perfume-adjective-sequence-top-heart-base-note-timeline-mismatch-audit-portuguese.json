@@ -1,0 +1,254 @@
+{
+  "abstract": "The objective of this article is to audit whether a perfume advertisement sequence of lightness and shine adjectives maps onto the top, heart and base note timeline or only rises in mood. The method compares three invented versions of one advertisement in a declared composite scenario. Version A prints only light, luminous, airy and radiant. Version B adds bergamot, jasmine, cedar and musk with hour ranges. Version C adds skin and cloth testing, heat conditions, allergens and sample price. Five criteria score sequence mapping, note specificity, duration anchoring, testability and mood retention. An invented exercise with sixty readers per version checks hour three prediction and all day misreading. The results show version A scoring 26 points, version B scoring 74 points and version C scoring 88 points. Correct base predictions rise from 9 to 52 readers, while all day misreadings fall from 44 to 7 readers. Expected mismatch loss falls from 108 to 36 invented units. The conclusion is that adjective order can counterfeit evaporation order, so honest perfume copy should keep the glow headline and print notes, hour ranges, conditions and a wear test beneath it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented advertisement versions, scores, prices, probabilities and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the perfume advertisement versions, scores, prices, probabilities and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: sequence mapping + note specificity + duration anchoring + testability + mood retention = 100 points maximum",
+    "Version A total: 3 + 2 + 1 + 2 + 18 = 26 points",
+    "Version B total: 16 + 17 + 15 + 11 + 15 = 74 points",
+    "Version C total: 18 + 18 + 17 + 19 + 16 = 88 points",
+    "Version C gain over version A: 88 - 26 = 62 points",
+    "Expected mismatch loss without test: 0.45 x 240 = 108 invented units",
+    "Expected mismatch loss with test: 0.15 x 240 = 36 invented units",
+    "Net sample saving: 108 - 36 - 18 = 54 invented units"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "perfume advertising adjectives",
+    "lightness and shine",
+    "top heart base notes",
+    "scent timeline audit",
+    "expressive language",
+    "olfactory language"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T06:59:06Z",
+  "references": [
+    {
+      "authors": "Leech, G. N.",
+      "database": "longman",
+      "source": "Longman",
+      "source_site": "https://www.pearson.com/",
+      "title": "English in Advertising: A Linguistic Study of Advertising in Great Britain",
+      "url": "https://www.pearson.com/",
+      "year": 1966
+    },
+    {
+      "authors": "Cook, G.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "The Discourse of Advertising",
+      "url": "https://www.routledge.com/The-Discourse-of-Advertising/Cook/p/book/9780415234542",
+      "year": 2001
+    },
+    {
+      "authors": "Boscán, J. P.; Mendoza, M. I.",
+      "database": "scielo",
+      "source": "Opción",
+      "source_site": "https://ve.scielo.org/",
+      "title": "Análisis semiótico de la publicidad de perfumes",
+      "url": "http://ve.scielo.org/scielo.php?script=sci_arttext&pid=S1012-15872004000300006",
+      "year": 2004
+    },
+    {
+      "authors": "Tanaka, K.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Advertising Language: A Pragmatic Approach to Advertisements in Britain and Japan",
+      "url": "https://www.routledge.com/",
+      "year": 1994
+    },
+    {
+      "authors": "Majid, A.; Burenhult, N.",
+      "database": "elsevier",
+      "source": "Cognition",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Odors are expressible in language, as long as you speak the right language",
+      "url": "https://doi.org/10.1016/j.cognition.2013.11.004",
+      "year": 2014
+    },
+    {
+      "authors": "Wnuk, E.; Majid, A.",
+      "database": "elsevier",
+      "source": "Cognition",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Revisiting the limits of language: The odor lexicon of Maniq",
+      "url": "https://doi.org/10.1016/j.cognition.2013.12.008",
+      "year": 2014
+    },
+    {
+      "authors": "Winter, B.",
+      "database": "john benjamins",
+      "source": "John Benjamins Publishing Company",
+      "source_site": "https://www.jbe-platform.com/",
+      "title": "Sensory Linguistics: Language, Perception and Metaphor",
+      "url": "https://doi.org/10.1075/celcr.20",
+      "year": 2019
+    },
+    {
+      "authors": "Strik Lievers, F.",
+      "database": "john benjamins",
+      "source": "Functions of Language",
+      "source_site": "https://www.jbe-platform.com/",
+      "title": "Synaesthesia: A corpus-based study of cross-modal directionality",
+      "url": "https://doi.org/10.1075/fol.22.1.04str",
+      "year": 2015
+    },
+    {
+      "authors": "Spence, C.",
+      "database": "springer",
+      "source": "Attention, Perception, & Psychophysics",
+      "source_site": "https://link.springer.com/",
+      "title": "Crossmodal correspondences: A tutorial review",
+      "url": "https://doi.org/10.3758/s13414-010-0073-7",
+      "year": 2011
+    },
+    {
+      "authors": "de Valk, J. M.; Wnuk, E.; Huisman, J. L. A.; Majid, A.",
+      "database": "springer",
+      "source": "Psychonomic Bulletin & Review",
+      "source_site": "https://link.springer.com/",
+      "title": "Odor-color associations differ with verbal descriptors for odors: A comparison of three linguistically diverse groups",
+      "url": "https://doi.org/10.3758/s13423-016-1179-2",
+      "year": 2017
+    },
+    {
+      "authors": "Xu, J.; Yang, Z.",
+      "database": "de gruyter",
+      "source": "Semiotica",
+      "source_site": "https://www.degruyter.com/",
+      "title": "Advertising fragrance through visual and audible information: a multimodal metaphor analysis of perfume commercials",
+      "url": "https://doi.org/10.1515/sem-2023-0096",
+      "year": 2025
+    },
+    {
+      "authors": "Classen, C.; Howes, D.; Synnott, A.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Aroma: The Cultural History of Smell",
+      "url": "https://www.routledge.com/",
+      "year": 1994
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A perfume advertisement built only from adjectives of lightness and shine asks the nose to trust the eye. The invented page studied here shows a pale bottle beside four words. The words read light, luminous, airy and radiant. No ingredient is named on that page. No hour of wear is promised in plain terms. No wearer speaks, moves or chooses anything. Yet the sequence still feels like information. A reader may think the first word describes the opening spray. Another reader may think the last word describes the evening trace. That quiet guess is the problem audited in this article.\n\nOrder is never innocent in a short advertisement. Leech showed that advertising adjectives evaluate and intensify while they appear to describe [1]. Cook likewise treats the advertisement as discourse joining words, image and audience expectation [2]. A row of adjectives therefore does more than decorate a bottle. It sets a path for the imagination to walk. The first adjective feels near and immediate. The final adjective feels like a destination. Between them, the reader supplies a story of change. Perfume, however, really does change after spraying. Volatile notes leave first, and heavier notes remain later. The advertisement borrows that real timeline without stating it.\n\nPerfume publicity has long favoured image over explicit text. Boscán and Mendoza found highly iconic images and reduced text across thirty-six perfume advertisements [3]. Their corpus came from international magazines published between 1992 and 1997 [3]. The present audit asks a narrower classroom question. When adjectives of lightness and shine appear in a sequence, does their order map onto the top, heart and base notes? Or does the sequence only rise in mood while the scent timeline stays hidden? The difference matters at the shop counter. A buyer who loves the bright opening may dislike the warm base. A gift buyer may choose for the first minute and miss hour three.\n\nThree invented versions of one advertisement carry the comparison. Version A keeps only the four lightness and shine adjectives. Version B keeps those adjectives and adds a note timeline. Its top note is bergamot for the first fifteen minutes. Its heart note is jasmine from fifteen minutes to two hours. Its base notes are cedar and musk from two to six hours. Version C keeps that timeline and adds a wear test. It tells the reader to spray once on skin and once on cloth. It asks for a second smell after two hours. It also prints volume, concentration and allergen information in small type.\n\nThe scene, scores and reader counts are invented teaching materials. They form a declared composite scenario, not a market survey. That declaration protects the reader from false evidence. It also makes every calculation open to checking. A teacher can replace bergamot, jasmine, cedar and musk with local examples. The criteria can stay while the fragrance story changes. Students can then argue about each score with reasons. The contribution is a sequence audit for expressive language. It separates mood order from scent order. It also separates a beautiful promise from a testable one.\n\nLightness adjectives are especially good at hiding time. Light can mean low weight, pale colour or easy mood. Luminous suggests a surface that seems to emit light. Airy suggests space, movement and breath. Radiant suggests warmth spreading outward from a centre. None of those words names a molecule or a plant. None states how long anything lasts. Together they create a rising scale of glow. The scale feels temporal because reading itself takes time. First, second, third and fourth become a false clock. That false clock is the central object of this audit.\n\nThe research problem can be stated in one sentence. An adjective sequence may imitate a perfume timeline while giving no note, duration or test. The objective is to measure that imitation with transparent criteria. Five criteria each carry twenty points. They cover sequence mapping, note specificity, duration anchoring, testability and mood retention. Mood retention matters because beauty is not the enemy here. Version A deserves credit for pleasure and memorability. The audit only refuses to count pleasure as evidence. A good advertisement may keep its glow and still add a clock.\n\nThis framing serves Portuguese language teaching directly. The curricular skill EM13LP06 concerns expressive choices and their effects of meaning. Students often meet adjectives as labels attached to nouns. Here adjectives stand almost alone and still argue. Their selection excludes darkness, weight, spice and sweat. Their ordering suggests ascent rather than evaporation. Their combination turns smell into visible shine. Analysing those choices is literary and practical at once. It also prepares students to read prices, labels and promises together.\n\nThe article proceeds in four moves after this introduction. The theoretical background joins advertising discourse with olfactory language research. The approach defines the three versions, criteria and invented reader exercise. The development reports scores, counts, costs and failure cases. The conclusion proposes a rewrite rule for honest perfume copy. That rule keeps one line of glow. It then adds notes, hours and a test before purchase. Beauty remains, but the false clock loses its disguise.\n\nA shop counter makes the sequence problem visible in miniature. The tester strip smells bright for the first minute. The assistant may praise the luminous opening with confidence. The buyer then imagines that brightness lasting through dinner. Nobody has stated that duration in words. The adjective order and the tester ritual imply it together. By the third hour, cedar and musk may dominate the skin. The buyer feels surprised, although the base was never hidden by chemistry. It was hidden by a headline that never mentioned it. Surprise of that kind is a language outcome before it is a scent outcome.\n\nThe same problem appears on a phone screen at midnight. A small bottle image sits above four glowing adjectives. The buyer cannot smell anything through the glass of the screen. Fragrance commercials face that same carrier problem on screen. Print and screen copy must lend the nose other senses. The loan is legitimate when the reader recognises it as metaphor. It becomes misleading when sequence order pretends to be a schedule. This article gives students a way to tell loan from schedule. They check notes, hours, conditions and tests in that order."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Advertising language works by selection before it works by statement. Leech treated adjectives in advertisements as evaluative devices, not neutral labels [1]. A word such as radiant praises while it pretends only to portray. Cook adds that advertisements interact with surrounding texts and audience knowledge [2]. The bottle, the page colour and the shop shelf all join the wording. A pale background already whispers cleanliness before reading begins. The adjective sequence then confirms what the image suggested. Meaning arrives as agreement among modes, not as a single claim.\n\nTanaka explains persuasion through relevance and implied conclusions [4]. Readers infer more than the advertisement literally says. That inference is efficient for the advertiser and risky for the buyer. If light appears first, the reader may infer a fresh opening. If radiant appears last, the reader may infer lasting warmth. Neither inference is written as a promise. Both can guide a purchase as if they were promises. The audit therefore scores implied sequence separately from stated sequence. Implication earns mood points, not timeline points.\n\nSmell is hard to name in many languages. Majid and Burenhult showed that odours become expressible when a language has the right vocabulary [5]. Their work warns against treating English difficulty as a human universal. Wnuk and Majid documented a rich abstract odour lexicon among Maniq speakers [6]. Portuguese and English perfume copy usually take another route. They name sources, such as bergamot or jasmine. Or they borrow words from sight, touch, taste and temperature. Lightness and shine belong to that borrowing strategy. They give the nose a picture because direct odour words feel scarce.\n\nWinter argues that sensory language reveals patterned links among the senses [7]. A bright smell and a sharp smell are not random errors. They use cross-sensory mappings that speakers recognise quickly. Strik Lievers studied synaesthesia as a corpus phenomenon with directional tendencies [8]. Transfers between senses follow habits rather than free invention. Vision often lends vocabulary to less lexicalised senses. That habit explains why shine can stand for scent quality. It also explains the danger of the substitution. Visual shine seems stable, while perfume evaporates and changes.\n\nCrossmodal correspondence research supports that caution. Spence reviewed systematic matches between attributes in different senses [9]. Brightness, pitch, shape, taste and odour can become associated in predictable ways. Such matches help an advertisement feel immediately right. They do not guarantee that a given bottle smells bright at hour three. A correspondence is a tendency in perception or language. A wear timeline is a claim about one product on one body. Confusing those levels turns a metaphor into a measurement. The criteria in this article keep the levels apart.\n\nOdour and colour associations also depend on verbal descriptors. De Valk and colleagues compared three linguistically diverse groups [10]. The words used for an odour shaped the colours people chose. Source based descriptors pulled choices toward the named source. Abstract smell terms produced weaker colour agreement. That finding matters for adjective only perfume copy. Light and luminous act like colour instructions without naming a source. They steer the imagined scent toward pale and clean. They do not tell the reader which note creates that impression. Steering is persuasion, and it should be read as persuasion.\n\nRecent multimodal research reaches a similar point for fragrance commercials. Xu and Yang analysed how visual and audible information advertises fragrance [11]. They identified metaphors presenting fragrance as attraction, emotion and object. The scent itself cannot travel through the screen. Image and sound must carry what the nose cannot receive. Print adjectives perform the same carrying work in miniature. Their order can suggest movement, approach or climax. A sequence audit asks whether that movement matches evaporation. If it matches only rising excitement, the copy should admit the difference.\n\nThe cultural history of smell adds a social layer. Classen, Howes and Synnott trace how odour ranks bodies, places and groups [12]. Clean, light scents often signal respectability and control. Heavy, dark or animalic scents may signal danger or excess. Lightness adjectives therefore choose a social world as well as a mood. They exclude sweat, smoke, spice markets and crowded buses. They favour morning skin, white cloth and open windows. That exclusion can be beautiful and still narrow. Students should notice whose body the advertisement imagines. They should also notice which bodies never appear.\n\nPerfume structure gives the audit its contrasting timeline. Perfumers commonly describe top, heart and base notes in sequence. Top notes greet the nose and fade relatively quickly. Heart notes form the main floral or green character. Base notes linger on skin and fabric for hours. The exact hours vary with concentration, dose, heat and skin. That variation is precisely why copy should give ranges. A range admits bodies differ while still guiding expectation. Version B uses fifteen minutes, two hours and six hours as invented anchors. Those anchors are teaching values, not laboratory measurements.\n\nPortuguese adjective placement can intensify these effects. A postposed adjective often specifies a property of the noun. A preposed adjective may colour the whole noun phrase with evaluation. In a verbless list, position among adjectives takes over that work. The first item frames the set, and the last item closes it. Readers remember openings and endings especially well. Radiant at the end can feel like the final truth of the scent. Light at the start can feel like the first spray. Grammar and layout thus create a timeline illusion together.\n\nThe theoretical claim is modest and testable in class. Expressive sequence creates meaning beyond the sum of single adjectives. That meaning can either map onto note evaporation or merely rise in glow. A transparent audit can separate mapping, specificity, duration, testability and mood. Advertising theory explains why implication persuades [2][4]. Olfactory language research explains why borrowing feels necessary [5][7]. Crossmodal research explains why shine feels like scent [9][10]. Multimodal fragrance research explains why absent smell needs carriers [11]. Together they justify scoring beauty and evidence on different lines.\n\nAppraisal and evaluation also hide inside apparently sensory words. Radiant praises the wearer as much as the liquid. Airy praises a life with space, leisure and clean rooms. Light praises a body that seems unburdened and young. Those praises are social before they are olfactory. Classen, Howes and Synnott help students read that social ranking [12]. A heavy scent is not chemically worse than a light scent. It is ranked lower by a particular taste regime. Naming the regime prevents taste from posing as measurement. The rubric therefore rewards mood openly and separately.\n\nSequence itself is a meaning making resource in discourse. Cook treats connected text and layout as part of advertising meaning [2]. First position frames, and last position resolves. A list of four adjectives borrows the shape of a journey. Journeys imply departure, development and arrival. Perfume wear also has departure, development and arrival. The resemblance is seductive because both unfold in time. Resemblance, however, is not correspondence of stages. Light is not bergamot, and radiant is not musk. The audit asks for that correspondence in print."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured audit of three invented advertisement versions. All three versions sell the same imagined perfume in the same bottle. Only the wording and small print change across versions. That control keeps the comparison focused on language. Version A prints four adjectives of lightness and shine. The sequence is light, luminous, airy and radiant. No note, hour, dose or test appears in version A. Version B retains the four adjectives as a headline. Under the headline, it prints a three stage note timeline. Bergamot opens for fifteen minutes, jasmine follows until two hours, and cedar with musk remains until six hours.\n\nVersion C retains the headline and the timeline from version B. It adds one spray on skin and one spray on cloth. It asks the reader to smell again after two hours. It warns that heat and skin can shorten the heart stage. It prints fifty millilitres, eau de toilette concentration and allergen names. It also states a sample vial price beside the bottle price. The sample costs eighteen invented currency units. The full bottle costs two hundred and forty invented units. Those prices exist only to make the decision arithmetic checkable.\n\nFive criteria structure the scoring rubric. Sequence mapping asks whether word order matches note evaporation order. Note specificity asks whether ingredients or source materials are named. Duration anchoring asks whether stages carry time ranges. Testability asks whether the reader can check the claim before buying. Mood retention asks whether lightness and shine still create pleasure. Each criterion ranges from zero to twenty points. The maximum total is therefore one hundred points. Equal weights keep the teaching model simple and contestable. A class may debate the weights after seeing the scores.\n\nScoring anchors were fixed before assigning version scores. Zero means the feature is absent from the wording. Five means the feature is implied but not stated. Ten means the feature is stated without a usable detail. Fifteen means the feature is stated with one usable detail. Twenty means the feature is stated, detailed and tied to a reader action. Intermediate scores mark partial detail or partial clarity. Version A can earn mood points under those anchors. It cannot earn note points for unnamed freshness. It cannot earn duration points for reading order alone. That rule is the heart of the audit.\n\nAn invented reader exercise complements the rubric scores. Sixty imagined readers are assigned to each version. Each reader answers what the perfume probably smells like at hour three. A correct answer names cedar, musk or a warm woody base. Each reader also judges whether the scent lasts all day. A misreading counts any confident all day answer without qualification. The counts are declared as invented, following the honesty rule for composites. They illustrate the rubric rather than proving audience behaviour. No human participants, personal data or real brand materials were involved.\n\nTwo cost calculations test the practical value of the added wording. The first calculation compares expected mismatch loss before and after testing. Without a test, the invented mismatch probability is forty five percent. With the version C test, it falls to fifteen percent. The bottle price is two hundred and forty units in both cases. Expected loss is probability multiplied by bottle price. The second calculation subtracts the eighteen unit sample cost from the saving. A positive remainder means the sample pays for itself in expectation. These are decision illustrations, not price research.\n\nFailure cases were defined before the development section. A version fails the sequence test if adjectives rise while notes fall. It fails the duration test if no stage has an hour or range. It fails the gift test if a buyer cannot predict hour three. It fails the skin test if cloth and skin are treated as identical. It fails the honesty test if invented counts look like survey data. Those failures keep the discussion from celebrating scores alone. A high total with a hidden failure would still need revision. The tables therefore report criteria separately before totals.\n\nReference selection followed the same separation of levels. Advertising discourse sources explain selection, implication and audience inference [1][2][4]. Olfactory language sources explain naming difficulty and sensory borrowing [5][6][7][8]. Crossmodal and descriptor studies explain shine and colour steering [9][10]. Fragrance multimodality and smell culture explain carriers and social ranking [11][12]. Each reference is cited where its claim enters the argument. No reference is asked to prove the invented scores. The scores rest on stated anchors and visible arithmetic.\n\nReproducibility is deliberately classroom sized. A teacher needs three printed cards and one rubric sheet. Students first read version A and predict the hour three scent. They then read version B and repeat the prediction. Finally they read version C and plan a two hour test. The class scores each version before seeing the author scores. Disagreement becomes discussion about anchors, not about taste alone. That sequence turns expressive language analysis into an auditable activity.\n\nTwo independent checks guard the scoring from author preference. First, every criterion score must point to visible wording. A score without a quoted feature returns to the anchor scale. Second, totals must recompute from the five criterion scores. Arithmetic errors therefore cannot hide inside a persuasive paragraph. The reader counts must also recompute as percentages of sixty. Nine, forty one and fifty two readers give the stated rates. Forty four, eighteen and seven misreadings give the stated drop. Those checks are simple enough for students to repeat. Simplicity is a feature of the method, not a weakness.\n\nSensitivity checks show which conclusions depend on weights. If mood weight doubled, version A would rise but stay last. If testability weight doubled, version C would lead by more. If duration weight vanished, version B would lose its main advantage. That last case proves the timeline is doing real work. Equal weights remain the fairest starting point for class debate. Students may propose new weights after scoring with equal weights. They must then recompute all three totals in public. Weight changes become arguments with visible consequences."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Version A scores twenty six points from one hundred. Its sequence mapping earns three points because order only implies change. Note specificity earns two points for a vague sense of freshness. Duration anchoring earns one point because reading order is not a clock. Testability earns two points because a shop tester might exist nearby. Mood retention earns eighteen points because the glow is memorable and coherent. The total is three plus two plus one plus two plus eighteen. That sum equals twenty six points. Beauty is doing almost all the work in version A.\n\nVersion B scores seventy four points from one hundred. Sequence mapping rises to sixteen points with the note timeline. Bergamot, jasmine, cedar and musk now appear in evaporation order. Note specificity earns seventeen points for four named materials. Duration anchoring earns fifteen points for three stated stages. Testability earns eleven points because the reader knows what to check. Mood retention earns fifteen points because the headline still glows. The total is sixteen plus seventeen plus fifteen plus eleven plus fifteen. That sum equals seventy four points. Information costs only three mood points here.\n\nVersion C scores eighty eight points from one hundred. Sequence mapping earns eighteen points because stages guide the second smell. Note specificity earns eighteen points with allergens beside the notes. Duration anchoring earns seventeen points because ranges admit variation. Testability earns nineteen points for skin, cloth and hour two checks. Mood retention earns sixteen points because the glow survives the instructions. The total is eighteen plus eighteen plus seventeen plus nineteen plus sixteen. That sum equals eighty eight points. The gain from version A to version C is sixty two points.\n\nThe invented reader exercise shows the same pattern in counts. In version A, nine of sixty readers predict the woody base. That is fifteen percent of the imagined group. In version B, forty one of sixty readers predict it. That is about sixty eight point three percent. In version C, fifty two of sixty readers predict it. That is about eighty six point seven percent. The timeline, not extra glow, drives the improvement. Readers need named notes before they can imagine hour three. Adjectives alone leave them guessing from brightness.\n\nAll day misreadings fall as wording becomes explicit. Version A produces forty four confident all day answers from sixty. Version B produces eighteen such answers from sixty. Version C produces seven such answers from sixty. The drop from version A to version C is thirty seven readers. Radiant at the end of version A sounds like permanence. Six hours in version C sounds like a limit. A stated limit protects both buyer and seller. It turns disappointment into a known boundary before purchase. Honest limits can therefore support trust rather than weaken desire.\n\nThe sequence mismatch deserves close reading. Light suggests the volatile opening fairly well. Luminous suggests a bright floral heart only by metaphor. Airy suggests space rather than any named material. Radiant suggests warmth, which fits cedar and musk loosely. The adjective order rises in intensity and social glow. The note order falls in volatility and brightness. Those two orders move in opposite directions. Version A hides that opposition behind a pleasant ascent. Version B exposes it by printing notes under the headline. Students can then see metaphor and mechanism side by side.\n\nThat opposition explains why the audit is not anti adjective. Leech and Cook both show that evaluation belongs to advertising discourse [1][2]. Removing every adjective would produce a laboratory label, not an invitation. The problem begins when evaluation impersonates a timeline. Tanaka helps name that impersonation as implied conclusion [4]. Readers conclude duration from order without being told duration. Version C blocks the false conclusion with hours and a test. It keeps the invitation and removes the impersonation. That balance is the practical contribution of the framework.\n\nCost arithmetic shows why a sample vial matters. Without testing, expected mismatch loss is forty five percent of two hundred forty. That product equals one hundred eight invented units. With the version C test, expected loss is fifteen percent of two hundred forty. That product equals thirty six invented units. The saving is one hundred eight minus thirty six, or seventy two units. Subtracting the eighteen unit sample leaves fifty four units. The sample therefore pays in expectation under the declared assumptions. Change the probabilities and the conclusion may change. The formula, not the invented price, is the reusable part.\n\nGift buying sharpens every weakness in version A. The buyer smells the opening at a bright counter. The recipient lives with the base on skin and cloth. A light opening can hide a musk that the recipient dislikes. Version B lets the buyer read the base before wrapping the bottle. Version C lets the buyer test cloth overnight before giving. That overnight cloth check costs no extra product. It uses the sample vial and a clean cotton square. The advertisement can suggest that ritual in one short line. Ritual turns small print into care for the recipient.\n\nSkin and cloth also separate in version C. Skin warmth speeds evaporation and changes the heart stage. Cloth holds base notes longer and flatter. A reader who tests only cloth may overestimate longevity. A reader who tests only skin may miss fabric staining risk. Two sprays, one on each surface, teach that difference quickly. The instruction is short enough for a card beside the bottle. It also respects bodies that react to fragrance ingredients. Allergen names belong beside that instruction, not buried online. Testability includes safety, not only scent prediction.\n\nHeat creates another failure case for adjective only copy. On a hot afternoon, bergamot may vanish in minutes. Jasmine may turn sweet and heavy on warm skin. Cedar and musk may arrive earlier than the printed range. Version B states ranges but does not mention heat. Version C warns that heat can shorten the heart stage. That warning earns duration points because it qualifies the anchor. A range without conditions can become another false promise. Conditions turn a promise into guidance. Guidance is what a buyer can actually use.\n\nThe mood scores challenge a common classroom assumption. Students may expect information to kill beauty. Version B loses only three mood points against version A. Version C regains one mood point through ritual and care. The headline still says light, luminous, airy and radiant. Notes and hours sit below that headline in smaller type. Layout hierarchy preserves the first glow and adds a second reading. First reading sells the mood, and second reading checks the claim. Good copy can invite both readings without confusing them. That hierarchy is a design lesson as well as a language lesson.\n\nPortuguese classroom transfer is direct and inexpensive. Students can translate the four adjectives and debate each choice. Leve, luminoso, aéreo and radiante carry related but distinct associations. Agreement endings reveal an imagined masculine or feminine product. That grammatical detail can expose gender targeting in perfume copy. Students can then rewrite the card for a different wearer. They must keep one glow line and add notes, hours and a test. The rewrite is assessed with the same five criteria. Expressive choice becomes visible, arguable and revisable.\n\nLimitations must stay attached to these results. The reader counts are invented and cannot prove audience behaviour. The prices and mismatch probabilities are declared assumptions. Real perfume timelines vary by formula, dose, weather and body. The rubric weights are equal by teaching choice, not by nature. A luxury brand may weight mood above testability. A pharmacy brand may weight allergen clarity above mood. The audit makes those value choices explicit instead of hiding them. Explicit weights can be debated, and hidden weights cannot.\n\nComparison with earlier lightness adjective readings clarifies the new angle. Selection and exclusion explain what the adjectives promise and hide. Sequence mapping explains when the reader thinks each promise happens. That temporal question is the contribution here. Xu and Yang show fragrance needs visual and audible carriers [11]. This audit adds that carrier order can counterfeit evaporation order. De Valk and colleagues show descriptors steer colour association [10]. This audit adds that descriptor order steers duration association. The additions are small, concrete and classroom ready.\n\nA rewrite rule follows from the three versions. Keep the adjective sequence as a headline, never as the whole claim. Print top, heart and base notes in evaporation order. Give each stage an hour range and one condition. Tell the reader how to test skin and cloth before buying. State volume, concentration, allergens and sample price nearby. That rule preserves shine while removing the false clock. It also gives teachers five visible features to assess. A student rewrite either contains each feature or visibly lacks it.\n\nA counterfactual rewrite tests whether one added line is enough. Suppose version A adds only the words lasts six hours. Duration anchoring would rise, but note specificity would stay low. Readers would know the limit without knowing the base. Hour three predictions would probably improve only slightly. Suppose instead version A adds only cedar and musk. Note specificity would rise, but duration would stay vague. Readers could predict the base without knowing when it arrives. The full timeline beats either single addition. Notes and hours answer different questions, and both questions matter.\n\nPrice framing interacts with the false clock as well. A high price beside radiant can imply rare and lasting materials. A sample price beside the bottle implies permission to test. Version C prints both prices in the same small block. That placement changes the meaning of the headline glow. Glow becomes an invitation to verify, not a substitute for verification. Tanaka would call that a change in implied conclusion [4]. The reader now concludes that testing is normal and expected. Normalising the test may be the strongest sentence on the card.\n\nAllergen clarity deserves separate emphasis in the discussion. A beautiful sequence cannot warn a reader about sensitisers. Small print that names allergens respects bodies that react. It also prevents the test ritual from becoming careless advice. Spraying cloth first is safer for a sensitive reader. Waiting two hours also reveals delayed skin discomfort. Testability therefore joins pleasure, prediction and safety in one criterion. Version C earns nineteen points because those three aims align. A card that hid allergens would lose points despite pretty notes.\n\nThe audit also travels beyond perfume without changing its logic. Shampoo copy can sequence shine adjectives without wash frequency. Candle copy can sequence warmth adjectives without burn hours. Tea copy can sequence lightness adjectives without steeping time. Each case asks whether expressive order maps onto use order. Each case needs notes or ingredients, ranges, conditions and a test. That transfer makes the framework useful across consumer genres. Students can bring one advertisement from home and audit it. The perfume case remains the worked example, not the boundary."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit whether an adjective sequence maps onto a perfume timeline. The method compared three invented versions of one advertisement. Version A used only lightness and shine adjectives. Version B added top, heart and base notes with hour ranges. Version C added skin and cloth testing, conditions and small print. Five criteria scored mapping, specificity, duration, testability and mood. Invented reader counts and cost arithmetic illustrated the rubric. Every count was declared as composite teaching material.\n\nThe results separate glow from evidence with unusual clarity. Version A scored twenty six points, mostly for mood retention. Version B scored seventy four points after adding the timeline. Version C scored eighty eight points after adding the wear test. Correct hour three predictions rose from nine to fifty two readers. Confident all day misreadings fell from forty four to seven readers. Expected mismatch loss fell from one hundred eight to thirty six units. After the eighteen unit sample, the expected saving remained fifty four units.\n\nThe conclusion is that adjective order can counterfeit evaporation order. Light, luminous, airy and radiant rise in glow as reading proceeds. Bergamot, jasmine, cedar and musk fall in volatility as wear proceeds. Without notes and hours, readers mistake rising glow for lasting scent. With notes, ranges, conditions and a test, the same glow becomes honest invitation. Advertising theory explains the implication, and olfactory research explains the borrowing [2][4][5]. Crossmodal research explains why shine feels like scent evidence [9][10].\n\nFor Portuguese teaching, the audit turns adjectives into decisions. Students can keep beauty and still demand a clock. They can ask what each word promises, hides and predicts. They can rewrite perfume copy with notes, hours and a test. That exercise serves expressive language analysis under EM13LP06. It also serves consumer reading beyond the classroom. A bottle may glow on the page. The reader deserves to know what remains at hour three.\n\nThree practical recommendations follow for writers and teachers. Writers should print the note timeline under any adjective headline. They should give hour ranges with heat and skin conditions. They should invite a skin and cloth test before full purchase. Teachers should score mood separately from mapping and duration. They should require recomputed totals and declared invented counts. They should ask students to rewrite one card and defend each addition. Those habits join literary sensitivity to consumer protection. Neither habit requires abandoning pleasure in language.\n\nFuture work could replace invented readers with a real classroom exercise. Students would predict hour three before seeing the timeline. Their predictions would be counted with consent and anonymised. A second class could test translated adjective sequences. Portuguese agreement endings might shift the imagined wearer and mood. Such work would test the framework beyond this composite scenario. Until then, the present claim stays deliberately modest. Sequence can counterfeit schedule, and visible criteria can expose the counterfeit.\n\nThis new framework extends expressive language analysis from word choice to word sequence. It gives teachers a repeatable audit for advertisements students already meet daily. The framework also protects writers who want beauty without deception. A glow headline, a note timeline and a wear test can share one card. Each element then does its own work in public. That division of labour is the final lesson of the audit. Adjectives may shine, notes may unfold, and hours may limit the promise. Readers who see all three can enjoy the shine without mistaking it for a schedule. The bottle keeps its poetry, and the buyer keeps a clock. Students leave the lesson able to praise a headline and still ask for notes, hours, conditions and a fair test before money changes hands at any counter."
+    }
+  ],
+  "slug": "perfume-adjective-sequence-top-heart-base-note-timeline-mismatch-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented perfume advertisement versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A adjectives only",
+          "B notes and hours",
+          "C test and small print"
+        ],
+        [
+          "Sequence mapping",
+          "3",
+          "16",
+          "18"
+        ],
+        [
+          "Note specificity",
+          "2",
+          "17",
+          "18"
+        ],
+        [
+          "Duration anchoring",
+          "1",
+          "15",
+          "17"
+        ],
+        [
+          "Testability",
+          "2",
+          "11",
+          "19"
+        ],
+        [
+          "Mood retention",
+          "18",
+          "15",
+          "16"
+        ],
+        [
+          "Total",
+          "26",
+          "74",
+          "88"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise counts for sixty imagined readers per version.",
+      "rows": [
+        [
+          "Outcome",
+          "A adjectives only",
+          "B notes and hours",
+          "C test and small print"
+        ],
+        [
+          "Correct hour three base prediction",
+          "9",
+          "41",
+          "52"
+        ],
+        [
+          "Correct prediction rate",
+          "15.0 percent",
+          "68.3 percent",
+          "86.7 percent"
+        ],
+        [
+          "Confident all day misreading",
+          "44",
+          "18",
+          "7"
+        ]
+      ],
+      "source": "Declared composite scenario invented for teaching; counts are not survey data."
+    }
+  ],
+  "title": "Light, Luminous, Airy, Radiant: Adjective Sequence, Note Timeline and the False Clock in Perfume Advertising"
+}

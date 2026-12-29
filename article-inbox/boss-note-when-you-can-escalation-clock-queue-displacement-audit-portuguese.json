@@ -1,0 +1,254 @@
+{
+  "abstract": "The objective of this article is to audit how a manager's softened Portuguese note asking for a report \"when you can\", with no written deadline, distributes timing risk between manager and worker. The method is a declared composite audit of three invented note versions scored on temporal anchoring, queue position, escalation trigger, acknowledgement loop and face protection, plus an invented reader exercise with sixty imagined readers per version. The results show the soft-only note scoring 25 of 100 points, a version adding a deadline and queue rank scoring 70, and a version also adding an escalation clock scoring 89, while correct identification of the start window rose from 30 percent to 85 percent across the same versions. The conclusion is that politeness need not be traded against clarity: keeping the softener and adding a window, a queue rank and a checkpoint preserves face protection almost entirely while removing most of the hidden timing cost that the bare phrase transfers to the worker.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented note versions, scores, queue times and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the manager, analyst, note versions, scores, queue times and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: temporal anchoring + queue position + escalation trigger + acknowledgement loop + face protection = 100 points maximum",
+    "Version A total: 2 + 3 + 0 + 2 + 18 = 25 points",
+    "Version B total: 16 + 15 + 6 + 16 + 17 = 70 points",
+    "Version C total: 18 + 18 + 19 + 18 + 16 = 89 points",
+    "Coordination gain from A to C: 89 - 25 = 64 points, against a face protection loss of 18 - 16 = 2 points",
+    "Escalation repair window: 75 hours to the deadline - 51 hours to the checkpoint = 24 hours",
+    "Follow-up cost difference: 5 messages x 6 minutes - 1 message x 6 minutes = 24 minutes saved",
+    "Start window identification gain: 85 percent - 30 percent = 55 percentage points"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "modalisation in Portuguese",
+    "softened workplace requests",
+    "escalation clock",
+    "queue displacement",
+    "politeness and deadlines",
+    "manager note audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:26:11Z",
+  "references": [
+    {
+      "authors": "Brown, P.; Levinson, S. C.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Politeness: Some Universals in Language Usage",
+      "url": "https://doi.org/10.1017/CBO9780511813085",
+      "year": 1987
+    },
+    {
+      "authors": "Economidou-Kogetsidis, M.",
+      "database": "elsevier",
+      "source": "Journal of Pragmatics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "\"Please answer me as soon as possible\": Pragmatic failure in non-native speakers' e-mail requests to faculty",
+      "url": "https://doi.org/10.1016/j.pragma.2011.06.006",
+      "year": 2011
+    },
+    {
+      "authors": "Araújo, A. S.; Freitag, R. M. K.",
+      "database": "scielo",
+      "source": "Forma y Función",
+      "source_site": "https://www.scielo.org.co/",
+      "title": "A forma de futuro do pretérito no português do Brasil e a função de polidez",
+      "url": "https://doi.org/10.15446/fyf.v28n1.51973",
+      "year": 2015
+    },
+    {
+      "authors": "Palmer, F. R.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mood and Modality",
+      "url": "https://www.cambridge.org/",
+      "year": 2001
+    },
+    {
+      "authors": "Souza, C. N. de",
+      "database": "scielo",
+      "source": "Alfa: Revista de Linguística",
+      "source_site": "https://www.scielo.br/",
+      "title": "O desenvolvimento da expressão modalizadora pode ser: um caso de (inter)subjetivização no português",
+      "url": "https://doi.org/10.1590/1981-5794-1502-2",
+      "year": 2015
+    },
+    {
+      "authors": "Corbari, A. T.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://www.scielo.br/",
+      "title": "Modalizadores: a negociação em artigo de opinião",
+      "url": "https://doi.org/10.1590/1982-4017-160106-3715",
+      "year": 2016
+    },
+    {
+      "authors": "Leech, G. N.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Pragmatics of Politeness",
+      "url": "https://doi.org/10.1093/acprof:oso/9780195341386.001.0001",
+      "year": 2014
+    },
+    {
+      "authors": "Culpeper, J.; Haugh, M.; Kádár, D. Z. (eds.)",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "https://link.springer.com/",
+      "title": "The Palgrave Handbook of Linguistic (Im)politeness",
+      "url": "https://doi.org/10.1057/978-1-137-37508-7",
+      "year": 2017
+    },
+    {
+      "authors": "Farhat, T. C.; Gonçalves-Segundo, P. R.",
+      "database": "scielo",
+      "source": "Linguagem e Tecnologia",
+      "source_site": "https://www.scielo.br/",
+      "title": "\"Manas, preciso de ajuda\": análise de pedidos de ajuda multimodais de um grupo de Facebook",
+      "url": "https://doi.org/10.35699/1983-3652.2021.24391",
+      "year": 2021
+    },
+    {
+      "authors": "Oliveira, A. L. A. M.",
+      "database": "scielo",
+      "source": "D.E.L.T.A.",
+      "source_site": "https://www.scielo.br/",
+      "title": "Pedidos de desculpas feitos por políticos brasileiros: uma visão da pragmática linguística",
+      "url": "https://doi.org/10.1590/1678-460X202339455898",
+      "year": 2023
+    },
+    {
+      "authors": "Yates, J.; Orlikowski, W. J.",
+      "database": "apa psycnet",
+      "source": "Academy of Management Review",
+      "source_site": "https://psycnet.apa.org/",
+      "title": "Genres of organizational communication: A structurational approach to studying communication and media",
+      "url": "https://doi.org/10.2307/258774",
+      "year": 1992
+    },
+    {
+      "authors": "Vine, B.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Introducing Language in the Workplace",
+      "url": "https://doi.org/10.1017/9781108689984",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A short note from a manager can sound kind and still reorganise somebody else's week. Consider the Portuguese sentence \"Quando puder, me manda o relatório\" (when you can, send me the report). Nothing in the wording is rude, vague about the object, or unclear about who should act. The report is named, the sender of the report is implied, and the tone is deliberately gentle. What the sentence withholds is time. It gives no deadline, no start window, no rank among competing tasks, and no moment at which silence should turn into a follow-up message. The worker therefore receives a task wrapped in courtesy and a scheduling problem wrapped in the same courtesy.\n\nThat scheduling problem is the subject of this article. A worker who already has a queue must decide where the new report belongs. Putting it first may delay work that other people are waiting for. Putting it last may disappoint a manager who privately expected it tomorrow. Asking for clarification costs a message and may look anxious or resistant. Waiting costs nothing visible until the manager asks again, at which point the gentle first note can be reread as a warning that was missed. The ambiguity is not decorative. It decides who carries the risk of guessing wrong.\n\nPoliteness research explains why managers soften requests in the first place. Brown and Levinson treat requests as acts that can threaten the hearer's freedom of action, so speakers often add redress that reduces the imposition [1]. A phrase such as \"when you can\" performs exactly that redress. It signals that the manager recognises the worker's other obligations. It also avoids the barked quality of a bare imperative. The difficulty is that redress aimed at the imposition can accidentally erase the information needed to plan around the imposition. Courtesy and coordination are different jobs, and one small phrase is being asked to do both.\n\nStudies of written requests show a related tension from the opposite side. Economidou-Kogetsidis found that e-mail requests which gave faculty no real choice and failed to acknowledge imposition could be read as discourteous [2]. The manager's note avoids that failure. It acknowledges imposition so thoroughly that it never states the terms of compliance. In Portuguese, softening devices are well documented, including the future-of-the-past form used for polite requests, as in \"você me faria um favor?\" [3]. Araújo and Freitag show that such forms cluster with modalising attenuators in face-threatening contexts [3]. The present audit asks what happens after the attenuation succeeds socially but leaves the calendar blank.\n\nTwo mechanisms organise the analysis. The first is the escalation clock: the agreed moment when a blocked or unfinished task should be mentioned again, by either side, without blame. The second is queue displacement: the delay imposed on tasks that were already waiting when a new task jumps ahead of them. Earlier readings of softened requests tend to stop at hidden urgency or at whether the worker replies. This article instead follows the note into the worker's queue and into the following days. A note that names no escalation moment manufactures follow-up messages. A note that names no queue rank manufactures silent displacement of other people's work.\n\nThree questions guide the audit. First, how much coordination information survives when a request is softened by removing its deadline? Second, can a deadline and a queue rank be added without destroying the politeness that the softener created? Third, what extra gain comes from an explicit escalation clock, beyond the gain from a deadline alone? The answers are developed through a declared composite scenario with invented materials, so every number can be checked by the reader. No real manager, worker, company or message was studied.\n\nThe central claim can be stated early. The bare softened note is not mainly a politeness success with a small clarity defect. It is a transfer of timing risk from the person with authority to the person with less authority. Adding a window and a rank returns most of that risk to the shared text, where both sides can see it. Adding an escalation checkpoint then protects the arrangement when reality interrupts it. Face protection, measured in the audit, falls only slightly across these repairs. The manager does not have to choose between sounding humane and being understood.\n\nThe contribution of this article is a new framework for reading softened requests as scheduling instruments, not only as politeness displays. Existing accounts explain why speakers attenuate commands and how hearers evaluate that attenuation. Fewer accounts price the calendar consequences of attenuation in points, minutes and displaced tasks. By joining modalisation theory to an escalation clock and a queue model, the audit extends politeness analysis into the days after the sentence is read. That extension is modest in scope and deliberately practical in intent.\n\nThe article proceeds in four steps. The theoretical background separates modality, politeness, request design and workplace genre, then defines escalation and displacement as audit objects. The approach section presents the three invented note versions, the scoring anchors and the invented reader exercise. The development section reports scores, queue arithmetic and failure modes, including cases where a soft-only note is genuinely appropriate. The conclusion distils a minimal template that keeps the softener and repairs the clock."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Modality is the first theoretical lens. Palmer describes modality as the speaker's attitude toward a proposition or toward an unrealised event [4]. A request for a future report sits on the event side of that distinction. The manager is not describing the world but trying to bring a piece of it about. Deontic meanings, which concern obligation and permission, are therefore central. The phrase \"when you can\" appears to grant permission about timing. In a hierarchy, however, permission from a manager is rarely read as a free choice. The worker hears an obligation whose deadline has been politely concealed, and the concealment itself becomes part of the message.\n\nBrazilian Portuguese offers rich resources for this concealment. Souza shows how the modalising expression \"pode ser\" can slide from embedding a proposition to acting as an independent attitudinal marker in interaction [5]. The lesson generalises beyond one expression. Modal forms in Portuguese do interpersonal work while they adjust certainty or obligation. A softener is never only a grammatical ornament. It positions the speaker as considerate, the hearer as busy, and the requested act as somehow both required and optional. Auditing a manager's note means separating those three positionings instead of praising the overall tone.\n\nCorbari's work on modalisers in opinion articles adds the idea of negotiation [6]. Modal choices mark how strongly a writer commits and how the writer manages the relationship with the reader. Attenuated negotiation weakens assertion while keeping the interlocutor on side. Transferred to a workplace note, attenuation weakens the command while keeping the worker on side. The transfer also reveals a difference. An opinion writer mainly risks disagreement, whereas a manager risks a missed deadline with downstream costs. Attenuation that is prudent in an essay can be expensive in a task queue, because the weakened element is precisely the element that coordinates other people's time.\n\nPoliteness theory supplies the second lens. For Brown and Levinson, negative face names the desire to act unimpeded, and requests inherently press on that desire [1]. Redressive action can acknowledge the pressure, minimise it, or offer the hearer an apparent exit. \"When you can\" offers an exit from immediacy, not from the task. That partial exit is socially skilful. It tells the worker that the manager is not a tyrant about hours. Yet an exit from immediacy without a stated return point leaves the worker patrolling the boundary alone. Every hour of delay must be privately justified against an unknown expectation.\n\nLeech's later account of politeness helps to price this arrangement [7]. His framework treats polite language as managing costs and benefits between speaker and hearer. A softened request reduces the hearer's felt cost at the moment of reading. The audit proposed here extends the accounting period. Costs that disappear from the sentence can reappear as vigilance, clarification messages, displaced tasks and a sharper second request. A note should therefore be judged over the whole episode it creates, not over the pleasant second in which it is first read. Cheap politeness at sentence level can be expensive politeness at episode level.\n\nContemporary handbooks warn against treating politeness as a fixed property of forms [8]. Culpeper, Haugh and Kádár gather approaches in which evaluations depend on context, relationship and unfolding interaction [8]. That caution matters for the escalation clock. The same checkpoint sentence can sound supportive in a trusting team and surveillant in a punitive one. Form alone does not settle the evaluation. Nevertheless, context-dependence is not an excuse for temporal emptiness. It means the repair must be phrased so that its supportive reading is easy to reach. A checkpoint framed as \"tell me if something blocks you\" invites help-seeking rather than confession.\n\nDigital requests sharpen these issues because tone cues are thin. Farhat and Gonçalves-Segundo analyse multimodal help requests in a Facebook group, showing how verbal and visual choices jointly manage the face risk of asking [9]. A manager's short note has fewer channels than a social-media post. It may arrive as a chat message with no greeting, no subject line and no visible queue context. Each missing cue raises the weight carried by the few words present. When those words soften the deadline away, there is almost nothing left to coordinate with. Brevity, often praised in workplace writing, magnifies the cost of each omission.\n\nOliveira's study of apologies by Brazilian politicians shows how stance expressions and politeness strategies combine in public, high-stakes language [10]. The setting differs from an office note, but the mechanism is instructive. Markers of attitude tell the audience how to take the act, while the act itself still has to do its institutional work. In the manager's note, the attitude marker says \"I am considerate\" while the institutional work is assigning a report. If the marker crowds out the assignment's timing, the audience is left with a well-managed impression and an unmanaged task. Stance cannot substitute for schedule.\n\nGenre theory explains why workers do not simply treat the note as optional. Yates and Orlikowski define organisational genres as typified communicative actions answering recurrent situations [11]. A manager's task note is such a genre, even when it is only one sentence long. Readers bring expectations about what the genre normally contains and what silence inside it means. If comparable notes usually carry deadlines, a missing deadline is itself a signal, though an ambiguous one. It might mean low priority, or it might mean the deadline is so obvious that stating it would be insulting. Genre knowledge raises the stakes of the omission instead of resolving it.\n\nWorkplace discourse research adds the role of power. Vine's introduction to language in the workplace stresses that directives, humour, meetings and small talk all enact organisational relationships [12]. A softened directive from a manager is still a directive. The softening may display a considerate leadership identity while preserving the underlying right to command. Workers know this, which is why \"when you can\" rarely licenses indefinite delay. The phrase performs equality at the surface of the sentence. The hierarchy underneath continues to set the real deadline, privately, in the manager's head. The audit makes that private deadline visible as a design flaw.\n\nTwo audit concepts complete the background. An escalation clock has three parts: a checkpoint time, a trigger condition and a permitted action. For example, by Wednesday noon, if data are missing, the worker should message the manager, who will chase the data owner. Queue displacement also has three parts: the inserted task, the tasks it passes and the delay each passed task absorbs. A ninety-minute report inserted ahead of three tasks delays each of them by ninety minutes unless slack absorbs the shift. Naming displacement forces the manager to see that urgency is never free. It is paid by whoever was already waiting.\n\nThese concepts generate expectations for the audit. A soft-only note should score highly on face protection and poorly on every coordination criterion. Adding a deadline and a queue rank should recover most coordination value while costing little politeness. Adding an escalation clock should mainly improve behaviour under blockage, which is where deadlines usually die. The reader exercise should mirror the scores, with imagined readers identifying the start window and the escalation moment more reliably as the note gains structure. If face protection collapsed under the repairs, the trade-off story would be real. The audit tests whether it does."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented materials. No real note, manager, worker, company, chat log or survey was used. The scene, wordings, scores, queue times and reader counts were constructed for teaching and analysis. Every number in this article can be recomputed from values stated in the text or tables. Composite construction is a deliberate choice rather than a disguised sample. It allows the wording to vary while the task, hierarchy and queue stay fixed, which real inboxes rarely permit.\n\nThe invented scene is small. On Monday at 09:00, a manager asks an analyst for a sales report. Preparing the report takes ninety minutes of focused work. The analyst's existing queue holds three tasks taking forty, fifty-five and seventy minutes. A client meeting on Thursday needs the report, although only the manager knows that at the start. This asymmetry is realistic and important. The person assigning the task often knows the downstream deadline. The person receiving it often knows the queue. A good note joins those two halves of knowledge in public text.\n\nVersion A is the soft-only note: \"Quando puder, me manda o relatório de vendas\" (when you can, send me the sales report). Version B keeps the softener and adds coordination. \"Quando puder esta semana, me manda o relatório de vendas; ele vem depois do fechamento e antes do inventário, e preciso dele até quinta às 12h\" (when you can this week, send me the sales report; it comes after the closing and before the inventory, and I need it by Thursday at noon). Version C adds an escalation clock and a displacement rule to version B. Its extra sentence reads: \"Se faltar dado, me avisa até quarta às 12h que eu cobro a área; se apertar, o inventário espera\" (if data are missing, tell me by Wednesday at noon and I will chase the area; if time gets tight, the inventory waits).\n\nFive criteria structure the scoring, each worth twenty points. Temporal anchoring rewards a stated window or deadline. Queue position rewards a stated rank relative to named tasks. Escalation trigger rewards a checkpoint, a blockage condition and a permitted action. Acknowledgement loop rewards wording that invites a confirming reply with a planned start. Face protection rewards softening, acknowledgement of workload and absence of threat. Anchors are simple: zero for absent, ten for partial or implied, and twenty for explicit and usable. Intermediate scores mark wording that is explicit but incomplete, such as a deadline without a start window.\n\nScoring followed the anchors rather than overall impressions. Version A receives almost no coordination points because its only temporal word, \"quando\", points at the worker's convenience without bounding it. Its face protection is near the ceiling because the imposition is fully acknowledged. Version B gains heavily on anchoring and queue position, since Thursday noon and the neighbouring tasks are named. Its escalation score stays low because nothing says what to do when data are missing. Version C gains on escalation and acknowledgement, while losing a little face protection because the checkpoint can be heard as monitoring. The small loss is intentional in the design, so the trade-off is tested rather than assumed away.\n\nAn invented reader exercise complements the scoring. Sixty imagined readers are assigned to each version, giving one hundred and eighty imagined readings in total. Each reader answers three questions: when should work start, what happens if the task is blocked, and which existing task may be delayed? Correct answers are defined by the scene, not by taste. The start window is correct when the reader places the report inside the stated week and rank. The blockage answer is correct only when a checkpoint action is named. The displacement answer is correct only when the inventory is identified as the task that waits. Counts are invented teaching values, chosen to be arithmetically transparent.\n\nQueue arithmetic uses the stated task times. The three queued tasks total one hundred and sixty-five minutes, since forty plus fifty-five plus seventy equals one hundred and sixty-five. Inserting the ninety-minute report at the front delays every queued task by ninety minutes, absent slack. Inserting it after the closing task delays only the later tasks. The escalation timeline runs from Monday 09:00 to Thursday 12:00, a span of seventy-five hours. The Wednesday noon checkpoint falls fifty-one hours after the note, leaving twenty-four hours of repair time before the deadline. These figures are simple by design. Their role is to expose the structure of the cost, not to imitate a real office.\n\nFollow-up cost is modelled just as plainly. Each clarification or chasing message is assumed to cost six minutes across reading, replying and refocusing. The soft-only version is assigned five such messages across the episode, version B two, and version C one. The resulting costs are thirty, twelve and six minutes respectively. These are declared assumptions, not measurements. A reader who prefers different message counts can substitute them and recompute the difference in seconds. Transparency about invented inputs is what separates a composite audit from a fabricated finding.\n\nSeveral limits bound the conclusions. The audit examines one task type, one hierarchy and one cultural setting in Brazilian Portuguese. It does not measure how real workers feel, how often managers write each version, or whether checkpoints damage trust over months. Scores encode the author's anchored judgement, and another auditor might move a criterion by a few points. The reader counts illustrate a mechanism rather than estimate a population. What the design can support is a comparative claim about wording. Holding the scene fixed, added structure changes what a reader can know, and that change can be priced in minutes and points.\n\nEthical boundaries are correspondingly clear. Because all materials are invented, no participant consent, privacy protection or workplace access was required. The article also avoids advising workers to disobey softened requests or managers to disguise commands as favours. Its recommendation is narrower and more honest. Say the soft part and the scheduling part in the same note. That pairing respects the hearer's face, in the sense developed by Brown and Levinson [1], while refusing to hide the deadline inside the manager's private expectations."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is a steep coordination gradient with a shallow politeness gradient. Version A totals twenty-five points, version B seventy, and version C eighty-nine, out of one hundred. The gain from A to C is sixty-four points. Face protection moves in the opposite direction but only from eighteen to sixteen points. In other words, the audit buys sixty-four points of coordination for two points of face protection. That exchange rate is the article's central quantitative finding. It contradicts the everyday assumption that clarity must sound harsh and kindness must sound vague.\n\nCriterion by criterion, the pattern is instructive. Temporal anchoring rises from two points in version A to sixteen in B and eighteen in C. The two points in A credit the word \"quando\" for at least gesturing at the worker's schedule. Queue position rises from three to fifteen to eighteen, because B names neighbouring tasks and C also states which task waits under pressure. Escalation trigger rises from zero to six to nineteen, the largest single jump, because only C names a checkpoint and a permitted action. Acknowledgement rises from two to sixteen to eighteen, since a dated request naturally invites a dated confirmation.\n\nTable 1 summarises these scores, and its arithmetic is deliberately checkable. Each row sums across the five criteria, and each version total can be verified by addition. Version A is two plus three plus zero plus two plus eighteen, equalling twenty-five. Version B is sixteen plus fifteen plus six plus sixteen plus seventeen, equalling seventy. Version C is eighteen plus eighteen plus nineteen plus eighteen plus sixteen, equalling eighty-nine. A reader who disputes any single score can change it and watch the conclusion move. Even halving the escalation gain would leave version C far ahead of version A.\n\nThe invented reader exercise tells the same story in behavioural terms. Correct identification of the start window rises from eighteen of sixty readers under version A, or thirty percent, to forty-two under B, or seventy percent, and fifty-one under C, or eighty-five percent. Correct identification of the blockage action rises from nine readers, fifteen percent, to twenty-seven, forty-five percent, and fifty-four, ninety percent. Correct naming of the displaced task rises from twelve readers, twenty percent, to thirty-six, sixty percent, and forty-eight, eighty percent. Table 2 reports these counts with their percentages.\n\nThe blockage row deserves emphasis because it isolates the escalation clock. Version B already has a deadline, yet fewer than half of its imagined readers know what to do when data are missing. A deadline tells the worker when failure becomes visible. It does not tell the worker when to speak. Version C's checkpoint converts private worry into a scheduled, permitted message. That conversion is why the escalation score jumps by thirteen points from B to C. It is also why follow-up messages fall in the cost model. One planned message replaces several anxious or chasing ones.\n\nQueue displacement gives the argument its ethical edge. If the analyst, fearing hidden urgency, puts the ninety-minute report first, each queued task slips by ninety minutes. The closing, the inventory and the third task all absorb the same delay, and their owners absorb it without being consulted. Version B reduces this harm by ranking the report after the closing. Version C goes further by pre-authorising the inventory to wait if time tightens. Displacement still happens, but it happens by managerial decision rather than by worker guesswork. The person with authority to reorder the queue visibly owns the reordering.\n\nThis ownership point answers a common managerial objection. Managers sometimes avoid deadlines because they do not want to seem distrustful or inflexible. The audit suggests the opposite reading is available. A stated rank and checkpoint can signal respect for the worker's other commitments, because the manager has bothered to learn what those commitments are. Leech's cost-benefit framing supports this reading, since the note now reduces the hearer's planning cost instead of merely reducing the sting of the command [7]. Consideration is shown by information, not only by softening adverbs.\n\nFailure modes remain, and naming them keeps the recommendation honest. A checkpoint can become surveillance when managers demand progress theatre at every milestone. A queue rank can become fiction when priorities change hourly but the note is never updated. A deadline can become a threat when missing it is punished despite the soft wording. None of these failures is caused by explicitness itself. Each is caused by management behaviour around the explicit text. The soft-only note does not prevent such behaviour either. It merely makes the behaviour harder to discuss, because nothing was ever promised in writing.\n\nThere are also cases where the soft-only note is the right tool. If a task has no downstream dependent, no queue rivals and no cost for waiting a week, then \"when you can\" is accurate rather than evasive. A request for an old photo for a team celebration fits that description. So does an invitation to suggest improvements whenever inspiration strikes. The audit's complaint is not against softness but against mismatch. Soft-only wording is honest when time truly does not matter. It becomes a risk transfer when time matters privately to the sender and publicly to nobody.\n\nHierarchy changes the reading of every version. Between peers, \"when you can\" may genuinely license negotiation, because the hearer can push back at low cost. From a manager, the same words carry the shadow of evaluation. Vine's workplace research reminds us that directives enact power even when they are mitigated [12]. The escalation clock therefore protects the weaker party more than the stronger one. It gives the worker a pre-approved moment to raise a problem. Without that moment, raising a problem requires spending social capital that the soft wording pretended not to demand.\n\nCultural and linguistic nuance also matter in Portuguese. The future-of-the-past softener studied by Araújo and Freitag can make a request sound courteous without removing its content [3]. A manager could write \"você me mandaria o relatório até quinta?\" and keep both courtesy and deadline. Modalising expressions such as those analysed by Souza can acknowledge difficulty while still anchoring time [5]. Portuguese is not short of resources for combining kindness with clarity. The bare \"quando puder\" is a choice among richer options, not a grammatical necessity imposed by the language.\n\nThe acknowledgement loop is the quietest criterion and perhaps the most practical. Version C invites a reply such as \"começo quarta de manhã e te aviso se faltar dado\" (I start Wednesday morning and will tell you if data are missing). That reply closes the loop in one message. It confirms receipt, states a plan and rehearses the escalation trigger. Genre expectations support this move, since organisational genres stabilise through recurrent, recognisable exchanges [11]. A note that expects a structured reply teaches the team a reusable pattern. Over months, the pattern saves more time than any single deadline.\n\nTeaching applications follow naturally for Portuguese classes working on modalisation. Students can compare the three versions and identify which words soften, which words anchor and which words merely decorate. They can then rewrite soft-only requests from invented school or family scenes, adding a window, a rank and a checkpoint. Corbari's distinction between emphatic and attenuated negotiation gives students a vocabulary for what their rewrites change [6]. Assessment can reuse the five criteria with the same anchors. The exercise treats grammar as social action rather than as labelling isolated verb forms.\n\nA minimal template emerges from the audit. Keep one softener, then add a window, a rank and a checkpoint, in that order. For example: \"Quando puder esta semana, me manda o relatório; ele vem depois do fechamento, preciso dele até quinta às 12h, e se faltar dado me avisa até quarta\" (when you can this week, send me the report; it comes after the closing, I need it by Thursday at noon, and if data are missing tell me by Wednesday). The sentence is longer than the original by roughly twenty words. Those words purchase the sixty-four-point coordination gain measured in the audit. Brevity was never free; it was billing the worker.\n\nOne further comparison sharpens the point about timing. Version B and version C differ by a single sentence, yet their blockage identification rates differ by forty-five percentage points in the invented exercise. That gap is larger than the entire soft-only score on the same question. Small textual additions can therefore have disproportionate coordination effects when they target the exact moment where plans usually break. Managers often search for large process reforms while leaving such sentences unchanged. The audit suggests the cheaper reform is already sitting in the outbox, waiting for one honest clause about what happens when the data do not arrive.\n\nLimitations should temper any managerial enthusiasm. The scores are anchored judgements on invented texts, not observations of real teams. Reader counts illustrate a mechanism and must not be quoted as survey evidence. Real workplaces add chat threads, shifting priorities, unequal workloads and histories of trust or conflict. A field study could test whether checkpoint notes reduce follow-up messages in practice. It could also test whether workers experience checkpoints as support or surveillance across different management styles. The composite audit's role is to make those questions precise enough to study.\n\nEven with those limits, the direction of the result is robust. Removing the deadline cannot add coordination information. Adding a rank cannot make displacement less visible. Naming a checkpoint cannot make blockage harder to raise, unless the surrounding behaviour punishes raising it. These are structural features of the texts, not statistical accidents. That is why a composite audit, honestly declared, can support a practical recommendation. The recommendation is to stop asking one softening phrase to perform courtesy, scheduling, prioritisation and escalation at the same time."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article audited a familiar sentence and found a hidden scheduling system inside it. The soft-only manager's note scored twenty-five of one hundred points, while adding a deadline and queue rank raised the score to seventy. Adding an escalation clock raised it further to eighty-nine. Imagined readers identified the start window correctly in thirty percent of soft-only readings and eighty-five percent of clocked readings. Face protection, meanwhile, slipped only from eighteen to sixteen points. Kindness survived the repair almost intact, which is the result managers most need to hear.\n\nThe theoretical lesson is that modalisation should be audited over the whole episode it creates. Palmer's account of modality and the Portuguese studies of modalising forms explain how softeners position speaker and hearer [4][5]. Politeness theory explains why that positioning feels considerate [1]. Genre and workplace research explain why the considerate surface does not cancel the directive underneath [11][12]. The escalation clock and queue displacement connect those linguistic insights to calendars and colleagues. A sentence that looks gentle in isolation can still distribute risk unfairly across a week.\n\nPractically, the minimal repair is short enough to memorise. Keep the softener, add a window, name the queue rank and set a checkpoint for blockage. That formula preserves the manager's considerate identity while returning timing risk to the shared text. It also protects third parties whose tasks would otherwise be silently displaced. Workers gain a permitted moment to speak before a deadline fails. Managers gain earlier warning and fewer chasing messages. Both sides gain a note that can be reread without decoding hidden urgency.\n\nThe audit also clarifies what fairness means in small workplace texts. Fairness is often discussed as pay, promotion or workload distribution across months. It also lives in sentences that decide whose evening absorbs an ambiguity and whose colleagues wait without explanation. A manager who names a rank and a checkpoint distributes that burden visibly, where it can be questioned and revised. Visibility does not guarantee justice, since ranks can still be wrong and checkpoints can still be abused. Visibility does, however, give the affected parties something shared to point at, and shared text is the beginning of accountable coordination.\n\nFor teachers of Portuguese, the case offers a compact bridge between grammar and civic life. Modal verbs, conditional softeners and attenuating adverbs stop being items in a paradigm table. They become choices that allocate time, risk and blame among real people in invented but recognisable scenes. Students who rewrite a soft-only note practise syntax, pragmatics and project planning in a single paragraph. That triple practice fits the spirit of modalisation study in secondary education, where language choices are examined for their effects on interlocutors. The escalation clock gives those effects a name students can reuse outside the classroom.\n\nFuture work should move from composite audit to field evidence. Real message corpora, gathered with consent, could show how often soft-only requests precede follow-up chains. Interviews could reveal when checkpoints feel supportive and when they feel surveillant. Classroom studies could test whether modalisation exercises improve students' request writing. Until then, the declared composite stands as a transparent teaching model. Its numbers are invented, its arithmetic is checkable, and its central advice is modest: when you write \"when you can\", also write when, after what, and what to do if something blocks the way."
+    }
+  ],
+  "slug": "boss-note-when-you-can-escalation-clock-queue-displacement-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented manager note versions, each criterion worth twenty points.",
+      "rows": [
+        [
+          "Criterion",
+          "Version A soft only",
+          "Version B deadline and rank",
+          "Version C escalation clock"
+        ],
+        [
+          "Temporal anchoring",
+          "2",
+          "16",
+          "18"
+        ],
+        [
+          "Queue position",
+          "3",
+          "15",
+          "18"
+        ],
+        [
+          "Escalation trigger",
+          "0",
+          "6",
+          "19"
+        ],
+        [
+          "Acknowledgement loop",
+          "2",
+          "16",
+          "18"
+        ],
+        [
+          "Face protection",
+          "18",
+          "17",
+          "16"
+        ],
+        [
+          "Total",
+          "25",
+          "70",
+          "89"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per manager note version.",
+      "rows": [
+        [
+          "Reader question",
+          "Version A correct",
+          "Version B correct",
+          "Version C correct"
+        ],
+        [
+          "Start window identified",
+          "18 of 60 (30%)",
+          "42 of 60 (70%)",
+          "51 of 60 (85%)"
+        ],
+        [
+          "Blockage action identified",
+          "9 of 60 (15%)",
+          "27 of 60 (45%)",
+          "54 of 60 (90%)"
+        ],
+        [
+          "Displaced task named",
+          "12 of 60 (20%)",
+          "36 of 60 (60%)",
+          "48 of 60 (80%)"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "When You Can, But By When? Escalation Clock and Queue Displacement in a Manager's Softened Note"
+}

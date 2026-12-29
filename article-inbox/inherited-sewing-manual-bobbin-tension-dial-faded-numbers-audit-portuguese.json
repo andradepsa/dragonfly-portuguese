@@ -1,0 +1,260 @@
+{
+  "abstract": "The objective of this article is to audit an inherited sewing machine manual instruction when the bobbin tension dial numbers have faded beyond reading. The method compares three invented wordings for one composite domestic scene with a grandmother machine, cotton cloth and two thread colours. Version A gives a bare command to turn the dial to four. Version B adds a fixed notch, a turning direction and a balanced seam description. Version C counts clicks from the loose stop, marks the position with tape and checks a two colour sample. Five criteria score mark visibility, position naming, movement guidance, result checking and respect for the object. An invented exercise assigns sixty imagined readers to each version. The results show scores rising from 18 to 57 to 88 points as anchors replace the missing number. Readers acting with a stated reason rise from 16 to 33 to 48 of 60. The conclusion is that inherited manuals should be audited against the aged object, with reversible marks and a testable seam restoring action when printed symbols disappear.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented instruction wordings, scores, costs and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the inherited machine scene, instruction wordings, scores, costs and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: mark visibility + position naming + movement guidance + result checking + respect for the object = 100 points maximum",
+    "Version A total: 2 + 5 + 4 + 3 + 4 = 18 points",
+    "Version B total: 14 + 12 + 13 + 12 + 6 = 57 points",
+    "Version C total: 16 + 17 + 18 + 19 + 18 = 88 points",
+    "Anchoring gain: 57 - 18 = 39 points",
+    "Protocol gain: 88 - 57 = 31 points",
+    "Expected waste version A: 15 / 60 x 2 = 0.5 currency units per reader",
+    "Expected waste version C: 3 / 60 x 2 = 0.1 currency units per reader"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "inherited sewing manual",
+    "bobbin tension dial",
+    "faded numbers",
+    "multimodal reading",
+    "instructional genre",
+    "test seam checking"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:18:55Z",
+  "references": [
+    {
+      "authors": "Miller, C. R.",
+      "database": "taylor francis",
+      "source": "Quarterly Journal of Speech",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Genre as Social Action",
+      "url": "https://doi.org/10.1080/00335638409383686",
+      "year": 1984
+    },
+    {
+      "authors": "Swales, J. M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Genre Analysis: English in Academic and Research Settings",
+      "url": "https://www.cambridge.org/",
+      "year": 1990
+    },
+    {
+      "authors": "The New London Group",
+      "database": "harvard educational review",
+      "source": "Harvard Educational Review",
+      "source_site": "https://www.harvardeducationalreview.org/",
+      "title": "A Pedagogy of Multiliteracies: Designing Social Futures",
+      "url": "https://doi.org/10.17763/haer.66.1.17370n67v22j160u",
+      "year": 1996
+    },
+    {
+      "authors": "Kress, G.; van Leeuwen, T.",
+      "database": "routledge",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Reading Images: The Grammar of Visual Design",
+      "url": "https://doi.org/10.4324/9780203619728",
+      "year": 2006
+    },
+    {
+      "authors": "Silva, E. C. M. da",
+      "database": "scielo",
+      "source": "D.E.L.T.A.",
+      "source_site": "https://www.scielo.br/",
+      "title": "Gêneros na teoria sistêmico-funcional",
+      "url": "https://doi.org/10.1590/0102-4450297878862629695",
+      "year": 2018
+    },
+    {
+      "authors": "Coscarelli, C. V.; Ribeiro, A. E.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://www.scielo.br/",
+      "title": "Leitura e produção de infográficos em aulas de língua materna",
+      "url": "https://doi.org/10.1590/1982-4017-220107-6821",
+      "year": 2022
+    },
+    {
+      "authors": "Knoll, G. F.; Fuzer, C.",
+      "database": "scielo",
+      "source": "Alfa: Revista de Linguística",
+      "source_site": "https://www.scielo.br/",
+      "title": "Análise de infográficos da esfera publicitária: multimodalidade e metafunção composicional",
+      "url": "https://doi.org/10.1590/1981-5794-1911-5",
+      "year": 2019
+    },
+    {
+      "authors": "Kovačević, D.; Brozović, M.; Možina, K.",
+      "database": "taylor francis",
+      "source": "Ergonomics",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Improving visual search in instruction manuals using pictograms",
+      "url": "https://doi.org/10.1080/00140139.2016.1142123",
+      "year": 2016
+    },
+    {
+      "authors": "Steehouder, M.; Karreman, J.; Ummelen, N.",
+      "database": "ieee",
+      "source": "Proceedings of IPCC/SIGDOC 2000",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "Making sense of step-by-step procedures",
+      "url": "https://doi.org/10.1109/IPCC.2000.887303",
+      "year": 2000
+    },
+    {
+      "authors": "Booher, H. R.",
+      "database": "sage journals",
+      "source": "Human Factors",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Relative comprehensibility of pictorial information and printed words in proceduralized instructions",
+      "url": "https://doi.org/10.1177/001872087501700306",
+      "year": 1975
+    },
+    {
+      "authors": "Heinonen, H.; Siltanen, S.; Ahola, P.",
+      "database": "ieee",
+      "source": "IEEE Transactions on Professional Communication",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "Information Design for Small Screens: Toward Smart Glass Use in Guidance for Industrial Maintenance",
+      "url": "https://doi.org/10.1109/TPC.2021.3110616",
+      "year": 2021
+    },
+    {
+      "authors": "Ferreira, F. B. N.; Harlock, S. C.; Grosberg, P.",
+      "database": "emerald",
+      "source": "International Journal of Clothing Science and Technology",
+      "source_site": "https://www.emerald.com/",
+      "title": "A study of thread tensions on a lockstitch sewing machine (Part I)",
+      "url": "https://doi.org/10.1108/09556229410054468",
+      "year": 1994
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An inherited sewing machine often arrives with a manual whose pages have outlived the hands that first turned them. The machine still sews, the needle still rises, and the bobbin still clicks into its case below the plate. Yet one small control can defeat a new owner before the first seam is finished. That control is the tension dial, a numbered wheel whose printed figures may have faded after decades of thumbs, sunlight and cleaning cloths. When the manual says to turn the dial to a named number, the instruction assumes that the number can still be seen. This article examines what happens when that quiet assumption fails in an ordinary domestic scene [1].\n\nThe problem is narrow, concrete and surprisingly rich for language study. A faded dial separates the written instruction from the physical object it was meant to govern. The reader holds a sentence in one hand and a nearly blank wheel in the other. Between them sits a gap that neither goodwill nor careful reading can close by itself. The research question is therefore practical: which textual repairs restore action when a number has vanished from the machine? A second question follows from the first: which repairs merely sound helpful while leaving the reader guessing at the wheel?\n\nGenre theory helps frame this gap because a manual is not a neutral list of facts. It is a typified response to a recurrent situation, written for users who must act in sequence [1]. Its sentences presume a shared world of visible parts, stable names and repeatable movements. When one part changes through age, the genre does not automatically update itself. The old text keeps addressing a younger machine and a reader who could still see every mark. Reading such a text today means relating it to new conditions of production, circulation and use [2].\n\nThat historical distance is the heart of the present audit. The imagined manual was printed for a first owner who bought the machine new, perhaps with a dealer nearby. The present owner inherits the machine from a grandmother, together with a drawer of bobbins, presser feet and folded cloth. No dealer waits around the corner, and no warranty card survives in the drawer. The text now circulates inside a family, carrying memory as well as instruction. Its authority feels personal, which can make a missing number seem like a private failure rather than a design flaw.\n\nThis article treats that feeling as data about reading, not as a fault of the reader. A person who cannot find number four on a faded wheel has not read carelessly. The page and the wheel have stopped agreeing with each other. Repair can therefore happen on either side of the disagreement. One can restore the mark, rewrite the sentence, add a diagram, or teach a test that bypasses the number altogether. Each option changes what kind of reader the manual imagines and what kind of knowledge counts as enough.\n\nThe objective is to audit three invented versions of one tension instruction for the same imagined machine. Version A keeps the bare command to set the dial at a stated number. Version B adds a landmark notch, a direction of turning and a description of a balanced test seam. Version C adds a recovery protocol based on counting clicks from a stop, marking with tape and comparing both sides of a sample. All three versions, scores and reader counts in this article are invented teaching materials in a declared composite scenario.\n\nThe contribution claimed here is a small, transferable audit for inherited instructional texts. It separates seeing a mark, naming a position, performing a movement and checking a result. Those four acts are often compressed into one short imperative sentence. Fading pulls them apart and shows where each one can break. A new framework for that separation may help teachers, editors and family archivists revise old manuals without discarding them. The aim is not to modernise every page, but to restore the next successful action.\n\nThree cautions govern the discussion from the start. First, no real grandmother, machine or manual was examined for this article. Second, the numbers used for scoring are transparent teaching anchors, not measurements from a laboratory. Third, sewing advice here illustrates reading repair and does not replace a technician for a damaged machine. Within those limits, the case offers a clear window on multimodal reading. A wheel, a sentence, a diagram and a strip of cloth must agree before the seam can begin.\n\nThe kitchen table setting matters because domestic reading rarely happens under ideal conditions. Light falls from one side, fabric slides toward the edge, and someone may be waiting for a hem. A manual written for a calm demonstration must survive interruption, haste and imperfect eyesight. Fading adds one more burden to an already situated act of reading. Auditing the sentence in that setting keeps the analysis honest about real use. It also prevents a tidy theory from blaming a reader who was never given a fair chance.\n\nFamily memory can both help and hinder that reader at the table. A remembered phrase from a grandmother may supply the missing direction of turning. The same memory may also insist that the dial was always left at one blessed position. Memory then competes with the test seam when fabric or thread changes. The audit gives memory a respected place without making it the final judge. What grandmother knew by hand must be translated into marks a new hand can repeat."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Instructional genres earn trust by promising that words and world will meet at the right moment. Miller describes genre as social action rather than as a mere container of form [1]. A tension instruction acts when a reader turns a wheel and the stitch changes. If the turn cannot be located, the action stalls even though the sentence remains grammatical. Form alone therefore cannot explain success or failure in this scene. The relevant unit is the whole encounter among text, object, hand and expected result.\n\nSwales adds that genres serve discourse communities with shared purposes and recognised moves [2]. The first owners of a sewing machine formed such a community through shops, classes and printed guides. They shared names for parts and habits for checking a seam. An inheriting grandchild may stand outside that community while holding its central text. Words like bobbin, tension and presser foot may be new, half remembered or learned from video. The manual assumes membership that inheritance alone does not confer.\n\nMultiliteracies research widens the picture beyond printed words on a page [3]. Meaning in the sewing scene is visual, tactile, spatial and sequential at once. The reader sees a faded wheel, feels small clicks, hears the machine and inspects loops on cloth. A pedagogy that honours those modes can teach reading as design across several sign systems. The faded number is then not a minor printing defect. It is a broken link in a multimodal chain that the reader must rebuild.\n\nVisual grammar gives tools for describing that chain with precision [4]. Salience explains why a bold number once guided the eye before the hand moved. Framing explains how a diagram separates the dial from neighbouring screws and levers. Given and new placement can show whether a picture presents the starting position or the desired result. When fading removes salience, the diagram may still frame the part but no longer identify its setting. The reader sees where to act without learning how far to turn.\n\nSystemic functional accounts of genre stress staged, goal oriented social processes [5]. A manual chapter typically moves from naming parts to threading, then to testing and correcting stitches. Each stage prepares the next, and a failure early in the sequence echoes later. Tension setting sits between threading and sewing, so its failure contaminates every later judgement. Loops under the cloth might be blamed on threading, needle choice or fabric. A staged view helps locate the first broken step instead of blaming the final seam.\n\nBrazilian work on multimodal genres in mother tongue classrooms is directly relevant here [6]. Coscarelli and Ribeiro show that reading infographics requires teaching, not mere exposure to images. The same holds for a dial diagram with arrows, numbers and a magnified wheel. Students may look at the picture yet miss which mark is the reference line. Explicit teaching can name the landmark, the moving part and the direction of change. Without that naming, a helpful illustration can remain decorative.\n\nCompositional metafunction research likewise shows how salience and framing organise attention [7]. Knoll and Fuzer analyse infographics through information zones, framing and salience. Applied to a manual page, those categories ask where the eye lands first. They also ask what borders separate instruction from warning, example and troubleshooting. A faded dial on the machine mirrors a weak salience cue on the page. Both failures leave the reader searching without a ranked path for the eye or hand.\n\nManual research in ergonomics confirms that search itself is part of comprehension [8]. Pictograms can guide visual search, while bold highlighting may help even more in some tasks. The lesson is not that every page needs more decoration. It is that finding the target is a measurable stage before understanding it. On a faded wheel, search has no target left to find. Textual repair must therefore supply a new target, such as a notch, click count or tape mark.\n\nProcedural instruction research adds a second warning about bare step lists [9]. Steps become meaningful when readers grasp function, real use and how the device works. A command to choose number four gives procedure without function. It does not say what tighter or looser tension does to the stitch. Nor does it explain what a balanced seam should look like on each side. When the number vanishes, that missing function becomes the only possible guide, and it is absent.\n\nTogether, these perspectives predict a ranking before any scoring begins. A bare number should fail when fading removes its visual anchor. A landmark plus a test seam should recover much of the lost action. A click counting protocol with a temporary mark should recover still more, because it creates a new reference. Theory also predicts a cost: each repair adds words, time and new chances to err. The audit must therefore reward recovery while watching complexity, safety and respect for the inherited object.\n\nDeixis offers another precise lens for the faded dial problem. Words such as this, here and above point toward a shared physical scene. A printed arrow once anchored those pointing words to a visible wheel. When the numbers fade, the arrow may still point, but its target has lost its labels. The reader knows where the sentence is looking without knowing what it sees. Repair must restore a shared reference that both page and hand can indicate together.\n\nImperative mood also deserves attention in instructional prose of this kind. Commands compress authority, sequence and expected competence into a very short form. Turn, align, count and check each presume a reader who can identify the object named. A bare command hides its presumptions until one of them fails in public. Softer wording alone would not solve the faded number problem. The issue is reference, not politeness, although tone can protect confidence while reference is rebuilt.\n\nCohesion across a manual chapter depends on repeated names for the same parts. Dial, wheel, knob and tension control may all name one object in different paragraphs. A novice must decide whether those words share a referent or mark separate controls. Diagrams, captions and troubleshooting tables either stabilise that chain or scatter it. Consistent naming is therefore a safety feature in miniature. It lets the reader carry identity from page to machine and back again without fresh doubt."
+    },
+    {
+      "title": "Approach",
+      "text": "The method compares three invented wordings for one imagined tension setting task. The scene is fixed so that wording, not machinery, explains the differences. A domestic machine sits on a kitchen table beside cotton cloth, two thread colours and a small screwdriver. Its tension dial once showed numbers from zero to nine around a reference line. In the composite scenario, only a ghost of three and seven remains visible under raking light. The reader must set a middle tension for ordinary cotton before sewing a test strip.\n\nVersion A reproduces the bare inherited style in a single sentence. It tells the reader to turn the tension dial to four for normal sewing. No landmark, direction, function or checking step accompanies the command. Version B keeps the number but adds a fixed notch above the wheel. It says to align the surviving middle tick with that notch and then sew a short sample. It also describes a balanced seam, with the knot hidden between the cloth layers.\n\nVersion C assumes that no number can be trusted at all. It tells the reader to turn the wheel gently to its loose stop without forcing it. From that stop, the reader counts four clicks toward tighter tension. A small tape flag then marks the new position against the fixed notch. The reader sews a sample with different colours above and below. Loops on one side guide one click at a time until the knot sits inside the cloth.\n\nSelection criteria were fixed before scoring to avoid favouring a preferred version. Five criteria each carry twenty points, for a maximum of one hundred. They are mark visibility, position naming, movement guidance, result checking and respect for the object. Mark visibility asks whether the reader can find a reference on the actual wheel. Position naming asks whether the setting can be said, remembered and repeated tomorrow. Movement guidance asks whether direction and amount are clear to a first time hand.\n\nResult checking asks whether the text teaches the reader to judge the seam. Respect for the object asks whether repair avoids scratching, repainting or forcing old parts. That last criterion matters because inheritance carries sentimental and historical value. A permanent new number painted over the wheel might work yet damage the keepsake. Tape, by contrast, is reversible and admits that the setting is provisional. The audit therefore treats preservation as part of readability, not as an extra concern.\n\nScoring anchors were stated in plain language before totals were calculated. A score near zero means the criterion is absent or contradicted by the scene. A middle score means a determined reader could succeed after guessing or asking for help. A high score means a novice could act, check and repeat the setting alone. No version receives full marks, because each invented wording still leaves some uncertainty. That restraint keeps the exercise honest about composite materials and imagined readers.\n\nAn invented reader exercise complements the criterion scores. Sixty imagined readers are assigned to each version, giving one hundred eighty cases in total. Each imagined reader ends in one of three outcomes. The reader acts with a stated reason, hesitates before deciding, or misreads the instruction as certainty or dismissal. These counts are teaching numbers declared here, not survey, classroom or field data. Their role is to make hesitation visible beside the cleaner criterion totals.\n\nAnalysis proceeds in three steps for every version. First, the wording is read against the faded wheel rather than against a new machine. Second, each criterion score is justified by a quoted feature or a named absence. Third, totals and reader outcomes are compared with simple arithmetic that anyone can check. Inclusion required a repair that a family could perform without buying parts. Exclusion removed advice involving opening the machine, changing springs or forcing a stuck wheel. That protocol keeps the audit inside language, reading and reversible action.\n\nCitation practice in the audit follows the same staged logic as the manual itself [8]. Visual search findings justify treating mark visibility as a separate criterion. Procedural meaning research justifies separating movement guidance from result checking [9]. Genre and multimodal sources justify the preservation criterion beside the practical ones. No source is asked to prove the invented scores, which remain teaching anchors. Sources instead explain why each criterion belongs in the audit at all.\n\nTwo independent readings of each wording were simulated in the design. The first reading followed the sentence literally, without touching the imagined wheel. The second reading mimed each movement and asked what the hand would need to know. Disagreements between those readings exposed hidden presumptions in short commands. Version A looked complete on paper and incomplete at the table. That contrast is exactly what an inherited text audit is meant to reveal.\n\nSensitivity checks asked how scores would move under harsher fading. If the middle tick also vanished, version B would lose most of its advantage. If clicks were absent, version C would need a protractor like mark or a counted quarter turn. If tape were forbidden on fragile paint, a paper collar could carry the reference instead. Those variants were not scored, because the composite scene had to stay fixed. They show, however, that the framework travels beyond one imagined wheel."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep recovery as the instruction gains anchors beyond the missing number. Version A scores eighteen points from a possible one hundred. Version B reaches fifty seven points after adding a notch, direction and seam description. Version C reaches eighty eight points with click counting, tape marking and two colour checking. The gain from A to B is thirty nine points. The further gain from B to C is thirty one points, smaller but still decisive for repeatability.\n\nVersion A fails first at mark visibility, earning only two of twenty points. The sentence names four, but the wheel offers no four to find. Position naming earns five points because the number can at least be repeated in speech. Movement guidance earns four points, since turning is implied but direction is not stated. Result checking earns three points because normal sewing hints at success without describing it. Respect for the object earns four points, mainly because the text does not invite damage.\n\nThose low scores match the imagined reader outcomes for version A. Sixteen of sixty imagined readers act with a stated reason. Twenty nine hesitate, often turning the wheel back and forth while searching for a ghost number. Fifteen misread the command, either trusting a guessed position or dismissing the manual as useless. Hesitation is the largest group, which fits a text that sounds certain while withholding its anchor. The reader blames eyesight or memory before questioning the page.\n\nVersion B repairs the search by giving the eye a surviving landmark. Mark visibility rises to fourteen points because the notch and middle tick can be found. Position naming rises to twelve points, since middle tick at the notch can be said aloud. Movement guidance reaches thirteen points through an explicit direction of turning. Result checking reaches twelve points by describing the hidden knot in a balanced seam. Respect for the object earns six points, limited because alignment may tempt scratching a new line.\n\nImagined readers respond to that partial repair with less hesitation. Thirty three of sixty act with a stated reason under version B. Nineteen still hesitate, mainly when the middle tick is also faint. Eight misread the instruction, usually by treating the sample seam as decoration. The improvement is real but fragile, because it depends on one surviving tick. A slightly more faded wheel would push version B back toward guessing. Landmarks help only while at least one landmark remains legible.\n\nVersion C changes the basis of the instruction from seeing to counting and checking. Mark visibility earns sixteen points because the tape flag creates a fresh reference. Position naming earns seventeen points through the phrase four clicks from the loose stop. Movement guidance earns eighteen points, with direction, amount and a warning against force. Result checking earns nineteen points through two thread colours and one click corrections. Respect for the object earns eighteen points because tape is reversible and the stop is approached gently.\n\nReader outcomes under version C show the same pattern in behavioural terms. Forty eight of sixty imagined readers act with a stated reason. Nine hesitate, mostly at the moment of finding the loose stop. Three misread the protocol, chiefly by counting clicks in the wrong direction. The protocol does not remove uncertainty; it relocates uncertainty to a testable seam. That relocation is the central finding of the audit. A checkable result can carry meaning when a printed symbol cannot.\n\nPicture word research supports this interpretation of the recovery [10]. Booher found that pictorial information linked with print can outperform words alone in procedural tasks. Version C goes one step further by linking words to a produced sample. The cloth becomes a temporary diagram written by the machine itself. Loops above or below show which thread is winning the tug of war. Reading the seam is therefore part of reading the manual, not a separate craft talent.\n\nInformation design research also warns against compressing guidance until context disappears [11]. Heinonen and colleagues show that filtering and user centred minimalism must still support the task. Version A is minimal in the wrong way, because it filters out the very anchors a faded object needs. Version C is longer, yet each added clause earns its place by replacing a missing mark. Length alone is thus a poor proxy for clarity in inherited texts. The right question is whether each sentence restores a broken link.\n\nThread tension research explains why the seam check is mechanically meaningful [12]. Ferreira, Harlock and Grosberg studied tensions on a lockstitch sewing machine. In a lockstitch, needle and bobbin threads interlace inside the material when balance is right. If one side dominates, loops or knots appear on a surface instead. The two colour sample makes that interlacement visible to a novice. A language audit can therefore borrow a physical criterion without pretending to be engineering research.\n\nA simple cost comparison sharpens the practical stakes of the three versions. Suppose a ruined test strip and wasted thread cost two currency units per failed attempt. Suppose also that each hesitation costs five minutes of table time. Version A, with fifteen misreadings among sixty, implies an expected waste of half a unit per reader. That figure comes from fifteen divided by sixty, multiplied by two. Version C, with three misreadings, implies one tenth of a unit per reader by the same arithmetic.\n\nTime tells a similar story when hesitation is counted honestly. Twenty nine hesitations under version A imply one hundred forty five imagined minutes across sixty readers. Nine hesitations under version C imply forty five imagined minutes across the same group. The difference is one hundred minutes, or about one point seven minutes per reader. These are declared teaching calculations, not observed timings. They show why a longer instruction can still save time at the table.\n\nSeveral limits bound these findings and should travel with them. Clicks may not exist on every old machine, and some dials turn smoothly without detents. A loose stop may be stiff, dirty or unsafe to approach on a neglected mechanism. Tape can leave residue on fragile paint if left for months. Two thread colours help only if the reader can distinguish them under household light. Each limit suggests a variant, not a return to the bare number.\n\nTeachers can turn the case into a classroom audit without touching a real heirloom. Students receive a photograph of a faded control and three instruction cards. They score mark visibility, position naming, movement, checking and preservation before discussing totals. Disagreement then becomes visible as different weights given to memory, safety or speed. That discussion teaches genre as action under changing conditions. It also honours family knowledge while showing why affection alone cannot restore a missing numeral.\n\nA closer look at hesitation explains why it deserves its own outcome category. Hesitating readers have understood enough to know that guessing could harm the seam. Their pause is evidence of judgement, not simply evidence of failure. Version A produces many pauses because certainty in wording clashes with absence on the wheel. Version C produces fewer pauses because the protocol names the next small act. Good instruction converts hesitation into a check rather than demanding blind confidence.\n\nMisreading also splits into two opposite errors that totals can hide. Some readers overtrust a guessed number and sew on without a sample. Others distrust the whole manual and abandon a machine that could still work. Both errors grow from the same broken reference between sentence and dial. Version B reduces abandonment more than overtrust, because the notch feels authoritative. Version C reduces both, since the sample seam can contradict a confident guess.\n\nThe preservation criterion changed the ranking in a way worth defending. Painting fresh numbers might score high on visibility and naming. It would score low on respect, because it overwrites the surface that carries family history. It might also create false precision if the painted four sits in the wrong place. Tape admits provisionality and can move after the first honest test. In inherited objects, reversible repair is often the more truthful inscription.\n\nClassroom discussion can exploit disagreement over that preservation score. Some students will favour permanent clarity for future users of the machine. Others will defend the untouched wheel as evidence of a grandmother daily work. Both positions teach something about texts as objects with biographies. The audit does not settle that value choice by arithmetic alone. It makes the trade visible so a family or class can decide with reasons stated.\n\nOne further comparison concerns who bears the cost of each repair. Version A costs the writer nothing and charges the reader in doubt, waste and delay. Version B asks a little more of the writer and returns a findable landmark. Version C asks most of the writer, yet gives the reader a repeatable method. That distribution of effort is an ethical feature of instructional design. Inherited texts often shift hidden labour onto the least experienced person in the room.\n\nNaming the setting in words also changes what can be taught later. Four clicks from the loose stop can be spoken over the telephone to a cousin. Middle tick at the notch can be photographed and sent to a sibling. Bare number four can be repeated perfectly while meaning nothing at the wheel. Repeatability across people is therefore a stricter test than private success. A setting that only one hand can find has not yet become shared knowledge."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective stated at the outset. This article audited how an inherited sewing manual instruction behaves when bobbin tension dial numbers have faded. The method compared three invented wordings against one fixed composite scene. Version A trusted a number that the wheel no longer showed. Version B added a notch, direction and a balanced seam description. Version C rebuilt the reference through clicks, tape and a two colour test.\n\nThe results were consistent across criterion scores and imagined reader outcomes. Scores rose from eighteen to fifty seven to eighty eight points. Readers acting with a stated reason rose from sixteen to thirty three to forty eight of sixty. Hesitation fell as anchors multiplied, and misreading fell with it. The main gain came from giving the hand a findable reference. The further gain came from letting the seam judge the setting.\n\nThat pattern supports a modest theoretical claim about inherited genres. A text can remain well written for its first world and still fail in its second. Failure then signals changed conditions, not deficient readers or worthless old books. Repair should name which link broke: seeing, naming, moving or checking. Each broken link asks for a different textual remedy. A single imperative cannot carry all four acts once its visual anchor disappears.\n\nFor editors and teachers, the practical rule is to audit against the aged object. Do not test an old instruction on a new machine and declare it clear. Photograph the faded control, list surviving landmarks and write the recovery beside the original. Keep the grandmother manual intact, and add a dated family insert rather than overwriting pages. Reversible marks respect both the mechanism and the memory attached to it. The insert becomes part of the text history instead of a silent correction.\n\nFor families, the same rule protects confidence at the kitchen table. A grandchild who cannot find number four has discovered a gap between page and wheel. Counting clicks and sewing a sample turns embarrassment into evidence. The seam shows whether the guess was right, and tape remembers the position for next time. Knowledge passes through hands and cloth as well as through print. Inheritance then becomes participation, not merely possession of an old object.\n\nFuture work could test the audit on other faded controls in domestic manuals. Oven thermostats, radio tuners, camera aperture rings and washing machine programmes all pair numbers with wheels. Each case would need its own safety limits and preservation concerns. Real reader studies would also need consent, sampling and careful reporting beyond this composite exercise. Those steps would strengthen the framework without changing its central question. Which anchor replaces the symbol when time removes it?\n\nThe inherited manual deserves neither blind obedience nor quick disposal. Read historically, it shows how a first owner was taught to act. Read critically, it shows where that teaching no longer reaches the present hand. Auditing the faded bobbin tension dial joins those two readings in one small scene. The number may be gone, but the instruction can learn to count, mark and check. A balanced seam then becomes the newest sentence in a family text.\n\nThe audit also offers a language for asking elders better questions. Instead of asking what number grandmother used, ask where her thumb stopped. Ask which sound, click or seam told her that tension was right. Those answers preserve embodied knowledge in a form new readers can test. A family insert can record them beside the printed page with a date. Oral memory then joins print, diagram and cloth in one accountable chain.\n\nFinally, the case counsels patience with small texts that carry large attachments. A faded dial is easy to mock and easy to overlook in curriculum design. Yet it concentrates genre, multimodality, reference, preservation and confidence in one wheel. Learning to repair that wheel teaches reading as care for people and objects. The seam that finally lies flat is proof that the text has found its world again. Few reading lessons end with evidence so tangible, useful and quietly moving.\n\nReaders who inherit other manuals can borrow the five questions directly. Can I see the mark, name the position and move in the right direction? Can I check the result, and can I repair without harming the object? Those questions fit a faded dial, a worn programme selector or a rubbed oven scale. They also fit digital controls whose labels vanish behind glare or updates. The object changes, but the broken link usually announces itself in the same way."
+    }
+  ],
+  "slug": "inherited-sewing-manual-bobbin-tension-dial-faded-numbers-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented tension dial instruction wordings.",
+      "rows": [
+        [
+          "Criterion",
+          "A bare number",
+          "B notch and seam",
+          "C clicks tape and sample"
+        ],
+        [
+          "Mark visibility",
+          "2",
+          "14",
+          "16"
+        ],
+        [
+          "Position naming",
+          "5",
+          "12",
+          "17"
+        ],
+        [
+          "Movement guidance",
+          "4",
+          "13",
+          "18"
+        ],
+        [
+          "Result checking",
+          "3",
+          "12",
+          "19"
+        ],
+        [
+          "Respect for the object",
+          "4",
+          "6",
+          "18"
+        ],
+        [
+          "Total",
+          "18",
+          "57",
+          "88"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per tension instruction version.",
+      "rows": [
+        [
+          "Outcome",
+          "A bare number",
+          "B notch and seam",
+          "C clicks tape and sample"
+        ],
+        [
+          "Act with a stated reason",
+          "16",
+          "33",
+          "48"
+        ],
+        [
+          "Hesitate before deciding",
+          "29",
+          "19",
+          "9"
+        ],
+        [
+          "Misread as certainty or dismissal",
+          "15",
+          "8",
+          "3"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "Faded Numbers on the Bobbin Tension Dial: Auditing an Inherited Sewing Machine Manual"
+}

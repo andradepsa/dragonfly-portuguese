@@ -1,0 +1,259 @@
+{
+  "abstract": "The objective of this article is to audit how an inherited sewing machine manual guides bobbin tension adjustment through a dial number, a fabric test strip and obsolete terms. The method compares three invented instruction versions for the same composite grandmother machine, scoring term clarity, sequence, visible feedback, error recovery and a safety stop rule. Version A gives only a dial number, version B adds a labelled test strip, and version C adds a short glossary, a stitch inspection rule and a stop condition. An invented reader exercise with sixty imagined readers per version records reasoned action, hesitation and misreading. The results show that the dial alone scores 26 of 100 points, the test strip version scores 55 points, and the glossary version scores 85 points. Reasoned action rises from 17 to 49 of 60 imagined readers across the three versions. The conclusion is that inherited manuals should keep their historical voice while adding a test strip, plain equivalents for obsolete terms and an explicit rule for stopping before fabric damage.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented instruction versions, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the inherited machine, manual versions, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: term clarity + sequence + visible feedback + error recovery + safety stop = 100 points maximum",
+    "Version A total: 5 + 8 + 4 + 3 + 6 = 26 points",
+    "Version B total: 8 + 12 + 16 + 10 + 9 = 55 points",
+    "Version C total: 17 + 17 + 18 + 16 + 17 = 85 points",
+    "Test strip gain: 55 - 26 = 29 points; glossary and stop gain: 85 - 55 = 30 points",
+    "Reasoned action in version C: 49 / 60 x 100 = 81.7 percent",
+    "Test stitching length: 3 rows x 12 centimetres = 36 centimetres; stitches per row: 120 / 2.5 = 48 stitches"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "inherited sewing machine manual",
+    "bobbin tension test strip",
+    "obsolete terms",
+    "speech genre",
+    "multiliteracies",
+    "instruction audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:31:49Z",
+  "references": [
+    {
+      "authors": "Bakhtin, M. M.",
+      "database": "university of texas press",
+      "source": "University of Texas Press",
+      "source_site": "https://utpress.utexas.edu/",
+      "title": "Speech Genres and Other Late Essays",
+      "url": "https://utpress.utexas.edu/",
+      "year": 1986
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "parabola editorial",
+      "source": "Parábola Editorial",
+      "source_site": "https://www.parabolaeditorial.com.br/",
+      "title": "Produção textual, análise de gêneros e compreensão",
+      "url": "https://www.parabolaeditorial.com.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Pistori, M. H. C.",
+      "database": "scielo",
+      "source": "Bakhtiniana: Revista de Estudos do Discurso",
+      "source_site": "https://www.scielo.br/",
+      "title": "Do tipo textual ao gênero de texto: a redação no vestibular",
+      "url": "https://www.scielo.br/j/bak/a/k8G7ttVf6X9c4RW6jWP6LQD/?lang=pt",
+      "year": 2012
+    },
+    {
+      "authors": "Cazden, C.; Cope, B.; Fairclough, N.; Gee, J.; Kalantzis, M.; Kress, G.; Luke, A.; Luke, C.; Michaels, S.; Nakata, M.",
+      "database": "crossref",
+      "source": "Harvard Educational Review",
+      "source_site": "https://www.crossref.org/",
+      "title": "A Pedagogy of Multiliteracies: Designing Social Futures",
+      "url": "https://doi.org/10.17763/haer.66.1.17370n67v22j160u",
+      "year": 1996
+    },
+    {
+      "authors": "Kress, G.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Multimodality: A Social Semiotic Approach to Contemporary Communication",
+      "url": "https://www.routledge.com/",
+      "year": 2010
+    },
+    {
+      "authors": "Dolz, J.; Silva, K. A. da; Cobucci, P.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://www.scielo.br/",
+      "title": "20 anos da publicação de Gêneros orais e escritos na escola no Brasil: entrevistando Joaquim Dolz",
+      "url": "https://doi.org/10.1590/1982-4017-24-47",
+      "year": 2024
+    },
+    {
+      "authors": "Fan, M.; Truong, K. N.",
+      "database": "acm digital library",
+      "source": "ACM Transactions on Accessible Computing",
+      "source_site": "https://dl.acm.org/",
+      "title": "Guidelines for Creating Senior-Friendly Product Instructions",
+      "url": "https://doi.org/10.1145/3209882",
+      "year": 2018
+    },
+    {
+      "authors": "Tsai, W.-C.; Rogers, W. A.; Lee, C.-F.",
+      "database": "international journal of design",
+      "source": "International Journal of Design",
+      "source_site": "https://www.ijdesign.org/",
+      "title": "Older Adults' Motivations, Patterns, and Improvised Strategies of Using Product Manuals",
+      "url": "https://www.ijdesign.org/index.php/IJDesign/article/view/1028/449",
+      "year": 2012
+    },
+    {
+      "authors": "Lee, C.-F.; Tsai, W.-C.; Adams, A. E.",
+      "database": "jstage",
+      "source": "Journal of the Japan Society for Design Science",
+      "source_site": "https://www.jstage.jst.go.jp/",
+      "title": "An Analysis of Product Manual Usage by Older Adults: A Structured Interview Approach",
+      "url": "https://doi.org/10.11247/jssdj.58.6_21",
+      "year": 2012
+    },
+    {
+      "authors": "Sweller, J.",
+      "database": "wiley",
+      "source": "Cognitive Science",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Cognitive Load During Problem Solving: Effects on Learning",
+      "url": "https://doi.org/10.1207/s15516709cog1202_4",
+      "year": 1988
+    },
+    {
+      "authors": "Mayer, R. E.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Multimedia Learning",
+      "url": "https://doi.org/10.1017/9781316941355",
+      "year": 2021
+    },
+    {
+      "authors": "Chauhan, R.; Ghosh, S.",
+      "database": "taylor francis",
+      "source": "The Journal of The Textile Institute",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Geometric Model of Lockstitch Seam and Prediction of Thread Consumption",
+      "url": "https://doi.org/10.1080/00405000.2021.1872837",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A sewing machine inherited from a grandmother arrives with more than metal, thread and a worn carrying case. It also arrives with a manual written for another household, another vocabulary and another idea of ordinary skill. A page may say to set the tension dial at four. Another line may name a part with a word nobody in the family still uses. The new reader must decide whether to turn, test, stop or ask for help. That small decision carries the whole problem of this article. How does an old instruction become usable without erasing the world that produced it? Which additions help a reader act with a reason rather than guess?\n\nSpeech genres are relatively stable forms of utterance tied to spheres of human activity [1]. A sewing manual belongs to a domestic and technical sphere at once. Its imperatives assume hands, eyes, cloth, patience and a machine that behaves as the drawing promises. When the machine passes to a grandchild, the sphere has changed even if the screws have not. Text production and comprehension are interactive processes shaped by genre, situation and inference [2]. The reader therefore reconstructs missing conditions from family memory, fear of breaking something precious, and whatever fabric lies nearby. Genre is not a decorative label placed after reading. Genre tells the reader what kind of action the page expects [3].\n\nThe bobbin tension page is a revealing test case for that reconstruction. Tension is invisible until thread either loops, puckers or locks inside the cloth. A dial number looks exact, yet it hides fabric thickness, thread weight, needle condition and the age of the spring. An obsolete term looks merely quaint, yet it can block the first physical move. A test strip looks humble, yet it turns an abstract setting into visible evidence. The audit proposed here follows those three devices together. It asks what each device contributes to a safe, explainable adjustment.\n\nThree invented versions frame the comparison. Version A reproduces a bare instruction to turn the dial to a stated number. Version B keeps that number and adds a folded cotton test strip with labelled rows. Version C keeps both supports and adds plain equivalents for obsolete terms, an inspection rule and a stop condition. Every version addresses the same imagined machine and the same uneven seam. No real family, classroom or repair shop supplied data. The scene, scores and reader counts are a declared composite built for teaching and audit design.\n\nThe contribution is a new framework for reading inherited manuals as layered instructions. Historical wording remains visible instead of being silently modernised away. A gloss sits beside the old term rather than replacing it. A test strip gives the hand a reversible place to fail. A stop rule protects both cloth and confidence when feedback turns bad. This combination extends genre analysis into a practical checking routine. It also gives teachers a concrete object for discussing production conditions, circulation and rereading across generations.\n\nThe question matters beyond one drawer, one machine or one family story. Many homes hold manuals for appliances whose makers, parts and vocabularies have drifted away. Schools often treat such pages as transparent directions, if they treat them at all. Yet a manual can teach inference, multimodality, caution and respect for older knowledge in a single page. The aim here is not nostalgia. The aim is to separate reverence from obedience. A reader may honour the grandmother and still question a dial number.\n\nFour claims organise the argument that follows. First, a number without a test object gives precision without evidence. Second, an obsolete term without a gloss transfers the cost of history to the least experienced reader. Third, visible stitch feedback changes hesitation into a reasoned next step. Fourth, an explicit stop rule is part of instruction, not an admission of failure. Each claim is scored, counted and opened to dispute. A class can replace the fabric, rename the parts and rerun the audit with local materials.\n\nThe article proceeds from genre and multiliteracies to the audit protocol. It then examines each version, the arithmetic behind the scores and the limits of invented counts. Readers should watch for a recurring distinction between clarity and mere brevity. The shortest instruction is often the least usable one. A slightly longer page can reduce guessing, protect material and preserve the manual as a historical voice. That trade is the heart of the bobbin tension audit.\n\nA further distinction separates preservation from use. Preservation asks that the booklet survive with its stains, folds and pencilled marks intact. Use asks that a living reader complete a seam without damaging cloth or machine. Those aims can conflict when helpful ink would scar a fragile page. They can also cooperate when a removable card carries the new help. The audit therefore evaluates additions by placement as well as content. Help written over history may solve today's seam while destroying tomorrow's evidence. Help placed beside history can serve both readers at once.\n\nThe grandmother in the composite is neither a mascot nor an obstacle. She represents a competent reader whose shortcuts were learned through practice. Her pencilled number beside a dial may encode fabric, thread and season in one mark. A grandchild who cannot decode that mark has not failed a family test. The mark simply belonged to a practice that was never fully written down. Auditing the page means asking which parts of that practice can be made explicit. It also means leaving room for knowledge that hands still teach better than print."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Bakhtin treats genre as a form shaped by a sphere of activity, not as a container chosen after thought [1]. That view explains why a manual page sounds commanding even when its reader has changed. The original sphere presumed a buyer, a dealer, spare needles and perhaps a neighbour who sewed weekly. The inherited sphere may contain a student, a video habit, synthetic fabric and no local repair counter. Same words, different conditions of production and circulation. Reading therefore becomes historical work before it becomes mechanical work. The student must ask who was expected to know what, and which supports have vanished.\n\nMarcuschi places genre analysis inside socio-interactive text production and comprehension [2]. Comprehension, in that account, is inferential rather than a simple extraction of commands. A reader fills gaps with knowledge of objects, purposes and likely consequences. On the tension page, inference decides whether four means a starting point or a promise. Inference also decides whether a strange noun names the bobbin case, the shuttle or a decorative cover. Good instruction design reduces dangerous inference while leaving room for judgement. Bad design hides its gaps and then blames the reader for falling into them.\n\nPistori shows how official discourse can invoke genre while sliding between textual type and discursive genre [3]. The distinction matters for a manual audit. Injunction is a textual type built from commands, warnings and sequence markers. A sewing manual is a genre situated in buying, learning, repairing and inheriting. Calling every command clear because it is short confuses type with genre. The audit therefore scores social usability, not only grammatical directness. It asks whether the page supports action by this reader, with this machine, on this cloth, today.\n\nMultiliteracies pedagogy widens literacy beyond alphabetic decoding toward design across modes and social futures [4]. A tension page already mixes number, diagram, noun, arrow, hand position and stitch appearance. The test strip adds another mode, namely a material sample that can be touched and compared. That sample is not an illustration of the text. It is a readable surface produced by the reader. Rows of stitches become evidence that can be pointed to, labelled and discussed. Literacy here includes making a small text in thread before risking the garment.\n\nKress argues that modes carry different affordances within social semiotic practice [5]. Words can name a hidden spring, while a drawing can show its relative position. A number can mark a dial position, while a stitch row can show the effect of that position. Neither mode is complete alone. The dial number travels well across pages but says little about this fabric. The stitch row speaks directly about this fabric but needs a label to travel into memory. The audit rewards pages that orchestrate modes instead of stacking them decoratively. Orchestration means each mode answers a question the others leave open.\n\nRecent reflection on oral and written genres in school stresses their long didactic trajectory in Brazil [6]. That trajectory supports bringing a domestic manual into Portuguese lessons without reducing it to vocabulary drill. Students can compare the manual with a recipe, a game rule and a phone setup screen. Each genre distributes authority, sequence and feedback differently. The manual also lets a class discuss whose knowledge counts as technical. Grandmothers often carried exact procedural knowledge without institutional titles. Naming that knowledge is part of critical reading, not a sentimental extra.\n\nResearch on product instructions for older adults identifies explicit steps, consistent terms and visible feedback as recurring needs [7]. Those needs do not belong only to older readers. A teenager facing an obsolete noun and a hidden bobbin case faces a similar mapping problem. The page must connect word, part, hand movement and expected result. Fan and Truong derived guidelines from observation and tested revised instructions against originals [7]. Their findings support making implicit information explicit rather than praising readers for endurance. In the present audit, explicitness earns points only when it changes a decision.\n\nStudies of manual use show that readers annotate, mark sections and improvise quick reference cards [8]. Such improvisation is evidence about design, not proof of reader deficiency. A pencilled arrow beside a dial records where the printed page failed to guide the eye. A folded scrap inside the manual records a successful setting for one fabric. Inherited manuals often contain these unofficial layers. The audit treats annotations as part of circulation history. It also asks whether a new gloss should be dated, signed and kept reversible.\n\nInterview research likewise finds mixed attitudes toward manuals, with dislike often tied to unusable presentation [9]. That finding warns against romanticising every old page. Age can confer authority while also preserving bad sequencing and unexplained terms. Respect for the previous owner does not require obedience to every printed line. Critical reading can preserve the booklet and still add a separate card. Separation matters because ink on a fragile page may destroy evidence. A removable insert can help the hand while leaving the artefact intact.\n\nCognitive load theory warns that working memory is limited during novel problem solving [10]. A new sewer must hold thread path, dial direction, fabric layers and safety in mind together. Obsolete vocabulary adds load that teaches nothing about tension. A labelled test strip externalises part of that burden onto cloth. A short glossary externalises term mapping onto the page margin. A stop rule externalises the decision to pause before damage spreads. Each support frees attention for observing the stitch itself. The audit therefore treats memory support as a language issue, not a mere convenience.\n\nMultimedia learning research similarly favours signalling, segmenting and aligning words with relevant visuals [11]. A diagram far from its caption forces search that adds no understanding. A numbered arrow beside the dial can align command and object. A stitch row labelled with the dial setting aligns action and outcome. Segmenting matters because tension adjustment should change one variable at a time. If needle, thread and dial all change together, the strip cannot teach a cause. The protocol below therefore fixes materials and varies only the instruction version.\n\nTogether, these sources define the audit lens. Genre supplies the historical and social frame. Multimodality supplies the relation among word, number, drawing and cloth. Manual research supplies reader strategies and design guidelines. Cognitive accounts supply a reason to externalise memory. None of these sources measured the invented machine in this article. Their role is to justify criteria before scores appear. That order protects the audit from inventing reasons after seeing a preferred result.\n\nHistorical semantics adds one more caution to the lens. A term may be obsolete in general Portuguese yet alive inside sewing families. Another term may survive while its referent has changed shape across machine models. The gloss must therefore identify the part on this machine, not merely offer a dictionary synonym. A pointing cue, a small sketch or a photograph of the actual control can prevent false equivalence. Translation between generations is also translation between objects. The audit rewards glosses that admit that double movement instead of hiding it."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of three invented instruction versions for one composite scene. The imagined machine is a domestic lockstitch model inherited with a printed manual, two bobbins and a cotton scrap. The seam problem is looping thread beneath two layers of plain cotton. The needle is new, the thread is ordinary polyester and the fabric layers are fixed. Those conditions are declared so that instruction wording remains the variable under discussion. No participant sewed, no machine was measured and no family archive was consulted. Every count that follows is invented teaching material.\n\nVersion A contains one command and one number. Its invented wording tells the reader to set the tension dial at four and sew. It names no test object, gives no expected stitch appearance and offers no recovery move. An obsolete noun appears without a modern equivalent. The version represents a page that trusts the dial as if it were evidence. Its brevity is genuine, and that brevity is scored rather than mocked. A reader who already knows the machine may need nothing more.\n\nVersion B adds a test strip procedure to the same command. The reader folds a cotton strip, sews one labelled row, turns the fabric over and compares both sides. Each row carries the dial number written in pencil beside the stitches. The instruction says to change the dial by one step between rows. It still leaves one obsolete noun unexplained. It also lacks an explicit rule for stopping when loops tighten into a nest. Feedback improves, while term access and safety remain partial.\n\nVersion C adds three supports to the test strip procedure. A margin gloss pairs each obsolete term with a plain present-day equivalent and a pointing cue. An inspection rule says that balanced stitches should meet inside the fabric layers. A stop rule says to halt, raise the needle and remove the strip if thread bunches underneath. The version also tells the reader to record fabric, thread and final dial number on the strip. Historical wording stays on the page, with help placed beside it.\n\nFive criteria score each version from zero to twenty points. Term clarity asks whether every part name can be mapped to a visible object. Sequence asks whether actions arrive in an order the hand can follow. Visible feedback asks whether the reader can see success, excess or shortage. Error recovery asks whether a wrong result leads to a named next move. Safety stop asks whether the page tells the reader when to pause before damage. The maximum total is therefore one hundred points.\n\nAnchors keep the scoring arguable in public. A criterion near twenty names the object, action, expected sign and next decision. A criterion near ten supports action but leaves one mapping to inference. A criterion near zero withholds the information needed for a reasoned move. Scores are judgement calls under declared anchors, not measurements from an instrument. Another teacher may dispute a point or two without breaking the comparison. Large gaps, however, should survive reasonable disagreement because the versions differ by whole supports.\n\nThe invented reader exercise uses sixty imagined readers for each version. Each imagined reader ends in one of three states. Reasoned action means the reader can state the next move and the sign supporting it. Hesitation means the reader pauses because a term, order or result remains unclear. Misreading means the reader treats the dial number as a guarantee or turns the wrong control. Counts sum to sixty within every version. They illustrate the audit logic and must never be quoted as survey evidence.\n\nArithmetic is shown so that every total can be checked by hand. Criterion scores add across each version, and gains subtract the earlier total from the later total. Reader percentages divide a count by sixty and multiply by one hundred. Test strip length multiplies the number of rows by the length of each row. Stitch count divides row length by stitch length after units are matched. These small calculations matter because composite data still require internal consistency. Invented does not mean arbitrary, and declared does not excuse broken sums.\n\nSelection and exclusion rules bound the exercise. Only bobbin tension wording is scored, not oiling, timing, motor repair or electrical safety. Only cotton is used, so knit stretch and denim thickness stay outside the claim. Only one dial movement is allowed between rows, preserving a readable cause. Versions that change needle or thread are excluded from the comparison. Those limits keep the audit narrow enough to repeat in a lesson. They also prevent a classroom score from masquerading as repair certification.\n\nThe analysis compares totals first and criterion patterns second. Totals show the size of each gain, while patterns show where help actually arrived. Reader states then test whether score gains match imagined behaviour. Finally, the discussion checks failure modes that a total could hide. A version might score well overall while leaving safety weak. The stop criterion therefore receives separate attention in interpretation. No version passes merely by sounding modern, friendly or long. The protocol follows the explicitness guideline for product instructions [7] and the memory support argument from cognitive load research [10].\n\nRepeatability receives a practical test inside the protocol. A second reader should be able to reconstruct each version from the description alone. That reader should know the fabric, the seam problem, the dial movement and the stopping sign. If reconstruction requires guessing the author's intention, the method has failed its own standard. The same standard applies to the scoring anchors. Another teacher may assign different points, but the disagreement should name a criterion and an anchor. Vague impressions of friendliness do not count as audit evidence.\n\nThe protocol also separates three kinds of statement that manuals often blur. A command tells the hand what to do next. An observation tells the eye what sign to expect. A decision rule tells the reader how the sign changes the next command. Version A contains mostly command, with observation and decision left implicit. Version B adds observation through the strip, while decision remains partly implicit. Version C states all three kinds and links them in order. That separation explains the scoring pattern before any total is calculated.\n\nEthical care shapes the materials as well. Scrap cotton should come from remnants rather than a usable garment. Needles should be replaced through a container, never left loose on the table. The machine should be unplugged before hands enter the bobbin area, even in an imagined exercise. Those precautions are not scored, because the audit concerns tension wording. They still belong in a classroom protocol that claims to protect readers. A narrow claim does not excuse careless staging."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep separation among the three invented versions. Version A scores 26 of 100 points under the five criteria. Version B scores 55 points after adding the labelled test strip. Version C scores 85 points after adding glossary, inspection and stop supports. The first gain is 29 points, and the second gain is 30 points. Neither gain comes from changing the machine, fabric, needle or thread. Both gains come from changing what the page lets the reader know, see and decide.\n\nTable 1, described here in prose, records the criterion pattern behind those totals. Term clarity moves from 5 in version A to 8 in version B and 17 in version C. Sequence moves from 8 to 12 and then to 17 across the same versions. Visible feedback moves from 4 to 16 and then to 18, the largest early jump. Error recovery moves from 3 to 10 and then to 16. Safety stop moves from 6 to 9 and then to 17. The pattern matters because each support repairs a different weakness.\n\nThe dial alone performs worst where evidence should appear. A number can be copied exactly while its meaning remains uncertain. Four on one machine may not equal four on another machine with a tired spring. Four on cotton may fail on a thicker seam allowance. Four with one thread may loop with a slicker thread. Version A hides all those conditions behind typographic confidence. Its sequence score is not zero because turning before sewing is at least ordered. Its feedback score stays low because the garment becomes the first test object.\n\nThat last point carries material cost. Testing on the garment risks holes, puckering and a seam that must be unpicked. Testing on a strip moves failure to scrap cloth where it can be studied. The strip also preserves the failure instead of hiding it in frustration. A looped row remains visible after the dial changes. Comparison across rows turns memory into an object on the table. This is why visible feedback jumps by twelve points in version B. The page finally gives the reader something to read besides itself.\n\nLockstitch research treats the crossover position of needle and bobbin threads as central to seam formation [12]. Balanced tension aims for that meeting point inside the material rather than on either surface. Version C translates that technical idea into an inspection sentence a beginner can use. Look at both sides, it says, and distrust loops that sit proudly on one face. The sentence does not teach engineering, and it should not pretend to. It gives the eye a criterion linked to the dial movement. Translation of that kind is a language task with mechanical consequences.\n\nObsolete terms create a different failure from weak feedback. A reader may understand tension perfectly and still not find the named part. Another reader may find the part and fear touching it because the noun sounds fragile. Version B barely improves term clarity because the strip does not name the controls. Its gain concentrates in feedback, exactly where the new support operates. Version C raises term clarity by nine points over version B. The gloss earns that rise by pairing old word, plain equivalent and pointing cue. History remains legible while the hand gains a map.\n\nSequence improves more gradually across the versions. Version A orders dial before sewing but omits inspection after sewing. Version B inserts fold, sew, turn over and compare into a usable chain. Version C adds record and stop decisions without turning the page into a novel. The sequence score reaches 17 rather than 20 because one branch remains implicit. If the first row already looks balanced, the reader still needs permission to stop adjusting. Good sequence includes an exit, not only a staircase. That small omission keeps the audit honest about its preferred version.\n\nError recovery separates advice from mere warning. Version A leaves the reader with a bad seam and no named next move. Version B shows that the seam is bad and suggests another row after one dial step. Version C names bunching underneath as a stop sign and gives removal steps. Recovery rises from 3 to 10 and then to 16 across the versions. The remaining gap reflects causes outside wording, such as a damaged bobbin case. A page can guide inspection, but it cannot repair bent metal. Declaring that boundary protects readers from endless dial turning.\n\nSafety stop shows why totals alone can mislead. Version B reaches 55 points while its safety score remains only 9 of 20. A teacher glancing at the total might call the strip version adequate. The criterion pattern says otherwise, because bunching thread can still trap fabric. Version C lifts safety to 17 by naming the halt, needle position and removal order. The lesson generalises to other manuals. A support that improves feedback does not automatically improve protection. Audits should therefore report weak criteria beside totals, never beneath them.\n\nTable 2 records the invented reader exercise with sixty imagined readers per version. Reasoned action rises from 17 readers in version A to 35 in version B and 49 in version C. Hesitation falls from 28 to 19 and then to 8 across the versions. Misreading falls from 15 to 6 and then to 3. Each column sums to sixty imagined readers. Reasoned action therefore moves from about 28.3 percent to about 81.7 percent. Misreading moves from 25.0 percent to 5.0 percent. These percentages describe the invented exercise only.\n\nThe reader pattern aligns with the criterion pattern in a useful way. The test strip mainly converts hesitation into reasoned action by supplying visible evidence. The glossary and stop rule then convert much remaining hesitation and misreading. That alignment is designed, because both tables come from the same composite scenario. It should not be mistaken for independent confirmation. Its value lies in making the reasoning inspectable. A critic can ask which readers would still hesitate and why. The tables give that critic exact places to push.\n\nStrip arithmetic keeps the procedure modest and repeatable. Three rows of twelve centimetres each require thirty-six centimetres of stitching in total. At a stitch length of two point five millimetres, one twelve centimetre row holds about forty-eight stitches. Forty-eight stitches give the eye repeated evidence rather than a lucky centimetre. Three rows allow a starting setting, one step in a chosen direction and a confirming row. More rows would add cloth and time without necessarily adding judgement. Fewer rows would make comparison fragile. The protocol therefore balances evidence against waste.\n\nA worked reading shows how the supports interact. Suppose the first row loops underneath the cotton strip. The reader stops instead of pulling the fabric free by force. The gloss identifies the bobbin case without renaming it out of history. The inspection rule says the meeting point has drifted toward the lower face. The sequence permits one dial step before a second labelled row. The second row either improves, worsens or stays unchanged. Each outcome now has a recorded predecessor and a named next decision.\n\nCounterexamples discipline the conclusion. An experienced sewer may find version A sufficient and version C patronising. A machine with a damaged tension spring may defeat all three versions. A stretch fabric may need stabiliser and a different needle before tension judgement begins. A reader with low vision may need larger print, tactile marks or a partner. None of those cases refutes the audit, because its claim is bounded. Within the declared composite, added supports improve reasoned action. Outside that boundary, the audit must be rerun rather than quoted.\n\nClassroom use should preserve that boundedness. Students can bring a manual page, identify obsolete terms and draft a removable gloss card. They can sew or simulate rows and label each setting beside its result. They can score competing rewrites under the five criteria and defend disagreements. They should also date every annotation and separate it from the original page. That practice teaches genre, inference and care for artefacts together. It also honours family knowledge without freezing it beyond question.\n\nThe discussion therefore supports a layered model of inherited instruction. The historical layer preserves voice, terms and evidence of past practice. The gloss layer translates without erasing. The test layer produces visible feedback on scrap material. The decision layer states inspection, recovery and stopping rules. Removing any layer shifts cost onto the reader or the garment. Keeping all layers lets reverence and criticism share the same table. That sharing is the practical meaning of reading across generations.\n\nThe strip itself becomes a small archive after the exercise ends. Its rows preserve settings, outcomes and the order in which judgement changed. A future reader can compare a new fabric against those rows before touching a dial. That archival function echoes the quick reference cards readers improvise for manuals [8]. It also extends multimodality, because thread rows carry meaning that words alone would flatten [5]. Keeping the strip inside the manual case joins print, cloth and memory in one place. The next inheritance then includes evidence, not only instructions.\n\nA sceptical reader may ask whether eighty-five points flatters version C. The answer lies in the missing fifteen points. Term clarity still depends on a gloss that a particular family may dispute. Sequence still leaves the already-balanced row without an explicit exit. Error recovery cannot distinguish every mechanical fault from a wording fault. Safety improves, yet a trapped strip can still tempt a reader to pull. Those deductions keep the preferred version inside the same critical frame. An audit that cannot criticise its winner has become advertising."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective of auditing bobbin tension guidance in an inherited sewing machine manual. The method compared three invented versions through term clarity, sequence, visible feedback, error recovery and safety stop. Version A, with a dial number alone, scored 26 of 100 points. Version B, with a labelled fabric test strip, scored 55 points. Version C, with glossary, inspection rule and stop condition, scored 85 points. Reasoned action among sixty imagined readers rose from 17 to 35 and then to 49. Those results belong to a declared composite, not to a survey or repair trial.\n\nThe main finding is that precision without evidence leaves the reader alone. A dial number can be exact and still be unusable. A test strip turns adjustment into readable rows of stitches. A gloss turns an obsolete term into a findable part without deleting history. A stop rule turns fear of damage into an instructed pause. Together, those supports move failure onto scrap cloth and judgement onto the page. The garment, the machine and the reader all gain protection.\n\nTherefore, teachers and families should add layers rather than rewrite the past away. Keep the grandmother manual intact, and place a dated gloss card beside it. Sew labelled rows before touching the garment seam. Record fabric, thread and final dial number on the strip itself. State when to halt, raise the needle and remove bunched work. Invite disagreement about scores, because the criteria are public and revisable. That routine respects inherited knowledge while refusing blind obedience to a number.\n\nThe contribution is a transferable audit for other inherited manuals as well. Ask whether terms map to visible parts. Ask whether sequence includes inspection, recovery and an exit. Ask whether feedback appears on a reversible test object. Ask whether safety survives beside the total score. Those questions travel from sewing to radios, bicycles, cameras and kitchen machines. Each new object will change the criteria weights and the failure modes. The layered habit of reading, however, remains the same.\n\nLimits remain explicit at the end. Cotton, one imagined machine and invented readers cannot certify real repairs. Damaged parts, stretch fabrics, low vision and electrical faults need other expertise. The audit claims only that, inside its declared scene, supports improved reasoned action. That modesty is a strength rather than an apology. It shows students how a conclusion follows from stated materials and checkable arithmetic. An inherited manual then becomes neither relic nor command, but a partner in judgement.\n\nOne final image condenses the argument without replacing it. The old booklet lies open beside a cotton strip striped with three rows of thread. A removable card translates the obsolete noun and names the stop sign. The dial number remains visible, neither worshipped nor discarded. The reader can explain why the next turn is one step, not a leap. That explanation is the true product of the audit. A balanced seam matters, but a reasoned reader matters more, because fabrics and machines will keep changing after this page closes. Genre, in the end, is not a cage for that reader [1]. It is the inherited form that lets a new sphere of activity recognise, question and remake an old instruction [4]. The bobbin, the dial and the obsolete noun all remain in view. What changes is the quality of attention brought to them, and attention, once taught through a test strip, can be carried to the next manual waiting in the next drawer."
+    }
+  ],
+  "slug": "inherited-sewing-machine-manual-bobbin-tension-test-strip-obsolete-term-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented bobbin tension instruction versions in an inherited sewing machine manual.",
+      "rows": [
+        [
+          "Criterion",
+          "A dial number only",
+          "B dial and test strip",
+          "C strip glossary and stop rule"
+        ],
+        [
+          "Term clarity",
+          "5",
+          "8",
+          "17"
+        ],
+        [
+          "Sequence",
+          "8",
+          "12",
+          "17"
+        ],
+        [
+          "Visible feedback",
+          "4",
+          "16",
+          "18"
+        ],
+        [
+          "Error recovery",
+          "3",
+          "10",
+          "16"
+        ],
+        [
+          "Safety stop",
+          "6",
+          "9",
+          "17"
+        ],
+        [
+          "Total",
+          "26",
+          "55",
+          "85"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per bobbin tension instruction version.",
+      "rows": [
+        [
+          "Outcome",
+          "A dial number only",
+          "B dial and test strip",
+          "C strip glossary and stop rule"
+        ],
+        [
+          "Reasoned action",
+          "17",
+          "35",
+          "49"
+        ],
+        [
+          "Hesitation",
+          "28",
+          "19",
+          "8"
+        ],
+        [
+          "Misreading",
+          "15",
+          "6",
+          "3"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "The Bobbin Tension Test Strip: Auditing Obsolete Terms in an Inherited Sewing Machine Manual"
+}

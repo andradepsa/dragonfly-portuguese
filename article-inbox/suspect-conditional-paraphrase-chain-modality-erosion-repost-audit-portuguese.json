@@ -1,0 +1,281 @@
+{
+  "abstract": "The objective of this article is to audit how a conditional news claim loses its caution as it travels through a paraphrase chain. The starting sentence says, in Portuguese, that a suspect would have fled through woodland, according to police. The method builds four invented versions of that claim and scores each one against five declared criteria. The versions move from a full news paragraph to a headline, a push notification and a social repost caption. The results show a steep fall in source visibility, conditional marking, time anchoring, presumption guarding and correction access. The full paragraph scores 84 of 100 points, while the repost caption scores only 7 points. In an invented reader exercise, treating the flight as established fact rises from 7 to 42 of 60 imagined readers. The conclusion is that shortening is never neutral when it deletes the grammar of uncertainty. Editors can protect readers by keeping the source, the conditional verb and the update path inside every shortened version.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented news versions, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the suspect, officers, witness, news versions, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: source visibility + conditional preservation + time anchoring + presumption guarding + correction access = 100 points maximum",
+    "Version A total: 18 + 19 + 16 + 17 + 14 = 84 points",
+    "Version B total: 10 + 12 + 9 + 11 + 6 = 48 points",
+    "Version C total: 4 + 5 + 6 + 5 + 2 = 22 points",
+    "Version D total: 2 + 0 + 3 + 2 + 0 = 7 points",
+    "Total modality erosion: 84 - 7 = 77 points",
+    "Caution retention: 7 / 84 = 0.083, about 8.3 percent",
+    "Fact treatment gap: 42 / 60 - 7 / 60 = 35 / 60, about 58.3 percentage points"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "conditional modality",
+    "reportative evidentiality",
+    "news paraphrase chain",
+    "headline shortening",
+    "presumption of innocence",
+    "Portuguese news discourse"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:09:36Z",
+  "references": [
+    {
+      "authors": "van Dijk, T. A.",
+      "database": "taylor francis",
+      "source": "Lawrence Erlbaum Associates",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "News as Discourse",
+      "url": "https://www.tandfonline.com/",
+      "year": 1988
+    },
+    {
+      "authors": "Oliveira, T.",
+      "database": "john benjamins",
+      "source": "Belgian Journal of Linguistics",
+      "source_site": "https://www.jbe-platform.com/",
+      "title": "Between evidentiality and epistemic modality: The case of the future and the conditional in European Portuguese",
+      "url": "https://doi.org/10.1075/bjl.29.05oli",
+      "year": 2015
+    },
+    {
+      "authors": "Squartini, M.",
+      "database": "john benjamins",
+      "source": "Studies in Language",
+      "source_site": "https://www.jbe-platform.com/",
+      "title": "The internal structure of evidentiality in Romance",
+      "url": "https://doi.org/10.1075/sl.25.2.05squ",
+      "year": 2001
+    },
+    {
+      "authors": "Kreiss, E.; Wang, Z.; Potts, C.",
+      "database": "acl anthology",
+      "source": "Proceedings of the 24th Conference on Computational Natural Language Learning",
+      "source_site": "https://aclanthology.org/",
+      "title": "Modeling subjective assessments of guilt in newspaper crime narratives",
+      "url": "https://doi.org/10.18653/v1/2020.conll-1.5",
+      "year": 2020
+    },
+    {
+      "authors": "Ecker, U. K. H.; Lewandowsky, S.; Chang, E. P.; Pillai, R.",
+      "database": "apa psycnet",
+      "source": "Journal of Experimental Psychology: Applied",
+      "source_site": "https://psycnet.apa.org/",
+      "title": "The effects of subtle misinformation in news headlines",
+      "url": "https://doi.org/10.1037/xap0000028",
+      "year": 2014
+    },
+    {
+      "authors": "Gabielkov, M.; Ramachandran, A.; Chaintreau, A.; Legout, A.",
+      "database": "acm digital library",
+      "source": "Proceedings of the 2016 ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Science",
+      "source_site": "https://dl.acm.org/",
+      "title": "Social clicks: What and who gets read on Twitter?",
+      "url": "https://doi.org/10.1145/2896377.2901462",
+      "year": 2016
+    },
+    {
+      "authors": "Palmer, F. R.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mood and Modality",
+      "url": "https://www.cambridge.org/",
+      "year": 2001
+    },
+    {
+      "authors": "Aikhenvald, A. Y.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Evidentiality",
+      "url": "https://doi.org/10.1093/oso/9780199263882.001.0001",
+      "year": 2004
+    },
+    {
+      "authors": "Corbari, A. T.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://www.scielo.br/",
+      "title": "Modalizadores: a negociação em artigo de opinião",
+      "url": "https://doi.org/10.1590/1982-4017-160106-3715",
+      "year": 2016
+    },
+    {
+      "authors": "Souza, C. N. de",
+      "database": "scielo",
+      "source": "Alfa: Revista de Linguística",
+      "source_site": "https://www.scielo.br/",
+      "title": "O desenvolvimento da expressão modalizadora pode ser: um caso de (inter)subjetivização no português",
+      "url": "https://doi.org/10.1590/1981-5794-1502-2",
+      "year": 2015
+    },
+    {
+      "authors": "Marques, R.",
+      "database": "ubiquity press",
+      "source": "Journal of Portuguese Linguistics",
+      "source_site": "https://jpl.ubiquitypress.com/",
+      "title": "Epistemic Future and epistemic modal verbs in Portuguese",
+      "url": "https://doi.org/10.5334/jpl.243",
+      "year": 2020
+    },
+    {
+      "authors": "Hyland, K.",
+      "database": "john benjamins",
+      "source": "John Benjamins Publishing Company",
+      "source_site": "https://www.jbe-platform.com/",
+      "title": "Hedging in Scientific Research Articles",
+      "url": "https://doi.org/10.1075/pbns.54",
+      "year": 1998
+    },
+    {
+      "authors": "Albrecht, K.; Nadler, J.",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Assigning punishment: Reader responses to crime news",
+      "url": "https://doi.org/10.3389/fpsyg.2022.784428",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A single verb form can carry a whole newsroom promise. In Portuguese, the sentence says that the suspect teria fugido pela mata. A careful English rendering is that he would have fled through the woodland. The form does not confirm a flight. It reports a flight inside somebody else's account. That distance is the subject of this audit. The question is what survives when the sentence is shortened again and again. A headline trims it first. A phone notification trims it further. A repost caption may keep only the chase. Each step looks like mere compression. Each step also edits the evidence.\n\nNews language is shaped by audience, deadline and institutional voice [1]. Those pressures reward the vivid noun and the fast verb. They punish the clause that names a source. Yet the punished clause often carries the truth status. Without it, a report becomes a verdict in miniature. The reader meets a fleeing man before meeting any proof. The conditional was meant to slow that meeting down. When shortening deletes the conditional, speed wins twice. The story moves faster, and the accusation hardens sooner.\n\nPortuguese makes this problem especially visible. Its conditional can report information without full speaker commitment. Oliveira describes reportative uses of future and conditional forms in Portuguese journalistic texts [2]. Squartini likewise treats Romance conditional forms as evidential devices, not only tense markers [3]. The form therefore answers two questions at once. It says what may have happened. It also hints who supplied the claim. Deleting it removes both answers unevenly. The event remains pictured, while its owner disappears.\n\nThat disappearance matters for the person called a suspect. Suspect is a procedural label, not a finding of guilt. Readers nevertheless form guilt impressions from small linguistic cues. Kreiss, Wang and Potts built a corpus linking crime narrative wording to subjective guilt ratings [4]. Their work shows that veridicality markers help readers calibrate belief. Words such as allegedly and according to do real cognitive work. A paraphrase chain that strips those markers changes more than style. It changes the judgement a reader is invited to make.\n\nHeadlines deserve separate attention in that chain. Ecker and colleagues showed that subtly misleading headlines affect memory and inference [5]. Readers may keep the headline frame even after reading the article. Many readers, however, never open the article at all. Gabielkov and colleagues found that many shared links receive no click [6]. For those readers, the shortened text is the whole news. A caption without a conditional is not a doorway. It is the final room, with the caution left outside.\n\nThis article therefore follows one invented claim through four stations. The first station is a full news paragraph with attribution. The second is a headline with a short supporting line. The third is a push notification written for a phone screen. The fourth is a social repost caption written by an imagined reader. No real suspect, officer, outlet or neighbourhood is involved. Every wording, score and reader count is invented teaching material. The invention is declared so that the arithmetic can be checked.\n\nThe audit asks three linked questions about that chain. First, which parts of caution disappear at each shortening? Second, how large is the loss under a transparent scoring rule? Third, what repair keeps brevity without surrendering uncertainty? These questions suit a classroom as much as a newsroom. Students can underline the source in each version. They can circle the verb form that carries doubt. They can then watch both marks fade across the chain. Grammar becomes visible as an ethical choice.\n\nThe claim examined here comes from a school catalogue theme. That theme concerns news writing that a suspect would have fled. The present angle is the paraphrase chain after first publication. Earlier treatments can ask what the conditional means in one sentence. This article asks what repeated shortening does to that meaning. The unit of analysis is therefore movement, not a single clause. Modality erosion names the gradual loss of caution across versions. The name is useful because erosion is rarely one dramatic cut. It is a series of small, defensible trims.\n\nThe original contribution of this article is a chain audit rather than a sentence audit. It treats each shortening as an editorial decision with a measurable caution cost. That shift matters because responsibility is often assigned only to the first writer. In digital circulation, later hands also write. A notification editor, a platform preview and a reposting reader all reshape the claim. The new framework proposed here gives those later hands a shared scoring language. It asks what each version still allows a reader to doubt. Doubt, in this framework, is not a defect. It is the space where verification can still happen.\n\nA concrete scene shows why that space matters. Imagine a trail at dusk, a frightened witness and a man who runs. The running may signal guilt, panic, exercise or a missed bus. A conditional report keeps those possibilities alive for a while. A hardened caption selects the guiltiest reading and presents it as fact. Neighbours then meet the caption before they meet any evidence. Their fear feels informed because the sentence sounds certain. Certainty borrowed from grammar is still borrowed. The audit traces who lent it and who spent it.\n\nPortuguese classrooms already teach modalizers as marks of enunciator position. Students learn to spot talvez, certamente, é preciso and teria. The chain audit turns that spotting skill into a production skill. Learners must decide what to keep when space shrinks. That decision reveals values more honestly than a definition quiz. Keeping the source shows respect for provenance. Keeping the conditional shows respect for the unconfirmed. Keeping the update path shows respect for the reader's future knowledge. A short text can honour all three respects at once."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Modality is the grammar of speaker stance toward a proposition. Palmer distinguishes propositional modality from event modality in his account [7]. Propositional modality concerns judgement about whether something is true. Event modality concerns actions that are desired, required or possible. A crime report mixes both kinds without announcing the mixture. The flight is an event that may not have occurred. The report is a judgement about a source's account. Teria fugido holds those layers together in two words.\n\nEvidentiality adds the question of information source. Aikhenvald shows that languages mark sources in many grammatical ways [8]. Some forms signal direct seeing. Others signal hearing, inference or report. Portuguese often does this work through verb forms and attribution phrases. Segundo a polícia names an institutional source in plain words. Teria fugido then softens commitment to that source's claim. The two devices cooperate rather than duplicate each other. One names the owner, and the other prices the owner's reliability.\n\nOliveira's study of Portuguese journalistic texts is central here. She describes future and conditional forms as inferential and reportative markers [2]. Reportative uses emerge characteristically in news reports. Inferential uses appear more often in opinion writing. That genre difference matters for a paraphrase audit. A caption that drops the conditional also drops a genre signal. It stops sounding like reported news. It starts sounding like settled narration, closer to a story already known. Genre drift and certainty drift arrive together.\n\nSquartini places the Portuguese conditional inside a Romance pattern. His account compares future, conditional and imperfect forms across Romance languages [3]. The choice among forms carries semantic information about evidence. Reportative conditional marking can signal second-hand information. It can also lower assertiveness without denying the event. That balance is delicate and easily misread. Some readers hear caution and wait for confirmation. Others hear a polite way of saying that it happened. A good audit must respect both readings.\n\nBrazilian Portuguese research on modalizers supports that caution. Corbari examines modalizers as negotiation devices in opinion articles [9]. Modalizing expressions manage how a writer positions a claim for readers. Souza studies the development of pode ser as an intersubjectivizing expression [10]. That history shows modal forms negotiating between speaker and audience. Marques analyses epistemic future and modal verbs in Portuguese [11]. Together, these studies warn against treating modal marks as decoration. They are instructions for how strongly to believe.\n\nHedging research gives a parallel warning from academic writing. Hyland treats hedges as devices that present claims with appropriate caution [12]. A hedge is not cowardice or vagueness by itself. It calibrates a claim to the evidence behind it. News conditionals perform a similar calibration under time pressure. Removing them is like removing error bars from a chart. The point estimate remains, bright and memorable. The uncertainty that disciplined it has vanished from view.\n\nNews discourse theory explains why the vivid part survives. Van Dijk treats news as a discourse genre with its own structures [1]. Headlines summarise and orient interpretation before the body begins. A summary must select, and selection always ranks details. The flight is concrete, visual and narratively complete. The source clause is abstract and slows the line. Under space pressure, concreteness usually defeats provenance. The audit makes that ranking measurable instead of merely lamenting it.\n\nReader research shows that the ranking has consequences. Kreiss, Wang and Potts found guilt judgements tied to narrative wording [4]. Their annotators highlighted spans that influenced perceived guilt. Veridicality markers were among the cues readers used. That finding supports scoring source visibility as a separate criterion. A named source does not guarantee truth. It does tell readers whose claim they are weighing. Anonymous certainty asks for trust without showing its address.\n\nHeadline effects research adds a memory mechanism. Ecker and colleagues showed that misleading headlines bias later reasoning [5]. Even accurate articles may not fully undo a headline frame. The conditional in a paragraph therefore cannot rescue a bare caption. Readers who saw only the caption never received the rescue. Gabielkov and colleagues underline how often sharing outruns clicking [6]. A repost can circulate a hardened claim to people who never see the source text. Correction then chases an audience that has already dispersed.\n\nCrime news composition also shapes punishment attitudes. Albrecht and Nadler studied reader responses to crime news construction [13]. Their work links story composition to moral blameworthiness judgements. That link raises the stakes of apparently small edits. Deleting segundo a polícia is a compositional act. Replacing teria fugido with fugiu is another. Together they move a person from reported suspicion toward blamed actor. The audit that follows counts those moves criterion by criterion.\n\nAttribution verbs deserve attention alongside verb mood. Dizer, afirmar, relatar and confirmar do not carry equal commitment. Police said is weaker than police confirmed, and both differ from police proved. Paraphrase often upgrades the attribution verb while shortening the sentence. Said becomes confirmed, and confirmed quietly becomes fact. That upgrade can occur even when the conditional survives. A complete audit therefore watches two dials at once. One dial is modal marking on the event verb. The other dial is the strength of the reporting verb that frames it.\n\nNominalisation is another quiet hardening device. The suspect fled is a clause that can still carry a conditional. The suspect's flight is a noun phrase that presupposes the flight. Headlines love noun phrases because they compress well. Police search for fugitive compresses even further. Fugitive already decides the legal and moral story. Each nominal step removes a place where doubt could attach. Verbs accept adverbs, auxiliaries and negation. Nouns mostly accept adjectives, and adjectives tend to accuse. Grammar offers hiding places for certainty, and compression finds them.\n\nTime anchoring also carries evidential weight. At dusk, on Tuesday and by evening locate a claim for checking. A located claim can be compared with cameras, logs and other witnesses. An unlocated claim floats free of contradiction. Floating claims feel timeless, and timeless claims feel true. Deleting the time anchor therefore does more than save words. It removes a handle that verification could grip. The scoring criterion rewards anchors for that practical reason. A reader who knows when can ask who else was there.\n\nPresumption guarding is related but distinct. A text can name its source and still presume guilt. Calling a man a criminal before charge is one example. Showing his face beside a weapon he never held is another. Language, image and layout cooperate in that presumption. This audit scores only the verbal layer, and says so plainly. That limit keeps the arithmetic honest. It also invites companion audits of photographs and captions. A cautious verb cannot repair a guilty picture. The chain, however, is where verbal caution is most often lost."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented materials. No real news report, police bulletin or social post was collected. The suspect, woodland, officers and readers are teaching inventions. Four versions of one claim were written for this article. Each version imitates a common station in digital news circulation. The stations are paragraph, headline, notification and repost caption. Holding the event constant isolates the effect of shortening. Only wording, attribution and framing change across the chain.\n\nVersion one is the full news paragraph. It reads, in translation, as follows. According to police, the suspect would have fled through the woodland at dusk. Officers said the report came from one witness near the trail. The identity of the man had not been confirmed by evening. Police asked residents to send information and promised an update. This version names the source twice. It keeps the conditional verb and a time anchor. It also states what remains unconfirmed and where updates will appear.\n\nVersion two is a headline with a supporting line. The headline says that a suspect would have fled through woodland. The supporting line attributes the account to police and one witness. It keeps the conditional but drops the dusk anchor. It drops the unconfirmed identity warning. It also drops the promised update. This version is still recognisably cautious. Its caution, however, now depends on one verb and one attribution. A reader who skims may keep only the flight picture.\n\nVersion three is a push notification for a phone. It says that police are searching woodland for a fleeing suspect. The conditional has become a present participle of action. The witness has disappeared entirely. The time anchor has become an urgent present. No unconfirmed element is mentioned. No update path is offered. The sentence is short, clear and dramatically stronger than its source. It reports a search, which sounds observed, rather than a claim, which was reported.\n\nVersion four is an imagined social repost caption. It says that the suspect fled through the woodland and escaped. A short comment adds that nobody is safe anymore. The source is gone. The conditional is gone. The witness, dusk and update promise are gone. Escape adds an outcome that no earlier version claimed. Fear adds an evaluation that no officer stated. This caption is the end of the erosion chain. It is also the version most likely to travel furthest.\n\nFive criteria score each version from zero to twenty points. Source visibility rewards naming who supplied the claim. Conditional preservation rewards keeping reportative verb marking. Time anchoring rewards locating the alleged event in time. Presumption guarding rewards language that avoids treating guilt as settled. Correction access rewards a visible path to updates or reply. The maximum total is one hundred points. Anchors were fixed before scoring the four versions. A score of twenty means the feature is explicit and hard to miss.\n\nAn invented reader exercise complements the textual scores. Sixty imagined readers are assigned to each version. Each imagined reader gives one of three responses. The reader states that the flight is unconfirmed. The reader treats the flight as established fact. Or the reader remains unsure what status the claim has. These counts are not survey data and prove nothing about real audiences. They exist to make the direction of risk arithmetically visible. Every row sums to sixty, so readers can verify the table.\n\nThe scoring anchors were written to be teachable. Twenty points mean a feature is explicit in the travelling text itself. Ten points mean it survives only in a supporting line or implication. Zero means a reader of that version cannot recover it. Intermediate scores mark partial survival, such as police as actors without attribution. Two students using these anchors should land within a few points. Disagreement then becomes a discussion about evidence in the wording. That discussion is the pedagogical product. The number merely starts it.\n\nCitation practice in this article follows the same provenance ethic. Claims about conditional meaning rest on Oliveira and Squartini [2][3]. Claims about source marking rest on Aikhenvald [8]. Claims about reader guilt rest on Kreiss, Wang and Potts [4]. Headline and sharing claims rest on Ecker and on Gabielkov [5][6]. Invented numbers are labelled invented wherever they appear. A reader can therefore separate literature, arithmetic and invention. That separation is the method in miniature.\n\nThree limits bound the conclusions. First, one invented claim cannot represent all crime news. A financial scandal or a missing child would erode differently. Second, the criteria weight each feature equally at twenty points. Real readers may weight source visibility far above time anchoring. Third, the reader exercise is imaginary and cannot estimate real effects. These limits are stated so that the audit is not overread. A transparent small model beats a vague large claim.\n\nReplication by another class requires only the four wordings and the anchors. Students should score blind, without seeing the totals in the table. Their scores can then be compared criterion by criterion. Large disagreements usually trace to one ambiguous anchor. Revising that anchor improves the instrument for the next class. The audit thus behaves like a small research tool, not a verdict machine. Its transparency is what makes disagreement useful. Hidden rubrics produce obedience, while visible rubrics produce argument."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The full paragraph scores eighty-four of one hundred points. Source visibility earns eighteen points because police and witness both appear. Conditional preservation earns nineteen because teria fugido governs the claim. Time anchoring earns sixteen because dusk locates the alleged flight. Presumption guarding earns seventeen because identity remains explicitly unconfirmed. Correction access earns fourteen because an update is promised. The paragraph is not perfect, and its limits are instructive. It still calls the man a suspect before any charge. It still gives police the first and last word.\n\nThat imperfection matters for honest teaching. A high audit score does not mean a text is just. It means the text preserves the marks needed for judgement. Readers can ask whether one witness is enough. They can ask why police framed the search that way. They can wait for the promised update. The paragraph supports those questions by showing its seams. Erosion begins when the seams are edited out. A seamless text feels more authoritative than a sourced one. That feeling is exactly the danger.\n\nThe headline version scores forty-eight points. The loss from paragraph to headline is thirty-six points. Source visibility falls to ten because attribution moves to the supporting line. Conditional preservation falls to twelve because the headline verb must work alone. Time anchoring falls to nine after dusk disappears. Presumption guarding falls to eleven without the unconfirmed warning. Correction access falls to six because no update is promised. None of these cuts is scandalous by itself. Together they remove almost half the caution.\n\nHeadline research helps explain why that loss is sticky. Ecker and colleagues found that headlines bias memory and inference [5]. A reader may remember fleeing suspect and forget would have. The conditional is a small grammatical word with large duties. Under skimming, small words are the first casualties. Editors therefore cannot rely on the conditional alone. Attribution should sit inside the headline when space allows. Police report suspect flight is shorter and more honest. It names the owner before picturing the act.\n\nThe push notification scores twenty-two points. The loss from headline to notification is twenty-six points. Source visibility falls to four because police become actors, not sources. Conditional preservation falls to five because fleeing presents action as ongoing. Time anchoring rises slightly to six through urgent present tense. That rise is misleading, since urgency is not evidence. Presumption guarding falls to five. Correction access falls to two because the notification offers no update path. Brevity has been purchased with provenance.\n\nNotifications create a special temptation for newsrooms. They compete with messages from family, banks and employers. A cautious notification may lose the tap to a louder rival. Yet the tap is not the only measure of service. A notification that hardens suspicion can send fear through a neighbourhood. Residents may watch, film or confront the wrong man. The grammar of uncertainty is also a safety device. Police report unconfirmed flight nearby fits a phone screen. It is barely longer than the hardened version. Length is therefore a weak excuse for erosion.\n\nThe repost caption scores seven points. The loss from notification to caption is fifteen points. Source visibility falls to two because nobody owns the claim. Conditional preservation falls to zero because fled states the event. Time anchoring falls to three because escape floats without a moment. Presumption guarding falls to two. Correction access falls to zero. Total erosion across the chain is seventy-seven points. Retention is seven divided by eighty-four, about eight point three percent. Less than one tenth of the original caution survives.\n\nSharing research shows why that final version matters most. Gabielkov and colleagues found many shares without clicks [6]. A caption can therefore become the only text thousands encounter. Its author may be a frightened neighbour, not a journalist. Professional standards do not govern that neighbour's wording. Platform design, however, can carry context with the link. A preview card could preserve attribution automatically. A quote prompt could ask whether the claim is confirmed. Design choices can slow erosion where ethics codes cannot reach.\n\nThe invented reader exercise mirrors the textual scores. With the paragraph, forty-four of sixty imagined readers call the flight unconfirmed. Only seven treat it as established fact. With the caption, eleven call it unconfirmed. Forty-two treat it as established fact. The fact treating group grows by thirty-five readers. In percentage terms, it rises from about eleven point seven to seventy percent. The gap is about fifty-eight point three percentage points. These numbers are invented, but the arithmetic is exact.\n\nThat mirror should not be mistaken for evidence. Real readers differ by age, trust, experience and prior belief. Kreiss, Wang and Potts found subjective guilt judgements varying across annotators [4]. A real study would need sampling, consent and careful instruments. The teaching value lies in making a hypothesis testable. If shortening removes veridicality markers, fact treatment should rise. Students can design that test without harming any real suspect. Invented materials protect people while training judgement.\n\nAlbrecht and Nadler add a further reason to test carefully. Crime story composition can move blame and punishment responses [13]. A caption that adds escape and fear does compositional work. It supplies an outcome and an emotion that the source lacked. Readers are no longer judging a reported flight. They are judging a dangerous man who got away. The conditional once separated report from reality. Its absence lets narrative completeness impersonate proof. That impersonation is the core finding of this audit.\n\nRepair is possible at every station of the chain. The paragraph can add a reply attempt and a confirmation status line. The headline can front the source before the flight. The notification can keep unconfirmed inside its short line. The repost card can carry attribution from the original article. Each repair costs only a few words. Each repair returns ownership of the claim to its source. Editors can audit these repairs with the same five criteria. A version that scores below fifty should not travel alone.\n\nClassroom use follows naturally from the repair exercise. Students first underline sources and circle conditional verbs. They then shorten the paragraph under a strict character limit. Partners score each shortening with the five criteria. The class compares which cuts cost the most points. Finally, students rewrite the caption to recover fifty points. That task teaches modality as a practical writing skill. It also honours the catalogue aim of analysing enunciator position. The enunciator is visible only while the marks survive.\n\nThe steepest single loss occurs at the first shortening. Thirty-six points vanish between paragraph and headline. That result surprises students who blame social media alone. Professional compression already spends nearly half the caution. The headline writer works under real constraints of space and search. Yet the supporting line proves that room existed for attribution. What disappeared was not forced out by physics. It was ranked below drama, speed and keyword clarity. Ranking is an editorial value, and values can be debated. The audit gives that debate numbers instead of adjectives.\n\nSearch and social previews intensify the ranking problem. A headline must contain words that strangers might type. Suspect, woodland and flight are searchable nouns. According to police is not a search phrase anyone uses. Algorithms therefore reward the accusatory core of the claim. They are indifferent to its evidential wrapping. Editors who write only for retrieval will strip the wrapping. A chain audit counters that incentive with a visible cost. Caution points lost can be reported beside click gains. What gets counted beside clicks may survive longer.\n\nThe notification stage shows a different failure mode. Its text is not exactly false, since a search may truly occur. The falsehood is implicature, the suggestion that flight is established. Readers reasonably infer that police search for someone who fled. The conditional's absence does that inferential work. Hyland's hedging account predicts this effect in reverse [12]. Remove the hedge, and commitment rises by default. Writers sometimes call that rise clarity. This audit calls it unpriced certainty, because nobody paid for it with evidence.\n\nRepair at the notification stage is cheap and testable. Police report unconfirmed flight near trail keeps source and status. It adds only two words to the hardened version. Those words return the claim to its owner. They also give residents a calmer instruction for their evening. Watchfulness remains possible without a verdict. A newsroom could A/B test such wording for comprehension, not only taps. Comprehension testing would treat readers as citizens. Tap testing alone treats them as traffic. The choice between those metrics is itself an editorial stance.\n\nThe caption stage raises the question of platform responsibility. A neighbour who reposts is not bound by a style guide. The preview card, however, is designed by professionals. It can carry the original attribution into every share. It can display unconfirmed as a visible status chip. It can link the correction with the same prominence as the claim. Gabielkov and colleagues show that shares often travel without clicks [6]. Design that travels with the share is therefore evidence policy. Leaving context behind the click is a decision, not a law of nature.\n\nA final discussion point concerns the word suspect itself. Every version keeps that label, even the careful paragraph. The label may be accurate procedure and still wound reputation. Alternatives such as man sought for questioning are longer. They are also more precise about what police actually want. Precision and presumption guarding often coincide. Vague labels feel neutral while smuggling a verdict. Students who rewrite the chain discover this quickly. Replacing suspect with man raises their presumption score. It also forces them to say what is actually known."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit followed one conditional claim through four invented versions. The full paragraph scored eighty-four of one hundred points. The headline scored forty-eight, the notification twenty-two, and the caption seven. Total erosion was seventy-seven points across three shortenings. Retention of caution was about eight point three percent. In the invented reader exercise, fact treatment rose sharply. Those results are teaching arithmetic, not audience evidence. Their value is showing where caution was spent.\n\nThe theoretical lesson is compact. Portuguese conditional forms can mark reported information and lowered commitment [2][3]. Attribution names the owner of that information [8]. Hedging research shows such marks calibrate belief rather than weaken prose [12]. Headline and sharing research shows why shortened versions dominate memory [5][6]. Deleting the marks therefore changes judgement, not only length. Modality erosion is an editorial event with civic consequences.\n\nThe practical rule is equally compact. Keep the source, the conditional and the update path together. Shorten the scenery before shortening the evidence. Prefer police report flight over suspect fled when confirmation is absent. Let every travelling version carry its own caution. A claim that cannot survive shortening with caution intact should not travel. That rule protects readers, suspects and newsrooms alike. It also gives students a grammar lesson they can use daily.\n\nTeria fugido is a small form with a large responsibility. It holds a door open between report and fact. Paraphrase chains close that door one trim at a time. Auditing the chain makes each closing audible. Writers who hear it can choose differently. Readers who hear it can wait for confirmation. That waiting is not indecision or naivety. It is the presumption of innocence, practised as reading.\n\nThe chain audit also reframes blame for hardened news. The first reporter may have written with exemplary caution. Later shortenings can still betray that caution. Responsibility therefore follows the claim, not only its author. Each editor, platform and reposter inherits a duty of custody. That duty is small enough to discharge in a few words. Name the source. Keep the conditional. Show the update path. Custody of uncertainty is a learnable professional habit.\n\nFor teaching, the exercise ends with rewriting rather than lamenting. Students recover points by restoring marks under a character limit. They learn that brevity and honesty are not enemies. The enemy is ranking drama above provenance by habit. Once the ranking is visible, it can be argued with. That argument is exactly what modalization study should produce. Grammar becomes a civic instrument in students' hands. They leave able to read a caption and ask who owns it.\n\nNone of this requires slowing the news to a crawl. Urgent information can travel fast and still carry its status. A flood warning, a road closure and a police search all allow status words. Reported, unconfirmed and according to are short, ordinary expressions. Their absence is rarely a necessity of the medium. It is a habit formed under competitive pressure. Habits can be retrained by checklists, previews and scoring. The five criteria in this article fit on one index card. That card could sit beside any editor's keyboard.\n\nThe suspect in this invented chain never existed. Real suspects, however, read captions about themselves. Their families read them too, often before any charge. A conditional verb will not repair every harm that publicity causes. It can still mark the difference between allegation and fact. That difference is the minimum grammar of fairness. Keeping it through every shortening is a modest, concrete discipline. This article has shown how quickly it is lost, and how cheaply it can be kept."
+    }
+  ],
+  "slug": "suspect-conditional-paraphrase-chain-modality-erosion-repost-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for four invented versions of one conditional suspect flight claim.",
+      "rows": [
+        [
+          "Criterion",
+          "A full paragraph",
+          "B headline",
+          "C push notification",
+          "D repost caption"
+        ],
+        [
+          "Source visibility",
+          "18",
+          "10",
+          "4",
+          "2"
+        ],
+        [
+          "Conditional preservation",
+          "19",
+          "12",
+          "5",
+          "0"
+        ],
+        [
+          "Time anchoring",
+          "16",
+          "9",
+          "6",
+          "3"
+        ],
+        [
+          "Presumption guarding",
+          "17",
+          "11",
+          "5",
+          "2"
+        ],
+        [
+          "Correction access",
+          "14",
+          "6",
+          "2",
+          "0"
+        ],
+        [
+          "Total",
+          "84",
+          "48",
+          "22",
+          "7"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per paraphrase chain version.",
+      "rows": [
+        [
+          "Outcome",
+          "A full paragraph",
+          "B headline",
+          "C push notification",
+          "D repost caption"
+        ],
+        [
+          "States flight is unconfirmed",
+          "44",
+          "31",
+          "19",
+          "11"
+        ],
+        [
+          "Treats flight as established fact",
+          "7",
+          "18",
+          "32",
+          "42"
+        ],
+        [
+          "Unsure about claim status",
+          "9",
+          "11",
+          "9",
+          "7"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "Would Have Fled, Then Simply Fled: Modality Erosion Across a News Paraphrase Chain"
+}

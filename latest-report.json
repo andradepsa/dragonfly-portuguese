@@ -1,85 +1,27 @@
 {
-  "approved": [
-    {
-      "slug": "e-olhe-la-and-the-ten-coins-counted-with-luck",
-      "title": "E olhe la and the ten coins counted with luck",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T02:30:00Z",
-      "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "This review examines e olhe la and the ten coins counted with luck through scenes where e olhe lá carries a maximum reached only with luck. The objective is explaining e olhe lá by expectations lowered with humour, set against no máximo and a maximum stated in plain words. The method stages examples such as Ele tem dez reais, e olhe lá in a crowd estimated generously, holding facts constant while audience and register change. Comparison, inclusion criteria, and scenario records keep generosity inflating numbers visible instead of forcing every token into one class. Results show that e olhe lá foregrounds upper bounds marked honestly where no máximo would suggest a maximum stated in plain words. Evidence from staged scenes indicates that pause, audience, and setting decide the reading more than a bare gloss. The conclusion is that a maximum reached only with luck is learned scene by scene, with experience speaking in limits checked against named risks. The novel contribution is a teachable vocabulary of scenes, signs, risks, and rival forms for e olhe lá. Therefore learners can compare e olhe lá and no máximo, predict doubt heard as accusation, and choose wording with steadier confidence.",
-      "keywords": [
-        "degree",
-        "discourse",
-        "evaluation",
-        "register"
-      ],
-      "code": "OtKCFcSxm3zZ",
-      "republished": true
-    },
-    {
-      "slug": "eita-surprise-alarm-talk",
-      "title": "Eita at a dropped pan and alarm that can turn to laughter",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T10:49:00Z",
-      "published_long": "22 December 2026, 10:49 UTC (GMT)",
-      "abstract": "The objective of this overview is to examine eita at a dropped pan and alarm that can turn to laughter through scenes, past goat tracks, where 'eita, segura essa' carries a challenge handed over for the beekeeper. Its approach compares 'eita, nóis' with 'eita, que susto' in a audio, conversation, beside slate the lamp, and public prose, using selection criteria that keep, near bean leaves, a kitchen where a pan clatters down evident. The method also weighs clause shape, measured, under flood light, pitch, public and response, because a explanation, near doorway shadows, alone cannot explain the interjection eita. Results show that dismay as something drops depends on, beside tea bowls, common bargain, timing and relationship, beside rust the sickle, not on the isolated shape 'eita, caiu'. A novel contribution is the setting based pairing, which, past wolf tracks, joins metonymy, past sheep tracks, description to response, place and material setting. The conclusion therefore recommends hearing 'eita, devagar', past lavender walls, beside 'eita, segura essa', checking response, and only then, beside vinegar bowls, choosing a equivalent or explanation. This original advance helps audience treat the interjection eita as a cue bundle, near tobacco leaves, whose force changes across public, channel, near parsley leaves, and casual setting, beside ivory the doorway and heron sounds.",
-      "keywords": [
-        "interjection",
-        "alarm",
-        "humour",
-        "spoken Portuguese"
-      ],
-      "code": "jhsB7TNblQax",
-      "republished": true
-    },
-    {
-      "slug": "em-ordem-and-the-tools-laid-in-a-row-before-work",
-      "title": "Em ordem and the tools laid in a row before work",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "This review examines em ordem and the tools laid in a row before work through scenes where em ordem carries in order and properly arranged. The objective is explaining em ordem by readiness shown before work, set against em desordem and in disorder and messy. The method stages examples such as As ferramentas estavam em ordem in a queue moving without pushing, holding facts constant while audience and register change. Comparison, inclusion criteria, and scenario records keep tidiness hiding missing documents visible instead of forcing every token into one class. Results show that em ordem foregrounds respect for shared space where em desordem would suggest in disorder and messy. Evidence from staged scenes indicates that pause, audience, and setting decide the reading more than a bare gloss. The conclusion is that in order and properly arranged is learned scene by scene, with fairness kept in a queue checked against named risks. The novel contribution is a teachable vocabulary of scenes, signs, risks, and rival forms for em ordem. Therefore learners can compare em ordem and em desordem, predict queue discipline enforced harshly, and choose wording with steadier confidence. Classroom staging keeps the rival form visible beside every worked example.",
-      "keywords": [
-        "state",
-        "order",
-        "space",
-        "adverbs"
-      ],
-      "code": "zj9yQXkTXRTA",
-      "republished": true
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "em-dobro-and-the-baker-selling-two-loaves-for-a-festival-queue.json",
+      "file": "portuguese-intertextuality-discourse-independent-study-language-and-representation-1178.json",
       "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 148.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 152.\n\n[7]\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 154.\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 158.\n\n[8]\n\nLaTeX Warning: Citation `ref1' on page 9 undefined on input line 165.\n\n\nLaTeX Warning: Citation `ref4' on page 9 undefined on input line 169.\n\n\nLaTeX Warning: Ci; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+        "abstract too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: em-dobro-and-the-baker-selling-two-loaves-for-a-festival-queue | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 148.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 152.\n\n[7]\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 154.\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 158.\n\n[8]\n\nLaTeX Warning: Citation `ref1' on page 9 undefined on input line 165.\n\n\nLaTeX Warning: Citation `ref4' on page 9 undefined on input line 169.\n\n\nLaTeX Warning: Ci; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-intertextuality-discourse-independent-study-language-and-representation-1178 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-metaphor-discourse-teacher-training-language-and-representation-1175.json",
+      "reasons": [
+        "abstract too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-metaphor-discourse-teacher-training-language-and-representation-1175 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 188945,
+  "batch_inbox_bytes": 98653,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-OtKCFcSxm3zZ",
-    "Dragonfly-jhsB7TNblQax",
-    "Dragonfly-zj9yQXkTXRTA"
-  ]
+  "code_check": []
 }

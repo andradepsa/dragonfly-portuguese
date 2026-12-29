@@ -1,0 +1,259 @@
+{
+  "abstract": "The objective of this article is to audit needle and fabric table placement, warning proximity and terminology bridging in an inherited sewing machine manual. A declared composite scenario compares three invented manual versions containing the same facts in different arrangements. The method scores each version on five criteria worth twenty points each, covering table findability, warning proximity, step cohesion, terminology bridging and recovery guidance. An imagined exercise with sixty readers per version illustrates the consequences of each arrangement. The results show a steep placement effect, with the inherited layout scoring 26 points, the reorganised layout scoring 72 points and the version with Portuguese fabric names, a test seam and a stop rule scoring 90 points. Imagined readers acting with a stated reason rose from 14 to 52 of 60 across the versions. The conclusion is that beginners are failed less by missing facts than by distant facts, so manuals should place the table where the hand decides, repeat warnings beside their hazards and pair factory needle numbers with fabric names readers actually own.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented manual versions, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the machine, manual versions, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: table findability + warning proximity + step cohesion + terminology bridging + recovery guidance = 100 points maximum",
+    "Version A total: 5 + 4 + 8 + 6 + 3 = 26 points",
+    "Version B total: 16 + 17 + 15 + 11 + 13 = 72 points",
+    "Version C total: 19 + 18 + 18 + 17 + 18 = 90 points",
+    "Placement gain: 72 - 26 = 46 points",
+    "Naming and recovery gain: 90 - 72 = 18 points",
+    "Version C correct action rate: 52 / 60 = 0.867, about 87 percent"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "sewing machine manual",
+    "needle fabric table",
+    "warning placement",
+    "manual genre",
+    "plain language",
+    "Portuguese cohesion"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T08:50:00Z",
+  "references": [
+    {
+      "authors": "Miller, C. R.",
+      "database": "taylor francis",
+      "source": "Quarterly Journal of Speech",
+      "source_site": "https://doi.org/10.1080/00335638409383686",
+      "title": "Genre as Social Action",
+      "url": "https://doi.org/10.1080/00335638409383686",
+      "year": 1984
+    },
+    {
+      "authors": "Young, S. L.; Wogalter, M. S.",
+      "database": "sage journals",
+      "source": "Human Factors",
+      "source_site": "https://doi.org/10.1177/001872089003200603",
+      "title": "Comprehension and Memory of Instruction Manual Warnings: Conspicuous Print and Pictorial Icons",
+      "url": "https://doi.org/10.1177/001872089003200603",
+      "year": 1990
+    },
+    {
+      "authors": "Wogalter, M. S.; Barlow, T.; Murphy, S. A.",
+      "database": "taylor francis",
+      "source": "Ergonomics",
+      "source_site": "https://doi.org/10.1080/00140139508925175",
+      "title": "Compliance to Owner's Manual Warnings: Influence of Familiarity and the Placement of a Supplemental Directive",
+      "url": "https://doi.org/10.1080/00140139508925175",
+      "year": 1995
+    },
+    {
+      "authors": "Swales, J. M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://doi.org/10.1017/CBO9781139524827",
+      "title": "Research Genres: Explorations and Applications",
+      "url": "https://doi.org/10.1017/CBO9781139524827",
+      "year": 2004
+    },
+    {
+      "authors": "Nunes, V. da S.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://doi.org/10.1590/1982-4017-23-27",
+      "title": "Panorama de pesquisas sobre gênero: uma visão diacrônica",
+      "url": "https://doi.org/10.1590/1982-4017-23-27",
+      "year": 2023
+    },
+    {
+      "authors": "Albuquerque, R.",
+      "database": "scielo",
+      "source": "Alfa",
+      "source_site": "https://doi.org/10.1590/1981-5794-e18108",
+      "title": "A competência metagenérica em ofícios: das prescrições formais aos vestígios funcionais no metagênero manual de redação",
+      "url": "https://doi.org/10.1590/1981-5794-e18108",
+      "year": 2025
+    },
+    {
+      "authors": "Schriver, K. A.",
+      "database": "ieee",
+      "source": "IEEE Transactions on Professional Communication",
+      "source_site": "https://doi.org/10.1109/TPC.2017.2765118",
+      "title": "Plain Language in the US Gains Momentum: 1940-2015",
+      "url": "https://doi.org/10.1109/TPC.2017.2765118",
+      "year": 2017
+    },
+    {
+      "authors": "Kress, G.; van Leeuwen, T.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://doi.org/10.4324/9780203619728",
+      "title": "Reading Images: The Grammar of Visual Design",
+      "url": "https://doi.org/10.4324/9780203619728",
+      "year": 2006
+    },
+    {
+      "authors": "Fischhoff, B.",
+      "database": "wiley",
+      "source": "Risk Analysis",
+      "source_site": "https://doi.org/10.1111/j.1539-6924.1995.tb00308.x",
+      "title": "Risk Perception and Communication Unplugged: Twenty Years of Process",
+      "url": "https://doi.org/10.1111/j.1539-6924.1995.tb00308.x",
+      "year": 1995
+    },
+    {
+      "authors": "Bueno, L.; Magalhães, T. G.; Storto, L. J.; Costa-Maciel, D. A. G. da",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://doi.org/10.1590/1982-4017-24-41",
+      "title": "Análises de gêneros orais: tecendo articulações a partir de Marcuschi, Dolz e Schneuwly",
+      "url": "https://doi.org/10.1590/1982-4017-24-41",
+      "year": 2024
+    },
+    {
+      "authors": "Ribeiro, L. A.; Souza, C. M. de",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://doi.org/10.1590/1982-4017-20210305-6120",
+      "title": "Considerações sobre pesquisa e gêneros discursivos para a educação básica",
+      "url": "https://doi.org/10.1590/1982-4017-20210305-6120",
+      "year": 2021
+    },
+    {
+      "authors": "Cowley, J. A.; Wogalter, M. S.",
+      "database": "sage journals",
+      "source": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
+      "source_site": "https://doi.org/10.1177/1071181311551368",
+      "title": "Reading Pages of a Consumer Product Manual Text and Warnings: Effects of Format Salience and Visual Cues on Eye Movements",
+      "url": "https://doi.org/10.1177/1071181311551368",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A grandmother's sewing machine often arrives with two inheritances. One is the machine itself, heavy, oiled and still willing. The other is its manual, thin, yellowed and written for a reader who no longer exists. That reader already knew the names of fabrics, the weight of thread and the habits of the workshop. The new reader knows a phone screen, a torn school uniform and a Saturday afternoon. Between those two readers, the manual must still do its work. It must tell which needle suits denim, which suits voile and which suits a stretch knit. It must warn before fingers approach a moving needle. It must also recover the reader after a skipped stitch or a snapped point. This article audits exactly that meeting point. The problem is not that old manuals lack information. The problem is that their information sits far from the moment of decision. A needle and fabric table buried near the back asks for memory. A warning printed only on page two asks for faith. A step sequence that names parts without showing their order asks for guesswork. Genre theory treats such texts as social action rather than decoration [1]. A manual succeeds when a reader can act safely at the right second. Warning research shows that conspicuous print and compatible icons improve comprehension and recall in instruction manuals [2].\n\nPlacement matters as much as wording, because a directive near the task raises compliance more than a distant repetition [3]. Those findings frame the audit developed here. The scenario is a declared composite, invented for teaching. No real grandmother, machine, brand or family appears in it. Three manual versions were composed from recurrent features of domestic sewing manuals. Version A keeps the inherited layout, with warnings gathered at the front. Its needle table appears after the stitch catalogue. Version B moves the table beside the threading steps. It also repeats each warning beside the step it protects. Version C keeps that arrangement and adds everyday fabric names in Portuguese. It adds a test seam on scrap cloth before the real garment. It also adds a stop rule for a bent or broken needle. The contribution is a five criterion audit that a teacher can reuse. The criteria are table findability, warning proximity, step cohesion, terminology bridging and recovery guidance. Each criterion carries twenty points, for a maximum of one hundred. The audit also imagines sixty readers per version in a classroom exercise. Those reader counts are invented teaching numbers, not field data. They exist to make consequences visible and discussable. The central claim is modest and testable in class. Moving the table and the warning closer to the hand changes what the reader does.\n\nAdding familiar fabric names changes it further. The article therefore reads a humble manual as a Portuguese language problem. Cohesion, reference, imperative mood and deictic words such as here and now decide safety. A pronoun without a clear antecedent can send a hand to the wrong lever. A table without examples can send a needle into the wrong cloth. The stakes are small in scale and real in kind. A broken needle can fly, a seam can pucker and a beginner can quit. Keeping a beginner sewing is also a language outcome. The sections that follow build the theory, state the method and score the versions. They close with limits, classroom uses and a conclusion that follows the numbers. Consider the first evening with the inherited machine. The cover lifts, the cord uncoils and the needle already installed looks serviceable. A pair of jeans waits with a torn pocket. The booklet opens at safety warnings written in dense capitals. Page two forbids sewing over pins. Page three explains the bobbin in vocabulary from another decade. The needle table waits near the end, after decorative stitches nobody requested. By then, impatience has become a co-author. The reader guesses, presses the pedal and hears a crack. Nothing in that scene requires carelessness. It requires only a text whose order fights the task.\n\nPortuguese lessons rarely examine such domestic texts. Students analyse editorials, chronicles and advertisements with care. Yet the manual on the kitchen table governs hands, eyes and risk. It deserves the same close reading. Its imperatives, pronouns and tables form a small system of command. When that system fails, cloth tears and confidence tears with it. When it works, a beginner finishes a seam and wants another. The audit therefore has a literacy purpose beyond sewing. It teaches students to ask where information sits, not only what it says. It also teaches respect for older readers who once used the booklet fluently. Their fluency came from demonstration, habit and community. The page alone was never the whole teacher. Recognising that history prevents smugness about old design. It also reveals what a rewrite must replace. Gestures become diagrams. Spoken cautions become panels beside steps. Shop vocabulary becomes paired home names. The rewrite is thus a translation across situations, not a correction of ignorance. That translation sits squarely inside Portuguese language study. Students compare registers, reference chains and modal force. They then produce a page that a real beginner could test. Few school tasks join reading, writing and safety so directly. This article offers a new framework for that renewal work. The framework extends genre analysis into the placement of tables and warnings.\n\nIt treats a domestic manual as evidence about reading under time pressure. Hands are busy, cloth is waiting and patience is finite. Reading research often imagines a seated reader with a free afternoon. The sewing reader stands between a machine and a deadline. School uniforms tear on Sunday night, not during holidays. Curtains must hang before visitors arrive. A manual that ignores that pressure misjudges its audience. The audit therefore values seconds and page turns. It asks how quickly a decision can be made safely. Speed here is not haste. Speed is the absence of unnecessary searching. A beginner who finds the table quickly still sews slowly. The saved effort goes into guiding cloth and watching the needle. Attention is a limited budget at the machine. Good design spends that budget on the seam, not the search. Poor design taxes attention before sewing even begins. That tax explains many abandoned machines in cupboards. The machine still works, but the text exhausted its owner. Renewing the text can return the machine to service. Few literacy interventions promise such a tangible result."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A manual is a genre before it is a booklet. Genres are typified responses to recurrent situations, and they carry expectations about order, tone and evidence [1]. Research genres likewise show moves that readers learn to anticipate [4]. In a sewing manual, the expected moves are naming parts, threading, choosing needle and thread, sewing, and solving faults. When a move appears in an unexpected place, the reader pays a search cost. Brazilian genre research traces how such expectations form and change over time [5]. That history matters for an inherited manual. Its order reflects the factory and the dealer, not the kitchen table. The dealer demonstrated the machine once, in person, with gestures. The printed text assumed that demonstration as shared context. Decades later, the gestures are gone and only the text remains. Metageneric competence helps here, because readers must recognise what a manual is trying to govern [6]. A manual governs another practice, namely sewing, through prescriptions about sequence and care. Its formal marks, such as numbered steps and warning boxes, signal that governance. When those marks cluster at the front, governance fades during use. Plain language research adds a second lens. Clear documents respect the reader's time, task and vocabulary [7]. A table that lists only numbers, such as 65/9 or 100/16, speaks factory language. A table that pairs numbers with voile, cotton, denim and knit speaks kitchen language.\n\nBoth columns are needed, because the shop sells numbers and the home owns fabrics. Multimodal reading adds a third lens. Tables, diagrams and warning panels carry meaning through position, salience and framing, not words alone [8]. A warning in small type inside a paragraph is visually a footnote. The same warning in a bordered panel beside a step is visually a gate. Readers treat gates differently from footnotes. Risk communication supplies the fourth lens. People judge a hazard through familiarity, control and dread, not probability alone [9]. A sewing needle feels familiar and controllable, so its warning is easy to skip. Familiarity lowers attention precisely where a beginner needs it most. Warning studies confirm that salience and icons improve memory for manual warnings [2]. They also show that proximal directives increase compliance during installation tasks [3]. Proximity is therefore a textual property with behavioural consequences. Portuguese cohesion theory ties these lenses together. Reference chains must keep needle, thread, fabric and presser foot distinct across steps. Ellipsis can help an expert and strand a novice. The imperative mood commands, but a bare command hides its condition. Sew slowly means little until the text says when, where and why. Modal words such as must, should and may grade obligation. A safety step deserves must, while a decorative choice deserves may. When every step shouts, no step is heard.\n\nDeixis anchors action in space and time. Words such as before, after, here and this lever need visible anchors. A diagram label can supply that anchor. Without it, this lever points at three possible levers. The audit criteria follow from this theory. Table findability measures whether the needle choice appears before threading ends. Warning proximity measures the distance between a hazard and its warning. Step cohesion measures reference clarity across the sequence. Terminology bridging measures the path from factory numbers to home fabric names. Recovery guidance measures help after failure, not only before it. Each criterion is scored from zero to twenty with written anchors. A score near twenty means a beginner can act without asking for help. A score near zero means the text leaves the decision to luck. The framework deliberately separates findability from correctness. A correct table in the wrong place still fails the reader. It also separates warning wording from warning placement. A perfect sentence on page two cannot guard a hand on page nineteen. That separation is the theoretical heart of the audit. It treats position as meaning, in line with genre and multimodal accounts [1][8]. It also treats the reader as a person in a situation, not a decoding machine [5][6]. The next section turns these ideas into a replicable scoring method. Table reading deserves separate attention.\n\nA table is a compressed argument about categories. Rows claim that fabrics belong in groups. Columns claim that needle, thread and stitch vary together. A beginner must enter the table from the fabric already in hand. If rows begin with needle numbers, entry starts from the shop, not the home. If rows begin with fabric names, entry starts from the kitchen table. That entry point decides whether the table is used at all. Headings therefore carry pedagogical weight. A heading such as combinations hides the decision. A heading such as choose the needle for your fabric names it. Verb headings turn reference material into guidance. Warning panels work through a similar logic. A panel interrupts the step sequence on purpose. Interruption is costly, so panels must be few and earned. If every step carries a panel, interruption becomes wallpaper. The audit rewards panels only at genuine hazard points. Needle changing, threading near the point and sewing thick seams qualify. Choosing a decorative stitch does not. Selectivity preserves the force of the signal. Cohesion across steps also depends on verb choice. Turn, lift, lower and hold describe visible actions. Adjust describes an intention without a visible end state. A good step pairs the verb with a check. Turn the handwheel toward you until the needle rises fully. That check tells the reader when to stop.\n\nWithout a check, the reader overshoots or undershoots silently. Recovery guidance completes the theoretical picture. Experts read faults as information. Beginners read faults as verdicts on their ability. A fault list that names skipped stitches normalises the event. Ordered remedies then convert shame into procedure. Check the needle, rethread the top, test on scrap. That order moves from cheap checks to costly ones. It also prevents random knob turning, the beginner's favourite ritual. Theory thus predicts the scoring pattern before numbers appear. Placement should dominate, naming should refine and recovery should reassure. Attention budgeting connects the theoretical lenses. Genre expectations tell the reader where to look first. Salience tells the eye what to notice on arrival. Cohesion tells the mind how steps connect. Terminology tells the hand which object to pick up. When all four align, action feels obvious. When one fails, the reader compensates with guessing. Guessing near a moving needle is the outcome to prevent. The rubric scores each alignment separately for that reason. A single clarity score would hide the failing component. Separate scores point to separate repairs. Move the table, repeat the panel, rename the fabric, add the check. Each repair is small enough for a student to attempt. Together they transform the spread. Theory also warns against overcorrection. Panels everywhere destroy salience. Repetition everywhere destroys readability.\n\nExamples everywhere bury the rule. The audit rewards balance, not maximal decoration. Version C stops at ninety points for that reason. Perfection would require testing with real beginners. A composite exercise cannot claim that final ten points honestly. Leaving room at the top keeps the rubric credible. It reminds students that evidence outranks enthusiasm. Their rewrite can earn the remaining points only through observation. That humility is part of the method, not a defect."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented materials. Three manual versions were written for the same imaginary domestic machine. All three versions contain the same facts about needles, fabrics and hazards. They differ only in placement, naming and recovery support. Version A imitates the inherited booklet. Its warnings fill the first two pages. Its needle and fabric table sits after the stitch catalogue, on page twenty one. Its steps use factory terms without home equivalents. It offers no recovery page for skipped stitches. Version B reorganises the same facts around the task. The needle table appears beside the threading steps. Each warning repeats in a small panel beside the step it protects. Factory terms remain, but each part name appears in the diagram label. A short fault list closes the booklet. Version C adds a terminology bridge and two habits. The table pairs each needle number with Portuguese fabric names from daily life. Voile and cambric sit beside the finest needle. Cotton and linen sit beside the middle sizes. Denim and canvas sit beside the strongest needle. Knit fabrics receive a ballpoint note in plain words. A test seam on scrap cloth precedes every real seam. A stop rule tells the reader to switch off after any needle break. Five criteria were scored independently from zero to twenty.\n\nTable findability rewards a table seen before the first stitch. Warning proximity rewards a warning on the same page as its hazard. Step cohesion rewards clear reference and stable part names. Terminology bridging rewards paired factory and home vocabulary. Recovery guidance rewards named faults with ordered remedies. Anchors were fixed before scoring began. Twenty points meant usable without help. Ten points meant usable after searching or guessing once. Zero points meant absent or misleading. Genre scholarship on oral and written articulation supports scoring moves rather than impressions [10]. Research on discursive genres in basic education supports classroom reuse of the rubric [11]. An imagined reader exercise accompanied the scoring. Sixty imagined readers faced each version in a Saturday class. Each reader had to choose a needle for denim, voile and knit. Each reader also had to state the stop rule aloud. Outcomes were sorted into act with a reason, hesitate, or misread. The counts are invented and declared as such. They illustrate the rubric and cannot prove behaviour. Eye movement research on manual pages warns that salience can shift gaze without guaranteeing recall [12]. That caution shaped the exercise design. Readers had to explain choices, not merely point at panels. Explanation exposes whether a warning was understood or only seen. Two checks guard the arithmetic. Criterion scores must sum to each version total.\n\nReader outcomes must sum to sixty per version. A third check guards honesty. Every invented number is labelled invented in the tables. No survey, classroom observation or sales record stands behind them. The method can be repeated with any real manual in a Portuguese lesson. Students score the booklet they bring from home. They then rewrite one page and rescore it. That repetition is the practical test of the framework. Scoring anchors were written as observable behaviours. For table findability, twenty points required the table before the first stitch. Sixteen points allowed one page turn during threading. Ten points allowed a search through the contents page. Five points described a table found only after failure. Zero described absence. Warning proximity used page distance as its measure. A panel on the same page as the hazard scored near twenty. A warning in the same chapter scored near twelve. A warning only in front matter scored below six. Step cohesion counted unresolved pronouns and shifting part names. Each unresolved reference lowered the score by two points. Terminology bridging counted paired terms. A needle number beside a home fabric name earned full credit. A number beside a technical fabric class earned partial credit. Recovery guidance required three elements. The fault needed a name, a likely cause and an ordered remedy. Missing any element capped the score at ten.\n\nThese anchors make disagreement productive. Two scorers can point to the same page and argue from evidence. The imagined exercise used three fabric cases. Denim tested the strong end of the table. Voile tested the fine end and fear of tearing. Knit tested the ballpoint concept and stretch vocabulary. Each reader also faced a broken needle question. The correct answer required switching off before touching the clamp. That item separated memory of mood from memory of procedure. Outcomes required a spoken reason, as noted earlier. A correct choice with a wrong reason counted as hesitation. That strict rule kept the exercise honest. It also mirrors classroom assessment, where explanation reveals understanding. Future real studies should record time as well as accuracy. A correct answer after four minutes still signals a findability problem. They should also record which page each reader opened first. First page choice exposes genre expectations in action. A classroom replication needs modest materials. Each group brings one domestic manual from home. Groups score the threading spread with the five criteria. They photograph the spread before marking anything. Photographs preserve evidence for later disputes. Groups then rewrite the spread on a single sheet. The sheet must fit inside the original cover. That constraint forces selection and brevity. Another group tests the sheet with a beginner task. Testers choose needles for three fabric samples.\n\nThey state reasons aloud while an observer records errors. Observers also record page turns and searching time. Groups compare scores before and after the rewrite. They must attribute gains to specific changes. A gain without an identified cause earns no credit. That rule teaches causal honesty in miniature. Safety rules govern the whole exercise. Machines stay unplugged during needle handling practice. Broken needle fragments go into a closed container. Teachers check every stop rule before any sewing begins. The lesson thus models the procedure it teaches. Reading, writing and safety reinforce one another throughout."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The scores show a steep placement effect. Version A earned twenty six points from one hundred. Its table findability scored five, because the table hid behind the stitch catalogue. Its warning proximity scored four, because every warning sat at the front. Step cohesion reached eight, since part names stayed stable. Terminology bridging reached six, since numbers appeared without fabric names. Recovery guidance scored three, since faults received one vague paragraph. Version B earned seventy two points. Table findability rose to sixteen when the table moved beside threading. Warning proximity rose to seventeen when panels repeated beside steps. Step cohesion rose to fifteen with labelled diagrams. Terminology bridging reached eleven, still limited by factory vocabulary. Recovery guidance reached thirteen with a named fault list. Version C earned ninety points. Table findability reached nineteen with fabric names inside the table. Warning proximity held at eighteen. Step cohesion reached eighteen through the test seam routine. Terminology bridging reached seventeen with Portuguese home names. Recovery guidance reached eighteen with the stop rule and ordered remedies. The gain from A to B was forty six points. That gain came from placement alone, with no new facts. The gain from B to C was eighteen points. That gain came from naming, testing and stopping rules. Placement therefore did more work than vocabulary in this composite. Vocabulary still decided the final stretch toward safe independence.\n\nThe imagined reader exercise mirrors the scores. With version A, fourteen of sixty readers acted with a stated reason. Twenty seven hesitated and nineteen misread the table or warning. With version B, thirty eight acted with a reason. Fifteen hesitated and seven misread. With version C, fifty two acted with a reason. Six hesitated and two misread. The correct action rate rose from about twenty three percent to about eighty seven percent. Hesitation fell as the table moved closer to threading. Misreading fell as fabric names joined needle numbers. These counts are invented, so they prove nothing about real readers. They do show what the rubric predicts and what a class could test. A teacher can replace imagination with observation in one lesson. Students bring a manual, score it and rewrite one spread. The class then repeats the needle choice task with real beginners. That design would test the framework honestly. Several details deserve discussion. The denim case caused most misreading in version A. Readers chose the needle already in the machine. Familiarity beat the buried table, echoing risk perception research [9]. The voile case caused hesitation rather than error. Readers feared tearing fine cloth and searched for reassurance. A single example row would have answered that fear. The knit case exposed terminology failure. Ballpoint meant nothing until the text said rounded tip for stretch fabric.\n\nOne plain clause converted a factory adjective into a reason. Warning proximity showed a similar pattern. Readers remembered the front warnings as a general mood of care. They could not recall which warning guarded needle changing. The repeated panel in version B attached memory to a moment. That result aligns with proximal directive findings in manual research [3]. It also aligns with salience and icon findings for warning memory [2]. Eye movement caution still applies, because looking is not understanding [12]. Hence the exercise demanded spoken reasons. A reader who says denim needs the strong needle has understood the table. A reader who only points at a red panel may have seen colour alone. Cohesion gains were quieter but real. Version A used it for needle, thread and lever within three lines. Beginners resolved the pronoun by guessing. Version C repeated the noun at each risky step. Repetition felt inelegant and worked better. Plain language values the reader's task over the writer's elegance [7]. Genre expectations also shifted across versions. Version A read as a factory record. Version C read as a companion at the table. Both are manuals, but they enact different social actions [1]. Brazilian genre research helps students name that shift without mocking the old booklet [5][10]. The grandmother's manual deserves respect as a historical object. Respect does not require copying its order.\n\nA class can preserve the booklet and still rewrite its riskiest page. That distinction protects family memory while improving safety. Limits must be stated plainly. The versions, scores and reader counts are invented teaching materials. No real manual was measured and no real reader was observed. Needle sizes follow common domestic conventions, not a specific brand chart. A real audit must check the manufacturer's table for the actual machine. The rubric also ignores price, availability and repair networks. A perfect table cannot help when the right needle is absent from local shops. Digital manuals raise further questions beyond this scope. Searchable text changes findability, while small screens change warning salience. Those questions deserve their own audit. Within its limits, the framework offers a clear classroom instrument. It separates placement, naming and recovery instead of praising clarity in general. It gives students numbers they can dispute with evidence from the page. Dispute is welcome, because anchors make disagreement visible. A student who scores warning proximity higher must point to the panel. A student who scores it lower must show the page distance. Either way, the text itself settles the argument. That is the pedagogical value of the audit. The criterion pattern invites a closer look at each fabric case. Denim exposed the cost of a buried table most sharply. In version A, readers trusted the installed needle.\n\nThat trust was rational, because the machine arrived threaded and ready. The booklet never challenged the assumption at the decision point. Version B challenged it beside the threading steps. Version C named jeans and canvas in the table itself. Recognition replaced calculation for many imagined readers. Voile produced a different failure mode. Readers slowed down, reread and still hesitated. Their caution protected the cloth but stalled the task. A fine needle row naming cambric and voile answered the fear directly. Reassurance, in this case, was information. Knit fabric produced the richest language discussion. Stretch cloth needs a rounded point that slips between loops. A sharp point can cut loops and start runs. Version A named the ballpoint needle without explaining the ball. Version C explained the rounded tip in one clause. That clause converted memorisation into reasoning. Students can debate whether one clause belongs in a table or a note. The audit position is clear. Put the reason where the choice happens. Footnotes serve readers who already know to look down. Beginners look at the row, the needle and their hands. Everything essential must live in that triangle of attention. The stop rule showed a parallel effect. Front matter warnings created respect without sequence. Readers said be careful, then reached for the broken point. The panel beside needle changing taught order instead.\n\nSwitch off, raise the needle bar, loosen the clamp, remove fragments. Sequence is the difference between caution and procedure. Portuguese imperative chains carry that sequence when each verb is concrete. Vague verbs break the chain at its weakest link. Teachers can use the three versions as a rewriting ladder. First, students move information without changing words. Next, they rename terms for a home reader. Finally, they add checks and recovery steps. Each rung isolates one editorial skill. Assessment can then credit placement, naming and procedure separately. That separation mirrors the rubric and clarifies feedback. A student weak in naming may still excel in placement. The ladder also prevents the common rewrite that changes everything at once. Changing everything hides which change helped. Controlled change is a scientific habit inside a language lesson. It connects Portuguese study with evidence and revision. The manual page becomes a small laboratory of reading. Consider how the rubric handles a manual that is already excellent. Such a manual would score near ninety without any rewrite. Students might then hunt for faults to justify their effort. The rubric resists that temptation by rewarding evidence. A high score is a finding, not a failure of the exercise. Preserving a good page is also editorial work. Conversely, a beautiful manual can score poorly. Glossy photographs cannot compensate for a buried table.\n\nElegant typography cannot rescue an absent stop rule. The audit separates production value from guidance value. That separation matters in a market of polished booklets. It also matters for digital manuals on small screens. A searchable file solves findability and creates new risks. Warnings can scroll away from their hazards. Tables can split across screens at the decisive row. The five criteria still apply, with page distance becoming scroll distance. Future audits can adapt the anchors accordingly. The framework travels because its questions are stable. Where is the table when the hand decides. Where is the warning when the hazard appears. Which names does the reader actually use at home. What happens after the first failure. Any manual, printed or digital, must answer those questions. The sewing case simply makes the answers visible. Cloth, needle and fingers leave little room for abstraction. That concreteness is why the case teaches well."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit how table placement, warning proximity and terminology shape a beginner's use of an inherited sewing machine manual. The method compared three invented versions with a five criterion rubric and an imagined reader exercise. The results were clear within the declared composite. The inherited layout scored twenty six points. Reorganising placement raised the score to seventy two. Adding Portuguese fabric names, a test seam and a stop rule raised it to ninety. Imagined correct action rose from fourteen to fifty two of sixty readers. Placement did the largest share of the work. Naming and recovery guidance completed the path to independence. The conclusion follows those numbers. A manual fails beginners less through missing facts than through distant facts. Moving the needle table beside threading is a language decision. Repeating a warning beside its hazard is a cohesion decision. Pairing factory numbers with home fabric names is a terminology decision. Each decision can be taught, scored and revised in a Portuguese classroom. Genre theory explains why order carries meaning [1]. Warning research explains why proximity protects hands [2][3]. Plain language research explains why familiar names beat elegant shorthand [7]. Together they turn a yellowed booklet into a lesson on reading for action. The framework invites real testing with real manuals and real beginners. Until then, its numbers remain declared teaching inventions.\n\nIts central advice stands on the cited literature. Put the table where the hand decides. Put the warning where the hazard lives. Name the fabric the reader actually owns. Three practical recommendations follow for any school or community workshop. First, audit the booklet already in the drawer before buying anything new. The rubric needs only the manual, a pencil and twenty minutes. Second, rewrite a single spread rather than the whole booklet. The threading spread carries the highest risk and the highest reward. Third, test the rewrite on a genuine beginner and listen to reasons. Reasons reveal whether placement, naming or recovery still fails. These steps cost almost nothing. They honour the grandmother's machine by keeping it in safe use. They also honour her knowledge, which the booklet only partly recorded. A rewritten page can sit inside the old cover as a companion sheet. Nothing historical needs to be discarded. The companion sheet simply speaks to the reader who exists now. That is the deepest lesson of the audit. Texts age because situations change around them. Readers who understand genre can renew a text without contempt for its past. Portuguese teaching gains a concrete object for that understanding. The needle table, the warning panel and the stop rule are small things. Together they decide whether a beginner sews again tomorrow.\n\nLanguage study rarely gets a clearer measure of success. The companion sheet idea deserves emphasis at the close. Families need not choose between memory and safety. The old booklet stays, with its handwriting and history intact. A new sheet, written by a student who read it closely, sits inside. That sheet carries the table, the panels and the stop rule. It speaks Portuguese names for fabrics in the drawer today. It respects the past by making the machine usable again. Few school writing tasks end with an object returning to service. This one can, within a single term. The audit gives students the instrument. The machine gives them the motive. The beginner gives them the test. Together they close the circle between reading and doing."
+    }
+  ],
+  "slug": "sewing-machine-manual-needle-fabric-table-warning-placement-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented sewing machine manual versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A inherited layout",
+          "B placement revised",
+          "C names and stop rule"
+        ],
+        [
+          "Table findability",
+          "5",
+          "16",
+          "19"
+        ],
+        [
+          "Warning proximity",
+          "4",
+          "17",
+          "18"
+        ],
+        [
+          "Step cohesion",
+          "8",
+          "15",
+          "18"
+        ],
+        [
+          "Terminology bridging",
+          "6",
+          "11",
+          "17"
+        ],
+        [
+          "Recovery guidance",
+          "3",
+          "13",
+          "18"
+        ],
+        [
+          "Total",
+          "26",
+          "72",
+          "90"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per sewing manual version.",
+      "rows": [
+        [
+          "Outcome",
+          "A inherited layout",
+          "B placement revised",
+          "C names and stop rule"
+        ],
+        [
+          "Act with a stated reason",
+          "14",
+          "38",
+          "52"
+        ],
+        [
+          "Hesitate before deciding",
+          "27",
+          "15",
+          "6"
+        ],
+        [
+          "Misread table or warning",
+          "19",
+          "7",
+          "2"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "The Table Beside the Hand: Needle Choice and Warning Placement in an Inherited Sewing Manual"
+}

@@ -1,0 +1,269 @@
+{
+  "abstract": "The objective of this article is to audit how repaint layers on a hand-painted mechanic sign affect reading when an old phone number remains visible under a crossed line. The sign also works as a neighbourhood landmark, so erasing its history can remove a cue that residents use to give directions. The method compares three invented versions of the same corner workshop sign in a declared composite scenario. Version A keeps the crossed landline, a small mobile number and no opening hours. Version B paints over the old number completely and adds clear hours. Version C keeps the familiar name and colour band, adds a dated update strip and separates current contact details from the older painted layer. Each version is scored on temporal marking, contact unambiguity, landmark continuity, service currency and reader action. An invented reader exercise with sixty imagined readers per version checks first dialling choice, Saturday opening judgement and direction giving. The results show that version A scores 38 of 100 points, version B scores 71 points and version C scores 90 points. The conclusion is that a workshop should not choose between memory and clarity. It should date the update, silence the dead number and preserve the landmark features that neighbours already read.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented sign versions, scores, prices and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the workshop, sign versions, scores, prices and reader counts are invented teaching materials in a declared composite scenario, and no real phone number is reproduced.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: temporal marking + contact unambiguity + landmark continuity + service currency + reader action = 100 points maximum",
+    "Version A total: 6 + 4 + 18 + 3 + 7 = 38 points",
+    "Version B total: 12 + 19 + 18 + 11 + 11 = 71 points",
+    "Version C total: 19 + 19 + 19 + 16 + 17 = 90 points",
+    "Gain from covering the dead number: 71 - 38 = 33 points",
+    "Gain from the dated update strip: 90 - 71 = 19 points",
+    "Acting share in version C: 52 / 60 = 0.867, about 86.7 percent",
+    "Invented saving against a full repaint: 600 - 180 = 420 reais"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "hand-painted mechanic sign",
+    "repaint layers",
+    "old phone number",
+    "neighbourhood landmark",
+    "linguistic landscape",
+    "dated update strip"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:28:39Z",
+  "references": [
+    {
+      "authors": "Landry, R.; Bourhis, R. Y.",
+      "database": "sage journals",
+      "source": "Journal of Language and Social Psychology",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Linguistic landscape and ethnolinguistic vitality: An empirical study",
+      "url": "https://doi.org/10.1177/0261927X970161002",
+      "year": 1997
+    },
+    {
+      "authors": "Shohamy, E.; Gorter, D. (Eds.)",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Linguistic Landscape: Expanding the Scenery",
+      "url": "https://doi.org/10.4324/9780203930960",
+      "year": 2009
+    },
+    {
+      "authors": "Jaworski, A.; Thurlow, C. (Eds.)",
+      "database": "bloomsbury academic",
+      "source": "Continuum",
+      "source_site": "https://www.bloomsbury.com/",
+      "title": "Semiotic Landscapes: Language, Image, Space",
+      "url": "https://www.bloomsbury.com/",
+      "year": 2010
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "parabola editorial",
+      "source": "Parábola Editorial",
+      "source_site": "https://www.parabolaeditorial.com.br/",
+      "title": "Produção textual, análise de gêneros e compreensão",
+      "url": "https://www.parabolaeditorial.com.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Koch, I. V.; Elias, V. M.",
+      "database": "editora contexto",
+      "source": "Editora Contexto",
+      "source_site": "https://www.editoracontexto.com.br/",
+      "title": "Ler e compreender: os sentidos do texto",
+      "url": "https://www.editoracontexto.com.br/",
+      "year": 2006
+    },
+    {
+      "authors": "Scollon, R.; Scollon, S. W.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Discourses in Place: Language in the Material World",
+      "url": "https://www.routledge.com/Discourses-in-Place-Language-in-the-Material-World/Scollon-WongScollon/p/book/9780415290494",
+      "year": 2003
+    },
+    {
+      "authors": "Backhaus, P.",
+      "database": "multilingual matters",
+      "source": "Multilingual Matters",
+      "source_site": "https://www.multilingual-matters.com/",
+      "title": "Linguistic Landscapes: A Comparative Study of Urban Multilingualism in Tokyo",
+      "url": "https://www.multilingual-matters.com/",
+      "year": 2007
+    },
+    {
+      "authors": "Kress, G.; van Leeuwen, T.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Reading Images: The Grammar of Visual Design",
+      "url": "https://doi.org/10.4324/9780203619728",
+      "year": 2006
+    },
+    {
+      "authors": "Blommaert, J.",
+      "database": "multilingual matters",
+      "source": "Multilingual Matters",
+      "source_site": "https://www.multilingual-matters.com/",
+      "title": "Ethnography, Superdiversity and Linguistic Landscapes: Chronicles of Complexity",
+      "url": "https://www.multilingual-matters.com/",
+      "year": 2013
+    },
+    {
+      "authors": "Bazerman, C.",
+      "database": "cortez editora",
+      "source": "Cortez Editora",
+      "source_site": "https://www.cortezeditora.com.br/",
+      "title": "Gêneros textuais, tipificação e interação",
+      "url": "https://www.cortezeditora.com.br/",
+      "year": 2005
+    },
+    {
+      "authors": "Dini, N. C.",
+      "database": "scielo",
+      "source": "Pandaemonium Germanicum",
+      "source_site": "https://www.scielo.br/",
+      "title": "A presença do alemão na paisagem linguística de uma cidade do interior de SP: discussão, aplicação e possibilidades pedagógicas",
+      "url": "https://doi.org/10.11606/1982-883727521",
+      "year": 2024
+    },
+    {
+      "authors": "Dias, L. F.",
+      "database": "revista rua",
+      "source": "Revista Rua",
+      "source_site": "https://periodicos.sbu.unicamp.br/",
+      "title": "Redes enunciativas em espaços urbanos",
+      "url": "https://doi.org/10.20396/rua.v31i2.8681793",
+      "year": 2025
+    },
+    {
+      "authors": "Hipperdinger, Y.",
+      "database": "revistas ucm",
+      "source": "Círculo de Lingüística Aplicada a la Comunicación",
+      "source_site": "https://revistas.ucm.es/",
+      "title": "On palimpsests and other usufructs in the linguistic landscape: interventions on previous messages",
+      "url": "https://doi.org/10.5209/clac.78103",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A hand-painted sign can be loved and still mislead. The mechanic workshop on the corner has carried the same blue band for years. Its name is written in tall white letters. A red arrow points toward the side gate. Neighbours say turn left at the mechanic sign. Delivery riders use the same phrase on the phone. The sign is therefore more than an advertisement. It is a small public map for the street. Yet the lower half of the wall tells another story. An old landline number was crossed out with black paint. The digits still show through the stroke. A newer mobile number sits below in smaller letters. No opening hours appear anywhere on the wall. A driver with a flat battery must guess which number is alive. A resident giving directions wants the familiar blue band to stay. The problem is a conflict between memory and currency. One layer preserves recognition across time. Another layer sends the reader toward a dead contact. Both layers occupy the same painted surface. Reading the sign means deciding which layer speaks now. That decision is the subject of this audit.\n\nPublic writing in place has long been treated as evidence about social life. Landry and Bourhis defined the linguistic landscape through visible public and commercial signs [1]. Their definition joined road signs, billboards, street names and shop signs. A corner workshop sign belongs squarely inside that landscape. It is commercial, but it also orients strangers. It names a business, but it also marks a corner. Later work widened the field beyond counting languages. Shohamy and Gorter gathered theoretical, methodological and critical perspectives on such scenery [2]. Jaworski and Thurlow stressed language, image and space together [3]. A repainted wall needs that wider lens. Colour, letter size, crossing strokes and position all carry meaning. The words alone do not explain the reading difficulty. The old number is linguistically complete and practically false. The new number is practically true and visually weak. The blue band says nothing in words and still guides movement. An audit must therefore score layers, not only sentences.\n\nThe Brazilian school curriculum gives this problem a clear home. Skill EM13LP01 asks students to relate a text to its production conditions. It also asks them to relate reading to the historical context of circulation. A hand-painted mechanic sign is an ideal classroom object for that skill. Its production is visible in brush strokes and repaint edges. Its circulation happens on foot, by bicycle and through car windows. Its readers include customers, neighbours and lost visitors. Each reader brings a different purpose to the same wall. The customer wants a working phone number. The neighbour wants a stable point of reference. The visitor wants to know whether the gate is open. The student can ask who painted each layer and when. The student can also ask which layer the painter meant to cancel. Those questions turn a familiar wall into textual evidence. Marcuschi treats textual genres as forms of social action in situated practices [4]. A workshop sign is exactly such a situated form. It acts by attracting, directing, promising and remembering at once.\n\nThe contribution of this article is a new framework, a small audit for layered signs. The audit separates five questions that are often confused. First, can the reader tell which layer is newest? Second, can the reader choose one contact without hesitation? Third, does the sign keep its landmark identity? Fourth, are services and hours presented as current information? Fifth, can the reader act after one short look? These questions respect both sides of the wall. They do not demand that every old trace disappear. They also do not excuse a dead number because it looks charming. Heritage and accuracy are scored as different goods. A sign can gain landmark points while losing contact points. That separation prevents a single warm impression from hiding a failure. It also prevents a tidy repaint from receiving automatic praise. A completely new sign may be clear and still break local orientation. The audit makes that trade-off visible in numbers.\n\nThree invented versions make the comparison concrete. Version A is the wall as first described in this article. The crossed landline remains legible through the black stroke. The mobile number is smaller and placed near the bottom edge. No hours, date or service list appears on the wall. Version B is a careful partial repaint by the same painter. The old number is covered completely by a matching blue rectangle. The mobile number grows to the size of the workshop name. Opening hours appear under the number in white letters. The name, blue band and red arrow remain unchanged. Version C adds one further element to version B. A narrow cream strip runs beneath the contact block. The strip carries a short dated update message. It states the month and year of the repaint. It also states that the mobile number replaced the landline. A short service line names brakes, batteries and diagnostics. The familiar name and colour band still dominate the wall.\n\nAll three versions are invented teaching materials. No real workshop, painter, phone number or reader was studied. The digits discussed in this article are described, never reproduced as callable numbers. The scores and reader counts are composite values created for audit practice. Their arithmetic is stated openly so that students can check every total. This honesty matters for the kind of claim being made. The article does not report fieldwork on a real street. It builds a theoretical instrument and tests its internal behaviour. The instrument can later be carried to real signs with permission. Its first duty is to be clear, replicable and fair. Koch and Elias describe reading as an interactive construction of meaning [5]. The imagined readers in this audit enact that interaction in miniature. They combine painted cues with purpose, memory and haste. A sign succeeds when those cues converge on one action. It fails when each cue pulls toward a different layer."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The linguistic landscape tradition begins with visibility. Landry and Bourhis treated public signs as a combined territorial display [1]. Their empirical study linked that display to ethnolinguistic vitality. The present audit borrows the visibility insight without borrowing the research question. Here the issue is not which language dominates a territory. The issue is which temporal layer dominates a single wall. Visibility can serve memory or create interference. The crossed landline is visible enough to be dialled. The mobile number is visible enough to be found after searching. Both facts matter, and they point in opposite directions. A simple count of visible elements cannot settle the reading. The audit therefore asks about rank among visible elements. Size, contrast, position and cancellation marks establish that rank. A crossed but legible number has an ambiguous rank. It is present as writing and absent as instruction. That ambiguity is precisely what a reader must resolve under time pressure.\n\nScollon and Scollon developed geosemiotics for discourse in place [6]. Their work asks how material placement shapes meaning. A phone number near the bottom edge is not equal to one at eye level. A number under a black stroke is not equal to one in clean paint. Emplacement turns typography into a practical instruction. The corner position also matters for the landmark function. The sign is read from two streets and from a bus stop. Its blue band can be recognised before any word is decoded. That early recognition is a semiotic achievement. Repainting the whole wall in a new colour would destroy it. Geosemiotics therefore supports a conservative design rule. Change the layer that misleads, and keep the layer that orients. The rule sounds simple, but painters rarely receive it as a brief. Owners often ask for a fresh wall or a cheap patch. Neither request names the landmark function explicitly. The audit gives that function its own criterion and score.\n\nBackhaus built a framework for systematic analysis of sign data [7]. His Tokyo study classified thousands of signs by language and authorship. It also compared older and newer signs within the sample. That comparison is directly relevant to a repainted wall. One wall can contain its own older and newer signs. The layers differ in date, purpose and intended reader. Treating the wall as one text hides that internal history. Treating it as three unrelated texts hides the interference. The audit treats it as one layered text with ranked parts. Each part receives a temporal status. Current parts invite action now. Cancelled parts should invite no action at all. Memorial parts may invite recognition without action. Trouble begins when a cancelled part still looks actionable. Trouble also begins when a memorial part is erased without need. The five criteria follow from those distinctions.\n\nVisual grammar adds a further set of distinctions. Kress and van Leeuwen analyse composition, salience and framing in images [8]. Salience explains why the workshop name wins the first glance. Framing explains why the cream strip in version C reads as a separate note. Colour contrast explains why the black stroke attracts the eye it tries to cancel. A cancellation mark can therefore increase attention to the cancelled digits. That paradox is familiar from crossed prices in shop windows. The eye goes to the forbidden number first. On a workshop wall the cost is a wasted call. The design lesson is not to cross more heavily. The lesson is to remove legibility from the dead layer. A matching rectangle lowers salience instead of raising it. The dated strip then explains the change in words. Visual silence and verbal explanation work as a pair.\n\nBlommaert read neighbourhood signs as chronicles of complexity [9]. His Antwerp study treated the landscape as a record of layered histories. A mechanic sign with repaint layers is a modest chronicle of that kind. It records a change in telephone technology. It records the survival of a small business across that change. It may also record a change of owner, painter or services. Erasing every trace would flatten that chronicle. Keeping every trace would confuse the next customer. The audit seeks a middle position with explicit rules. History may remain where it does not compete with action. History must yield where it imitates a current instruction. A faded name of a former owner could stay as memory. A legible dead number cannot stay as a contact. The difference lies in the action each trace invites. This distinction is teachable and testable in class.\n\nGenre theory explains why readers expect certain elements. Bazerman describes genres as typified forms of social action [10]. A workshop sign is expected to name the business and invite contact. Readers search the wall in a learned order. Name first, services second, phone third, hours fourth. When the phone slot contains two numbers, expectation breaks. The reader must invent a rule on the spot. Some readers choose the larger digits. Some choose the uncrossed digits. Some choose the number they remember from years ago. Each rule is reasonable, and they disagree. Version B restores the expected single phone slot. Version C also fills the service and date slots. The wall then matches the genre that readers bring to it. Marcuschi likewise links genre recognition to recurrent communicative situations [4]. Recurrence is what makes a quick reading possible at all.\n\nBrazilian research shows that such walls reward close reading. Dini discusses the linguistic landscape as visible written language in public space [11]. Her study also draws pedagogical possibilities from photographing and classifying signs. That pedagogical move is adopted here in invented form. Students can photograph a sign, transcribe its layers and score them. Dias analyses enunciations inscribed on urban facades in Belo Horizonte [12]. His networks separate identification, warning and commercial invitation on one building. A workshop wall mixes identification and invitation in the same paint. The landmark use adds a fourth function that neither label captures. Neighbours use the sign to identify a place, not a business. That use survives even when the workshop is closed. It may survive even if the business changes hands. The audit therefore protects landmark continuity as a separate good.\n\nPalimpsests sharpen the theoretical point about layers. Hipperdinger studies interventions on previous messages in the linguistic landscape [13]. Such interventions reuse a support and sometimes reuse the earlier message itself. A crossed phone number is a small palimpsest of exactly that kind. The new message depends on the old one being seen as cancelled. If the cancellation fails, the intervention fails with it. If the old digits vanish completely, no palimpsest remains. Version C chooses a third path between those outcomes. It removes the digits and narrates the replacement on a dated strip. The history is preserved as a statement, not as a rival instruction. That choice converts a visual palimpsest into a verbal record. The wall still tells its story, but only one number can be dialled. This conversion is the central design idea of the article.\n\nReading theory completes the background. Koch and Elias present comprehension as interaction between text and reader knowledge [5]. A neighbour and a stranger do not read the same wall in the same way. The neighbour reads recognition first and contact second. The stranger reads contact first and recognition second. A hurried driver reads only the most salient digits. A student reads slowly and notices every layer. The audit must not privilege only the slow student reader. Public signs are built for glances, weather and motion. Scores therefore reward first-glance success, not eventual deciphering. A number found after thirty seconds of study is a weak number. Hours inferred from an open gate are not stated hours. A landmark remembered by residents but invisible to visitors is partial. These standards keep the audit honest about public reading conditions."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of three invented sign versions. The versions were defined in the Introduction and remain fixed throughout. Version A keeps the crossed legible landline and small mobile number. Version B covers the landline, enlarges the mobile and adds hours. Version C adds a dated update strip and a short service line. The workshop name, blue band and red arrow never change. That constancy isolates the effect of the contact layer. It also protects the landmark features during the comparison. No real sign was photographed, measured or transcribed. No real phone number appears in any version. The scenario is a declared composite built for teaching and theory. Its value lies in transparent criteria and checkable arithmetic. A reader who disputes a score can locate the exact criterion. A class can rescore the versions and defend different anchors.\n\nFive criteria structure the audit, each worth twenty points. Temporal marking asks whether the newest layer is identifiable as newest. Contact unambiguity asks whether one number clearly invites the call. Landmark continuity asks whether neighbours can still use the sign for directions. Service currency asks whether services and hours read as present information. Reader action asks whether a first glance supports a correct next step. The maximum total is therefore one hundred points. Anchors were fixed before the versions were scored. A score near twenty means the criterion is satisfied at a glance. A score near ten means effort or prior knowledge is required. A score near zero means the wall actively misleads the reader. These anchors follow the salience and framing concerns of visual grammar [8]. They also follow the genre expectation of a single contact slot [10].\n\nScoring proceeded version by version against the same anchors. Each score required a stated reason tied to a painted feature. A reason had to name size, position, contrast, wording or date. Impressions without a feature were not accepted as reasons. This rule keeps the audit replicable by another reader. The method is replicable because the versions, criteria and anchors are fully stated. A second auditor may still assign slightly different points. The ranking, however, should survive small disagreements. Version A fails contact unambiguity by construction. Version C satisfies temporal marking by construction. Those structural facts drive the result more than fine scoring choices. Sensitivity to a two-point change is checked in the discussion. The audit also records what each version refuses to do. Version B refuses to explain the change. Version C refuses to preserve the dead digits. Those refusals carry costs that the scores must show.\n\nAn invented reader exercise accompanies the criterion scores. Sixty imagined readers are assigned to each version. The total imagined sample is therefore one hundred and eighty readers. Each reader performs three tasks in the scenario. The first task is choosing a number to dial for a battery failure. The second task is judging whether the workshop opens on Saturday morning. The third task is giving directions that use the sign as a landmark. Outcomes are recorded as act with a stated reason, hesitate or misread. The counts are invented and declared as such in every table. They are not survey results and must not be cited as field data. Their role is to expose the behavioural meaning of the scores. A high contact score should correspond to many correct first choices. A high landmark score should correspond to confident direction giving. If the counts contradicted the scores, the anchors would need revision. Internal coherence is the test being performed here.\n\nCosts enter the approach as a simple invented comparison. A full repaint of the wall is priced at six hundred reais. A partial repaint with a dated strip is priced at one hundred and eighty reais. The strip alone, added to version B, is priced at forty-five reais. These prices are composite teaching values, not market quotations. They allow one break-even question to be asked clearly. How many wasted calls or lost customers justify the strip? The article does not invent a profit figure for the workshop. Instead it computes the saving against a full repaint. It also computes the share of readers who hesitate or misread. Those two numbers frame a decision without pretending to settle it. An owner can insert real prices into the same equations. A student can see how textual clarity acquires an economic shadow.\n\nThree safeguards limit overclaiming in this design. First, every invented element is labelled invented where it appears. Second, no conclusion mentions real workshops, streets or neighbourhoods. Third, the recommendations are stated as design rules, not findings. The rules can be tested later on real signs with owner permission. Such a test would need photographs, dates and reader interviews. It would also need care with real phone numbers in images. The present article deliberately stops before that fieldwork. Its claim is narrower and stronger for being narrow. A layered sign can be audited fairly when memory and currency are scored separately. The next section shows the scores, counts and equations that support that claim. Citations continue there because interpretation still needs theory [1, 6, 13]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Version A scores thirty-eight points in total. Temporal marking receives six points because the crossing suggests change without dating it. The reader knows something was cancelled, but not when or why. Contact unambiguity receives four points because two numbers compete on one wall. The crossed digits are larger than the living mobile number. Landmark continuity receives eighteen points because nothing familiar has moved. The blue band, name and arrow remain exactly as neighbours remember. Service currency receives three points because no services or hours are stated. An open gate must substitute for written information. Reader action receives seven points because hesitation is built into the design. The total is six plus four plus eighteen plus three plus seven. That sum equals thirty-eight points. The profile matters more than the total. Version A is a good landmark and a bad contact surface. A single average would hide that split personality. The five criteria expose it at once.\n\nVersion B scores seventy-one points in total. Temporal marking rises to twelve points because the covered rectangle signals a deliberate update. The wall still gives no date or reason for the change. Contact unambiguity rises to nineteen points because one large number remains. The mobile digits now match the name in visual weight. Landmark continuity stays at eighteen points because the familiar features survive. Service currency rises to eleven points because hours are finally stated. Services themselves remain unnamed, so the criterion stays incomplete. Reader action rises to eleven points because dialling is now easy. Saturday judgement also becomes possible from the painted hours. The total is twelve plus nineteen plus eighteen plus eleven plus eleven. That sum equals seventy-one points. The gain over version A is thirty-three points. Almost all of that gain comes from silencing the dead number. Paint that removes legibility outperforms paint that cancels legibly. This result matches the palimpsest analysis of Hipperdinger [13]. An intervention that leaves the old message readable invites double reading.\n\nVersion C scores ninety points in total. Temporal marking reaches nineteen points because the strip dates the update. The strip also states that the mobile replaced the landline. Contact unambiguity stays at nineteen points with one dominant number. Landmark continuity reaches nineteen points because the strip narrates continuity. Neighbours learn that the same workshop changed its number. Service currency reaches sixteen points with hours and three named services. The list is short, so the criterion does not reach the maximum. Reader action reaches seventeen points across the three imagined tasks. The total is nineteen plus nineteen plus nineteen plus sixteen plus seventeen. That sum equals ninety points. The gain over version B is nineteen points. The gain over version A is fifty-two points. A narrow cream strip therefore carries disproportionate textual weight. It converts suspicion about a patch into a dated public statement. Dias shows how facade enunciations articulate memory and present demands [12]. The strip performs exactly that articulation in miniature.\n\nThe invented reader exercise tells the same story behaviourally. With version A, twenty-one of sixty readers act with a stated reason. Twenty-four hesitate between the two numbers or the missing hours. Fifteen misread by choosing the dead landline or assuming Saturday closure. The three counts sum to sixty, as required. With version B, forty-one readers act with a stated reason. Thirteen hesitate, mostly over unnamed services. Six misread, mostly by importing old habits. With version C, fifty-two readers act with a stated reason. Six hesitate and only two misread. The acting share rises from thirty-five percent to about eighty-seven percent. That rise is invented, but its direction follows the criterion scores. Internal coherence between scores and counts is therefore preserved. A future field study could replace these counts with observed behaviour. The audit structure would not need to change.\n\nLandmark continuity deserves separate discussion. All three versions score eighteen or nineteen on that criterion. The constancy is deliberate, not accidental. It shows that clarity did not require erasing identity. A full repaint in new colours might score higher on freshness. It would likely score lower on landmark continuity for months. Neighbours would need to relearn the corner cue. Delivery directions would fail during that relearning period. Blommaert warns that signs chronicle the history of a place [9]. Erasing the chronicle has a social cost beyond aesthetics. The audit prices that cost in points rather than nostalgia. Version C even gains a landmark point over version B. The dated strip tells neighbours that continuity is intentional. Recognition becomes a stated fact instead of a private memory. That small gain is theoretically satisfying. It shows memory and currency reinforcing each other when dated.\n\nContact unambiguity is the sharpest discriminator in the audit. Version A earns four points and version B earns nineteen. Fifteen points turn on one painting decision. Covering digits completely beats crossing them visibly. Kress and van Leeuwen help explain why [8]. The black stroke frames the digits and raises their salience. The matching rectangle removes the frame and the digits together. Readers then follow the genre expectation of one phone slot [10]. No rule invention is needed at the wall. The lesson generalises beyond mechanic workshops. Crossed prices, crossed dates and crossed room numbers behave similarly. Cancellation must defeat legibility, not merely declare disagreement. Where the old information has memorial value, words can preserve it. The dated strip is that verbal preservation device. It remembers without competing.\n\nService currency remains the weakest criterion in version C. Sixteen points reflect a short service list and stated hours. A longer list could raise the score and clutter the wall. Every added service competes with the phone number for salience. The audit therefore does not reward unlimited information. It rewards current information that stays readable at a glance. Three services and one hours line respect that balance. A workshop offering many services needs a second surface. A board by the gate could carry the full list. The wall should keep the landmark and contact functions clean. Genre systems distribute tasks across related texts [4, 10]. The sign, the gate board and the invoice form one system. Auditing the wall alone must not demand that it do everything. This restraint protects the audit from becoming a wish list.\n\nCosts support the same recommendation without overstating it. The invented full repaint costs six hundred reais. The invented partial repaint with strip costs one hundred and eighty reais. The saving is four hundred and twenty reais. The strip alone costs forty-five reais when added to version B. Nineteen audit points for forty-five reais is a favourable exchange. The calculation is illustrative, not a market claim. Owners must insert their own painter prices and wall sizes. The structure of the decision, however, is portable. Spend first on silencing the dead layer. Spend second on dating the change. Spend last, if at all, on changing familiar identity features. That order reverses the usual temptation of a fresh look. A fresh look is visible to the owner immediately. A dead number is visible only to the customer who fails. The audit makes the customer failure visible before money is spent.\n\nSensitivity checks protect the ranking from scoring taste. Suppose a second auditor moves every criterion by two points. Version A could reach forty-eight points at most under that shift. Version C could fall to eighty points at least under that shift. The ranking between them cannot reverse. Version B sits between them under any uniform shift. Only a targeted disagreement could reorder B and C. That disagreement would need to deny value to dating the update. Such a denial is possible, but it must be argued openly. The anchors force the argument into the open. That is what a teaching audit should do. Students learn that scores are defended judgements, not measurements. Dini presents sign classification as a pedagogical entry into landscape research [11]. Rescoring this wall in class follows her suggestion in invented form. The wall becomes a text whose production conditions can be debated. Skill EM13LP01 is then practised on evidence, not on slogans.\n\nLimitations must be stated plainly. The versions, scores, counts and prices are invented composites. No claim is made about real mechanic workshops or real neighbourhoods. The audit assumes readers who can see the wall in daylight. Night lighting, rain, parked trucks and visual impairment are excluded. Those exclusions matter for any field application. A real audit would add lighting and obstruction criteria. It would also interview the painter and the owner. Production conditions include who ordered each layer and why. The invented scenario stipulates those conditions instead of discovering them. That stipulation is legitimate for theory building. It is not legitimate evidence about Brazilian streets. The article therefore ends with design rules, not empirical findings. The rules are ready for testing, and their arithmetic is already checkable. Landry and Bourhis began with visible signs as social evidence [1]. This audit ends by asking which visible layer deserves to act."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The hand-painted mechanic sign teaches a compact lesson. A wall can remember and mislead in the same paint. The crossed landline preserves history while stealing calls. The blue band preserves orientation while saying nothing. An audit that scores only clarity would erase the band. An audit that scores only heritage would keep the dead number. Scoring memory and currency separately avoids both errors. Version A earned thirty-eight points as a strong landmark with weak contact. Version B earned seventy-one points by silencing the dead digits. Version C earned ninety points by dating and narrating the change. The invented reader counts moved in the same direction. Acting with a stated reason rose from twenty-one to fifty-two of sixty. Those numbers are composite teaching values, openly declared. Their coherence, not their realism, is the result claimed here.\n\nThree design rules follow from the comparison. First, cancellation must defeat legibility on public surfaces. A visible crossing frames the very digits it rejects [8, 13]. Second, every material update deserves a date on the surface. The date converts a suspicious patch into a public statement. Third, landmark features should change last and reluctantly. Name, colour band and arrow carry neighbourhood orientation [1, 6, 9]. A dated strip can narrate continuity while contact details change. History then survives as words, not as a rival instruction. Genre expectations are restored with one phone slot [4, 10]. Services and hours complete the invitation without cluttering the wall. Brazilian landscape research supports reading such facades closely [11, 12]. The classroom can practise that reading with photographs and permission.\n\nThe conclusion is therefore practical and modest. Do not choose between memory and clarity on a layered sign. Silence the layer that imitates a current instruction. Date the layer that replaces it. Preserve the features by which neighbours navigate. That sequence respects production conditions and circulation context together. It also gives students a replicable audit for everyday Portuguese texts. A sign is never only the words painted on it. It is the order in which its layers ask to be read.\n\nA final word concerns the painter who holds the brush. Painters often receive only two instructions from owners. Make it fresh, or make it cheap. Neither instruction mentions the neighbour who navigates by the wall. Neither mentions the stranger who dials the larger digits. The audit translates those absent readers into a brief. Keep the name and colour band where memory expects them. Cover the dead number until no digit can be read. Paint the living number at the size of the name. Add hours where a Saturday visitor can find them. Date the change on a strip that explains itself. That brief costs little more than the patch it replaces. It also respects the craft already visible on the wall. Hand lettering carries trust that printed vinyl rarely earns. The goal is not to freeze the sign as folklore. The goal is to let each new layer speak in its turn. Older layers may remain as colour, name and story. They must not remain as instructions that no longer work. When that order is respected, the wall keeps both promises. It tells the street where it is. It tells the customer how to call."
+    }
+  ],
+  "slug": "hand-painted-mechanic-sign-repaint-layer-old-phone-landmark-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented hand-painted mechanic sign versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A crossed landline",
+          "B covered landline",
+          "C dated update strip"
+        ],
+        [
+          "Temporal marking",
+          "6",
+          "12",
+          "19"
+        ],
+        [
+          "Contact unambiguity",
+          "4",
+          "19",
+          "19"
+        ],
+        [
+          "Landmark continuity",
+          "18",
+          "18",
+          "19"
+        ],
+        [
+          "Service currency",
+          "3",
+          "11",
+          "16"
+        ],
+        [
+          "Reader action",
+          "7",
+          "11",
+          "17"
+        ],
+        [
+          "Total",
+          "38",
+          "71",
+          "90"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per mechanic sign version.",
+      "rows": [
+        [
+          "Outcome",
+          "A crossed landline",
+          "B covered landline",
+          "C dated update strip"
+        ],
+        [
+          "Act with a stated reason",
+          "21",
+          "41",
+          "52"
+        ],
+        [
+          "Hesitate",
+          "24",
+          "13",
+          "6"
+        ],
+        [
+          "Misread",
+          "15",
+          "6",
+          "2"
+        ],
+        [
+          "Total",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented composite reader counts created for this audit; no real readers were studied."
+    }
+  ],
+  "title": "Repaint Layers on a Hand-Painted Mechanic Sign: Old Phone Number, Neighbourhood Landmark and the Dated Update Strip"
+}

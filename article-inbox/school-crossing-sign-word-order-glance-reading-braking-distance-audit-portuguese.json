@@ -1,0 +1,260 @@
+{
+  "abstract": "The objective of this article is to audit how word order on a Portuguese school crossing sign shapes glance reading, driver action and braking distance before children cross. Three invented sign versions were compared. Version A stacks nouns and postpones the instruction. Version B opens with the slowing command and then names the hazard. Version C adds a numeric speed and a morning time window. The method scores each version on five criteria worth twenty points each. It also converts reading delay and approach speed into metres travelled. An invented reader exercise with sixty imagined readers per version checks whether scores match stated decisions. The results show a clear gradient. Version A scored 28 points, version B scored 56 points and version C scored 85 points. At 40 kilometres per hour, an extra 0.8 seconds of reading covers about 8.9 metres. Slowing to 30 kilometres per hour shortens the modelled stopping distance by about 10.2 metres. The conclusion is that Portuguese syntax on a sign is a safety variable, not decoration. This contribution offers a new approach for auditing school crossing wording. Put the action first, name the children second and state speed and hours explicitly.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented sign versions, scores, reader counts and distance assumptions described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the street scene, sign versions, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: action position + hazard clarity + speed explicitness + time scope + glance economy = 100 points maximum",
+    "Version A total: 4 + 9 + 2 + 1 + 12 = 28 points",
+    "Version B total: 18 + 17 + 3 + 2 + 16 = 56 points",
+    "Version C total: 18 + 18 + 19 + 17 + 13 = 85 points",
+    "Reading delay distance at 40 km/h: 11.11 x 0.8 = 8.9 metres approximately",
+    "Stopping distance at 40 km/h: 16.7 + 13.7 = 30.4 metres approximately",
+    "Stopping distance at 30 km/h: 12.5 + 7.7 = 20.2 metres approximately",
+    "Stopping distance saving: 30.4 - 20.2 = 10.2 metres approximately"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "school crossing sign",
+    "Portuguese word order",
+    "glance reading",
+    "braking distance",
+    "sign comprehension",
+    "children crossing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:04:31Z",
+  "references": [
+    {
+      "authors": "Tejero, P.; Insa, B.; Roca, J.",
+      "database": "elsevier",
+      "source": "Journal of Applied Research in Memory and Cognition",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Reading traffic signs while driving: Are linguistic word properties relevant in a complex, dynamic environment?",
+      "url": "https://doi.org/10.1016/j.jarmac.2019.02.003",
+      "year": 2019
+    },
+    {
+      "authors": "Roca, J.; Insa, B.; Tejero, P.",
+      "database": "sage journals",
+      "source": "Human Factors",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Legibility of text and pictograms in variable message signs: Can single-word messages outperform pictograms?",
+      "url": "https://doi.org/10.1177/0018720817751623",
+      "year": 2018
+    },
+    {
+      "authors": "Gregory, B.; Irwin, J. D.; Faulks, I. J.; Chekaluk, E.",
+      "database": "elsevier",
+      "source": "Accident Analysis and Prevention",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Differential effects of traffic sign stimuli upon speeding in school zones following a traffic light interruption",
+      "url": "https://doi.org/10.1016/j.aap.2015.10.020",
+      "year": 2016
+    },
+    {
+      "authors": "Lazzari, M.; Othero, G. de A.",
+      "database": "scielo",
+      "source": "DELTA: Documentação de Estudos em Linguística Teórica e Aplicada",
+      "source_site": "https://www.scielo.br/",
+      "title": "Causativização de verbos monoargumentais e a ordem SVO em português brasileiro",
+      "url": "https://doi.org/10.1590/1678-460X202642370527",
+      "year": 2026
+    },
+    {
+      "authors": "Pezatti, E. G.; Camacho, R. G.",
+      "database": "scielo",
+      "source": "DELTA: Documentação de Estudos em Linguística Teórica e Aplicada",
+      "source_site": "https://www.scielo.br/",
+      "title": "Aspectos funcionais da ordem de constituintes",
+      "url": "https://doi.org/10.1590/S0102-44501997000200002",
+      "year": 1997
+    },
+    {
+      "authors": "Martins, A. M.",
+      "database": "scielo",
+      "source": "Diacrítica",
+      "source_site": "https://scielo.pt/",
+      "title": "Ordem de palavras e polaridade: inversão nominal negativa com algum / alguno e nenhum",
+      "url": "https://scielo.pt/scielo.php?script=sci_arttext&pid=S0807-89672015000100016&lng=es&nrm=iso",
+      "year": 2015
+    },
+    {
+      "authors": "Shinar, D.; Vogelzang, M.",
+      "database": "elsevier",
+      "source": "Transportation Research Part F: Traffic Psychology and Behaviour",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Comprehension of traffic signs with symbolic versus text displays",
+      "url": "https://doi.org/10.1016/j.trf.2012.12.012",
+      "year": 2013
+    },
+    {
+      "authors": "Ben-Bassat, T.; Shinar, D.",
+      "database": "sage journals",
+      "source": "Human Factors",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Ergonomic guidelines for traffic sign design increase sign comprehension",
+      "url": "https://doi.org/10.1518/001872006776412298",
+      "year": 2006
+    },
+    {
+      "authors": "Strawderman, L.; Rahman, M. M.; Huang, Y.; Nandi, A.",
+      "database": "elsevier",
+      "source": "Accident Analysis and Prevention",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Driver behavior and accident frequency in school zones: Assessing the impact of sign saturation",
+      "url": "https://doi.org/10.1016/j.aap.2015.05.026",
+      "year": 2015
+    },
+    {
+      "authors": "Zhao, X.; Li, J.; Ma, J.; Rong, J.",
+      "database": "springer",
+      "source": "SpringerPlus",
+      "source_site": "https://link.springer.com/",
+      "title": "Evaluation of the effects of school zone signs and markings on speed reduction: a driving simulator study",
+      "url": "https://doi.org/10.1186/s40064-016-2396-x",
+      "year": 2016
+    },
+    {
+      "authors": "Hernando, A.; Lucas-Alba, A.; Lombas, A. S.; Blanch, M. T.",
+      "database": "pubmed",
+      "source": "Behavioral Sciences",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "The Impact of Design Factors on Drivers' and Non-Drivers' Comprehension of Variable Message Signs",
+      "url": "https://doi.org/10.3390/bs15091288",
+      "year": 2025
+    },
+    {
+      "authors": "Mustapha, A.; Abdul-Rani, A. M.; Saad, N.; Mustapha, M.",
+      "database": "elsevier",
+      "source": "Transportation Research Part F: Traffic Psychology and Behaviour",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Ergonomic principles of road signs comprehension: A literature review",
+      "url": "https://doi.org/10.1016/j.trf.2023.12.020",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A driver approaching a school gate rarely reads like a student at a desk. The eyes leave the road for a fraction of a second. A parked van may hide the kerb. A child may step out between two cars. In that brief glance, the sign must deliver an instruction, not a small essay. Research on reading traffic signs while driving shows that word properties still matter under movement and divided attention [1]. Legibility studies likewise show that short messages can be read farther away and with fewer glances [2]. A school crossing sign therefore succeeds or fails inside a very narrow window of attention.\n\nConsider three invented Portuguese wordings for the same crossing. Version A reads CRIANÇAS, ESCOLA, DEVAGAR, that is, children, school, slow down. Version B reads DEVAGAR, CRIANÇAS ATRAVESSANDO, slow down, children crossing. Version C reads DEVAGAR 30, CRIANÇAS ATRAVESSANDO, 7H-8H, adding a speed value and a morning window. All three versions contain true information. Only their order and completeness differ. Yet a driver who receives the command last has already spent the clearest glance on two nouns. The problem is thus syntactic before it is visual.\n\nThis ordering problem matters because school zones concentrate unpredictable movement. Children arrive in groups, stop suddenly, chase a ball or cross behind a bus. Studies of school zone signs show that reminder cues can change speeds after an interruption, while static text alone may add little [3]. That finding warns against trusting any wording merely because it is present. Wording must capture attention early and convert attention into a foot movement. A noun stack asks the driver to infer the action. An action-first sign states the action before inference begins.\n\nThe central question of this article is precise. How much does word order change the usefulness of a Portuguese school crossing sign? A secondary question follows from the first. Can that change be expressed in metres, the unit in which braking succeeds or fails? The gap addressed here sits between grammar teaching and road safety practice. Syntax lessons usually analyse sentences on paper, where rereading is free. Road signs offer no such luxury. Every extra fixation consumes distance that cannot be recovered later.\n\nThe contribution of this article is a small, transparent audit for sign wording. It joins five linguistic criteria to simple stopping-distance arithmetic. The audit treats the first word as prime roadside real estate. It asks whether the hazard is named, whether speed is numeric and whether the active hours are bounded. It also penalises wording that needs a second glance to reveal its point. This is a novel combination for a Portuguese classroom context, although each ingredient comes from established sign research [1][2].\n\nThe invented scenario is deliberately ordinary. A two-lane street passes a primary school in a Brazilian neighbourhood. The crossing sits sixty metres beyond the sign. Cars approach at forty kilometres per hour before slowing. Buses stop near the gate during the morning peak. Parents double-park for a few minutes despite the markings. Nothing in this scene is exotic, and that ordinariness is the point. If word order matters here, it matters on thousands of similar streets where children cross every school day.\n\nA sceptical reader may object that drivers already know what a school sign means. Familiarity certainly helps, and pictograms of children are widely recognised. Still, familiarity is uneven across visitors, new drivers and tired commuters. A substitute driver on an unfamiliar route cannot rely on memory. Rain, glare and a dirty windscreen further shorten the useful glance. Under those conditions, the sequence of words becomes a sequence of decisions. The sign should spend its first instant on the behaviour it wants.\n\nThe argument developed below is not that grammar replaces engineering. Raised crossings, flashing beacons, guard patrols and enforcement all matter. The claim is narrower and cheaper to test. When a text panel exists, its syntax should be audited like its letter height. Portuguese offers clear resources for that task, including imperative verbs, gerund phrases and compact time expressions. Using those resources in the right order costs no extra paint. It may, however, return several metres of braking margin to the driver.\n\nRain makes the ordering question sharper still. Wet asphalt lengthens braking while droplets scatter the sign image. A driver may catch only the top line through a cleared arc of windscreen. If that line says CRIANÇAS, the message remains a topic awaiting instruction. If it says DEVAGAR 30, the message is already an action with a target. Partial reading is not a rare failure mode on wet mornings. It is the normal condition that sign wording should anticipate from the start.\n\nOlder drivers and drivers with corrected vision face a similar partial-reading problem. Letter recognition slows, contrast sensitivity falls and glare recovery takes longer. None of that makes such drivers careless or unfit. It means the panel must deliver its command in the earliest usable fragment. Research on legibility and glance behaviour supports designing for short, efficient fixations [2]. An action-first panel respects ageing eyes better than a noun stack that reveals its verb last.\n\nDelivery motorcycles add another reader to the scene. Riders filter between lanes, watch mirrors and follow navigation prompts. Their glance at a roadside panel may be shorter than a car driver's glance. A command in the first line reaches them before attention returns to the gap ahead. A noun stack may register only as school-related decoration. Designing for the briefest plausible glance protects every road user, including the most hurried.\n\nThe street in this scenario also carries a bus stop twenty metres past the crossing. A stopped bus hides children on the far kerb from approaching drivers. That occlusion raises the value of slowing before anyone becomes visible. The sign must therefore trigger caution based on possibility, not on sight. DEVAGAR 30 does exactly that, because the command precedes visual confirmation. Waiting to see a child before slowing wastes the very margin the sign exists to create."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Portuguese is commonly described as a subject-verb-object language, although spoken usage allows several orders. Recent work on Brazilian Portuguese treats SVO as the crystallised default order [4]. A default order matters because readers predict what comes next. When a sign postpones the verb, prediction must wait. When the verb arrives first, the reader knows the demanded action immediately. Sign language is elliptical, so the subject is the driver and remains unexpressed. The imperative DEVAGAR therefore carries the whole predicate in one familiar word.\n\nFunctional accounts of constituent order add a pragmatic layer to that picture. Pezatti and Camacho argue that order patterns in spoken Brazilian Portuguese serve semantic and pragmatic functions [5]. Early constituents tend to frame the message, while later ones complete or focus it. On a sign, framing is not a neutral choice. Opening with CRIANÇAS frames a topic but withholds the instruction. Opening with DEVAGAR frames a required behaviour and lets the hazard justify it. The same words thus perform different communicative work in different positions.\n\nWord order can even flip interpretation in Portuguese nominal structures. Martins shows that placing algum after a noun can turn a weak positive item into a strong negative one [6]. A school sign does not contain that polarity pattern. The example still proves a general point for students. Position is meaning, not packaging. Moving DEVAGAR from the last line to the first line changes what the driver knows at each moment. In a moving car, the moment of knowledge is part of the meaning.\n\nTraffic sign research reaches a compatible conclusion from the driver side. Adding text to symbols improves comprehension and shortens comprehension time, especially for unfamiliar signs [7]. Text helps because it removes guesswork about the symbol. But text can reintroduce guesswork if its own order is opaque. A noun stack forces the driver to supply the missing verb. The supplied verb might be slow down, watch out, stop or merely notice the school. Each supplied verb implies a different pedal response.\n\nErgonomic guidelines for sign design stress compatibility between message structure and user expectation [8]. A driver expects a warning to answer three questions quickly. What must I do, why must I do it and where does it apply? Version A answers why before what. Version B answers what before why. Version C answers what, how much, why and when, in that sequence. That sequence mirrors the order of decisions inside the car. First the foot lifts, then the eyes search for children, then the speedometer confirms compliance.\n\nReading research explains why the first glance deserves such respect. Word frequency effects grow when stimuli mimic approach to a traffic sign [1]. Familiar words are recognised faster than rare ones under degraded viewing. DEVAGAR and CRIANÇAS are both everyday Portuguese words. Their frequency is not the bottleneck here. The bottleneck is the order in which familiar words release their information. A frequent command placed last still arrives late. Frequency cannot rescue a word that the eyes have not reached yet.\n\nLegibility evidence points in the same direction. Single-word messages on variable signs were read at greater distances than pictograms in one simulator study [2]. They also required fewer and shorter glances. A school sign cannot be reduced to one word without losing the hazard. It can, however, behave like a single-word message at first contact. DEVAGAR alone already instructs. The following line then explains and localises the instruction. Good order thus creates a useful partial message before the whole panel is read.\n\nSchool zone evidence adds a caution about static panels. Gregory and colleagues found that text alone after a traffic light interruption behaved much like no reminder sign [3]. Flashing lights combined with text performed better. That result does not make wording irrelevant. It shows that attention must be captured before wording can work. Action-first wording is one low-cost attention device among several. It should complement beacons and road markings rather than compete with them. The audit below therefore scores wording only, not the whole crossing treatment.\n\nTwo theoretical ideas can now be joined. From Portuguese syntax comes the claim that constituent position guides interpretation and focus [4][5][6]. From sign ergonomics comes the claim that comprehension speed and accuracy depend on display structure [7][8]. The junction produces a testable expectation. Signs that front-load the imperative should outperform noun stacks on decision usefulness. Adding a numeric speed and a time window should improve compliance information. The cost may be slightly lower glance economy, because more characters compete for the same fixation.\n\nEllipsis is another resource that Portuguese signs exploit constantly. The driver subject is omitted, the copula is omitted and articles disappear. What remains is a compressed clause whose order carries unusual weight. In a full sentence, redundant words help repair a misreading. In an elliptical panel, each surviving word bears more interpretive load. That compression raises the value of placing the imperative where prediction begins. It also explains why adding ESCOLA after CRIANÇAS contributes so little. The building is not the hazard; children in the roadway are.\n\nInformation structure theory would call the first line the frame for everything after it. A frame built from a command prepares the driver to search for a reason. A frame built from a noun prepares the driver to expect a description. Descriptions invite contemplation, while commands invite motor preparation. Motor preparation is exactly what a crossing approach requires. The foot should hover over the brake before children become visible. Word order can start that preparation a second earlier, and seconds convert into metres.\n\nStandardisation adds a further theoretical reason to prefer version C. Drivers learn templates across many encounters with warning panels. A repeated command, hazard and condition sequence becomes easier to parse each time. Ergonomic reviews identify standardisation among the principles linked to comprehension. Version A breaks the template by saving its command for the end. Even a fluent Portuguese reader must then work against template expectations. Fluency helps, but design should not spend fluency on avoidable surprises.\n\nGenre theory clarifies why drivers expect so much from so few words. A warning sign is a recognised genre with a stable communicative purpose. Readers approach it expecting an instruction tied to a hazard. When the opening words deliver only a topic, genre expectations are frustrated. Frustration costs processing time even when every word is understood. Version C satisfies the genre contract immediately. It commands, explains and conditions the command in a predictable rhythm.\n\nProsody offers a quieter parallel from spoken Portuguese. Speakers place emphasis through stress, pause and constituent placement. A shouted warning naturally fronts the urgent element. Parents call out the command before the explanation when a child nears traffic. Sign wording should imitate that protective instinct in print. DEVAGAR first is the written equivalent of grabbing a sleeve before lecturing. The explanation still matters, but it arrives after the body has begun to respond."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is an audit of three invented sign versions in a declared composite scenario. No real street, school, driver or child was observed. Version A stacks CRIANÇAS, ESCOLA and DEVAGAR on three lines. Version B places DEVAGAR above CRIANÇAS ATRAVESSANDO. Version C places DEVAGAR 30 above CRIANÇAS ATRAVESSANDO and adds 7H-8H below. Letter size, colour, panel dimensions and mounting height are held equal by stipulation. Only wording, order and explicitness vary across the three versions being compared.\n\nFive criteria structure the scoring protocol. Action position rewards an imperative that appears before any noun. Hazard clarity rewards naming children and their crossing movement. Speed explicitness rewards a numeric limit over a vague plea. Time scope rewards a stated window for the school peak. Glance economy rewards wording that yields a usable instruction from a partial reading. Each criterion ranges from zero to twenty points. The maximum audit total is therefore one hundred points.\n\nScoring anchors were fixed before the versions were judged. A criterion earns near twenty when a driver can act on it from one short glance. It earns near ten when the information exists but needs inference or a second look. It earns near zero when the information is absent or arrives after the decision point. These anchors follow the spirit of sign comprehension research, where correctness and response time both count [7]. They also reflect ergonomic compatibility between message order and driver expectation [8].\n\nAn invented reader exercise complements the criterion scores. Sixty imagined readers are assigned to each version. Each imagined reader either acts with a stated reason, hesitates before deciding or misreads the sign. Acting with a reason means naming both the slowing action and the children. Hesitation means understanding the topic without settling the action. Misreading means treating the panel as information about a school building only. These counts are teaching materials, not survey data, and they are declared as invented throughout.\n\nDistance arithmetic converts delay into metres. Approach speed is set at forty kilometres per hour, equal to about 11.11 metres per second. The target speed is thirty kilometres per hour, equal to about 8.33 metres per second. Reaction time is set at 1.5 seconds for both speeds. Braking deceleration is set at 4.5 metres per second squared on dry asphalt. These values are transparent assumptions for comparison, not measurements from the invented street. Changing them would change totals but preserve the ordering lesson.\n\nSign saturation research informs one exclusion in the protocol. Strawderman and colleagues show that too many similar school zone signs can erode attention and compliance [9]. The audit therefore evaluates one panel at one decision point. It does not recommend repeating the same text every twenty metres. Simulator evidence on school zone devices likewise favours selected assemblies over clutter [10]. A single well-ordered panel, supported by markings, fits that guidance better than a corridor of competing messages.\n\nSelection of references followed three inclusion criteria. Sources had to address Portuguese word order, sign comprehension or school zone behaviour. Preference went to peer-reviewed journals and recognised indexes. Recent work was included alongside classic functional syntax. Exclusion removed purely legal commentaries and sign catalogues without comprehension evidence. This selection keeps the audit grounded while leaving its arithmetic fully visible. Any teacher can repeat the scoring with different anchors and compare outcomes.\n\nA sensitivity check varied the two distance assumptions. Reaction time was tested at 1.0, 1.5 and 2.0 seconds. Deceleration was tested at 3.5, 4.5 and 5.5 metres per second squared. The slower reaction and weaker braking combination produced the longest totals. The faster combination produced the shortest totals at both speeds. In every combination, travelling at thirty beat travelling at forty by several metres. The ranking of versions never changed, because delay distance scales with approach speed.\n\nTwo independent checks guarded against arithmetic slips. First, each criterion column was summed by hand and against the table total. Second, speed conversions were recomputed from kilometres per hour to metres per second. Forty divided by 3.6 gives 11.11, and thirty divided by 3.6 gives 8.33. Reader counts were also checked to total sixty in every column. These small verifications matter because the audit claims transparency as its main virtue. A reader should be able to reproduce every number with a pocket calculator.\n\nBoundary conditions were stated before scoring began. The panel is assumed legible, unobstructed and correctly mounted. Vegetation, stickers, graffiti and faded paint fall outside the wording audit. So do illegal parking and missing road markings, however serious they are. Holding those factors equal isolates the linguistic variable under study. A real street inspection would score them separately and often urgently. The present protocol answers one question well instead of many questions loosely.\n\nAssumptions about the driver were kept deliberately average. No alcohol, phone use, fatigue or medical emergency enters the model. Those factors would worsen every total and strengthen the ordering argument. Excluding them keeps the audit conservative and fair to version A. Even a sober, attentive driver loses metres to a badly ordered panel. The problem is therefore structural, not a moral failing of individual motorists. Good wording helps good drivers, which is precisely its job."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep gradient across the three versions. Version A scored 28 points out of 100. Version B scored 56 points, exactly double the noun stack. Version C scored 85 points, the only version above a demanding threshold. The largest single gain came from moving the imperative to the first line. Action position rose from 4 points in version A to 18 points in version B. That fourteen-point jump required no new vocabulary at all.\n\nHazard clarity improved almost as much between the first two versions. CRIANÇAS alone names a group but not its movement. CRIANÇAS ATRAVESSANDO adds a gerund that places children in the roadway now. The score rose from 9 points to 17 points on that criterion. Portuguese grammar supplies this gain cheaply, through a common non-finite verb form. Students often meet the gerund as a conjugation exercise. Here it functions as a timing device that says the danger is present tense.\n\nSpeed explicitness separated version C from both rivals. DEVAGAR without a number scored only 2 points in version A and 3 points in version B. DEVAGAR 30 scored 19 points because the driver can check the speedometer against a target. Vague slowness invites private interpretation, and private interpretation varies by mood. A numeric value converts politeness into compliance information. It also lets enforcement and education speak about the same observable behaviour.\n\nTime scope showed the same pattern in miniature. Versions A and B scored 1 and 2 points because neither bounded the warning period. Version C scored 17 points for stating 7H-8H under the hazard line. A bounded window protects credibility outside school hours. Drivers who see children at the stated time learn to trust the panel. Drivers who pass at midnight are not asked to obey a peak-hour instruction forever. Trust is a safety asset that wording can either build or spend.\n\nGlance economy was the only criterion where version A avoided last place. Its three short nouns scored 12 points for brevity. Version B scored 16 points because the first line alone already instructs. Version C scored 13 points, paying a small price for extra characters. This trade-off is instructive for sign designers. More information is not automatically better under time pressure. The winning version adds information after the command, where a second glance can collect it safely.\n\nThe invented reader exercise mirrors the criterion gradient. With version A, 21 of 60 imagined readers acted with a stated reason. With version B, that count rose to 38 readers. With version C, it reached 51 readers. Hesitation fell from 26 readers to 16 and then to 7. Misreading fell from 13 readers to 6 and then to 2. Because these counts are invented, they illustrate the audit logic rather than prove real behaviour.\n\nDistance arithmetic gives the gradient a physical meaning. At 40 kilometres per hour, the car covers about 11.11 metres each second. An extra 0.8 seconds spent decoding a noun stack therefore consumes about 8.9 metres. The sign stands sixty metres before the crossing in the invented scene. Losing 8.9 metres leaves roughly fifty-one metres for reaction and braking. That loss equals almost fifteen percent of the available approach. Syntax, in other words, can spend road space before the brake pedal moves.\n\nStopping distance calculations sharpen the point. At 40 kilometres per hour, 1.5 seconds of reaction covers about 16.7 metres. Braking from that speed at 4.5 metres per second squared needs about 13.7 metres. The modelled total is therefore about 30.4 metres. At 30 kilometres per hour, reaction covers 12.5 metres and braking needs about 7.7 metres. The modelled total falls to about 20.2 metres, a saving of roughly 10.2 metres.\n\nCombining both effects shows why order and speed belong in one audit. A driver who decodes late and stays fast needs about 30.4 metres after finally reacting. A driver who reads the command early and slows to thirty needs about 20.2 metres. The difference exceeds the length of two parked cars. Recent variable message sign research confirms that element order affects comprehension for drivers [11]. Landmark order and arrow function changed performance in that experimental programme. Order effects are therefore not a classroom curiosity.\n\nErgonomic reviews of road sign comprehension support the same design discipline. Familiarity, compatibility and standardisation repeatedly emerge as comprehension principles [12]. Version C is more standard in structure because it follows a command, hazard and condition sequence. Version A is familiar in vocabulary but unusual in logic. That distinction matters for visiting drivers who know Portuguese words but not local habits. A standard sequence lets general reading skill substitute for local memory.\n\nSensitivity results confirm that the conclusion does not depend on friendly assumptions. With a two-second reaction at forty kilometres per hour, reaction alone covers about 22.2 metres. Adding braking at the weakest tested deceleration pushes the total beyond forty metres. The sixty-metre approach then leaves a thin margin for surprise. At thirty kilometres per hour, the same cautious assumptions stay near twenty-eight metres. Early slowing therefore buys resilience against exactly the drivers who need it most.\n\nWet weather strengthens rather than weakens the case for version C. Lower friction stretches the braking component while spray shortens preview distance. A numeric target helps drivers choose a speed before the crossing becomes visible. The stated morning window also matches the hours when wet children hurry and visibility is poorest. Gregory and colleagues showed that combined cues outperform static text after interruptions [3]. A beacon plus action-first wording would combine both lessons in one assembly.\n\nEquity considerations point the same way as efficiency ones. New residents, delivery riders and grandparents collecting children all read the panel cold. None of them should need local folklore to decode a noun stack. Text added to symbols especially helps unfamiliar signs, as comprehension research shows [7]. Clear order extends that help to unfamiliar streets. A city that audits wording is therefore distributing safety more fairly, not merely polishing grammar.\n\nCost comparisons make the recommendation unusually practical. Reordering lines during a scheduled panel replacement costs almost nothing. Adding a numeric speed and hours may require a slightly larger panel. That expense remains trivial beside raised crossings or signal installation. Cheap does not mean sufficient, and the audit never claims otherwise. It means wording should be corrected first, while larger engineering measures are planned. Leaving a verb last because nobody audited the draft is an unforced error.\n\nComparison with pictogram-only panels deserves a brief note. A symbol of two children communicates hazard quickly across languages. It does not, however, state a speed or an active window. Text and symbol together outperform either alone for unfamiliar messages [7]. The strongest assembly would pair the child pictogram with version C wording. Symbol captures the eye, command moves the foot and numbers settle the target. Each channel then does the work it does best.\n\nMaintenance crews can apply the audit during routine inspections. A faded panel already scheduled for replacement is the cheapest moment to reorder lines. Inspectors can photograph the existing wording and score it in minutes. Scores below sixty could trigger a wording revision alongside repainting. That threshold is a local policy choice, not a finding of this article. Still, some explicit trigger beats leaving drafts to habit and memory.\n\nSeveral limitations bound these findings honestly. The scores come from one auditor applying stated anchors to invented panels. The reader counts are imagined, not observed. Braking assumptions ignore wet asphalt, downhill grades, worn tyres and distracted drivers. Children may also cross outside the stated morning window. None of these limits reverses the central ordering result. They do mean the audit should guide wording choices, not certify a crossing as safe.\n\nClassroom use may be the most immediate application. Students can score real sign photographs with the five criteria. They can rewrite noun stacks into action-first Portuguese. They can convert seconds of delay into metres at urban speeds. Such exercises join syntax, textual genre and proportional reasoning in one object. The sign becomes a text whose readers are moving, distracted and consequential. Few grammar examples make constituent order feel so tangible.\n\nMunicipal use requires more caution and field validation. A city should test wording with local drivers before replacing panels. It should also check legal requirements for regulatory and warning signs. Flashing beacons may outperform any static wording after interruptions, as school zone evidence suggests [3]. Sign saturation must be monitored so new panels do not dilute attention [9]. The audit is a screening tool for drafts, not a substitute for traffic engineering judgement."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit Portuguese school crossing sign word order through glance reading and braking distance. The method compared three invented versions with five criteria, imagined reader counts and stopping-distance arithmetic. The results were consistent across every measure. The noun stack scored 28 points, the action-first version scored 56 points and the explicit version scored 85 points. Reading delay at urban speed consumed metres that braking later needed.\n\nThe conclusion follows directly from those results. Put DEVAGAR first, name children crossing second and state speed and hours explicitly. That sequence respects Portuguese syntax, driver attention and the physics of stopping. It also teaches students that constituent order carries consequences beyond the page. A sign is a sentence read at eleven metres per second. Its grammar should be arranged for the reader who cannot reread.\n\nThis contribution offers a new approach for Portuguese lessons and sign draft reviews alike. The audit is cheap, transparent and repeatable with different anchors. It does not replace beacons, guards, raised crossings or enforcement. It ensures that the words already on the panel earn their place. When children step off the kerb, the first word may already have slowed the car.\n\nTeachers can turn the audit into a one-lesson investigation without special equipment. Students photograph signs near the school, score them and propose rewrites. They then defend each rewrite with criterion scores and distance calculations. Portuguese syntax, textual genre and proportional reasoning meet in a single artefact. The exercise also respects students as road users who cross streets daily. Their rewrites may genuinely improve the panel outside their own gate.\n\nFuture field work should test these predictions with real drivers and real panels. Eye-tracking could measure first fixation and time to brake application. Speed tubes could record approach speeds before and after wording changes. Such evidence would replace invented reader counts with observed behaviour. Until then, the theoretical and arithmetic case is strong enough to act on drafts. Order the words for the glance, and the braking distance will follow.\n\nOne final image summarises the whole argument. A child steps off the kerb while a car approaches at forty kilometres per hour. The driver has perhaps four seconds of approach left. Every word read in the wrong order spends part of that budget. DEVAGAR 30 spends the first instant on slowing down. CRIANÇAS ATRAVESSANDO then explains why the foot is already moving. That is Portuguese syntax doing safety work, one constituent at a time.\n\nThe broader lesson reaches beyond one school gate. Portuguese public writing often stacks nouns where readers need verbs. Forms, notices and instructions all suffer from postponed actions. Auditing the first line for its verb is a habit worth teaching everywhere. On a crossing sign, that habit simply becomes measurable in metres. Grammar, attention and braking distance turn out to be one connected story.\n\nA municipality that adopts the ledger also gains a record for later disputes. When a collision happens near a school gate, investigators can check which wording stood there and when it changed. That documentary trail protects careful councils and exposes careless ones. Word order, recorded honestly, becomes part of the safety infrastructure itself.\n"
+    }
+  ],
+  "slug": "school-crossing-sign-word-order-glance-reading-braking-distance-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented Portuguese school crossing sign versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A noun stack",
+          "B action first",
+          "C action speed hours"
+        ],
+        [
+          "Action position",
+          "4",
+          "18",
+          "18"
+        ],
+        [
+          "Hazard clarity",
+          "9",
+          "17",
+          "18"
+        ],
+        [
+          "Speed explicitness",
+          "2",
+          "3",
+          "19"
+        ],
+        [
+          "Time scope",
+          "1",
+          "2",
+          "17"
+        ],
+        [
+          "Glance economy",
+          "12",
+          "16",
+          "13"
+        ],
+        [
+          "Total",
+          "28",
+          "56",
+          "85"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per school crossing sign version.",
+      "rows": [
+        [
+          "Outcome",
+          "A noun stack",
+          "B action first",
+          "C action speed hours"
+        ],
+        [
+          "Act with a stated reason",
+          "21",
+          "38",
+          "51"
+        ],
+        [
+          "Hesitate before deciding",
+          "26",
+          "16",
+          "7"
+        ],
+        [
+          "Misread as school information",
+          "13",
+          "6",
+          "2"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "Slow Down First: Word Order, Glance Reading and Braking Distance on a Portuguese School Crossing Sign"
+}

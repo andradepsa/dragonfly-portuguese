@@ -1,0 +1,269 @@
+{
+  "abstract": "The objective of this article is to audit how a cropped photograph can make an old elevator notice about a water pump repair sound current again. In the invented composite scene, a building manager posted a dated notice on 10 March, warning that water would stop on 11 March from 8 to 11 in the morning. A resident photographed the sheet, cropped away the date strip, and the image resurfaced in a residents group on 27 April, 47 days after the shutdown. The method compares three declared versions: the cropped photograph alone, the same photograph with a caption saying that water would stop tomorrow, and the full photograph with its date strip, an expiry line, and a checking instruction. Five criteria, each scored from 0 to 20, assess date anchoring, place and scope anchoring, provenance, expiry and status checking, and action proportionality. The results give 21 points to the cropped photograph, 17 points to the captioned crop, and 87 points to the full dated version. In an invented reader exercise with 60 imagined readers per version, treating the old shutdown as current fell from 38 readers to 5. The conclusion is that forwarding needs a visible date, an expiry rule, and a status check, because the word tomorrow restarts its clock at every new reading.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented notice versions, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the building, manager, residents, photograph, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: date anchoring + place and scope anchoring + provenance + expiry and status checking + action proportionality = 100 points maximum",
+    "Version A total: 3 + 8 + 5 + 1 + 4 = 21 points",
+    "Version B total: 2 + 8 + 4 + 1 + 2 = 17 points",
+    "Version C total: 19 + 17 + 16 + 18 + 17 = 87 points",
+    "Dated version gain: 87 - 21 = 66 points",
+    "Caption harm: 17 - 21 = -4 points",
+    "False current fall: 38 - 5 = 33 readers, and 33 / 60 = 0.55, or 55 percentage points",
+    "Avoided bucket fillings: (38 - 5) x 2 = 66 bucket fillings"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "discourse circulation",
+    "digital practices",
+    "reading images",
+    "language and social relations",
+    "textual genres",
+    "deictic anchoring"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:44:39Z",
+  "references": [
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "parabola editorial",
+      "source": "Parábola Editorial",
+      "source_site": "https://www.parabolaeditorial.com.br/",
+      "title": "Produção textual, análise de gêneros e compreensão",
+      "url": "https://www.parabolaeditorial.com.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Bakhtin, M. M.",
+      "database": "university of texas press",
+      "source": "University of Texas Press",
+      "source_site": "https://utpress.utexas.edu/",
+      "title": "Speech Genres and Other Late Essays",
+      "url": "https://utpress.utexas.edu/",
+      "year": 1986
+    },
+    {
+      "authors": "Levinson, S. C.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Pragmatics",
+      "url": "https://doi.org/10.1017/CBO9780511813313",
+      "year": 1983
+    },
+    {
+      "authors": "Neves, H.; Lima, F. A. P. de B.",
+      "database": "scielo",
+      "source": "Gragoatá",
+      "source_site": "https://www.scielo.br/",
+      "title": "O tempo e o espaço políticos: a integração entre argumentos marcada por advérbios dêiticos em entrevistas eleitorais",
+      "url": "https://doi.org/10.22409/gragoata.v28i62.58341.pt",
+      "year": 2023
+    },
+    {
+      "authors": "Linell, P.",
+      "database": "de gruyter",
+      "source": "Text",
+      "source_site": "https://www.degruyter.com/",
+      "title": "Discourse across boundaries: On recontextualizations and the blending of voices in professional discourse",
+      "url": "https://doi.org/10.1515/text.1.1998.18.2.143",
+      "year": 1998
+    },
+    {
+      "authors": "Blommaert, J.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Discourse: A Critical Introduction",
+      "url": "https://doi.org/10.1017/CBO9780511610295",
+      "year": 2005
+    },
+    {
+      "authors": "Agha, A.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Language and Social Relations",
+      "url": "https://doi.org/10.1017/CBO9780511618284",
+      "year": 2007
+    },
+    {
+      "authors": "Fairclough, N.",
+      "database": "polity press",
+      "source": "Polity Press",
+      "source_site": "https://www.politybooks.com/",
+      "title": "Discourse and Social Change",
+      "url": "https://www.politybooks.com/",
+      "year": 1992
+    },
+    {
+      "authors": "Iedema, R.",
+      "database": "sage journals",
+      "source": "Visual Communication",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Multimodality, resemiotization: Extending the analysis of discourse as multi-semiotic practice",
+      "url": "https://doi.org/10.1177/1470357203002001751",
+      "year": 2003
+    },
+    {
+      "authors": "Kress, G.; van Leeuwen, T.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Reading Images: The Grammar of Visual Design",
+      "url": "https://doi.org/10.4324/9780203619728",
+      "year": 2006
+    },
+    {
+      "authors": "Scollon, R.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Mediated Discourse: The Nexus of Practice",
+      "url": "https://www.routledge.com/",
+      "year": 2001
+    },
+    {
+      "authors": "Jones, R. H.; Chik, A.; Hafner, C. A.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Discourse and Digital Practices: Doing Discourse Analysis in the Digital Age",
+      "url": "https://doi.org/10.4324/9781315726465",
+      "year": 2015
+    },
+    {
+      "authors": "Tan, E. Y. Q.; Wee, R. R. E.; Saw, Y. E.; Heng, K. J. Q.; Chin, J. W. E.; Tong, E. M. W.; Liu, J. C. J.",
+      "database": "pubmed",
+      "source": "Journal of Medical Internet Research",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Tracking Private WhatsApp Discourse About COVID-19 in Singapore: Longitudinal Infodemiology Study",
+      "url": "https://doi.org/10.2196/34218",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A sheet of paper inside an elevator looks too small to cause confusion. It speaks to people who pass the same door every day. It names a repair, a short shutdown, and a morning when taps may run dry. Neighbours read it while holding shopping bags, keys, and school backpacks. The notice works because the elevator supplies half of its meaning. The building is known, the week is known, and the manager is known. A reader does not need to ask which tomorrow is meant. The wall, the date, and the daily routine answer that question quietly.\n\nTrouble begins when the sheet leaves the elevator as a photograph. A phone camera can preserve every letter and still remove the evidence that matters. One crop can cut away the posting date at the bottom edge. Another crop can remove the building name from the top line. The remaining words still look complete, official, and urgent. They announce a water pump repair and a shutdown tomorrow morning. Nothing in the cropped frame says that tomorrow belonged to March. A reader in late April receives the warning as fresh news.\n\nThis article examines that small act of circulation in Portuguese everyday writing. The catalogue scene is a building manager note in an elevator about repairing the water pump. The new audit angle is not the repair itself, nor the manager authority, nor the shutdown window alone. The angle is recurrence through forwarding, after a photograph loses its date strip. An old notice returns, sounds present, and asks households to store water again. The problem is clear, and the research question is which textual safeguards stop that false return. The contribution of this article is a new framework for auditing temporary notices after forwarding. That framework joins date anchoring, provenance, expiry, and proportionate action in one check.\n\nMarcuschi treats textual genres as forms found in daily life, shaped by communicative purposes, composition, style, and conditions of circulation [1]. That view fits an elevator notice exactly, because the genre is humble but socially organised. The notice is not merely a set of sentences about a pump. It is a timed instruction from an authorised person to a bounded group. Remove the date, widen the group, and delay the reading, and the genre changes. The words remain stable while their practical force moves.\n\nBakhtin likewise links utterance types to spheres of human activity [2]. A condominium notice belongs to the sphere of shared housing and maintenance. Its readers share pipes, tanks, corridors, lifts, and a manager. Forwarding the photograph to a chat group seems to keep that sphere intact. Yet the group also contains former residents, relatives, tenants who arrived later, and people reading weeks afterward. The audience looks similar while its temporal position has changed. That hidden change is the centre of this audit.\n\nThe invented scene is deliberately plain. A building has 12 floors and 4 flats on each floor, giving 48 flats. On 10 March, the manager tapes a notice inside the service elevator. The main text says, in Portuguese, that tomorrow, from 8 to 11, water will be switched off for the pump repair. A narrow strip at the bottom gives the posting date and the shutdown date. The repair happens on 11 March, water returns before noon, and the sheet is removed two days later.\n\nA resident had photographed the notice on 10 March to warn a flatmate. The photograph cropped the bottom strip because the resident wanted larger letters. On 27 April, another resident finds the image while searching old chats. That resident forwards it to the building group with good intentions. The interval from 11 March to 27 April is 47 days. No new repair has been scheduled, and no new shutdown is planned. Still, the word tomorrow arrives with the force of a fresh warning.\n\nThree versions are compared in this theoretical audit. Version A is the cropped photograph with no caption. Version B adds a helpful caption saying that water will stop tomorrow. Version C shows the full sheet, including the date strip, and adds an expiry line. The expiry line says that the notice was valid only on 11 March. It also tells readers not to store water without a new confirmation. These versions isolate one variable, namely how much temporal anchoring survives circulation.\n\nThe practical stakes are modest, which makes the mechanism easier to see. Nobody is asked to evacuate, pay money, or take medicine. Households may fill buckets, postpone laundry, wake earlier, or message the manager. A few may cancel a cleaner, delay a shower before work, or worry about an elderly parent. The cost is mostly time, attention, and trust in future notices. Small costs repeated across 48 flats become a real communication failure. They also teach residents to ignore the next genuine warning.\n\nA useful audit therefore needs more than a plea to check dates. It must show where the date was, how the crop removed it, and why the caption made matters worse. It must separate date anchoring from provenance, scope, expiry, and proportionate action. It must also give a repair that a manager can apply with a pen. The strongest safeguard may be one extra line inside the main frame. That line must survive ordinary photography, forwarding, and hurried reading.\n\nThe argument developed here is simple but not trivial. Temporal words such as tomorrow, today, and this morning are instructions to find a reference day. If the text does not carry that day inside the visible frame, each new reader supplies the current day. Forwarding then manufactures a new event from an old one. A dated expiry line breaks that manufacture by giving the notice a death date. Readers can honour the original warning without obeying it forever."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Deixis is the first theoretical tool needed for this case. Levinson presents deixis as the way language points to person, place, and time through the situation of utterance [3]. Words such as I, here, and tomorrow do not carry fixed references by themselves. They borrow their reference from who speaks, where, and when. An elevator notice exploits that borrowing in a controlled setting. The manager writes on 10 March, residents read near that date, and tomorrow points to 11 March. The reference is stable because production and reading are close together.\n\nPortuguese deictic adverbs have been studied as organisers of time and space in discourse [4]. That research tradition matters here because amanhã is not decorative vocabulary. It is a compact instruction that sets the day for action. The same holds for hoje, nesta manhã, and logo mais in everyday notices. Each expression asks the reader to anchor the event to a day. When the anchoring date is cropped away, the instruction still operates. It simply attaches to the wrong day with complete grammatical confidence.\n\nRecontextualization names the movement that creates the problem. Linell describes recontextualization as the transfer and transformation of discourse from one context to another [5]. A photograph transfers the notice from wall to phone, and from March to April. The transfer looks like copying, but the context has been transformed. The elevator wall, the posting date, and the removal of the sheet are gone. The chat timestamp is new, so it falsely certifies the old warning. What appears unchanged is therefore the most changed element.\n\nBlommaert warns that discourse moving across contexts can gain or lose value as conditions of uptake change [6]. The cropped notice gains urgency precisely because it loses history. On the wall in March, it was one routine maintenance message among many. In the April chat, it interrupts the day and demands immediate preparation. Its authority also changes, because a neighbour forwarding it appears to endorse it. The manager wrote the words, but the forwarder renews their force. Circulation thus redistributes authorship without changing a single letter.\n\nAgha work on enregisterment and social relations helps explain why the manager voice still sounds binding [7]. The formal wording, the institutional role, and the elevator setting mark the text as official. Readers recognise that register even inside a casual chat group. They may not know who forwarded the image, yet they hear the manager speaking. The photograph preserves signs of authority better than signs of date. That imbalance is dangerous, because authority travels while expiry stays behind. A safeguard must therefore attach date to the authoritative voice itself.\n\nFairclough treats texts as part of social practice, linked through chains of production, distribution, and consumption [8]. The elevator notice has a short intended chain, from manager to residents before a repair. Photography extends that chain beyond its intended end. Each forward is a new distribution event, and each reading is a new consumption event. The chain has no built-in stopping rule unless the text supplies one. An expiry line is such a stopping rule, written into the notice before circulation begins. It tells later distributors that the chain should already have ended.\n\nResemiotization adds the material side of the transformation. Iedema shows how meaning shifts as discourse moves across semiotic modes and material practices [9]. A taped sheet becomes a photograph, then a chat image, then perhaps a screenshot of that image. Each step can crop edges, compress letters, and separate the image from its caption. The date strip at the bottom is materially vulnerable because photographers centre the main message. Design must assume that edges will be lost. Critical information belongs inside the frame that a hurried person will keep.\n\nVisual composition also guides what readers treat as the message. Kress and van Leeuwen analyse how layout, salience, and framing organise visual meaning [10]. In the cropped photograph, the shutdown line is large and central. The missing date strip cannot compete for attention because it is absent. In the full version, the date strip is small but visible at the bottom. An expiry line placed under the headline would be more salient. Good notice design is therefore a hierarchy of survival under cropping. The date should not be the smallest and most removable element.\n\nMediated discourse theory connects the text to the action it organises. Scollon treats discourse as part of mediated action within practices and sites of engagement [11]. The elevator, the bucket, the tap, the chat group, and the manager phone form one practice network. Reading the notice leads to filling containers and changing morning routines. When the date is wrong, the whole network performs an unnecessary action. The audit must consequently judge action proportionality, not only textual clarity. A clear instruction to do the wrong thing on the wrong day is still a failure.\n\nDigital practice research shows that forwarding is a normal way of caring for others online [12]. The resident who forwards the old photograph may be trying to help neighbours. Blaming that resident misses the design lesson. People forward quickly, often from memory, and often without opening the image fully. Captions are written from a glance at the headline. A system that depends on every forwarder checking dates will fail regularly. The notice itself should carry the check in a form that survives haste.\n\nGenre theory completes the frame by asking what kind of text this is. A maintenance notice is a temporary instruction, closer to a ticket than to a poster. Tickets carry dates because their validity expires. Posters may announce a recurring event and survive longer. The elevator sheet is often designed like a poster, with a bold headline and small administrative details. That design invites recurrence. Treating the notice as a dated ticket changes the layout. Date, validity, and confirmation channel move into the main block.\n\nThese theories converge on five audit criteria. Date anchoring asks whether the reference day is visible and unambiguous. Place and scope anchoring ask which building, block, floors, and households are affected. Provenance asks who issued the notice and who is forwarding it now. Expiry and status checking ask when the instruction dies and how to confirm a new one. Action proportionality asks whether the requested preparation matches the certainty and cost. Together, the criteria follow the text from production to circulation to action."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented materials. No real building, manager, resident, photograph, chat group, or repair record was used. The scene, wordings, scores, and reader counts were constructed for teaching and analysis. Every number can be checked against the anchors and counts stated in this article. That checkability is the point of the exercise. The audit tests a communication mechanism, not the behaviour of any actual condominium. Its design follows the recontextualization problem described by Linell [5] and the deictic origin problem described by Levinson [3]. It also follows the genre view that daily texts are shaped by circulation conditions [1].\n\nThe original invented notice has a clear structure. Its headline announces a water shutdown for pump repair. Its main line says that tomorrow, from 8 to 11, water will be switched off. A second line asks residents to store water for the morning. A third line names the manager office as the contact for problems. The bottom strip, in smaller type, says that the notice was posted on 10 March. The same strip states that the shutdown date is 11 March. The strip is accurate, but it sits at the edge of the sheet.\n\nVersion A is a photograph cropped to the headline and main lines. The bottom date strip is outside the frame. The building name at the top is partly visible, but no year or month appears. The image is forwarded on 27 April without any caption. A reader sees an official warning and a new chat timestamp. The only date supplied by the interface is the forwarding date. That interface date quietly replaces the missing production date.\n\nVersion B uses the same cropped photograph with a short caption. The caption says, in Portuguese, that water will stop tomorrow and residents should store water. The caption is friendly, brief, and apparently helpful. It also repeats the deictic error in the forwarder's own voice. Now two voices point to the wrong tomorrow, the manager in the image and the neighbour in the caption. Agreement between voices raises confidence while lowering accuracy. This version tests whether adding words always improves circulation.\n\nVersion C shows the full sheet, including the date strip. It also changes the notice design in one deliberate way. Directly under the headline, a bold line gives the shutdown date as 11 March. A second bold line says that the notice expires after that date. The forwarding caption repeats the date and asks readers not to store water. It adds that a new shutdown needs a new confirmation from the manager. Version C therefore carries date, expiry, and status check inside the visible frame.\n\nEach version is scored on five criteria, with 20 points available per criterion. The maximum audit total is 100 points. A score near 0 means that a hurried reader cannot recover the needed information. A score near 10 means that the information is present but weak, small, or ambiguous. A score near 20 means that the information is visible, specific, and hard to misread. The anchors are intentionally coarse, because the audit compares designs rather than measuring residents. Coarse anchors also make disagreement easier to locate and discuss.\n\nDate anchoring receives points for a visible day, month, and relation to the shutdown. Place and scope anchoring receives points for building, block, floors, and affected households. Provenance receives points for the issuing role, the forwarder role, and a contact channel. Expiry and status checking receives points for a validity limit and a confirmation route. Action proportionality receives points when preparation cost matches certainty, timing, and need. A version can score well on scope while failing on date. That separation prevents one clear element from hiding a fatal omission.\n\nThe reader exercise is also invented and declared as such. Sixty imagined readers are assigned to each version, giving 180 imagined readings in total. Each reader is placed in one of three outcomes. The first outcome is treating the old shutdown as current and preparing water. The second outcome is asking for the date, source, or manager confirmation. The third outcome is correctly waiting or checking before acting. The counts are teaching numbers, not survey results. Their role is to make the direction and size of the design effect visible.\n\nCosts are kept in simple units that readers can verify. Each imagined reader who treats the shutdown as current fills two buckets. Bucket fillings therefore equal twice the number of such readers. A checking message is counted as one short question to the group or manager. No money cost is assigned, because buildings and households differ too much. Time and attention are the relevant currencies in this scene. The audit also counts avoided bucket fillings between versions. That count shows the practical value of a visible expiry line.\n\nSeveral limits must be stated before the results. The invented readers cannot prove how real residents would behave. The scores are judgement anchors, not measurements from a laboratory. The scene assumes that the photograph is legible and that the group trusts the forwarder. It also assumes that no resident immediately recognises the old notice. Those assumptions favour the recurrence problem so that its mechanism can be inspected. A field study would need consent, real messages, and careful privacy protection. This theoretical article makes no such empirical claim.\n\nThe comparison still has value within those limits. It shows which textual elements must survive cropping and forwarding. It separates a helpful caption from an accurate caption. It gives managers a layout rule that costs nothing. It also gives students a concrete case for analysing production and circulation conditions. The case is small enough for a classroom and rich enough for theory. A single word, tomorrow, carries the whole problem."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The audit scores show a sharp difference between cropped and dated circulation. Version A, the cropped photograph alone, scores 21 points from a possible 100. Its date anchoring is 3 points, because tomorrow appears without a reference day. Place and scope anchoring reaches 8 points, since the building is partly visible but the affected floors are not restated. Provenance scores 5 points, because the manager voice is recognisable while the forwarder role is silent. Expiry and status checking scores only 1 point, as no validity limit survives. Action proportionality scores 4 points, because households are asked to prepare for an unverified event.\n\nVersion B scores even lower, with 17 points in total. The caption drops date anchoring to 2 points by repeating tomorrow in April. Place and scope anchoring stays at 8 points, because the caption adds no building or floor information. Provenance falls to 4 points, since the neighbour voice blends with the manager voice. Expiry and status checking remains at 1 point. Action proportionality falls to 2 points, because the caption urges storage with greater confidence. The helpful caption therefore harms the notice by 4 points overall. More words do not help when they renew the wrong reference day.\n\nVersion C scores 87 points, a gain of 66 points over Version A. Date anchoring rises to 19 points because 11 March appears under the headline. Place and scope anchoring rises to 17 points through the full sheet and caption. Provenance reaches 16 points, as manager, forwarder, and confirmation channel are separated. Expiry and status checking reaches 18 points through the explicit expiry line. Action proportionality reaches 17 points because readers are told to wait for confirmation. The remaining gap reflects ordinary limits, such as small type and possible inattention.\n\nThe reader exercise follows the same pattern. With Version A, 38 of 60 imagined readers treat the old shutdown as current. Another 14 ask for a date or source, and 8 wait or check before acting. With Version B, 44 readers treat the shutdown as current. Only 10 ask a question, and 6 wait or check. The caption thus adds 6 false-current readers compared with the crop alone. Confidence rises, questioning falls, and accuracy moves in the wrong direction.\n\nWith Version C, only 5 of 60 imagined readers treat the shutdown as current. Eleven readers ask a question, perhaps because the expiry line prompts caution. Forty-four readers correctly wait or check before acting. Compared with Version A, false-current readings fall by 33 readers. That fall equals 55 percentage points within the group of 60. The design change does not merely add information. It changes the default action from preparation to verification.\n\nBucket fillings make the cost concrete. Version A produces 76 bucket fillings, from 38 readers filling two buckets each. Version B produces 88 bucket fillings, from 44 readers doing the same. Version C produces 10 bucket fillings, from the 5 remaining false-current readers. Moving from Version A to Version C avoids 66 bucket fillings. Moving from Version B to Version C avoids 78 bucket fillings. These are invented counts, but the arithmetic is transparent. A date line can save repeated household labour.\n\nThe mechanism behind the numbers deserves close attention. It matches the deictic account in which tomorrow needs a situational origin [3][4]. Tomorrow is a shifter, and shifters need an origin. In the original elevator, the origin was the posting day, 10 March. In the April chat, the origin becomes the forwarding day, 27 April. Readers then compute tomorrow as 28 April without noticing the substitution. The sentence has not changed, but its origin has been replaced. Cropping removes the evidence that would block that replacement. Forwarding supplies a new origin through the chat timestamp.\n\nThis is why the problem is not simple carelessness. Recontextualization can preserve wording while transforming the conditions of uptake [5][6]. A careful reader can read every visible word and still reach the wrong date. The visible text is coherent, official, and complete in appearance. Missing information does not announce itself as missing. The frame of the photograph looks like the frame of the notice. Readers reasonably assume that the photographer captured the whole sheet. Design must therefore make completeness visible, not merely possible. A border, a date inside the headline block, and an expiry line signal that nothing essential is outside.\n\nThe caption in Version B reveals a second mechanism, namely voice stacking. Research on forwarded messages shows that sharing can spread content far from its origin [13]. Digital practice research likewise treats forwarding as a social act, not a neutral copy [12]. The manager voice inside the image says that water will stop tomorrow. The neighbour voice outside the image repeats the same warning. Readers hear agreement between an institution and a peer. That agreement feels like confirmation, although both voices depend on one old sheet. No independent source has checked the pump schedule. The audit separates provenance for exactly this reason. Two voices are not two sources when one voice merely forwards the other.\n\nVersion C works because it separates those voices and dates. Visual framing helps when the date sits inside the salient block rather than at the edge [10]. Resemiotization explains why that material placement matters after photography [9]. The manager voice belongs to 10 March and expires on 11 March. The forwarder voice belongs to 27 April and warns against acting. The caption does not compete with the notice; it frames the notice as history. Readers can respect the original instruction without obeying it again. That distinction is central to critical reading of circulating texts. Understanding a text includes knowing when its instruction has ended.\n\nPlace and scope anchoring also matter, although date is the fatal element here. A notice forwarded beyond one building could alarm a neighbouring block. A notice for one tower could reach another tower with a different pump. In the invented scene, the building name is partly visible, so scope scores 8 points in the cropped versions. If the crop also removed the building name, scope would fall further. Managers should place building, block, and date in the same central block. Those three anchors travel together or fail together.\n\nProvenance needs similar protection. The manager role gives the notice authority, but the forwarder gives it currency. Readers should be able to see both roles without guessing. A caption such as old notice, forwarded for checking, separates the roles clearly. A silent forward hides the second role and lets the manager seem present. The manager is not present in April, even though the manager's words are. Naming the forwarder role restores that difference. It also protects the forwarder from blame when the date is clear.\n\nExpiry is the most neglected element in everyday notices. Writers often state when an event begins but not when the message stops being valid. For a shutdown, the end of validity is as important as the start. After 11 March, the correct action is to ignore the sheet unless a new notice appears. An expiry line states that rule before anyone needs it. It also helps cleaners and managers know when to remove the sheet. The same line serves the wall, the photograph, and the archive.\n\nStatus checking turns expiry into a practical route. Readers need to know how a genuine new shutdown would be announced. The caption in Version C says that a new confirmation must come from the manager. That rule prevents an old image from serving as its own confirmation. It also reduces messages asking whether the warning is real. One authoritative channel can answer once for the whole group. Without that channel, each household decides alone and many decide to prepare.\n\nAction proportionality links language to household cost. Filling two buckets is cheap for one person and wasteful for dozens. Waking earlier, cancelling help, or worrying about stored water adds further cost. The cheaper the action, the more reasonable it feels to act just in case. That feeling helps false warnings survive, because preparation seems prudent. The audit counters that feeling with aggregate counts. Sixty-six avoided bucket fillings show that just in case has a collective price. Prudence should include checking the date before storing water.\n\nThere is also a trust effect that outlasts one morning. Residents who prepared for a false shutdown may doubt the next real notice. Some will wait, some will mock the warning, and some will leave the group. The manager then needs stronger language to achieve the same preparation. Stronger language can sound alarmist and further damage trust. A dated expiry line protects future communication, not only present convenience. It shows that the manager anticipates circulation and respects reader time.\n\nFor teaching Portuguese, the case joins grammar, genre, and social circulation. Students can underline deictic words and ask what day each one needs. They can compare the wall version, the crop, and the captioned crop. They can rewrite the notice so that date and expiry survive photography. They can also write a responsible forwarding caption. The exercise is not about catching a careless neighbour. It is about designing texts for the routes they will actually travel.\n\nSeveral objections should be considered. One objection says that residents should simply ask before acting. The reader exercise already includes questioning as an outcome. In Version A, only 14 of 60 imagined readers ask, while 38 prepare. Asking also creates work for the manager and the group. A better design prevents most questions by answering the date question in advance. Another objection says that expiry lines make notices look bureaucratic. The line can be short, friendly, and plain. Clarity is not bureaucracy when it saves a building from false preparation.\n\nThe results should not be overstated. The scores and reader counts are invented, so they cannot estimate real behaviour. They show a mechanism and a design contrast, not a population effect. Real buildings differ in trust, age profile, language, and chat habits. Some groups check dates quickly, while others act on headlines. The theoretical claim is narrower and stronger. If tomorrow has no visible origin, forwarding can restart it. If date and expiry are visible, that restart is blocked. That claim follows from deixis and recontextualization, not from the invented counts alone."
+    },
+    {
+      "title": "Conclusion",
+      "text": "An elevator notice about a water pump repair can outlive its own tomorrow. The sheet on the wall belongs to a bounded place and a short validity window. The photograph in a chat group belongs to a new day and a wider audience. When the date strip is cropped away, readers supply the current day as the origin for tomorrow. The old shutdown then sounds current, even though 47 days have passed. Forwarding does not merely copy the notice. It renews the instruction unless the text carries an expiry rule.\n\nThe audit compared three invented versions under five criteria. The cropped photograph scored 21 points, and the captioned crop scored 17 points. The full dated version scored 87 points. In the invented reader exercise, treating the old shutdown as current fell from 38 readers to 5. That change avoided 66 bucket fillings in the teaching counts. The caption that repeated tomorrow made matters worse, not better. Helpful forwarding needs accurate anchoring, not only good intention.\n\nThe practical rule is brief enough for any manager or student. Put the event date in the headline block. State when the notice expires. Name the channel that would confirm a new event. Separate the original issuer from the person forwarding the image. Test the design by cropping it as a hurried resident might. If the date survives the crop, the notice can travel safely. If the date disappears, the notice is not ready to circulate.\n\nFor Portuguese teaching, the case shows why production and circulation conditions matter. Deictic words, genre expectations, visual framing, and chat forwarding work together. A text can be grammatically clear and pragmatically false after movement. Critical reading therefore asks who wrote the text, when, for whom, and until when. Those questions protect households from small repeated costs. They also protect trust in the next genuine warning.\n\nThe wider lesson concerns every temporary text that can be photographed. School notices, clinic slips, roadwork signs, market posters, and library rules all carry validity windows. Some windows are long, and some close within a single morning. Writers rarely state the closing rule because the original setting makes it obvious. Circulation removes that obviousness while preserving the instruction. A reader far from the original wall cannot see what the first readers saw. The text must therefore carry its own context in miniature. Date, place, issuer, expiry, and confirmation channel form that miniature context [1][8].\n\nThat miniature context is not extra decoration. It is the part of the genre that lets the text survive movement. Without it, authority travels faster than validity. With it, a forwarded image can be recognised as history, warning, or current instruction. The difference protects both action and trust. Residents prepare when preparation is needed. They rest when the event has passed. Managers spend less time correcting false alarms. Forwarders can help neighbours without manufacturing urgency.\n\nThe new framework proposed here can be applied beyond condominiums. An auditor can crop the image, remove the caption, and ask what day the text now claims. The auditor can then check whether provenance and expiry remain visible. Finally, the auditor can compare the cost of acting with the certainty supplied. Those three tests are quick enough for a classroom and strict enough for design. They turn a vague warning about checking dates into an inspectable practice. Tomorrow should always carry its date, because a genre lives in its conditions of circulation [1]."
+    }
+  ],
+  "slug": "elevator-pump-note-photo-cropped-date-forwarding-recurrence-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented versions of an elevator water pump notice photograph.",
+      "rows": [
+        [
+          "Criterion",
+          "A cropped photograph",
+          "B captioned crop",
+          "C full dated version"
+        ],
+        [
+          "Date anchoring",
+          "3",
+          "2",
+          "19"
+        ],
+        [
+          "Place and scope anchoring",
+          "8",
+          "8",
+          "17"
+        ],
+        [
+          "Provenance",
+          "5",
+          "4",
+          "16"
+        ],
+        [
+          "Expiry and status checking",
+          "1",
+          "1",
+          "18"
+        ],
+        [
+          "Action proportionality",
+          "4",
+          "2",
+          "17"
+        ],
+        [
+          "Total",
+          "21",
+          "17",
+          "87"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per notice photograph version.",
+      "rows": [
+        [
+          "Outcome",
+          "A cropped photograph",
+          "B captioned crop",
+          "C full dated version"
+        ],
+        [
+          "Treat old shutdown as current",
+          "38",
+          "44",
+          "5"
+        ],
+        [
+          "Ask for date or source",
+          "14",
+          "10",
+          "11"
+        ],
+        [
+          "Wait or check before acting",
+          "8",
+          "6",
+          "44"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "Tomorrow Without a Date: Discourse Circulation, Cropped Images and Forwarding in an Elevator Water Pump Notice"
+}

@@ -1,0 +1,292 @@
+{
+  "abstract": "The objective of this article is to audit verb recovery in Portuguese sports headlines when a penalty shootout score appears before the team name. A bare headline giving four to two on penalties and then one club leaves the winner, the loser and the event uncertain. The method compares four invented headline variants for one declared composite cup match. Each variant is scored on winner identification, loser recovery, shootout separation, verb recovery and consequence. Invented reader cards then record reversal, shootout confusion and other misreadings. The results show that the team first headline with an explicit verb reaches 80 of 100 audit points. The bare score first headline reaches only 18 points. Its invented misreading rate is 63.3 percent, against 13.3 percent for the explicit verb version. A longer consequence headline scores 67 points but still hides the loser. The conclusion is that score order alone does not carry the event. Portuguese sports headlines need a recoverable verb, both team names and a clear shootout label. This contribution offers a novel audit framework for headline syntax, ellipsis and reading.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented headline variants, audit scores and reader card counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the clubs, match, headline variants, scores and reader cards are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total = winner identification + loser recovery + shootout separation + verb recovery + consequence = 100 points maximum",
+    "Variant A total: 8 + 0 + 7 + 3 + 0 = 18 points",
+    "Variant B total: 16 + 3 + 12 + 14 + 12 = 57 points",
+    "Variant C total: 19 + 18 + 18 + 19 + 6 = 80 points",
+    "Variant D total: 17 + 0 + 16 + 15 + 19 = 67 points",
+    "Variant A invented error rate: 19 / 30 x 100 = 63.3 percent",
+    "Variant C invented error rate: 4 / 30 x 100 = 13.3 percent",
+    "Overall invented error rate: 41 / 120 x 100 = 34.2 percent",
+    "Variant C gain per added word: (80 - 18) / (11 - 7) = 15.5 points per word"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "Portuguese sports headline syntax",
+    "penalty shootout score order",
+    "verb ellipsis and recovery",
+    "headline grammar and reading",
+    "constituent order in Portuguese",
+    "score-first misreading audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:49:56Z",
+  "references": [
+    {
+      "authors": "Dor, D.",
+      "database": "elsevier",
+      "source": "Journal of Pragmatics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "On newspaper headlines as relevance optimizers",
+      "url": "https://doi.org/10.1016/S0378-2166(02)00134-0",
+      "year": 2003
+    },
+    {
+      "authors": "Ifantidou, E.",
+      "database": "elsevier",
+      "source": "Journal of Pragmatics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Newspaper headlines and relevance: Ad hoc concepts in ad hoc contexts",
+      "url": "https://doi.org/10.1016/j.pragma.2008.10.016",
+      "year": 2009
+    },
+    {
+      "authors": "Gligorić, K.; Lifchits, G.; West, R.; Anderson, A.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://journals.plos.org/",
+      "title": "Linguistic effects on news headline success: Evidence from thousands of online field experiments",
+      "url": "https://doi.org/10.1371/journal.pone.0281682",
+      "year": 2023
+    },
+    {
+      "authors": "Mårdh, I.",
+      "database": "lund studies in english",
+      "source": "CWK Gleerup",
+      "source_site": "https://www.lunduniversity.lu.se/",
+      "title": "Headlinese: On the grammar of English front page headlines",
+      "url": "https://www.lunduniversity.lu.se/",
+      "year": 1980
+    },
+    {
+      "authors": "Bell, A.",
+      "database": "blackwell",
+      "source": "Blackwell",
+      "source_site": "https://www.wiley.com/",
+      "title": "The language of news media",
+      "url": "https://www.wiley.com/",
+      "year": 1991
+    },
+    {
+      "authors": "van Dijk, T. A.",
+      "database": "taylor francis",
+      "source": "Lawrence Erlbaum Associates",
+      "source_site": "https://www.taylorfrancis.com/",
+      "title": "News as discourse",
+      "url": "https://www.taylorfrancis.com/",
+      "year": 1988
+    },
+    {
+      "authors": "Azevedo, M. M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Portuguese: A linguistic introduction",
+      "url": "https://www.cambridge.org/",
+      "year": 2005
+    },
+    {
+      "authors": "Perini, M. A.",
+      "database": "yale university press",
+      "source": "Yale University Press",
+      "source_site": "https://yalebooks.yale.edu/",
+      "title": "Modern Portuguese: A reference grammar",
+      "url": "https://yalebooks.yale.edu/book/9780300091557/modern-portuguese/",
+      "year": 2002
+    },
+    {
+      "authors": "Merchant, J.",
+      "database": "oxford academic",
+      "source": "The Oxford Handbook of Ellipsis, Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Ellipsis: A survey of analytical approaches",
+      "url": "https://doi.org/10.1093/oxfordhb/9780198712398.013.2",
+      "year": 2019
+    },
+    {
+      "authors": "Oliveira, A. L. A. M.; Cunha, G. X.; Siqueira, B. M.",
+      "database": "entrepalavras",
+      "source": "Entrepalavras",
+      "source_site": "https://doi.org/10.22168/2237-6321-22084",
+      "title": "An analysis of news headlines under the light of relevance theory, newsworthiness and sensationalism",
+      "url": "https://doi.org/10.22168/2237-6321-22084",
+      "year": 2021
+    },
+    {
+      "authors": "Bednarek, M.; Caple, H.",
+      "database": "bloomsbury",
+      "source": "Continuum",
+      "source_site": "https://www.bloomsbury.com/",
+      "title": "News discourse",
+      "url": "https://www.bloomsbury.com/",
+      "year": 2012
+    },
+    {
+      "authors": "Whitlam, J.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Modern Brazilian Portuguese grammar: A practical guide",
+      "url": "https://www.routledge.com/",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A sports headline can be short, accurate and still hard to use. Consider an invented cup quarterfinal between Rio Claro and Monte Alto. The match ends one to one after normal time. Rio Claro then converts four penalty kicks. Monte Alto converts two of its four kicks. The shootout therefore closes before a fifth round. A headline writer must compress that sequence into one line. One option places the shootout score first. It reads, in Portuguese, as four to two on penalties, followed by Rio Claro. A fluent supporter may decode it at once. A hurried reader may not. The problem is not the arithmetic. The problem is the missing event that links numbers, teams and consequence.\n\nWhat exactly has Rio Claro done in that bare line? Has the club won the match by four goals to two? Has it won a shootout after a draw? Has it merely been named beside a score from another fixture? The line gives no verb to settle those readings. It also withholds the losing team. Headlines are often defended as relevance optimizers for busy readers [1]. That defence assumes that compression lowers effort without hiding the point. Here compression moves effort from the writer to the reader. The reader must supply the verb, the opponent and the tournament consequence. That unpaid work is the gap examined in this article.\n\nHeadline interpretation depends on context built by the reader [2]. A supporter who watched the match already knows the missing pieces. A student seeing a screenshot in a class group may know none of them. A reader meeting the line in a search result has even less support. The same words therefore work for one audience and fail for another. This difference matters for teaching Portuguese syntax. Constituent order is not decoration around a fixed meaning. Order guides which participant is treated as given. Order also guides which number is attached to which event. When the verb disappears, those guides carry more weight. When the opponent also disappears, the guides may point in several directions.\n\nRecent field experiments show that small linguistic choices change headline success [3]. Success in that research mainly means attracting a click. The present audit asks a stricter classroom question. Can the reader state who beat whom, by what procedure and with what consequence? A headline may attract attention while failing that test. Indeed, uncertainty can invite a click precisely because the event is unclear. That commercial virtue can become an educational defect. A school reader needs the relation before the curiosity. The audit therefore separates attraction from recovery. It treats a headline as a small syntactic contract. Every omitted element must be recoverable from what remains.\n\nThe invented match is deliberately plain. Rio Claro scores in the twenty-third minute. Monte Alto equalises in the seventy-eighth minute. No further goal arrives before the final whistle. In the shootout, Rio Claro scores four times from four kicks. Monte Alto scores twice and misses twice. The fifth round is unnecessary because Monte Alto can reach only three. Rio Claro advances to a semifinal. Those facts stay constant across all four headline variants. Only wording and constituent order change. That control makes the comparison readable. It also prevents a dramatic comeback or a famous club from hiding weak syntax.\n\nThis article makes an original contribution to that comparison. It extends headline analysis from general relevance to verb recovery. It also offers a new framework that teachers can reuse. The framework asks five questions about any compressed sports line. Who won, who lost, which score belongs to which phase, what verb is implied and what happens next? Those questions turn a vague feeling of clarity into checkable parts. They also expose tradeoffs that a single preference vote would hide. A consequence phrase can help while the loser remains absent. A draw anchor can help while the winner arrives late. The sections below develop that audit and test its arithmetic.\n\nThe screenshot problem deserves separate attention. A printed sports page surrounds a headline with badges, photographs and a table. A phone screenshot often crops those supports away. A messaging application may show only the line and a small preview. A search engine may detach the line from its section label. Each move strips context while preserving the boldest words. Numbers survive cropping especially well. Verbs and opponents are easier to lose. The audit therefore imagines the headline after travel, not only at birth. That is the condition under which many students first meet sports language. It is also the condition under which a false scoreline spreads fastest.\n\nRadio offers a useful contrast with the silent headline. A commentator can stress the winning club with intonation. A pause can separate the draw from the shootout. A repeated club name can repair an unclear pronoun. Print and screen headlines have punctuation, order and word choice instead. A colon can suggest explanation without naming the relation. A comma can join pieces without saying how they connect. Those small marks are not substitutes for a verb. They merely arrange the pieces that a verb would relate. Teaching students to notice that difference turns punctuation into syntax. It also prevents a colon from being mistaken for an argument.\n\nThe classroom value extends beyond football. Students meet compressed lines in science, politics, weather and local news. Each genre omits different material for different reasons. Sports headlines make omission visible because scores look objective. Numbers create an impression that nothing interpretive remains. Yet somebody chose which score to print. Somebody chose which club to name. Somebody chose whether the event verb would appear. Those choices are linguistic before they are numerical. A student who can expose them reads other headlines more carefully. The invented shootout is therefore a training ground, not a diversion."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Headlinese is a register with its own grammar, not merely broken prose [4]. Articles, auxiliaries and copulas often disappear under space pressure. Nominal groups grow heavier because clauses are squeezed into labels. Word order then does work that verbs would normally do. A fronted number promises magnitude before identity. A fronted team name promises identity before magnitude. Neither choice is neutral. Each choice tells the reader where to attach the next piece. In a shootout headline, attachment is unusually delicate. Two scores exist, even when only one is printed. The match score and the shootout score compete for the same numerals.\n\nNews language also favours participants and events that seem most newsworthy [5]. A winning club is usually more newsworthy than the procedure. Yet a shootout procedure explains why a drawn match produced a winner. Removing that procedure can create a false match result. Four to two sounds like a lively football score. It does not sound impossible during normal play. That plausibility is the trap. A seven to six line would signal a shootout more strongly. A four to two line hides inside ordinary scoreline habits. The phrase on penalties must therefore do heavy semantic work. If the verb is absent, that phrase floats beside the numbers.\n\nHeadlines also frame the story before the story begins [6]. A score first frame presents the result as a spectacle. A team first frame presents the result as an action by an agent. A consequence frame presents the result as movement through a tournament. These frames can all be honest. They are not equally informative for a reader without prior context. Framing becomes misframing when a necessary participant is omitted. The absent loser is not a minor detail in a knockout match. Elimination is half of the event. A headline that names only the winner turns a relation into a label. Labels are easy to scan but hard to verify.\n\nPortuguese clause structure gives the writer useful resources here [7]. A finite verb can mark the winning team as subject. A prepositional phrase can attach the shootout score to that action. The opponent can appear as a direct object or in another phrase. In the explicit variant, Rio Claro is the subject. The verb meaning wins carries tense and agreement. Monte Alto is the object of that winning. The phrase meaning by four to two on penalties adds manner and score. Each constituent has a visible job. A learner can point to subject, verb, object and adjunct. That visibility is exactly what the bare variant removes.\n\nReference grammars stress that word order interacts with information structure [8]. Fronting can mark focus, contrast or scene setting. A fronted shootout score focuses the margin. It may suit a page where both clubs are already in a graphic. It may also suit a push alert after a live blog. The same fronting is weaker as a standalone screenshot. Context is part of the licence for omission. When context travels poorly, omission should shrink. This principle is central to the audit. The question is never whether a headline is short in the abstract. The question is whether its omissions remain recoverable in the channel where it will be read.\n\nEllipsis is normally licensed by a recoverable antecedent [9]. A missing verb phrase can be understood when a parallel clause supplies it. Headline omission is looser than strict syntactic ellipsis. Still, recoverability remains a useful test. In the bare variant, several verbs could be supplied. Rio Claro wins, advances, celebrates or leads are all plausible. Those verbs do not mean the same thing. Wins states the relation to an opponent. Advances states tournament movement. Celebrates states emotion after the event. Leads could even suggest an unfinished shootout. If many verbs fit, none is uniquely recovered. The headline has omission without a stable antecedent.\n\nBrazilian headline studies likewise show relevance, ambiguity and sensationalism in tension [10]. Ambiguity may attract readers who want the missing detail. It may also mislead readers who never open the story. Sports pages face that tension in an acute form. Many readers consume only the score line. They may repeat it in conversation as if it were the match score. The error then travels without the article that would correct it. A responsible audit should count that downstream risk. It should not reward a headline merely for making people curious. Curiosity bought by a false first reading is expensive.\n\nNews discourse research adds that evaluation often hides inside selection [11]. Choosing the winner alone evaluates the event as triumph. Choosing the draw first evaluates it as survival after deadlock. Choosing the semifinal evaluates it as progress. A practical grammar of Brazilian Portuguese helps name the forms involved [12]. The verb meaning wins is transitive in the explicit variant. The verb meaning advances is intransitive in the consequence variant. That grammatical difference changes what can be omitted. An intransitive advance headline can hide the loser more easily. A transitive win headline almost demands an object. Syntax therefore nudges editorial completeness. Good headline writing uses that nudge instead of fighting it.\n\nInformation structure helps explain why fronting feels powerful. Material placed early often sets the scene for what follows. Material placed late often carries the newest or heaviest point. A fronted shootout score sets a numerical scene. The club name then arrives as the point of the line. That pattern can work when the fixture is already known. It works badly when the club name must also identify the winner. One constituent is asked to do two jobs at once. It must complete the score and declare the outcome. A verb would separate those jobs. Without it, position alone must signal the outcome.\n\nNumerals behave like compact noun phrases in such lines. Four to two names a pair of quantities, not an action. The phrase on penalties modifies that pair. It does not say who converted the kicks. It does not say who missed them. It does not even guarantee that the contest has ended. A live update could show an intermediate shootout score. The same numerals could describe a completed procedure. Tense would normally separate those states. Headline omission removes tense together with the verb. Readers then borrow time from the channel. A morning paper implies completion, while a live alert may not.\n\nVerb valency is the grammatical hinge of the comparison. A transitive winning verb expects a winner and a loser. An intransitive advancing verb expects only the moving club. A verb meaning takes can promote the score into subject position. Each choice licenses a different pattern of omission. Editors may choose the intransitive form to save space. That saving has a semantic price. The eliminated opponent disappears from the clause. Grammar does not force that disappearance, but it permits it. A careful writer notices the permission and decides whether to use it. A careful reader notices the empty slot.\n\nGenre expectations can either rescue or betray the reader. Regular sports readers know that shootouts follow drawn knockout matches. They may infer the draw without being told. Occasional readers may know only that penalties occur during matches. For them, four to two on penalties could mean four penalty goals in play. That reading is unlikely for experts and plausible for beginners. Headline quality should not be judged only by expert decoding. Public language must carry newcomers across the same bridge. The audit gives beginners a place in the evaluation. Their confusion is data about wording, not a defect in character.\n\nPunctuation deserves a final theoretical note. A colon after a score can promise an explanation. A comma can stage a pause before the club name. Neither mark states who acted on whom. Readers may treat the colon as an equals sign. Four to two then seems to equal Rio Claro. That equation is memorable and false. The club is not the score, and the score is not the event. A verb breaks the false equation into a clause. It gives the score a role inside an action. Punctuation can support that clause, but it cannot replace it."
+    },
+    {
+      "title": "Approach",
+      "text": "The method uses one declared composite scenario and four invented variants. No real club, match, reader or newsroom is represented. Variant A is the bare score first line with one team name. Variant B adds a verb meaning advances after that team name. Variant C places Rio Claro first, then the verb meaning wins. It names Monte Alto and ends with the shootout score. Variant D begins with a phrase meaning after a draw. It then gives the shootout score and says it takes Rio Claro to the semifinal. The four lines contain seven, eight, eleven and twelve words. Those counts include numerals as words for audit purposes.\n\nThe selection criteria were fixed before scoring began. Each variant had to use the same invented result. Each had to fit one headline line without a subheading. Each had to avoid player names and minute by minute detail. Inclusion required a shootout score in every variant. Exclusion removed lines with quotation marks or emotional adjectives. This protocol keeps the comparison focused on syntax. It also prevents a colourful verb from winning by excitement alone. The sample is small by design. Its purpose is diagnostic, not statistical generalisation. A teacher can replace the clubs and repeat the procedure.\n\nFive criteria carry twenty points each, for one hundred points. Winner identification asks whether the winning club is unmistakable. Loser recovery asks whether the eliminated club can be named. Shootout separation asks whether four to two is kept apart from one to one. Verb recovery asks whether one event verb is clearly implied or stated. Consequence asks whether advancement is stated or safely implied. The criteria reflect the five questions introduced earlier. They also mirror headline relevance without reducing quality to clicks [1]. A perfect score would require all five answers at a glance. No variant was expected to reach perfection.\n\nScoring anchors were written in plain language before totals were calculated. A criterion receives eighteen to twenty points when the answer is explicit. It receives twelve to seventeen when the answer is strongly implied. It receives five to eleven when context must rescue the line. It receives one to four when several readings remain plausible. Zero means the needed information is absent. These anchors reduce the temptation to reward a favourite wording. They also make disagreement productive. Two teachers can dispute one anchor without discarding the whole audit. The analysis records the reason beside each score in the discussion.\n\nInvented reader cards supply a second, deliberately artificial check. Thirty cards are assigned to each variant, giving one hundred and twenty cards. Each card records one first reading by an imagined reader. Errors are classed as winner loser reversal, shootout read as match score or other. Other errors include naming the wrong next round. They also include treating the shootout as still unfinished. These cards are teaching materials, not observations of human participants. Their numbers are invented to show how an audit table can work. They must not be quoted as evidence about real supporters. The arithmetic, however, is fully checkable.\n\nThree comparisons organise the analysis. First, each variant total is compared with the bare variant. Second, added words are compared with gained audit points. Third, invented error rates are compared across variants. The first comparison shows whether wording repairs the event. The second asks whether repair is economical. The third checks whether the scoring rubric and imagined readings move together. If they diverged, the rubric would need revision. Search and review of headline research informed the criteria [2][3]. Portuguese grammar references informed the constituent labels [7][12]. The method is therefore a structured audit, not a taste contest.\n\nAnchor examples clarify how scores were assigned. An explicit winner and loser beside a finite verb earn near full marks. A named winner with an intransitive verb earns strong but incomplete marks. A named club after a colon earns only partial winner credit. An absent loser always earns zero for loser recovery. A draw phrase earns shootout credit even without the match score. A named next round earns consequence credit even without the loser. These rules were applied variant by variant. They stop a high total in one area from disguising absence elsewhere. The table therefore preserves the shape of each failure.\n\nSensitivity checks test whether equal weights drive the ranking. If consequence counted double, variant D would rise but still trail variant C. If loser recovery counted double, variant C would extend its lead. If brevity received a bonus, variant A would gain little ground. Its deficit is too large for a small length reward. Variant B would remain the economical middle option. These checks are mental arithmetic on the stated scores. They do not introduce new invented observations. Their purpose is to show which conclusions are robust. The explicit transitive headline wins under several plausible weightings.\n\nError coding rules also need explicit boundaries. A card counts as reversal when the wrong club is named as winner. It counts as shootout confusion when four to two becomes the match score. It counts as other when the next round or completion state is wrong. A card with two problems is counted once by its first stated error. That rule keeps the total equal to the number of faulty cards. It also keeps column sums equal to total errors. Readers can verify fifteen plus sixteen plus ten equals forty-one. Transparent bookkeeping matters more than the invented values themselves.\n\nWord counting follows a simple public rule. Numerals count as words because readers must process them. Club names count as two words each. Punctuation attached to a word does not create another word. Variant A therefore has seven words and variant B has eight. Variant C has eleven words and variant D has twelve. Added word gains use those counts consistently. This rule may differ from a newsroom character count. Characters matter for layout, while words matter for grammar. The audit chooses the unit that matches its syntactic question. A layout audit could repeat the exercise with characters."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the bare variant and its eighteen points. Winner identification receives eight points because Rio Claro is named. Yet the colon leaves its role uncertain. Loser recovery receives zero because Monte Alto never appears. Shootout separation receives seven points from the phrase on penalties. That phrase helps, but four to two still resembles a match score. Verb recovery receives three points because several verbs could fit. Consequence receives zero because advancement is not mentioned. The total is eight plus zero plus seven plus three plus zero. That sum is eighteen. Brevity has saved words by deleting the event itself.\n\nVariant B improves the line by adding a verb meaning advances. Winner identification rises to sixteen points. Rio Claro is now the subject of a clear movement. Loser recovery remains weak at three points. A reader knows someone was eliminated, but not who. Shootout separation rises to twelve points. Advancement after penalties implies a deciding procedure. Verb recovery rises to fourteen because the verb is explicit. Consequence receives twelve points, since the destination round is unnamed. The total is fifty-seven points. One added word gains thirty-nine points over the bare line. That is an economical repair, though still incomplete.\n\nVariant C earns eighty points and leads the audit. Rio Claro appears first as subject. The verb meaning wins states the central relation. Monte Alto appears as the beaten opponent. The final phrase attaches four to two to the shootout. Winner identification receives nineteen points. Loser recovery receives eighteen points. Shootout separation receives eighteen points. Verb recovery receives nineteen points. Consequence receives only six points. Winning a quarterfinal implies advancement, but the semifinal is not named. The total is eighty. Four added words over the bare line gain sixty-two points. That equals fifteen point five points per added word in this invented rubric.\n\nVariant D earns sixty-seven points through a different route. It begins by announcing that a draw came first. That anchor separates the shootout from normal play. The score then becomes the subject of a verb meaning takes. Rio Claro is carried to the semifinal. Winner identification receives seventeen points. Loser recovery receives zero because Monte Alto is absent. Shootout separation receives sixteen points. Verb recovery receives fifteen points. Consequence receives nineteen points. The total is sixty-seven. Five added words gain forty-nine points over the bare line. That equals nine point eight points per added word. Consequence is strong, but elimination remains invisible.\n\nThe invented reader cards move in the same direction as the rubric. Variant A produces nineteen errors from thirty cards. Nine cards reverse winner and loser or assign the score wrongly. Seven read four to two as the match score. Three make another error, such as expecting a fifth kick. Nineteen divided by thirty gives sixty-three point three percent. Variant B produces eleven errors, or thirty-six point seven percent. Variant C produces four errors, or thirteen point three percent. Variant D produces seven errors, or twenty-three point three percent. Across all variants, forty-one of one hundred and twenty cards contain an error. That overall invented rate is thirty-four point two percent.\n\nError types reveal why the explicit verb matters. Reversal errors fall from nine in variant A to one in variant C. Naming both clubs and ordering them around a transitive verb blocks reversal. Shootout confusion falls from seven to two. The final adjunct keeps the shootout score attached to the winning action. Variant D reduces shootout confusion to two as well. Its draw anchor does that work before the score arrives. Yet variant D still has four other errors. Those imagined readers ask who was eliminated or invent an opponent. A headline can solve one ambiguity while preserving another. The audit table keeps those separate failures visible.\n\nThese findings refine the relevance account of headlines [1][2]. A bare score may be relevant to a reader who already knows the fixture. It is not relevant in the same way to a reader meeting it cold. Relevance depends on recoverable context, not only on shortness. The explicit variant is longer by four words. It saves far more effort than it costs. That tradeoff matches the warning that headline choices have measurable effects [3]. It also matches Brazilian evidence on ambiguity as attraction and risk [10]. Attraction is not the same as comprehension. A classroom audit should prize comprehension first.\n\nFor teaching, the four variants form a compact syntax exercise. Students first underline every constituent they can identify. They then write the verb they supplied while reading. Disagreement among supplied verbs becomes visible evidence. Next, students name the winner, loser, match score and shootout score. Any blank answer marks an omission that context failed to repair. Finally, students rewrite the line with at most twelve words. The word limit preserves headline discipline. The five criteria prevent mere decoration. This activity uses constituent order as a practical reading tool. It also shows why Portuguese verb valency matters beyond grammar drills [8][12].\n\nSeveral limits must stay attached to the findings. The clubs, match, scores and reader cards are invented. The rubric weights five criteria equally by design. A live blog headline might reasonably weight speed more heavily. A printed front page might weight consequence more heavily. A social card with both club badges might supply the loser visually. In that channel, variant B could perform better than it does alone. The audit therefore judges standalone wording, not every layout. Its value lies in making assumptions explicit. Once assumptions are explicit, editors and teachers can argue about the right weights.\n\nVariant B deserves praise as a minimal repair. One verb transforms a label into an event. The reader learns that Rio Claro moved forward. The shootout phrase becomes easier to interpret. Yet the eliminated club remains anonymous. That anonymity matters in a knockout bracket. Supporters of Monte Alto receive no acknowledgement in the line. A neutral reader cannot update a mental bracket. The headline serves the winner and abandons the loser. Minimal repair is therefore not complete repair. It shows how much one verb can do. It also shows where verb choice limits completeness.\n\nVariant D shows the opposite imbalance. It explains the draw and names the semifinal. A reader understands the tournament path. Still, the opponent must be guessed or searched elsewhere. The score becomes an agent that takes Rio Claro forward. That metaphor is lively and grammatical. It also shifts attention from human action to numerical fate. Monte Alto vanishes behind the arithmetic. Such wording may suit a celebratory club channel. It suits a neutral news headline less well. Neutrality requires both sides of an elimination to remain visible. Consequence cannot replace the defeated participant.\n\nChanging the shootout margin would change the trap. A five to four shootout still resembles a high scoring match. A three to zero shootout could resemble a comfortable win. A seven to six shootout signals repeated kicks more clearly. A two to one shootout could be mistaken for an ordinary result. The danger is greatest when numerals sit inside familiar match ranges. Four to two sits squarely inside that range. That is why the invented example is instructive. It does not rely on an exotic scoreline. Ordinary numbers create the ambiguity. The verb and opponent must therefore supply the distinction.\n\nLayout can change the verdict without changing the words. A graphic with both badges may supply Monte Alto visually. A bracket may show the semifinal path beside the headline. A live blog may place the draw in the previous update. Under those conditions, variant B could be acceptable. The audit does not forbid such designs. It warns against assuming that supports will travel. When a headline is copied into a slide, supports often vanish. Writers should decide which version is meant to travel. The travelling version needs the verb and both clubs. The local version may lean on its page.\n\nAssessment can use the same five criteria without a match report. Students receive a headline and answer five short questions. Each answer earns credit only when the headline supports it. Guesses from prior knowledge earn no credit. That rule separates reading from remembering. Students then rewrite the line inside a word limit. A peer repeats the five questions on the rewrite. Improvement becomes visible in both score and answers. The activity assesses syntax through use rather than labelling alone. It also gives quieter students a concrete revision target.\n\nA rewrite workshop can compare student versions against variant C. Some students will add emotion before adding the opponent. Others will name the semifinal before naming the loser. The rubric orders those instincts. Relation comes before celebration. Elimination comes before destination. Score separation comes before margin. That ordering is an editorial ethic in miniature. It protects the reader who knows least. It also protects the losing club from erasure. A headline that passes all five questions may still be dull. Dullness can be revised after completeness is secured. Completeness should not be sacrificed for sparkle."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective of auditing verb recovery. Portuguese sports headlines fail when a penalty shootout score precedes the team name without a recoverable verb. The bare invented headline scored eighteen of one hundred points. It hid the loser, blurred the shootout with the match score and left consequence unstated. Its invented misreading rate reached sixty-three point three percent. Those results show that omission needs a licence from context. A screenshot, search result or classroom slide may not provide that licence. Shortness alone cannot supply the missing event.\n\nThe method compared four invented variants for one composite cup match. Winner identification, loser recovery, shootout separation, verb recovery and consequence were scored separately. The explicit team first headline reached eighty points. It named Rio Claro, used a verb meaning wins and named Monte Alto. It attached four to two to the shootout at the end. Its invented misreading rate fell to thirteen point three percent. The consequence headline scored sixty-seven points. It explained advancement but still hid the eliminated club. Each repair solved a different part of the event.\n\nThis contribution is a novel audit framework for headline syntax. It extends relevance analysis by asking what a reader can recover. It also gives teachers a repeatable classroom procedure. Students can test constituent order, ellipsis and verb valency on one line. Editors can test whether a score first line survives outside its page. The framework does not ban score first headlines. It asks what graphic, prior knowledge or subheading licenses them. When no licence exists, the verb should return. Both team names should usually return with it.\n\nA practical rule follows from the evidence presented here. Put the winning team before the verb when the headline must stand alone. Name the losing team before the shootout score. Keep the shootout label beside the numerals it explains. Add the next round only after those relations are secure. That order costs a few words and buys a complete event. In Portuguese sports headlines, recovery is the real economy. The reader should spend effort on the match, not on rebuilding its grammar [1][7].\n\nThe abstract results and the section results point the same way. Explicit verb recovery raised the audit score from eighteen to eighty. Invented misreadings fell from sixty-three point three to thirteen point three percent. The consequence version reached sixty-seven points while hiding the loser. Those numbers are invented, but their relationships are instructive. They show which constituent repairs which failure. A verb repairs the event. An opponent repairs the relation. A draw phrase repairs score separation. A next round repairs consequence. No single addition repairs everything.\n\nLimits remain part of the conclusion. Real readers, real clubs and real newsrooms were not studied. Equal criterion weights are a teaching choice, not a law. Layout, badges and prior coverage can change recoverability. A corpus of published Portuguese headlines could test frequency. Interviews could test how supporters actually decode score first lines. Such work would extend the framework rather than replace it. The present audit supplies questions that empirical work can answer. It also supplies a warning against judging headlines by length alone.\n\nThe final recommendation is modest and usable. Keep the shootout label beside its numerals. Give the winning club a finite verb. Name the club that was eliminated. Add advancement when space remains after those duties. That sequence respects Portuguese syntax and the reader at once. It also respects the losing side of a knockout event. A score first line may still serve inside a rich graphic. Standing alone, it asks too much and tells too little. Recovery, not brevity, is the measure of headline economy."
+    }
+  ],
+  "slug": "sports-headline-penalty-shootout-score-verb-recovery-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for four invented Portuguese sports headline variants about one composite shootout.",
+      "rows": [
+        [
+          "Criterion",
+          "A bare score first",
+          "B score plus advances",
+          "C team verb opponent",
+          "D draw score consequence"
+        ],
+        [
+          "Winner identification",
+          "8",
+          "16",
+          "19",
+          "17"
+        ],
+        [
+          "Loser recovery",
+          "0",
+          "3",
+          "18",
+          "0"
+        ],
+        [
+          "Shootout separation",
+          "7",
+          "12",
+          "18",
+          "16"
+        ],
+        [
+          "Verb recovery",
+          "3",
+          "14",
+          "19",
+          "15"
+        ],
+        [
+          "Consequence",
+          "0",
+          "12",
+          "6",
+          "19"
+        ],
+        [
+          "Total",
+          "18",
+          "57",
+          "80",
+          "67"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in the Approach section; no real match or newsroom was studied."
+    },
+    {
+      "caption": "Invented reader card misreadings by headline variant and error type.",
+      "rows": [
+        [
+          "Variant",
+          "Cards",
+          "Reversal",
+          "Shootout as match score",
+          "Other",
+          "Total errors",
+          "Error rate"
+        ],
+        [
+          "A bare score first",
+          "30",
+          "9",
+          "7",
+          "3",
+          "19",
+          "63.3%"
+        ],
+        [
+          "B score plus advances",
+          "30",
+          "4",
+          "5",
+          "2",
+          "11",
+          "36.7%"
+        ],
+        [
+          "C team verb opponent",
+          "30",
+          "1",
+          "2",
+          "1",
+          "4",
+          "13.3%"
+        ],
+        [
+          "D draw score consequence",
+          "30",
+          "1",
+          "2",
+          "4",
+          "7",
+          "23.3%"
+        ],
+        [
+          "All variants",
+          "120",
+          "15",
+          "16",
+          "10",
+          "41",
+          "34.2%"
+        ]
+      ],
+      "source": "Invented reader cards created for this audit exercise; they are not observations of human participants."
+    }
+  ],
+  "title": "Four to Two on Penalties, Then the Team Name: Verb Recovery in Portuguese Sports Headlines"
+}

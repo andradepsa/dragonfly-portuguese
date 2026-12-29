@@ -1,0 +1,253 @@
+{
+  "abstract": "The objective of this article is to audit cooking-method verbs in invented dish names on a popular restaurant menu. The central problem is a name that promises grilling while the plate arrives pan-fried. The method compares three invented wordings for one declared composite plate. Version A uses only a poetic invented name. Version B adds a false charcoal-grilled claim. Version C keeps a modest image beside an accurate pan-fried description. Five criteria score method truth, ingredient visibility, side clarity, poetic appeal and correction ease. Sixty invented reader responses accompany each wording in the teaching scenario. The results show totals of 39, 46 and 84 points from 100. Correct method identification rises from 9 and 11 readers to 52 readers. Questions before ordering fall from 41 readers to only 7 readers. The conclusion is that expressive naming works best after factual anchoring. A new approach separates the poetic label from the verifiable cooking claim. This contribution protects appetite, choice and trust without flattening menu language.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented menu wordings, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the restaurant, plate, menu wordings, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: method truth + ingredient visibility + side clarity + poetic appeal + correction ease = 100 points maximum",
+    "Version A total: 8 + 4 + 3 + 18 + 6 = 39 points",
+    "Version B total: 2 + 16 + 8 + 15 + 5 = 46 points",
+    "Version C total: 19 + 18 + 17 + 12 + 18 = 84 points",
+    "Serving weight: 150 + 180 + 120 + 60 = 510 grams",
+    "Questions under Version A: 41 / 60 = 0.683, about 68.3 percent",
+    "Correct method under Version C: 52 / 60 = 0.867, about 86.7 percent"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "invented dish names",
+    "cooking-method verbs",
+    "menu language",
+    "plate evidence",
+    "expressive naming",
+    "popular restaurant"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:39:19Z",
+  "references": [
+    {
+      "authors": "Markantonatou, S.; Toraki, K.; Stamou, V.; Pavlidis, G.",
+      "database": "",
+      "source": "Open Linguistics",
+      "source_site": "https://www.degruyter.com/",
+      "title": "The semantic and syntactic ingredients of Greek dish names: Are compounds a main choice?",
+      "url": "https://doi.org/10.1515/opli-2021-0009",
+      "year": 2021
+    },
+    {
+      "authors": "Wansink, B.; van Ittersum, K.; Painter, J. E.",
+      "database": "sciencedirect",
+      "source": "Food Quality and Preference",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "How descriptive food names bias sensory perceptions in restaurants",
+      "url": "https://doi.org/10.1016/j.foodqual.2004.06.005",
+      "year": 2005
+    },
+    {
+      "authors": "Turnwald, B. P.; Boles, D. Z.; Crum, A. J.",
+      "database": "jama",
+      "source": "JAMA Internal Medicine",
+      "source_site": "https://jamanetwork.com/",
+      "title": "Association between indulgent descriptions and vegetable consumption: Twisted carrots and dynamite beets",
+      "url": "https://doi.org/10.1001/jamainternmed.2017.1637",
+      "year": 2017
+    },
+    {
+      "authors": "Yu, Z.; Kang, Y.; Liu, P.; Ou, H.; Zhang, W.; He, X.",
+      "database": "pubmed",
+      "source": "Foods",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "The influence of food names with different levels of concreteness on evaluations of food deliciousness and healthiness",
+      "url": "https://doi.org/10.3390/foods13162559",
+      "year": 2024
+    },
+    {
+      "authors": "Kantysheva, N. G.; Solovyova, I. V.",
+      "database": "",
+      "source": "Tyumen State University Herald. Humanities Research. Humanitates",
+      "source_site": "https://vestnik.utmn.ru/",
+      "title": "Structural and semantic characteristics of the names and descriptions of dishes in German restaurant discourse",
+      "url": "https://doi.org/10.21684/2411-197X-2021-7-2-96-119",
+      "year": 2021
+    },
+    {
+      "authors": "Murta, I. B. D.",
+      "database": "scielo",
+      "source": "Revista de Administração Mackenzie",
+      "source_site": "https://www.scielo.br/",
+      "title": "Práticas discursivas na construção de uma gastronomia polifônica",
+      "url": "https://www.scielo.br/j/ram/a/PkRSzTq95jrqCnnwL3H6tBb/?format=pdf",
+      "year": 2010
+    },
+    {
+      "authors": "Grice, H. P.",
+      "database": "",
+      "source": "Syntax and Semantics 3: Speech Acts, Academic Press",
+      "source_site": "https://www.sfu.ca/",
+      "title": "Logic and conversation",
+      "url": "https://www.sfu.ca/~jeffpell/Cogs300/GriceLogicConvers75.pdf",
+      "year": 1975
+    },
+    {
+      "authors": "Koch, I. G. V.; Travaglia, L. C.",
+      "database": "",
+      "source": "Editora Contexto",
+      "source_site": "https://www.santoandre.sp.gov.br/",
+      "title": "A coerência textual",
+      "url": "https://www.santoandre.sp.gov.br/pesquisa/con_detalhe.asp?ID=129826&vHistoryNovo=sim",
+      "year": 2001
+    },
+    {
+      "authors": "Choi, S.; Liu, S. Q.; Mattila, A. S.",
+      "database": "sage journals",
+      "source": "Cornell Hospitality Quarterly",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Consumer response to authentic-language versus English-language menu labeling in ethnic dining",
+      "url": "https://doi.org/10.1177/1938965517730314",
+      "year": 2018
+    },
+    {
+      "authors": "Azzahra, Y.; Kholifah, A. N.; Pascarina, H.",
+      "database": "",
+      "source": "PAROLE: Journal of Linguistics and Education",
+      "source_site": "https://ejournal.undip.ac.id/",
+      "title": "Investigating food names translation of restaurant and café menus",
+      "url": "https://doi.org/10.14710/parole.v14i1.52-65",
+      "year": 2024
+    },
+    {
+      "authors": "Valdés-Alarcón, M. E.",
+      "database": "wiley",
+      "source": "Journal of Sensory Studies",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "What's in a name? Experimental evidence that ancestral menu labels increase expectations, liking, perceived authenticity, and willingness to pay",
+      "url": "https://doi.org/10.1111/joss.70174",
+      "year": 2026
+    },
+    {
+      "authors": "Brasil, Ministério da Educação",
+      "database": "",
+      "source": "Ministério da Educação",
+      "source_site": "https://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular: Ensino Médio",
+      "url": "http://basenacionalcomum.mec.gov.br/images/historico/BNCC_EnsinoMedio_embaixa_site_110518.pdf",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A menu can sound delicious and still mislead the hand that orders. A diner reads a bright invented name at a neighbourhood counter. The name promises charcoal, smoke and a grill mark. Minutes later, the plate carries chicken from a shallow pan. The food may be hot, seasoned and generously served. Yet the first bite begins with a small breach of expectation. That breach is linguistic before it is culinary. One verb phrase has described a cooking method that never happened. The problem examined here is therefore precise and practical. When does an expressive dish name stop decorating a plate? When does it start testifying falsely about preparation? A research question follows from that boundary. Which wording keeps appetite alive while telling the method truth?\n\nInvented names for simple dishes are normal in popular restaurants. A rice plate may borrow a sunset, a grandmother or a street corner. Such borrowing gives memory and humour to an ordinary lunch. It can also help a small kitchen stand apart from rivals. Trouble begins when metaphor quietly absorbs factual duties. Sunset can suggest colour, warmth or late afternoon comfort. Charcoal-grilled cannot remain only a mood or a colour. It names equipment, heat source, surface contact and expected texture. Readers reasonably treat that phrase as evidence about the kitchen. Dish-name research shows that preparation often occupies the head of a name. Greek menu analysis found main ingredient and way of preparation as central concepts [1]. That finding matters far beyond one language or coastline. A method word is rarely ornamental filler on a menu.\n\nDescriptive names also shape what diners expect before tasting. Evocative labels have raised appeal ratings in cafeteria research [2]. The same literature warns that expectation can colour later judgement. A false method claim therefore does more than decorate a list. It recruits imagination against the evidence of the plate. If the chicken lacks smoke, the diner may judge seasoning unfairly. If the surface is soft, the missing crust becomes a complaint. The kitchen then defends flavour when the real fault was wording. A cheap correction on paper could prevent that whole dispute. Renaming costs less than remaking plates or losing regular customers. It also respects diners who avoid fried food for personal reasons. Their choice depends on method words being dependable signals.\n\nThis article studies one invented plate in a declared composite scenario. The plate contains pan-fried chicken, rice, beans and a small salad. No real restaurant, cook, customer or sales record is described. Three menu wordings present exactly the same invented food. Version A says only Sunset Treasure, with no ingredient named. Version B says Charcoal-Grilled Chicken Sunset, although no grill is used. Version C says Pan-Fried Chicken Sunset with Rice, Beans and Salad. The contrast isolates language rather than recipe, price or portion. Each version keeps the same invented price and serving size. That control makes the audit easy to inspect and repeat. It also prevents a tastier recipe from hiding a weaker name.\n\nThe objective is not to ban poetry from popular menus. Plain lists can be accurate and still forgettable at noon. A neighbourhood restaurant sells rhythm, welcome and recognition as well. Names carry jokes that regulars repeat to friends and family. Removing every image would impoverish that social texture. The aim is narrower and more useful for menu writers. Keep the image, but assign facts to words that can bear them. Let sunset evoke colour after chicken and pan-frying are clear. Let treasure signal affection after rice and beans are visible. Expressive force then supports choice instead of replacing information. This ordering principle is the new approach proposed here.\n\nA five-criterion audit gives that principle a checkable form. Method truth asks whether preparation words match the plate. Ingredient visibility asks whether the main food is named. Side clarity asks whether accompaniments appear before ordering. Poetic appeal asks whether the name remains inviting and memorable. Correction ease asks how simply staff can repair a misunderstanding. Each criterion receives a score from zero to twenty points. The maximum total is therefore one hundred points. Sixty invented reader responses accompany each wording for illustration. Those counts are teaching materials, not field evidence about consumers. Their role is to expose arithmetic and decision consequences clearly. Every percentage can be recomputed from the stated denominator.\n\nThe contribution is a plate-evidence test for cooking-method verbs. A name passes when a diner can predict preparation from wording. It fails when the plate must contradict the menu. This test extends descriptive-name research toward accountability. Earlier work often asks whether labels increase selection or liking. The present audit asks whether labels deserve the trust they create. That shift matters in a popular restaurant with repeat trade. A first visit may be won by a smoky promise. A second visit depends on whether the promise survived lunch. Trust is thus part of flavour, even before seasoning is judged. The following sections build, apply and limit this test.\n\nA small wording fault can also travel beyond the table. A disappointed diner repeats the story at work the next day. The story rarely mentions that the beans were well seasoned. It mentions that grilled chicken arrived from a pan. That retelling turns one verb into the restaurant's reputation. Regulars may laugh because they already know the code. Newcomers hear a warning about trusting the board. The cost is therefore social as well as individual. Honest naming protects the stories customers tell afterwards. It gives them a dish they can describe accurately. Recommendation then becomes a favour, not a riddle. A popular kitchen depends on exactly that kind of talk."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Menu language sits between naming, advertising and instruction. A dish name identifies an item for ordering and payment. It also promises ingredients, method, portion and sometimes origin. At the same time, it invites appetite through image and rhythm. These jobs can cooperate, but they are not interchangeable. A metaphor may succeed while a factual claim fails. A factual list may succeed while appetite remains unmoved. The audit therefore separates expressive appeal from plate evidence. That separation prevents one strong job from excusing another. It also explains why a beautiful false name scores poorly. Beauty is counted, yet it cannot cancel a false method.\n\nIndulgent description can change selection without changing preparation. Vegetable labels with richer wording increased choosing in a dining hall [3]. That result shows the practical force of menu adjectives. It does not license any adjective a kitchen prefers. The vegetables remained the same while labels varied. Readers responded to language as a cue about experience. A cooking-method verb is an even stronger cue. Grilled implies dry heat, surface browning and possible smoke. Pan-fried implies contact with a pan and some fat. Boiled implies liquid, softness and a different aroma. Each verb narrows the expected plate in a testable way.\n\nConcreteness helps a name be recognised as food. Recent experiments link concrete food names with clearer mental imagery [4]. Sunset Treasure is vivid, but its food reference is weak. Chicken Sunset is less mysterious because chicken anchors the image. Pan-Fried Chicken Sunset adds method to that anchor. The sequence shows a ladder from image to evidence. Each rung removes a question a diner must ask. Concrete wording also supports memory after the meal. A customer can recommend pan-fried chicken with rice accurately. Recommending a treasure requires a second explanation at the table. That extra explanation is a hidden cost of opacity.\n\nRestaurant discourse often joins specialised terms with advertising language. German menu research describes names and descriptions performing both functions [5]. Descriptions can clarify preparation, ingredients, quality and taste intensity. The distinction between name and description is useful here. A short name need not carry every detail alone. A subtitle, line below or server script can carry facts. What matters is the wording visible before the order. If correction arrives only after payment, it arrives late. If the plate itself corrects the menu, trust has already slipped. The audit therefore judges the complete pre-order wording. It does not punish a poetic title with an honest subtitle.\n\nBrazilian gastronomic discourse offers a related warning about pompous names. Restaurant naming can become enigmatic as prestige rises [6]. Diners may then need a waiter to decode the plate. In a popular restaurant, that decoding burden has a social edge. Some customers ask freely and enjoy the conversation. Others stay silent to avoid seeming ignorant before companions. A clear method verb reduces that unequal burden. It lets a first-time visitor order with the same confidence as regulars. Clarity is therefore not merely a stylistic preference. It distributes access to information across the whole room. Poetic naming should not become a password for insiders.\n\nPragmatics explains why false method wording feels like a breach. Cooperative communication expects contributions to be truthful and evidenced [7]. A menu is not a casual conversation between equals. The kitchen knows the method, while the diner cannot see it. That asymmetry raises the duty of accuracy. The diner reasonably assumes that grilled was chosen deliberately. If the word were only decoration, another word could decorate. Choosing a preparation term invites a preparation inference. Denying that inference later sounds evasive to the customer. The audit treats that inference as part of meaning. It scores the wording by the expectation it legitimately creates.\n\nTextual coherence adds a second lens beyond single words. Coherence depends on linguistic cues, world knowledge and situation [8]. A menu line must cohere with the plate that follows. It must also cohere with price, setting and serving style. Sunset coheres with golden chicken skin and warm rice. Charcoal coheres with smoke, marks and a grill nearby. When those supports are absent, coherence breaks at serving. The diner must rebuild the dish concept under time pressure. That rebuilding can turn pleasure into suspicion. Version C avoids the break by aligning cues in advance. Its image follows the facts instead of fighting them.\n\nLanguage choice on menus also affects comfort and closure. Authentic-language labels can please some diners and unsettle others [9]. The lesson is not that familiar words always win. Rather, readers differ in tolerance for unresolved meaning. A popular lunch menu serves hurried workers and cautious elders. It also serves children, newcomers and people with dietary limits. Method clarity protects those with least time to interrogate staff. Expressive naming can remain for those who enjoy decoding. The order of information mediates between both groups. Facts first, image second, is a courteous sequence. It gives every reader a floor of certainty.\n\nTranslation research on menus shows description doing practical work. Descriptive translation often explains how dishes are served [10]. That finding supports subtitles when a title is opaque. A poetic name can travel across languages only with help. Method and ingredient words travel more reliably than jokes. Pan-fried chicken remains intelligible in a translated list. Sunset Treasure may become beautiful nonsense elsewhere. Popular restaurants increasingly serve mixed neighbourhoods and delivery applications. Their menus appear on walls, phones and printed flyers. Each surface shortens the chance for oral explanation. Written clarity must therefore do more work than before.\n\nRecent naming experiments still warn against unsupported expectation. Ancestral labels raised expectations and perceived authenticity for identical food [11]. The authors advise naming that stays credible and consistent. That advice aligns closely with the plate-evidence test. A name may raise hope, but the plate must redeem it. If redemption fails, higher expectation deepens disappointment. Version B creates exactly that risky gap. Version C raises a smaller, redeemable expectation. Its sunset image promises warmth, not smoke. Warmth can be delivered by colour, temperature and seasoning. The promise and the plate can meet without strain.\n\nCurricular language study also values expressive choice critically. National guidance asks learners to analyse effects of word selection [12]. A menu audit is a concrete exercise in that analysis. Students can underline verbs, images and ingredient nouns. They can ask which words could be checked on arrival. They can rewrite a name without deleting its charm. That classroom use is secondary to the restaurant argument. Still, it shows why the distinction matters beyond marketing. Everyday texts teach readers what words are allowed to promise. A false grilled claim trains cynicism about all labels. An honest vivid name trains attention and trust together.\n\nAdjectives and verbs do different work in this setting. Golden, crisp and seasoned describe perceived qualities of food. Their truth can vary with taste, light and temperature. Grilled, boiled and pan-fried describe processes in the kitchen. Process claims are easier to verify before serving. A cook knows whether a grill was lit. A server can check whether a pan was used. That verifiability makes method verbs ideal audit targets. They leave less room for subjective disagreement. They also connect language directly to equipment and routine. A menu writer should treat them as operational statements. Decoration belongs mainly to adjectives and images."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented materials. No real menu, restaurant, diner, cook or receipt was used. The plate, wordings, scores and reader counts were constructed for teaching. This declaration limits every claim that follows. Results illustrate the audit logic under stated assumptions. They do not estimate behaviour in any actual neighbourhood. A field study would need consent, sampling and observed orders. It would also need controls for hunger, price and weather. The present design instead isolates wording with unusual clarity. That clarity is useful before any costly fieldwork begins. It shows which variables a later study should measure.\n\nStep one fixes the plate before any name is judged. The invented serving contains 150 grams of chicken. It also contains 180 grams of rice. Beans contribute another 120 grams to the plate. Salad contributes the final 60 grams. The total serving weight is therefore 510 grams. The chicken is pan-fried in a shallow pan. No charcoal, grill grate or smoke is involved. The skin is golden, and the surface is moist. Rice and beans arrive beside the chicken. Salad arrives in a small separate mound. These facts form the evidence against which wording is checked.\n\nStep two writes three wordings for that identical plate. Version A is Sunset Treasure, standing alone. Version B is Charcoal-Grilled Chicken Sunset. Version C is Pan-Fried Chicken Sunset with Rice, Beans and Salad. Price, portion and serving time remain unchanged across versions. Only the pre-order language changes in the scenario. That restriction prevents recipe quality from confounding the audit. Menu descriptions are known to clarify preparation and ingredients [5]. Descriptive wording can also explain how a dish is served [10]. It also mirrors a realistic menu revision decision. A kitchen can change words faster than equipment or supply. The question is which revision deserves ink and board space. Each wording is short enough for a wall menu.\n\nStep three applies five criteria with explicit anchors. Method truth awards twenty points for an exact preparation match. It awards near zero for a contradictory method claim. Ingredient visibility rewards naming the main protein clearly. Side clarity rewards naming rice, beans and salad. Poetic appeal rewards image, rhythm and memorability. Correction ease rewards wording staff can explain without apology. Each criterion is capped at twenty points. Five criteria therefore produce a maximum of one hundred. Anchors were fixed before totals were calculated. That order prevents the preferred version from moving goalposts. Scores remain judgement calls, but their reasons are visible.\n\nStep four adds sixty invented reader responses per wording. Each imagined reader sees only one menu version. Each reader answers three simple questions in the scenario. Would you need to ask what the dish is? Can you identify the cooking method correctly? Would you order without further explanation? Counts are invented to make consequences countable. They are not survey data and carry no sampling claim. Denominators stay at sixty for every version. Percentages are therefore simple divisions by sixty. Differences can be checked with mental arithmetic. This transparency matters more than false statistical sophistication.\n\nSelection criteria for references favoured menu language and expectation. Sources cover dish-name structure, descriptive labels and concreteness. They also cover restaurant discourse, pragmatics and textual coherence. Recent work was included beside older foundational studies. That mix prevents a single experiment from carrying the argument. Inclusion required a clear link to naming or interpretation. Exclusion removed general nutrition advice without language analysis. No source was treated as proof about the invented plate. Literature supplies mechanisms, while the scenario supplies arithmetic. Keeping those roles separate protects the audit from overclaiming. It also shows where empirical work could later enter.\n\nAnalysis compares totals, criterion patterns and reader counts. A total alone could hide a fatal method failure. Criterion patterns reveal whether poetry compensates for falsehood. Reader counts translate wording into questions and confidence. The audit asks three linked questions of each version. Does the name tell the truth about preparation? Does it help a stranger order without embarrassment? Does it remain attractive enough to remember? A version must satisfy all three to lead. That rule blocks a purely factual but lifeless winner. It also blocks a charming but deceptive winner. Balance is built into the decision rule itself.\n\nSeveral safeguards limit invented-data abuse in the presentation. Every invented count is labelled as invented or composite. No percentage is reported without its underlying count. No score is presented as a measured consumer rating. Equations repeat the arithmetic in checkable form. Tables keep criteria separate before showing totals. Limitations are stated before recommendations are offered. These safeguards follow the logic of honest menu wording. The article should not commit the fault it criticises. Its own labels must match its own evidence. That reflexive standard is part of the method.\n\nA worked example shows how anchors were applied in practice. Sunset Treasure receives eight points for method truth. It makes no false claim, so it avoids the lowest band. It also gives no true claim, so it cannot score highly. Charcoal-Grilled receives two points for method truth. The phrase is specific, confident and directly contradicted. Pan-Fried receives nineteen points for method truth. One point is withheld for possible variation in pan technique. That small reserve acknowledges that frying covers several routines. Shallow frying and deep frying are not identical experiences. The wording could specify shallow pan-fried if space allowed. Precision can always be improved by one honest qualifier.\n\nReader questions were also separated by type in the scenario. Identity questions ask what the dish actually is. Method questions ask how the chicken was cooked. Preference questions ask about spice, salt or portion. Only the first two types count against wording clarity. Preference questions remain legitimate under every version. That distinction prevents clear menus from being punished unfairly. A diner may still ask whether beans contain pork. Such a question reflects personal need, not menu failure. The audit counts confusion created by the name itself. It does not demand that menus answer every possible concern. Allergens, however, deserve separate explicit treatment in real settings.\n\nA short pilot reading checked the wording for accidental ambiguity. Sunset was read as colour, time and warmth by turns. Treasure was read as value, affection and hidden filling. Chicken removed most doubt about the main ingredient. Pan-fried removed most doubt about surface and fat. Charcoal-grilled created the strongest single expectation of all. That strength is precisely why its falsehood matters most. Weak images mislead softly, while strong claims mislead firmly. The audit weights that difference through method truth. It also weights the repair burden placed on staff. A firm false claim requires a firm public correction. A soft image requires only a helpful explanation."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear staircase across the three wordings. Version A totals 39 points from a possible 100. Version B totals 46 points on the same scale. Version C totals 84 points, far above both rivals. The gain from A to C is 45 points. The gain from B to C is 38 points. Even the smaller gain from A to B is only 7 points. That pattern is the first finding of the audit. Adding a false method verb helps less than expected. Adding a true method verb transforms the whole wording. Evidence, not extra syllables, drives the improvement.\n\nCriterion patterns explain why the staircase is so steep. Version A earns 18 points for poetic appeal. Its image is warm, brief and easy to repeat. Yet it earns only 4 points for ingredient visibility. It earns only 3 points for side clarity. Method truth reaches just 8 points by silence. Silence avoids a direct lie about grilling. Still, silence gives the diner no preparation guidance. Correction ease remains low at 6 points. Staff must explain almost everything from the beginning. The name is a poster, not yet a menu entry.\n\nVersion B looks more informative at first glance. Chicken becomes visible, raising ingredient visibility to 16 points. Side clarity rises modestly to 8 points. Poetic appeal stays strong at 15 points. Those gains explain its total of 46 points. Method truth, however, falls to 2 points. Charcoal-grilled directly contradicts the pan-fried plate. Correction ease also falls to 5 points. Staff must now retract a promise, not merely add detail. Retraction is harder than explanation at a busy counter. The version trades trust for apparent specificity.\n\nVersion C keeps the image while repairing the evidence. Method truth rises to 19 points for pan-fried accuracy. Ingredient visibility reaches 18 points through chicken. Side clarity reaches 17 points through the listed accompaniments. Poetic appeal remains respectable at 12 points. Sunset still colours the name without governing it. Correction ease reaches 18 points for staff. A server can point to words already on the menu. No apology or secret translation is required. The total of 84 points reflects balanced performance. No single criterion carries the whole result.\n\nReader counts show the same pattern in behavioural language. With Version A, 41 of 60 readers need to ask. That share equals 68.3 percent of the invented group. Only 9 readers identify the method correctly. That share equals 15.0 percent of the group. Only 12 readers would order without explanation. That share equals 20.0 percent of the group. The poetic name creates curiosity without confidence. Curiosity may help a leisurely dinner menu. At a lunch counter, it creates a queue of questions. Each question costs staff time and diner patience.\n\nVersion B reduces questions but not misunderstanding. Only 18 of 60 readers need to ask. That share equals 30.0 percent of the group. Yet only 11 readers identify the method correctly. That share equals 18.3 percent of the group. Meanwhile, 29 readers would order without explanation. That share equals 48.3 percent of the group. Confidence rises faster than correctness here. That gap is the most dangerous result in the audit. Diners feel informed while carrying a false expectation. The plate must then disappoint people who trusted the menu.\n\nVersion C aligns confidence with correctness much more closely. Only 7 of 60 readers need to ask. That share equals 11.7 percent of the group. A total of 52 readers identify the method correctly. That share equals 86.7 percent of the group. A total of 48 readers would order without explanation. That share equals 80.0 percent of the group. Four readers remain cautious despite clear wording. That residual caution is realistic and harmless. Concrete names are easier to recognise as actual dishes [4]. They can ask about spice, salt or portion. Their questions concern preference, not basic identity.\n\nThese findings support the plate-evidence test strongly. A method verb is a claim, not a garnish. When the claim is false, specificity becomes misdirection. When the claim is true, specificity becomes service. The difference appears in both scores and counts. It also appears in the kind of staff work required. Version A requires translation of an image. Version B requires retraction of a promise. Version C requires only confirmation of printed facts. Confirmation is the cheapest and kindest interaction. It preserves pace during the lunch rush.\n\nThe evidence also refines how poetic appeal should be valued. Version A wins appeal with 18 points. Version C still earns 12 points for appeal. The loss of 6 appeal points buys large factual gains. Method truth alone gains 11 points over Version A. Side clarity gains 14 points over Version A. Correction ease gains 12 points over Version A. That exchange is clearly favourable for a popular restaurant. Regulars can still call the dish by its sunset nickname. The printed line simply teaches newcomers the full meaning. Nickname and description can coexist on one menu.\n\nObjections deserve direct answers before recommendations harden. One objection says diners do not read method verbs literally. The invented counts cannot settle that empirical claim. Literature on expectation suggests literal reading is plausible [2][3]. Even a minority reading literally deserves accurate wording. Another objection says pan-fried sounds less premium than grilled. That may be true in some prestige settings. A popular restaurant, however, sells trust and value daily. Honest wording can add golden, crisp or seasoned. Those adjectives must also match the plate. Premium feeling should come from care, not false equipment.\n\nA further objection concerns menu space on small boards. Version C is longer than the poetic title alone. Its length is still modest for a printed line. A subtitle can carry sides in smaller type. Delivery applications can place facts in the description field. Wall boards can use two lines per dish. Space constraints justify abbreviation, not contradiction. If only three words fit, choose method and ingredient. Pan-Fried Chicken beats Sunset Treasure for ordering. The image can return on a poster or social post. Different surfaces can carry different layers of language.\n\nRecommendations follow from the audit without exaggeration. First, underline every cooking-method verb on the menu. Second, check each verb against actual kitchen practice. Third, replace false verbs before polishing adjectives. Fourth, name the main ingredient beside any invented title. Fifth, list principal sides where space allows. Sixth, keep one image that the plate can redeem. Seventh, train staff to confirm rather than retract. These steps cost little and can be done weekly. They suit a small restaurant without a marketing department. They also create a record when recipes change.\n\nLimitations remain substantial and should guide future work. Scores are anchored judgements, not independent ratings. Reader counts are invented, not observed behaviour. One plate cannot represent soups, salads or desserts. Method verbs differ across regional cooking vocabularies. Grilled may be used loosely in some local speech. That looseness should be studied, not assumed away. A field audit could photograph menus and plates together. Interviews could ask diners what each verb promised. Sales data could test whether honest renaming changes orders. Such work would strengthen or revise the present framework.\n\nDespite those limits, the central distinction survives scrutiny. Expressive naming answers how a dish should feel. Method naming answers how a dish was made. Confusing those answers creates the grilled-but-fried problem. Separating them preserves both pleasure and information. That separation is the article's practical contribution. It gives menu writers a test before printing. Can the plate prove every factual word in the name? If not, move the word, soften it or delete it. Keep the sunset only where sunset can be true. Let the pan speak plainly beside the image.\n\nThe audit also suggests a ranking for menu revision effort. False method verbs should be corrected before anything else. Missing main ingredients should be added next. Missing sides should follow where space permits. Poetic images should be polished only after facts settle. That order prevents attractive redesign from hiding old errors. A new board with the same false verb changes nothing. A plain correction slip can outperform expensive reprinting. Kitchens often delay revision while waiting for perfect design. The plate-evidence test supports immediate, imperfect correction. Cross out grilled today and write pan-fried clearly. Beauty can catch up in the next printing cycle."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion restates the audit in one chain. Invented dish names may decorate simple food with warmth. Cooking-method verbs, however, make verifiable claims about preparation. A charcoal-grilled promise fails when the plate is pan-fried. The objective was to test that boundary with transparent arithmetic. The method compared three invented wordings for one composite plate. Five criteria scored truth, visibility, clarity, appeal and correction. Sixty invented reader responses illustrated questions and confidence. The results favoured accurate wording by a wide margin. Version C reached 84 points against 46 and 39. Correct method identification reached 52 of 60 readers.\n\nThat result does not abolish poetic menu language. Sunset remained useful after pan-fried chicken was named. Rice, beans and salad completed the factual anchor. Appeal fell slightly, while trust and clarity rose sharply. The exchange suits a popular restaurant serving repeat customers. It also protects newcomers who cannot decode insider nicknames. Staff confirm printed facts instead of retracting promises. Diners order with confidence that matches the plate. The new approach is therefore facts first, image second. Its contribution is a plate-evidence test for menu writers. Every factual word should survive arrival at the table.\n\nFuture work should test the framework with real menus. Photographs, interviews and order records could replace invented counts. Regional meanings of grilled, roasted and fried deserve mapping. Different dishes may need different criterion weights. Desserts, for example, rarely turn on cooking-method verbs. Soups may turn more on temperature and main ingredient. The framework can adapt while keeping its core rule. Do not let metaphor testify about equipment or heat. Let expressive names invite, and factual names inform. When both jobs are honoured, the menu becomes trustworthy. A simple plate then needs no false smoke to shine.\n\nA final practical image may help menu writers remember the rule. Imagine the plate arriving beside the printed line. Read the line aloud while looking at the food. Mark every word the plate can prove at a glance. Chicken, rice, beans and salad pass that test. Pan-fried passes through surface, moisture and aroma. Sunset passes only as colour and warmth. Charcoal fails because no smoke or grill mark appears. Treasure fails as fact, though it succeeds as affection. The line should keep affection in its proper place. It should never ask affection to impersonate evidence.\n\nThat discipline is modest, repeatable and inexpensive. It requires no consultant, software or new kitchen equipment. It requires attention to verbs already printed on the board. Small restaurants can apply it during a quiet afternoon. Teachers can apply it with learners reading everyday texts. Diners can apply it before trusting an attractive label. Each use strengthens critical reading of expressive language. Each use also rewards kitchens that name food honestly. The sunset can stay, provided the pan is admitted. That is the whole lesson of the grilled-but-fried plate."
+    }
+  ],
+  "slug": "invented-dish-name-cooking-method-verb-plate-evidence-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented wordings of one pan-fried chicken plate.",
+      "rows": [
+        [
+          "Criterion",
+          "A Sunset Treasure",
+          "B Charcoal-Grilled Chicken Sunset",
+          "C Pan-Fried Chicken Sunset with sides"
+        ],
+        [
+          "Method truth",
+          "8",
+          "2",
+          "19"
+        ],
+        [
+          "Ingredient visibility",
+          "4",
+          "16",
+          "18"
+        ],
+        [
+          "Side clarity",
+          "3",
+          "8",
+          "17"
+        ],
+        [
+          "Poetic appeal",
+          "18",
+          "15",
+          "12"
+        ],
+        [
+          "Correction ease",
+          "6",
+          "5",
+          "18"
+        ],
+        [
+          "Total",
+          "39",
+          "46",
+          "84"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in the Approach section; declared composite scenario, no real restaurant or diner."
+    },
+    {
+      "caption": "Invented reader counts for each wording, sixty readers per version in the composite scenario.",
+      "rows": [
+        [
+          "Reader outcome",
+          "A Sunset Treasure",
+          "B Charcoal-Grilled Chicken Sunset",
+          "C Pan-Fried Chicken Sunset with sides"
+        ],
+        [
+          "Need to ask before ordering",
+          "41",
+          "18",
+          "7"
+        ],
+        [
+          "Identify cooking method correctly",
+          "9",
+          "11",
+          "52"
+        ],
+        [
+          "Would order without explanation",
+          "12",
+          "29",
+          "48"
+        ]
+      ],
+      "source": "Invented reader counts constructed for teaching in the Approach section; denominator sixty per wording, not survey data."
+    }
+  ],
+  "title": "Grilled in Name, Fried on the Plate: Cooking-Method Verbs in Invented Dish Names"
+}

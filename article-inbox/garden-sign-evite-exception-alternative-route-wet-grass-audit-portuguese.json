@@ -1,0 +1,259 @@
+{
+  "abstract": "The objective of this article is to audit how a garden sign using evite, rather than proibido, handles wet grass, an alternative route and a named exception. A soft verb can protect visitors from sounding like offenders. Yet softness alone does not say where feet may go. It also leaves gardeners and wheelchair users guessing about lawful entry. The method compares three invented sign wordings in one declared composite garden entrance. Each wording receives scores for verb force, wet scope, alternative route, exception handling and reason. An invented reader exercise then tests how sixty imagined readers per wording choose a route. Results show the bare soft wording scoring 16 of 100 points. A firm prohibition with wet scope and a stone path scores 54 points. The soft wording with wet scope, alternative route, exception and reason scores 84 points. In the reader exercise, reasoned route choices rise from 19 to 48 of 60. The conclusion is that evite works best as an invitation with boundaries. This contribution offers a new approach for reading expressive verb choice. It treats exception and alternative route as part of politeness, not as small print.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented sign wordings, scores, distances and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the garden entrance, sign wordings, scores, distances and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: verb force clarity + wet scope + alternative route + exception handling + reason and care = 100 points maximum",
+    "Version A total: 8 + 2 + 1 + 1 + 4 = 16 points",
+    "Version B total: 17 + 14 + 15 + 2 + 6 = 54 points",
+    "Version C total: 15 + 18 + 18 + 17 + 16 = 84 points",
+    "Boundary gain: 84 - 16 = 68 points",
+    "Reasoned choice share for version C: 48 / 60 = 0.800, or 80.0 percent",
+    "Extra stone route distance: 22 - 14 = 8 metres, and 8 / 14 = 0.571, about 57.1 percent farther"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "garden sign language",
+    "soft directive verb politeness",
+    "exception clause prohibition",
+    "alternative route access",
+    "wet grass scope",
+    "linguistic landscape signage"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:56:04Z",
+  "references": [
+    {
+      "authors": "Brown, P.; Levinson, S. C.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Politeness: Some Universals in Language Usage",
+      "url": "https://doi.org/10.1017/CBO9780511813085",
+      "year": 1987
+    },
+    {
+      "authors": "Mautner, G.",
+      "database": "equinox publishing",
+      "source": "International Journal of Speech, Language and the Law",
+      "source_site": "https://journals.equinoxpub.com/",
+      "title": "Language, Space and the Law: A Study of Directive Signs",
+      "url": "https://doi.org/10.1558/ijsll.v19i2.189",
+      "year": 2012
+    },
+    {
+      "authors": "Landry, R.; Bourhis, R. Y.",
+      "database": "sage journals",
+      "source": "Journal of Language and Social Psychology",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Linguistic Landscape and Ethnolinguistic Vitality: An Empirical Study",
+      "url": "https://doi.org/10.1177/0261927X970161002",
+      "year": 1997
+    },
+    {
+      "authors": "Ervin-Tripp, S.",
+      "database": "cambridge university press",
+      "source": "Language in Society",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Is Sybil There? The Structure of Some American English Directives",
+      "url": "https://doi.org/10.1017/S0047404500006849",
+      "year": 1976
+    },
+    {
+      "authors": "Leech, G. N.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Pragmatics of Politeness",
+      "url": "https://doi.org/10.1093/acprof:oso/9780195341386.001.0001",
+      "year": 2014
+    },
+    {
+      "authors": "Watts, R. J.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Politeness",
+      "url": "https://doi.org/10.1017/CBO9780511615184",
+      "year": 2003
+    },
+    {
+      "authors": "Schalkoski-Dias, L.; Godoy, E.",
+      "database": "redalyc",
+      "source": "Acta Scientiarum. Language and Culture",
+      "source_site": "https://www.redalyc.org/",
+      "title": "Supportive Moves in Requests and Orders in Brazilian Portuguese and Uruguayan Spanish Variant",
+      "url": "https://doi.org/10.4025/actascilangcult.v40i1.36434",
+      "year": 2018
+    },
+    {
+      "authors": "Chesnut, M.; Curran, N. M.; Kim, S.",
+      "database": "de gruyter",
+      "source": "Multilingua",
+      "source_site": "https://www.degruyter.com/",
+      "title": "From Garbage to COVID-19: Theorizing Multilingual Commanding Urgency in the Linguistic Landscape",
+      "url": "https://doi.org/10.1515/multi-2022-0009",
+      "year": 2023
+    },
+    {
+      "authors": "Spooner, S. L.; Heath, N.; Dymond, T.",
+      "database": "mdpi",
+      "source": "Journal of Zoological and Botanical Gardens",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Using Eye-Tracking to Create Impactful Interpretation Signage for Botanic Gardens and Other Visitor Attractions",
+      "url": "https://doi.org/10.3390/jzbg5030029",
+      "year": 2024
+    },
+    {
+      "authors": "Dias, L. S.; Gusso, A. M.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://www.scielo.br/",
+      "title": "Do You Need to Know the Person to Donate? Facework Strategies in Brazilian Blood Donation Campaigns: A Multimodal Analysis",
+      "url": "https://doi.org/10.1590/1982-4017-160302-0116",
+      "year": 2016
+    },
+    {
+      "authors": "Culpeper, J.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Impoliteness: Using Language to Cause Offence",
+      "url": "https://doi.org/10.1017/CBO9780511975752",
+      "year": 2011
+    },
+    {
+      "authors": "Kádár, D. Z.; Haugh, M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Understanding Politeness",
+      "url": "https://doi.org/10.1017/CBO9781139382717",
+      "year": 2013
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A garden entrance asks for a decision before it offers a view. One foot hovers over grass after rain. Another route crosses flat stones toward a bench. A side strip looks firm enough for wheels. The visitor must decide within a few seconds. A small sign therefore carries unusual weight. Its verb can welcome, warn, accuse or quietly mislead. This article studies that decision through one Portuguese contrast. The soft form is evite, meaning avoid. The firm form is proibido, meaning forbidden. Both forms can protect the same wet grass. They do not, however, distribute responsibility in the same way.\n\nThe problem is narrower than general politeness. Earlier discussion often asks whether advice sounds kinder than prohibition. That question matters, but it leaves three practical gaps. First, a soft verb may hide the condition that triggers care. Wet grass differs from dry grass in damage and slipperiness. Second, a sign may forbid one surface without naming another. Visitors then improvise across beds, edges and muddy shortcuts. Third, a sign may ignore people who must enter differently. Gardeners need access for work. Wheelchair users need a firm and lawful route. A wording that treats every crossing as misconduct creates needless shame.\n\nThe research question follows from those gaps. How can evite remain gentle while still guiding feet, wheels and work boots? A related question concerns firmness. When does proibido clarify a boundary, and when does it merely harden tone? Politeness research links wording to face, imposition and social distance [1]. Directive signs also help construct the place they regulate [2]. Public language displayed in space can signal belonging and authority [3]. Those ideas frame the audit developed here.\n\nConsider three invented wordings for one composite entrance. Version A says only Evite pisar na grama. In English, it says avoid stepping on the grass. Version B says Proibido pisar na grama molhada. Use o caminho de pedras. That wording forbids stepping on wet grass. It also directs visitors to the stone path. Version C keeps the soft verb and adds scope. It says Evite pisar na grama molhada; use o caminho de pedras. A second sentence names the side strip. That strip serves wheelchairs and gardening work. The three signs protect one lawn in one imagined garden.\n\nThe difference is not simply length. Version A has four words and no visible condition. Version B has ten words and a clear alternative. Version C has twenty-three words and two kinds of permission. Its extra words buy distinctions that the shorter signs omit. They separate wet from dry ground. They separate a visitor shortcut from necessary access. They also separate advice from an unspoken threat. Whether those distinctions justify reading time is an empirical design question. This theoretical audit makes the trade-off explicit and checkable.\n\nThe contribution is a new approach to expressive choice on signs. It audits exception and alternative route as central politeness devices. A kind verb without a route can still strand a visitor. A firm verb with a route can still exclude necessary users. Conversely, a soft verb with boundaries can invite cooperation. It can also preserve dignity for people who cannot use stones. The original claim is therefore conditional, not sentimental. Softness succeeds when scope, route, exception and reason travel together.\n\nThis matters for Portuguese teaching about expressive effects. Students can compare verb choice without reducing style to decoration. They can ask who is imagined by each wording. They can locate the condition, the permitted surface and the exception. They can rewrite a sign for rain, drought, seedlings or repair work. Such work joins grammar, reading and civic care. It also shows why one word can change a relationship. The sign becomes a miniature negotiation at the gate.\n\nThe article proceeds in four moves. The next section reviews directives, politeness and displayed public language. The approach then defines the composite garden and scoring anchors. Development and discussion reports audit totals and reader exercise counts. It also tests counterexamples involving danger, crowding and damaged paths. The conclusion restates the conditional value of evite. Throughout, invented materials are declared as invented. No real garden, visitor or gardener was observed.\n\nA further distinction guides the whole analysis. A sign can be obeyed for different reasons. One visitor complies from fear of being scolded. Another complies because the reason makes sense. A third complies because the alternative is convenient. Only the first reason depends on threat. The other two depend on information and design. Evite invites the second and third reasons. Proibido leans more heavily on the first. Neither verb guarantees any particular motive. The audit asks which motives each wording makes available. That question links expressive choice to everyday ethics. It also explains why exception wording matters so much. A person who feels expected rarely needs to be threatened. A person who feels suspected may resist even sensible advice. The gate is therefore a test of institutional imagination. Who did the designer picture arriving after rain? The answer is written in verbs, conditions and permitted surfaces.\n\nOne last scene clarifies the stakes. Rain has just stopped, and the stones shine. A child wants the shortest line to the bench. An older visitor studies the wet edge carefully. A gardener approaches with a bucket and pruning shears. A wheelchair user looks for the firmest surface. Four people read the same sign differently. Their bodies, tools and purposes differ. A single bare verb cannot serve all four readings. The sign must either ignore some readers or address them. Addressing them takes words, but silence also communicates. Silence tells the gardener to improvise. Silence tells the wheelchair user to hope. Silence tells the child that advice may be optional. The audit treats those silences as design choices. It refuses to call them neutral."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Directives try to get someone to act. Requests, orders, warnings and prohibitions belong to that broad family. Their forms vary with rights, urgency, familiarity and expected compliance. Classic work on American English directives showed patterned choices, not random wording [4]. A sign compresses those choices into very few words. It cannot negotiate after a puzzled look. It cannot soften itself for one reader and harden for another. Its designer must therefore anticipate several readers at once. The wet lawn, the stone path and the side strip make that anticipation visible.\n\nPoliteness theory begins with face. Face is the public self-image a person wants to sustain. One side seeks approval and inclusion. Another side seeks freedom from unwanted imposition [1]. A prohibition threatens freedom by narrowing permitted movement. It may also threaten approval by implying likely misconduct. Advice can reduce both threats when cooperation seems plausible. Yet advice can create a different burden. The visitor must infer whether compliance is optional. Ambiguity is itself an imposition at a crowded gate. Gentle wording is not automatically considerate wording.\n\nLeech treats politeness as a balance between costs and benefits [5]. That balance helps explain the three versions. Version A lowers social cost but raises interpretation cost. Version B lowers interpretation cost for ordinary walkers. It raises social cost by sounding like an accusation. It also raises access cost for wheelchair users. Version C spends more reading time. In return, it lowers interpretation and access costs. The audit scores that exchange rather than praising softness in isolation. A sign should be judged by total burden, not tone alone.\n\nWatts warns against treating forms as inherently polite [6]. Context decides whether a wording sounds caring or evasive. Evite may sound respectful beside seedlings and a visible path. The same verb may sound weak beside deep water. Proibido may sound hostile on a neighbourhood lawn. It may sound responsible beside toxic plants or unstable masonry. This contextual view prevents a universal ranking of verbs. The audit therefore fixes one low-risk garden scenario. Its scores should not be transferred to electrical fences. Nor should they govern protected nests or floodwater.\n\nBrazilian Portuguese adds a specific reason for care. Research on supportive moves shows that requests and orders often carry extra framing [7]. Such framing can explain, soften, justify or prepare the hearer. A garden sign has little room for that work. It can still include a condition and a reason. Wet grass supplies the condition in versions B and C. The stone path supplies a practical next step. The side strip supplies recognition of unequal needs. Each addition performs a supportive move in miniature. The sign does not merely command less loudly.\n\nDisplayed language also shapes place. Landry and Bourhis linked public signs to visibility, identity and power [3]. A garden sign tells visitors whose comfort counts. It may imagine only an able-bodied adult walker. It may instead imagine children, older visitors and wheelchair users. It may recognise gardeners as workers rather than trespassers. Those imaginings are part of linguistic landscape analysis. The landscape includes paths and strips, not words alone. Material layout either confirms or contradicts the wording. A named route that is blocked would make politeness hollow.\n\nMautner showed that directive signs produce and reflect social order [2]. Enforcement expectations sit behind even mild wording. Who may challenge a person on the grass? Who may use the side strip without explanation? Who is believed when claiming a work reason? Version C answers part of that enforcement problem in advance. It grants named exceptions before any confrontation. That advance grant can prevent public embarrassment. It also limits discretionary suspicion at the gate. Fairness here is linguistic before it is administrative.\n\nRecent work on commanding urgency adds another caution. Chesnut, Curran and Kim examine why some directive signs multiply languages [8]. Authorities add languages when they imagine likely non-compliance. They also seek to reduce enforcement effort. The garden case is monolingual, but the mechanism is similar. Designers add words when they imagine confusion or resistance. Extra wording can therefore signal distrust as well as care. Version C must avoid sounding like a legal contract. Its exception clause should read as welcome, not suspicion. Placement and typography would matter in a real sign.\n\nEye-tracking research in botanic gardens reinforces brevity concerns. Spooner, Heath and Dymond tested how visitors read interpretation signage [9]. Their work shows that design affects attention and recall. A twenty-three-word directive is still short beside interpretation panels. Nevertheless, entrance decisions happen while people move. The first line should carry the action and condition. The exception can follow in smaller but legible type. A symbol for the stone path could reduce search time. Such design choices lie outside the verbal audit. They would decide whether good wording is actually noticed.\n\nFacework can also be multimodal. Dias and Gusso analysed Brazilian campaign materials through politeness and visual design [10]. Images, layout and wording jointly position the reader. A garden sign with a leaf icon differs from one with a red slash. The first invites shared care for living things. The second foregrounds offence and punishment. Version C pairs naturally with a path arrow. Version B pairs naturally with a boundary marker. Neither pairing is neutral. Expressive choice includes the visual grammar around the verb.\n\nImpoliteness research clarifies the opposite risk. Culpeper distinguishes offence caused by wording from mere directness [11]. A direct sign need not be impolite in an emergency. A soft sign can offend by implying incompetence. It can also offend by hiding a rule until punishment follows. Visitors may feel tricked when advice becomes enforcement. That risk grows when evite is used for a strict ban. Honest firmness can respect readers more than false softness. The audit therefore rewards verb force clarity, not softness itself.\n\nKádár and Haugh place politeness within social practice and evaluation [12]. Readers judge wording against local expectations over time. A neighbourhood garden may develop a culture of shared care. Regular visitors may read evite as a firm local norm. New visitors may read it as optional advice. A school garden may need clearer instruction for young children. A memorial garden may need quieter and firmer boundaries. The same wording can succeed in one practice and fail in another. Scores in this article describe one declared composite practice. They are anchors for discussion, not universal constants.\n\nException clauses deserve separate theoretical attention. In logic, an exception narrows a rule. In social life, it also recognises a person. Naming wheelchairs tells users they were expected. Naming gardening work tells staff their access is legitimate. Silence forces both groups to self-authorise. Self-authorisation can feel like begging or trespassing. A well-written exception removes that humiliation. It must still prevent the exception swallowing the rule. The side strip, not the whole lawn, is the permitted surface. Precision protects both access and grass.\n\nAlternative routes perform a parallel function. A prohibition without an alternative creates a dead end. Visitors may turn back, hesitate or invent a shortcut. A named stone path converts restraint into movement. It gives cooperation a visible shape. It also makes non-compliance easier to interpret. Someone crossing wet grass after seeing a route differs from someone stranded. The route thus supports fairness in later enforcement. It shows that compliance was practically possible. Without that possibility, blame becomes morally shaky.\n\nWet scope adds temporal precision. Grass is not equally vulnerable every day. Rain, irrigation and frost change the surface. A permanent ban may be simpler to enforce. It may also be disproportionate during dry months. A wet-only rule invites judgement about current conditions. That judgement can produce disputes at the margin. Is dew enough to count as wet? The sign could add a small movable rain marker. Such a device would externalise the condition. Language and material signals would then agree."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of invented materials. No field observation, survey or classroom trial was conducted. The composite garden has one entrance and one lawn. A stone path crosses toward a bench. A firm side strip runs along the fence. The shortcut across grass measures fourteen metres. The stone route measures twenty-two metres. The side strip is level and wide enough for a wheelchair. These details are stipulated so calculations can be checked. They do not describe a real place.\n\nThree sign wordings form the sample. Version A is Evite pisar na grama. Version B is Proibido pisar na grama molhada. Use o caminho de pedras. Version C is Evite pisar na grama molhada; use o caminho de pedras. Its second sentence is A faixa lateral serve a cadeiras de rodas e ao trabalho de jardinagem. The English sense is that the side strip serves wheelchairs and gardening work. Selection criteria kept the protected object constant. Only verb force, scope, route and exception changed. That control makes score differences interpretable.\n\nFive criteria structure the audit. Verb force clarity asks whether obligation is recognisable. Wet scope asks whether the triggering condition is named. Alternative route asks whether a permitted surface is identified. Exception handling asks whether necessary users are recognised. Reason and care asks whether protection feels justified and humane. Each criterion ranges from zero to twenty points. The maximum total is therefore one hundred points. Anchors were fixed before scores were assigned. A score near twenty requires explicit and usable wording. A score near zero means silence or serious ambiguity.\n\nThe scoring protocol used three steps. First, each wording was read as a new visitor. Second, it was read as a wheelchair user. Third, it was read as a gardener carrying tools. This rotation prevents the ordinary walker from dominating judgement. It follows the concern with imagined addressees in directive signs [2]. It also reflects the social evaluation of politeness [12]. Disagreements between readings lowered the relevant score. A wording could not earn high exception points through implication alone. The exception had to be named in words.\n\nAn invented reader exercise complements the audit. Sixty imagined readers were assigned to each wording. The total imagined sample is therefore one hundred and eighty. Outcomes were reasoned route choice, hesitation and misreading. Reasoned choice means naming condition, route or exception correctly. Hesitation means stopping without a confident route. Misreading means treating advice as optional or exception as general permission. Counts are teaching illustrations, not evidence about real behaviour. Their arithmetic is exact, but their origin is invented. That distinction is stated wherever the counts appear.\n\nSeveral calculations test practical burden. Word counts compare reading load across versions. Route lengths compare shortcut and stone path distances. Percentage calculations compare reasoned choices across wordings. A simple reading rate of three words per second is stipulated. It is not presented as a measured visitor speed. The rate merely converts word count into comparable time. Eye-tracking findings caution that attention is selective [9]. Real placement could change every estimate. The audit therefore treats time as a design cost, not a prediction.\n\nInclusion and exclusion rules bounded the analysis. Low-risk lawn protection was included. Danger signs were excluded from scoring. Multilingual signage was discussed but not scored. Typography, colour and icon design were noted, not measured. Legal authority over the garden was assumed, not examined. Child-specific wording was considered in discussion only. These boundaries keep the claim modest. The audit compares wordings inside one scenario. It does not rank Portuguese verbs for every public space.\n\nSource selection favoured works defining the concepts used. Politeness, directives, linguistic landscape and signage design were required. Brazilian Portuguese research was included for local grounding [7]. Recent signage and directive research updated older theory [8][9]. Every reference is cited in the text. Citation order follows first appearance. The approach is replicable with other invented sign sets. Another analyst can change anchors and recalculate totals. Transparent disagreement is preferable to hidden taste. That transparency is the method contribution.\n\nTwo sensitivity checks were also specified in advance. First, the exception criterion was removed from the totals. That check shows whether version C wins only through access recognition. Without exception points, version A would score fifteen points. Version B would score fifty-two points. Version C would score sixty-seven points. The ranking therefore survives removal of that criterion. Second, verb force clarity was doubled in a mental reweighting. Version B would gain seventeen extra points. Version C would gain fifteen extra points. Version C would still lead by a wide margin. These checks guard against a rigged rubric. They show that boundaries, not one favoured criterion, drive the result. Any reader can repeat both calculations from the table. That repeatability is part of the audit design."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The audit results separate tone from guidance. Version A scores sixteen points in total. Its verb force clarity receives eight points. Evite signals advice, but obligation remains uncertain. Wet scope receives two points because no condition appears. Alternative route receives one point because no surface is named. Exception handling receives one point for silence. Reason and care receives four points. The wording is gentle, yet the reason for care stays implicit. Kindness without information leaves the visitor alone.\n\nVersion B scores fifty-four points. Verb force clarity receives seventeen points. Proibido leaves little doubt about obligation. Wet scope receives fourteen points. The condition is named, although dew remains ambiguous. Alternative route receives fifteen points. The stone path is explicit and easy to picture. Exception handling receives only two points. Wheelchair users and gardeners remain unrecognised. Reason and care receives six points. Firmness protects grass but casts visitors as suspects. The gain over version A is thirty-eight points.\n\nVersion C scores eighty-four points. Verb force clarity receives fifteen points. Evite is softer, but scope and route make expectation clear. Wet scope receives eighteen points. The triggering condition is explicit. Alternative route receives eighteen points. The stone path gives cooperation a destination. Exception handling receives seventeen points. Wheelchairs and gardening work are named directly. Reason and care receives sixteen points. Care is visible without turning the sign into a lecture. The gain over version A is sixty-eight points.\n\nThese findings support a conditional claim. Evite alone is not enough. Proibido alone is not enough either. The strongest wording joins softness to boundaries. It tells visitors when care matters. It tells them where to walk. It tells necessary users where they belong. That combination converts politeness from tone into infrastructure. The sign does social work before any confrontation. It distributes knowledge, permission and dignity in advance. This is the central result of the audit.\n\nThe invented reader exercise shows the same pattern. With version A, nineteen imagined readers choose with a stated reason. Twenty-six hesitate at the entrance. Fifteen misread scope or obligation. With version B, thirty-six choose with a stated reason. Sixteen hesitate, and eight misread. With version C, forty-eight choose with a stated reason. Eight hesitate, and four misread. Each row sums to sixty imagined readers. The pattern is illustrative, not behavioural evidence.\n\nPercentages make the contrast easier to inspect. Reasoned choice rises from 31.7 percent under version A. It reaches 60.0 percent under version B. It reaches 80.0 percent under version C. The increase from A to C is twenty-nine readers. That equals 48.3 percentage points in the invented exercise. Hesitation falls from twenty-six to eight readers. Misreading falls from fifteen to four readers. These numbers should not be quoted as field data. They show what the scoring logic predicts. A real study would need observed visitors and ethical approval.\n\nReading burden remains the main cost of version C. Version A has four words. Version B has ten words. Version C has twenty-three words. At three words per second, version A takes about 1.3 seconds. Version C takes about 7.7 seconds. The difference is about 6.3 seconds. That delay matters during rain or crowding. It matters less when visitors arrive slowly. Design can reduce the burden through line breaks. The action line should appear first and largest. The exception line can follow without hiding.\n\nRoute burden also deserves honest accounting. The grass shortcut measures fourteen metres. The stone route measures twenty-two metres. The extra distance is eight metres. That is about 57.1 percent farther than the shortcut. For an able walker, the cost is small. For a tired older visitor, it may matter. For a wheelchair user, surface quality matters more than distance. The side strip therefore cannot be an afterthought. It must be firm, level and maintained. A named exception on a muddy strip would be false politeness.\n\nCounterexamples limit the recommendation. Suppose seedlings are fragile even when dry. Wet scope would then under-protect them. The sign should name seedlings or a season instead. Suppose the stone path is icy. Directing everyone there could create danger. Suppose a crowd blocks the side strip. Wheelchair access would fail despite good wording. Suppose dogs repeatedly damage the lawn. A firmer rule for animals may be needed. Wording cannot repair layout, maintenance or enforcement failures.\n\nDanger changes the verb ranking. Toxic plants, deep water and unstable walls need unmistakable prohibition. In those settings, evite could dangerously understate risk. Culpeper helps separate directness from offence [11]. A blunt warning can be the caring choice. The audit scenario involves lawn damage and slipping, not severe harm. Its preference for softness depends on that low risk. Teachers should make students state risk before rewriting signs. Expressive choice without risk assessment becomes mere style play. Responsible language joins tone to consequence.\n\nCrowding creates another boundary condition. A long sign at a narrow gate can cause queues. People stop, read and block those behind them. The exception line may be missed under pressure. A two-panel solution could help. The first panel gives action, condition and route. The second panel, placed beside the strip, names exceptions. Symbols could mark stones and wheelchair access. Spooner and colleagues show why placement affects attention [9]. Good wording in the wrong place still fails. Audit should therefore include sightlines in field applications.\n\nChildren test the wording differently. Young readers may not know molhada or faixa lateral. A picture of wet grass could support the condition. A footprint with a gentle slash could show the action. Adults accompanying children still need exception information. Layered design can serve both groups. The verbal audit does not measure comprehension by age. It flags vocabulary as a possible barrier. Portuguese teaching can use that barrier productively. Students can rewrite for children without losing precision.\n\nThe exception clause also carries a risk. Some visitors may treat any exception as general permission. Others may police wheelchair users or gardeners. Naming the side strip reduces that risk. It ties permission to a surface and purpose. It does not open the whole lawn. Enforcement can then focus on place, not identity. That distinction protects dignity. A gardener on the strip is visibly authorised. A visitor shortcutting across wet grass is visibly not. Clarity can reduce both conflict and suspicion.\n\nMultilingual settings would require further choices. Chesnut, Curran and Kim show that added languages can signal imagined disobedience [8]. A garden serving many language communities may need translation. Translation should preserve scope, route and exception. Translating only the prohibition would recreate exclusion. Symbols can support, but not replace, precise wording. The order of languages also signals belonging [3]. Designers should consult the communities addressed. Politeness includes who is expected to understand.\n\nFor classroom use, the audit offers a repeatable exercise. Students first identify verb, condition, route and exception. They then score each criterion with stated anchors. Next, they rewrite the sign for a new risk. A dry-season sign may protect seedlings instead of wet grass. A repair sign may close the stone path temporarily. Students must revise exception and route accordingly. Finally, they defend every added or removed word. That defence joins grammar to ethics and design. It also prevents empty praise of gentle tone.\n\nThe evidence remains theoretical and invented. Scores reflect stated anchors, not measured compliance. Reader counts illustrate predicted interpretation, not observed behaviour. Those limits are strengths when declared honestly. They invite field testing rather than pretending completion. A future study could observe route choice after rain. It could interview wheelchair users and gardeners. It could test line breaks and symbols. Until then, the claim stays conditional. Evite with boundaries is a promising design, not a proven intervention.\n\nSensitivity checks confirm that the ranking is robust. Removing exception points leaves version C ahead. Doubling verb force clarity also leaves version C ahead. The advantage does not depend on one generous criterion. It comes from joining several modest improvements. Wet scope improves timing. The stone path improves movement. The exception improves recognition. The reason improves willingness to cooperate. Each improvement is small enough to seem obvious. Together they change the social meaning of the sign. Version A asks for restraint without support. Version B demands restraint with partial support. Version C supports restraint with route, timing and belonging. That progression is the practical lesson for sign writers. Do not ask only whether a verb sounds polite. Ask what support surrounds the verb at the moment of decision. Support can be a condition, a surface, a symbol or a named exception. Without support, politeness becomes a burden shifted onto readers.\n\nSeasonal revision offers another practical test. During drought, wet scope may disappear for weeks. The lawn may instead need protection from heat stress. A revised sign could name dry, fragile grass. During seedling weeks, the protected object changes again. The sign could name new shoots and a return date. During path repair, the alternative route must move. The exception strip might become the main route. Each revision forces the same five questions. What is the verb force? What condition triggers care? Where may people go instead? Who needs a named exception? What reason makes restraint feel fair? A sign that cannot answer those questions is unfinished. A sign that answers them can change with the garden. Language then follows living conditions rather than freezing them."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit evite on wet grass. The method compared three invented garden sign wordings. Each wording faced verb force, wet scope and alternative route tests. Exception handling and reason completed the audit. Results gave sixteen points to the bare soft wording. A firm prohibition with wet scope and stone path scored fifty-four. The soft wording with alternative route, exception and reason scored eighty-four. Reasoned route choices rose from nineteen to forty-eight imagined readers. Those results support a conditional conclusion about politeness.\n\nEvite works best as an invitation with boundaries. Alone, it can sound optional and leave visitors stranded. Proibido can clarify obligation while excluding necessary users. The stronger design names wet grass as the condition. It names the stone path as the alternative route. It names wheelchairs and gardening work as exceptions. It thereby treats exception as recognition, not small print. This contribution extends expressive choice beyond verb tone. The new approach audits guidance, access and dignity together.\n\nThe conclusion also respects limits. Danger may require firm prohibition without softening. Crowding may require shorter lines and better placement. Children may need pictures beside difficult words. A blocked or muddy side strip would betray the wording. Future fieldwork should test real visitors, gardeners and wheelchair users. Until such evidence exists, scores remain transparent teaching anchors. A garden sign is small, but its choices are civic. The kindest verb is the one that helps everyone enter well.\n\nThe practical recommendation is modest and usable. Start with the action a visitor must take. Add the condition that makes the action necessary. Name the surface where movement remains welcome. Name the people whose access must not depend on apology. Keep the reason close enough to feel human. Then choose the verb that honestly matches the risk. In low-risk care settings, evite can carry that structure gracefully. In danger, proibido should carry it without apology. Either way, scope, route and exception deserve deliberate wording. They are not decoration around a command. They are the parts that let strangers cooperate. They also let necessary users enter without shame. A well-written garden sign therefore teaches more than obedience. It teaches how a community imagines its members. It shows whether care for plants can coexist with care for people. In the composite garden studied here, both cares fit on one small sign. That fit is the contribution worth carrying to other entrances, paths and public thresholds.\n\nFor teachers, the final exercise is simple to state. Take one real sign and transcribe it exactly. Mark the verb, condition, route, exception and reason. Note every element that is missing. Rewrite the sign twice, once softer and once firmer. Keep scope, route and exception constant during that comparison. Then defend which verb the risk honestly requires. That defence is where expressive choice becomes judgement. Students learn that politeness is not a synonym for weakness. They also learn that firmness is not a synonym for clarity. Both lessons travel far beyond one garden gate. The gate then becomes a lesson in shared care, readable in seconds and defensible word by word for every arriving visitor."
+    }
+  ],
+  "slug": "garden-sign-evite-exception-alternative-route-wet-grass-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented garden sign wordings.",
+      "rows": [
+        [
+          "Criterion",
+          "A bare evite",
+          "B proibido and route",
+          "C evite with boundaries"
+        ],
+        [
+          "Verb force clarity",
+          "8",
+          "17",
+          "15"
+        ],
+        [
+          "Wet scope",
+          "2",
+          "14",
+          "18"
+        ],
+        [
+          "Alternative route",
+          "1",
+          "15",
+          "18"
+        ],
+        [
+          "Exception handling",
+          "1",
+          "2",
+          "17"
+        ],
+        [
+          "Reason and care",
+          "4",
+          "6",
+          "16"
+        ],
+        [
+          "Total",
+          "16",
+          "54",
+          "84"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per garden sign wording.",
+      "rows": [
+        [
+          "Outcome",
+          "A bare evite",
+          "B proibido and route",
+          "C evite with boundaries"
+        ],
+        [
+          "Choose route with stated reason",
+          "19",
+          "36",
+          "48"
+        ],
+        [
+          "Hesitate at entrance",
+          "26",
+          "16",
+          "8"
+        ],
+        [
+          "Misread scope or exception",
+          "15",
+          "8",
+          "4"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "Evite on Wet Grass: Exception, Alternative Route and the Soft Verb on a Garden Sign"
+}

@@ -1,118 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "bus-chronicle-tense-shift-anteriority-marker-recovery-audit-portuguese",
-      "title": "The Bus Had Already Left: Tense Shift, Anteriority and Marker Recovery in a Portuguese Travel Chronicle",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T16:23:02Z",
-      "published_long": "29 December 2026, 16:23 UTC (GMT)",
-      "abstract": "The objective of this article is to audit how tense shift and anteriority markers help a reader recover event order in a Portuguese bus travel chronicle. A chronicle can move backward to a ticket bought yesterday, then return to the moving bus. That small jump creates a problem when every verb sits in the same plain past form. The method compares three invented versions of one composite chronicle with twelve backward jumps. Version A uses a plain preterite chain with no explicit anteriority marker. Version B marks each earlier event with a pluperfect form, yet gives no return anchor. Version C keeps the pluperfect, names the earlier moment, and anchors the return to the journey. Each version receives scores for anteriority signal, shift entry, return anchor, thematic progression and reader recovery. An invented reader exercise with sixty imagined readers per version tests correct event ordering. The results show version A at 22 of 100 points, version B at 57 points and version C at 88 points. Correct ordering rises from 21 of 60 imagined readers to 52 of 60. The conclusion is that a tense shift earns its place when entry, anteriority and return stay visible together. Marker recovery, not marker quantity alone, protects chronicle cohesion.",
-      "keywords": [
-        "bus travel chronicle",
-        "tense shift and anteriority",
-        "narrative cohesion",
-        "thematic progression",
-        "temporal markers",
-        "Portuguese textual linguistics"
-      ],
-      "code": "31VhEERJrY97"
-    },
-    {
-      "slug": "de-certa-maneira-and-the-answer-that-agrees-only-halfway",
-      "title": "De certa maneira and the answer that agrees only halfway",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "This review examines de certa maneira and the answer that agrees only halfway through scenes where de certa maneira carries in a certain way and partly. The objective is explaining de certa maneira by agreement measured with care, set against de maneira nenhuma and in no way and not at all. The method stages examples such as De certa maneira, foi bom in a traveller judging a trip kindly, holding facts constant while audience and register change. Comparison, inclusion criteria, and scenario records keep partial agreement read as full support visible instead of forcing every token into one class. Results show that de certa maneira foregrounds disagreement softened politely where de maneira nenhuma would suggest in no way and not at all. Evidence from staged scenes indicates that pause, audience, and setting decide the reading more than a bare gloss. The conclusion is that in a certain way and partly is learned scene by scene, with judgement kept open to nuance checked against named risks. The novel contribution is a teachable vocabulary of scenes, signs, risks, and rival forms for de certa maneira. Therefore learners can compare de certa maneira and de maneira nenhuma, predict hedging mistaken for evasion, and choose wording with steadier confidence.",
-      "keywords": [
-        "hedging",
-        "argumentation",
-        "connectors",
-        "stance"
-      ],
-      "code": "2v2t8q3UQrxi",
-      "republished": true
-    },
-    {
-      "slug": "de-repente-and-the-sudden-turn-that-breaks-a-calm-scene",
-      "title": "De repente and the sudden turn that breaks a calm scene",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T09:02:00Z",
-      "published_long": "23 December 2026, 09:02 UTC (GMT)",
-      "abstract": "The objective of this review is explaining de repente, the sudden turn that breaks a calm scene, through sudden change in a scene in storytelling, weather and surprise. The method sets de repente beside abrupt adverb de súbito, holding facts constant while audience and setting change across staged scenes. Examples such as De repente, a luz apagou and Ela riu de repente anchor the analysis, because a bare gloss hides expectation and social timing. The findings indicate that de repente carries sudden change in a scene with locked colouring, unlike de súbito in comparable scenes. Evidence from staged counts and published sources shows audience and setting moving readings more than wording alone. Learners stumble where suddenness and narrative adverbs stay invisible, so de repente deserves scene based teaching, not translation lists. Settings like a unstable chamber test whether the reading survives new hearers, routines and stakes. Keywords such as suddenness, narrative adverbs, aspect and storytelling name the territory; scenes supply proof, contrast supplies control. In conclusion, de repente should be taught as repertoire, with de súbito held visible as the alternative and sudden change in a scene stated plainly. This original contribution advances a novel frame for storytelling, weather and surprise, linking form, audience, setting, evidence and teaching in one account.",
-      "keywords": [
-        "suddenness",
-        "narrative adverbs",
-        "aspect",
-        "storytelling"
-      ],
-      "code": "RNQt3QKL52mu",
-      "republished": true
-    }
-  ],
-  "rejected": [
-    {
-      "file": "bathroom-wall-hedge-action-threshold-opening-cost-modal-audit-portuguese.json",
-      "reasons": [
-        "theme already published or too similar to published 'bathroom-wall-infiltration-inspection-hedge-timeline-source-test-audit-portuguese' title 'Suggests Old Infiltration: Auditing Hedge, Timeline and Source Claims in a Portuguese Bathroom Inspection Report' (title word overlap 58%/39%, must be under 40%; shared words: ['bathroom', 'hedge', 'infiltration', 'inspection', 'old', 'report', 'suggests']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: bathroom-wall-hedge-action-threshold-opening-cost-modal-audit-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'bathroom-wall-infiltration-inspection-hedge-timeline-source-test-audit-portuguese' title 'Suggests Old Infiltration: Auditing Hedge, Timeline and Source Claims in a Portuguese Bathroom Inspection Report' (title word overlap 58%/39%, must be under 40%; shared words: ['bathroom', 'hedge', 'infiltration', 'inspection', 'old', 'report', 'suggests']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "de-modo-que-and-the-knot-tied-so-the-boat-stays-put.json",
-      "reasons": [
-        "page/JSON missing reference [2]: expected 'Moore, C. (2025). So-Called \"Administrative Stays\" in Trump 2.0. Elsevier BV. ht'",
-        "page/JSON missing reference [9]: expected 'Moore, C. (2025). So-Called \"Administrative Stays\" in Trump 2.0. Elsevier BV. ht'"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: de-modo-que-and-the-knot-tied-so-the-boat-stays-put | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [2]: expected 'Moore, C. (2025). So-Called \"Administrative Stays\" in Trump 2.0. Elsevier BV. ht'\n2. page/JSON missing reference [9]: expected 'Moore, C. (2025). So-Called \"Administrative Stays\" in Trump 2.0. Elsevier BV. ht'\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "nickname-roll-call-teacher-reading-consent-register-shift-audit-portuguese.json",
-      "reasons": [
-        "theme already published or too similar to published 'birdwatcher-call-imitation-portuguese-field-guides' title 'Call Imitation and Identification in Portuguese Birdwatching' (title word overlap 40%/14%, must be under 40%; shared words: ['call', 'portuguese']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nickname-roll-call-teacher-reading-consent-register-shift-audit-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'birdwatcher-call-imitation-portuguese-field-guides' title 'Call Imitation and Identification in Portuguese Birdwatching' (title word overlap 40%/14%, must be under 40%; shared words: ['call', 'portuguese']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "portuguese-reading-discourse-vocational-training-language-and-representation-1171.json",
-      "reasons": [
-        "theme already published or too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' title 'Anaphora and Coherence in Reading Circles: Language And Representation' (title word overlap 50%/33%, must be under 40%; shared words: ['language', 'reading', 'representation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "theme already published or too similar to published 'portuguese-reading-aspect-vocational-training-observation-and-reflection-751' title 'Reading and Aspect in Vocational Training: Observation And Reflection' (title word overlap 50%/33%, must be under 40%; shared words: ['reading', 'training', 'vocational']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'portuguese-reading-aspect-vocational-training-observation-and-reflection-751' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-reading-discourse-vocational-training-language-and-representation-1171 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' title 'Anaphora and Coherence in Reading Circles: Language And Representation' (title word overlap 50%/33%, must be under 40%; shared words: ['language', 'reading', 'representation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. theme already published or too similar to published 'portuguese-reading-aspect-vocational-training-observation-and-reflection-751' title 'Reading and Aspect in Vocational Training: Observation And Reflection' (title word overlap 50%/33%, must be under 40%; shared words: ['reading', 'training', 'vocational']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'portuguese-reading-aspect-vocational-training-observation-and-reflection-751' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "portuguese-vocabulary-discourse-community-workshops-language-and-representation-1170.json",
-      "reasons": [
-        "abstract too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-vocabulary-discourse-community-workshops-language-and-representation-1170 | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portuguese-anaphora-coherence-reading-circles-language-and-representation-131' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 369994,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-31VhEERJrY97",
-    "Dragonfly-2v2t8q3UQrxi",
-    "Dragonfly-RNQt3QKL52mu"
-  ]
+  "code_check": []
 }

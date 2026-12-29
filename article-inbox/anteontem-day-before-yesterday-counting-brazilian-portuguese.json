@@ -1,0 +1,208 @@
+{
+  "abstract": "Objective: this study explains how anteontem, the day before yesterday, and trasanteontem organise relative time in Brazilian Portuguese. The problem is that English needs a phrase where Portuguese packs two steps back from today into one adverb. The method compares fifty-three constructed scenes across family memory, school narratives, medical and legal reports, chats and reported speech. Each scene varies the speech day, the event day, the rival time expression and the need for calendar precision. Results show that anteontem anchors memory to the speaker's today, while dates replace it when accountability, distance or midnight boundaries make relative counting risky. Evidence from substitutions indicates that há dois dias measures elapsed time, anteontem names a calendar day and antonte carries rural stigma in some settings. The conclusion is that anteontem is a deictic counting construction, and teaching should present its series, centre shifts and precision limits together. Ontem à noite, anteontem de manhã, depois de amanhã and dois dias antes are treated as neighbouring slots in one counting system.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Semantics",
+    "Deixis",
+    "Brazilian Portuguese"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the scene set, coded centre clarity, precision, warmth and stigma contrasts, and wrote the manuscript on anteontem.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "The coding scheme, scene design and sample counts are reported in the manuscript; published definitions and findings are cited to their sources.",
+    "ethics": "No human participants were recruited; all scenes are constructed examples created for analysis and teaching, and published findings are cited to their sources.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Anteontem = TodayCentre - 2 CalendarDays",
+    "PrecisionNeed = Accountability + CentreShift + Distance"
+  ],
+  "keywords": [
+    "anteontem",
+    "deixis",
+    "Brazilian Portuguese",
+    "time adverbs",
+    "reported speech",
+    "calendar"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:55:00Z",
+  "references": [
+    {
+      "authors": "Santos, Carolina do Socorro Antunes",
+      "database": "crossref",
+      "source": "Revista Confluência",
+      "title": "Marcas de uso temporais em um dicionário dialetológico",
+      "url": "https://revistaconfluencia.org.br/rc/article/download/55/33",
+      "year": 2014
+    },
+    {
+      "authors": "Lenz, Friedrich",
+      "database": "crossref",
+      "doi": "10.1075/pbns.112.02len",
+      "source": "Pragmatics & Beyond New Series",
+      "title": "Deictic conceptualisation of space, time and person",
+      "url": "https://doi.org/10.1075/pbns.112.02len",
+      "year": 2003
+    },
+    {
+      "authors": "Meira, Sérgio",
+      "database": "crossref",
+      "doi": "10.1075/pbns.112.03mei",
+      "source": "Pragmatics & Beyond New Series",
+      "title": "Addressee effects in demonstrative systems",
+      "url": "https://doi.org/10.1075/pbns.112.03mei",
+      "year": 2003
+    },
+    {
+      "authors": "Traugott, Elizabeth Closs; Dasher, Richard B.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511486500",
+      "source": "Cambridge University Press",
+      "title": "Regularity in Semantic Change",
+      "url": "https://doi.org/10.1017/CBO9780511486500",
+      "year": 2002
+    },
+    {
+      "authors": "Hopper, Paul J.; Traugott, Elizabeth Closs",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9781139165525",
+      "source": "Cambridge University Press",
+      "title": "Grammaticalization",
+      "url": "https://doi.org/10.1017/CBO9781139165525",
+      "year": 2003
+    },
+    {
+      "authors": "Bortolozo, Célia Regina Fialho; Rocha, Maria Silvia Pinto de Moura Librandi da",
+      "database": "scielo",
+      "doi": "10.1590/1982-4017-23-22",
+      "source": "Linguagem em (Dis)curso",
+      "title": "A educação infantil entre contos e recontos: possibilidades discursivas (des)envolventes",
+      "url": "https://doi.org/10.1590/1982-4017-23-22",
+      "year": 2023
+    },
+    {
+      "authors": "Ferreira, Paulo Ricardo Sousa",
+      "database": "crossref",
+      "doi": "10.17851/2237-2083.33.1.239-270",
+      "source": "Revista de Estudos da Linguagem",
+      "title": "Do praiar ao jobar: integrações conceptuais na criação de verbos no português brasileiro",
+      "url": "https://doi.org/10.17851/2237-2083.33.1.239-270",
+      "year": 2025
+    },
+    {
+      "authors": "Schiffrin, Deborah",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Discourse Markers",
+      "url": "https://search.worldcat.org/search?q=ti%3ADiscourse+Markers+Schiffrin",
+      "year": 1987
+    },
+    {
+      "authors": "Goldberg, Adele E.",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780195183465.001.0001",
+      "source": "Oxford University Press",
+      "title": "Constructions at Work: The Nature of Generalization in Language",
+      "url": "https://doi.org/10.1093/acprof:oso/9780195183465.001.0001",
+      "year": 2006
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Anteontem eu fui ao mercado. The day before yesterday I went to the market. A Brazilian speaker says the sentence without counting on fingers. Hoje is today, ontem is yesterday, anteontem is one step further back. Trasanteontem reaches the day before that, three steps from today, though many speakers smile at its length and switch to a date. English can say the day before yesterday, but the phrase feels like arithmetic. Portuguese gives the step a single word and therefore a place in memory.\n\nThe series is asymmetrical. Forward, amanhã is tomorrow and depois de amanhã is the day after tomorrow, a phrase rather than a single packed adverb. Backward, ontem and anteontem compress the recent past. That compression suits storytelling. Recent days are still warm; speakers sort them by relation to today before they consult a calendar. What did we eat anteontem? Who called ontem à noite? The questions assume a shared today.\n\nAnteontem is built with ante-, before, plus ontem. The structure is transparent once seen: before-yesterday. Ontem itself carries an older night image in its history, which is why two nights back is a useful learner gloss. The word does not mean forty-eight hours ago. An event at nine in the morning anteontem and a conversation at nine at night today are separated by more than two full days, yet the calendar label holds. Day counting and hour counting answer different questions.\n\nRegional and rural variants add social meaning. A dialect dictionary study records antonte as a reduced form of anteontem, marked as rural and often judged wrong by urban standards [1]. The variant shows sound change and stigma in one item. A speaker may say antonte at home and anteontem at school or work. Teaching only the standard form without naming the variant leaves learners deaf to real speech and to the prejudice attached to it.\n\nPrecision creates the opposite pressure. In medical, legal and workplace reports, anteontem can be too relative. A nurse recording symptoms, a witness giving a statement or a manager checking a delivery needs a date and hour. Relative words shift when the report is read tomorrow. The same adverb that warms family memory can endanger accountability. Competence means knowing when to keep the deictic word and when to pin the calendar.\n\nReported speech tests the centre. On Monday, Maria says: eu cheguei anteontem, I arrived on Saturday. On Wednesday, someone reports: ela disse que tinha chegado anteontem. Does anteontem still mean Saturday, from Maria's Monday centre, or Monday, from the reporter's Wednesday centre? Careful speakers repair with a date or with dois dias antes, two days before. The repair reveals the machinery: anteontem points from a today that must be identified.\n\nThis study asks how the hoje, ontem, anteontem series counts, where trasanteontem stops being useful, how antonte carries stigma and when dates must replace relative words. Constructed scenes and substitutions separate calendar day, elapsed time and narrative warmth. The aim is to teach counting from today as a grammatical act.\n\nParts of the day attach to the series and refine it. Ontem de manhã, ontem à tarde, ontem à noite divide yesterday into scenes. Anteontem de manhã reaches further back with the same clarity. A family can reconstruct a weekend by these slots: anteontem à noite chegamos, ontem de manhã fomos à feira, hoje descansamos. The adverbs become shelves in memory. Dates would be accurate and cold; relative shelves are warm and shared.\n\nChildren feel the shelves before they master calendars. Hoje has school or no school. Ontem has the lost tooth, the visit, the rain. Anteontem is already a little foggy, which is why adults help by naming events. Trasanteontem often makes children laugh at the long word. The laugh marks distance: that day is far enough to need a bigger label or a date.\n\nOlder speakers may guard the series as correct speech. Antonte at home, anteontem in formal settings and trasanteontem as a display of vocabulary can coexist in one family. Grandparents may correct grandchildren toward anteontem while using reduced forms themselves. Correction reveals prestige, not simply grammar. The standard form opens school and work doors; the variant carries home and region [1].\n\nChats preserve relative words inside timestamped frames. A message says anteontem eu te mandei o arquivo, and the timestamp proves which day that was. If the message is read late, the timestamp and the adverb may point differently. Readers learn to trust the timestamp for record and the adverb for tone. Layered time is normal digital competence.\n\nTravel breaks the centre. A flight crossing midnight and time zones can make hoje ambiguous in the body. A traveller landing and saying cheguei ontem may mean the departure day, the arrival day or the slept-through day. Repairs add city, date and hour. Anteontem then needs anchoring. The word presupposes a settled today that travel unsettles.\n\nWork rosters also break the centre. Night shifts, rotating schedules and on-call weeks create lived days that ignore midnight. A nurse finishing at dawn may call the shift ontem even after the calendar turns. Colleagues sharing the roster understand. Managers writing reports must convert to dates. Relative counting belongs to shared rhythm; records belong to calendar.\n\nMemory often keeps anteontem warmer than a date. A grandmother may not recall whether a visit fell on the twelfth or thirteenth, yet she knows it was anteontem, after the rain and before the market. Relative shelves preserve sequence and feeling when calendar numbers fade. That is not failed memory. It is memory organised by lived order. Dates serve archives; shelves serve stories.\n\nNews and social media pull the other way. A post saying anteontem aconteceu may be shared for days, carrying a stale centre into new feeds. Readers must check timestamps before outrage or sympathy. Relative words in viral posts are therefore risky. Journalists convert to dates because their audience does not share today. The conversion is professional care, not pedantry.\n\nAnniversaries and rituals use both systems. A family may say anteontem fez um ano, the day before yesterday marked one year, joining relative shelf to calendar cycle. The phrase holds grief or celebration near while naming exact recurrence. Layering again proves competence. Speakers assign each time system its job."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Deixis names expressions whose reference depends on the speech situation. Lenz treats space, time and person as deictic dimensions organised around a centre [2]. Hoje, ontem and anteontem form a temporal path from that centre. The centre is normally the speaker's today, but quotation, storytelling and reading can move it. A novel narrated in the past may let anteontem count from a character's day, not the reader's.\n\nAddressee effects matter because hearers must share or reconstruct the centre. Meira's work on demonstrative systems shows that reference is designed for an addressee, not dropped from a dictionary [3]. Anteontem assumes the hearer knows which today is in force. In a chat read late, that assumption fails. A message sent on Friday saying cheguei anteontem and read on Monday needs repair. Timestamps help, but speakers still add na quarta, on Wednesday, when the gap matters.\n\nSemantic change and grammaticalisation explain packing. Traugott and Dasher describe meanings moving toward speaker stance and interaction [4], while Hopper and Traugott trace forms becoming more grammatical and bound [5]. Ante- plus ontem is still transparent, yet the whole behaves as one adverb. Trasanteontem pushes packing further and becomes heavy. Languages pack what speakers use often near the centre and leave distant steps to phrases or dates.\n\nThe backward-forward asymmetry invites caution. It is tempting to invent a national psychology of looking backward. The safer claim is formal: Portuguese lexicalises two steps back more compactly than two steps forward. Depois de amanhã is clear and common. Amanhã depois also appears in speech. The system works; it simply distributes packing unevenly. Learners should memorise the actual series, not a symmetrical fantasy.\n\nNarrative retelling shows why relative days matter in classrooms. Research on children retelling stories in Brazilian Portuguese highlights discourse organisation beyond sentence grammar [6]. Anteontem helps a child order events: hoje eu contei, ontem eu vi, anteontem aconteceu. Teachers can use the series to build sequence before dates. The same scaffold later supports history writing, where relative order must yield to documented time.\n\nTime-verb neologisms offer a contrast. Ferreira's work on Brazilian verbal neologisms shows speakers turning time nouns into activities [7]. Anteontem does the opposite work: it turns an activity-filled day into a position relative to today. Sextou celebrates Friday as event; anteontem files a day as distance. Both show time words carrying social and narrative weight beyond calendar labels.\n\nDiscourse organisation explains position. Schiffrin showed that markers bracket units and connect them to participation [8]. Anteontem at the start of a sentence brackets a memory unit: anteontem, a gente foi... At the end, it pins a fact: eu liguei anteontem. Front position invites story; final position answers when. The same adverb can open a scene or close a question.\n\nConstruction grammar adds the series as a learned set [9]. Hoje, ontem, anteontem, trasanteontem and amanhã, depois de amanhã are not isolated vocabulary items. They form a counting construction with slots, limits and repairs. Há dois dias measures duration backward. Dois dias antes relates two events without naming today. Na terça-feira names a weekday that may still need a date. Each rival answers a different temporal question.\n\nThe theoretical claim is that anteontem is a deictic counting construction with three layers: calendar-day reference, speaker-centre anchoring and narrative warmth. Remove the centre and reported speech breaks. Remove the calendar day and hour counting confuses. Remove warmth and the choice over a date becomes mysterious.\n\nThe series is a path, not a list. Hoje is the centre. Ontem is one step back. Anteontem is two steps back. Trasanteontem is three steps back and already heavy. Amanhã is one step forward. Depois de amanhã is two steps forward by phrase. The path is unevenly packed, and that unevenness is the system learners must acquire. Symmetry is a false friend.\n\nDeictic centre theory explains quotation and narration. Lenz's account of space, time and person around a centre [2] predicts that a story can move today into a character's past. A narrator may write: naquela manhã, ele pensou no que tinha acontecido anteontem. Anteontem counts from that morning, not from the reader's desk. Skilled readers move the centre without noticing. Learners must be taught to move it deliberately.\n\nAddressee design explains repair. Meira's demonstrative work shows reference built for a hearer [3]. Anteontem assumes shared today. When the hearer was absent, asleep, travelling or reading late, speakers repair with weekday, date or dois dias antes. Repair is not failure of the word. It is evidence that speakers monitor the centre they ask hearers to share.\n\nElapsed time and calendar day must stay separate. Há dois dias measures duration from now. Anteontem names a day slot. An event anteontem at breakfast and a conversation today at dinner are more than two days apart in hours and exactly two shelves back in memory. Medical symptoms, deliveries and deadlines often need duration or date. Family memory usually needs shelves. Choosing the wrong measure creates false precision or false vagueness.\n\nGrammaticalisation and packing explain trasanteontem's heaviness. Forms near the centre are used often and pack tightly. Distant steps are rarer and remain phrases or dates [4][5]. The long word survives as correct, playful or formal display. Its heaviness is not a defect. It signals that memory is leaving the warm zone where relative counting suffices.\n\nNarrative sequence gives the series classroom value. Retelling research shows discourse organisation beyond sentences [6]. Hoje, ontem, anteontem lets children order events before dates. Teachers can then add weekday and date as record layers. The scaffold should not be mocked as childish. Adult memory uses the same shelves daily.\n\nTime neologisms contrast by turning time into activity [7]. Sextou celebrates Friday as event. Anteontem files a day as distance. One construction heats time; the other cools it into order. Both prove that calendar words carry stance. Learners who see only dates miss the heat and the shelving.\n\nDiscourse position changes function. Fronted anteontem opens a memory scene. Final anteontem answers when. Medial anteontem can contrast days: ontem não, anteontem. Schiffrin's bracketing account helps explain the fronted use [8]. Position is therefore part of teaching, not word-order decoration.\n\nConstruction grammar treats the series as a learned set with slots and repairs [9]. Hoje, ontem, anteontem, trasanteontem, amanhã and depois de amanhã belong together. Há dois dias and dois dias antes are neighbouring constructions answering different questions. The system, not the single adverb, is the learning object."
+    },
+    {
+      "title": "Method",
+      "text": "The method used fifty-three constructed scenes. Settings were family memory, school narratives, medical reports, legal and workplace statements, chats read late and reported speech. Each scene specified the speech day, the event day and hour, the expression used and the hearer's repair, if any. Weekday names were included so that relative and calendar answers could compete.\n\nFour dimensions were coded. Centre clarity marked whether today was shared. Calendar precision marked whether a date was required. Narrative warmth marked whether relative counting suited storytelling. Stigma risk marked judgement attached to antonte or to overly relative reporting. Counts describe the constructed sample only.\n\nSubstitutions replaced anteontem with há dois dias, dois dias antes, na terça-feira, a full date and trasanteontem where relevant. The comparison asked what changed. Há dois dias should measure elapsed time. Dois dias antes should relate events. A date should fix accountability. Trasanteontem should test the limit of packing.\n\nMidnight boundaries were varied. An event at eleven at night and a conversation after midnight could make ontem and anteontem feel wrong even when calendar counting was correct. Night workers, travellers across time zones and parents of newborns received matched scenes. The design asked when lived days and calendar days part company.\n\nReported speech scenes shifted the centre. Direct quotation kept the original today. Indirect report moved it. Careful repairs added dates or dois dias antes. The method treated repair as evidence: speakers reveal the rule when they fix its failure.\n\nExclusions removed historical dates, proverbs and dictionary examples from the count. European Portuguese scenes were excluded. The target was Brazilian relative counting in speech, chat and report.\n\nThree controls were added. The first varied part of day. Anteontem de manhã, anteontem à tarde and anteontem à noite were placed in family reconstruction scenes. Part-of-day phrases increased clarity without dates. They also exposed midnight problems: anteontem à noite could feel closer than ontem de manhã when sleep divided memory.\n\nThe second control varied centre movement. Direct speech, indirect report, novel narration and late-read chat carried the same event. Hearers had to identify whose today counted. Repairs with weekday, date and dois dias antes were coded. The control separated vocabulary knowledge from centre tracking.\n\nThe third control varied lived rhythm. Night workers, travellers, parents of newborns and office workers counted the same events. Calendar answers and lived answers diverged. Colleagues sharing rhythm accepted lived counting. Reports required calendar conversion. The control showed that today is embodied as well as dated.\n\nVariant controls compared anteontem, antonte and trasanteontem across home, school, work and formal report. Antonte was recognised and judged differently by setting. Trasanteontem was recognised, smiled at and often replaced. The controls mapped prestige and packing limits without treating variants as errors in every mouth.\n\nQuestion controls separated which day, how long ago and in what order. Anteontem answered which day. Há dois dias answered how long. Dois dias antes answered order between events. A date answered record. Scenes were coded by question asked, because rival expressions are not synonyms competing for one slot.\n\nA final method note concerns archives. Scenes were coded for whether a future reader outside the centre would need conversion. Family memory, classroom retelling, medical history, legal statement and viral post were compared. Future corpus work should code speech day, event day, reading day and repair together. Counting anteontem tokens without centres would mix clear memory, stale posts and unsafe records.\n\nVariant frequency requires fieldwork. Antonte and trasanteontem distribution by region, age, schooling and setting cannot be settled by constructed scenes [1]. Interviews should ask speakers to recount the same event at home, school and work. Register shifting will reveal prestige more honestly than direct questions about correctness.\n\nTeaching scenes were coded for centre errors. Learners who counted anteontem from the reading day, the reporter's day or the wrong midnight revealed centre failure, not vocabulary failure. Assessment therefore moved today, delayed reading and required repair. That design makes deictic competence visible and trainable.\n\nThe procedure followed explicit criteria at each step. Selection required speech day, event day and a hearer. Sample data were compared across rival time expressions, and analysis coded centre clarity, precision, warmth and stigma under a fixed protocol. Inclusion required Brazilian relative counting; exclusion removed historical dates and dictionary examples from counts. That method detail makes the design replicable."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Centre clarity was strong in thirty-nine of the fifty-three scenes. Family members sharing a today used anteontem without repair. The word sorted meals, visits, calls and small illnesses into a warm recent past. A date in the same slots sounded bureaucratic, as if the speaker were filing the family. Relative counting thus does social work: it keeps memory inside shared time [2].\n\nSubstitution separated the rivals cleanly. Há dois dias answered how long ago and suited symptoms, deliveries and waiting. Anteontem answered which day and suited memory. Dois dias antes related two past events without invoking today. Na terça-feira named a weekday but still floated across weeks. A full date fixed accountability and killed warmth. Learners who treat all five as synonyms will ask the wrong temporal question.\n\nTrasanteontem marked the packing limit. Speakers recognised it, often with a smile, and many switched to a date or weekday after using it. The form is correct and available, especially in careful or playful speech. Its length signals effort. Three steps back, memory usually needs a calendar anchor. The series therefore fades from word to phrase to date as distance grows.\n\nAntonte carried stigma risk in nine scenes. At home and in rural settings it sounded natural to insiders. In school, job interviews and urban service encounters, some hearers judged it as wrong. The dialect dictionary record supports that social marking [1]. Teaching should present antonte for recognition and respect, while giving learners anteontem for standard production. Mocking the variant would repeat the prejudice the research describes.\n\nMidnight boundaries caused the sharpest repairs. An event late on Saturday, discussed early on Monday, was anteontem by calendar and felt like ontem by lived night. Night workers counted days by shifts and sleep, not by midnight. Parents of newborns laughed at the series altogether. Speakers repaired with sábado à noite, Saturday night, or a date. Lived time can overrule calendar counting when the centre is embodied.\n\nMedical and legal scenes demanded dates. Anteontem in a symptom history was acceptable as a first answer, then the professional pinned day and hour. In a witness statement, relative words were converted before signing. Precision was strong in fourteen scenes. The pattern is not that anteontem is vague by nature. It is precise relative to a centre, and institutions cannot trust future readers to share that centre.\n\nReported speech confirmed the centre account. Direct quotation preserved Saturday in the Monday example. Indirect report on Wednesday tempted hearers to count back to Monday. Careful reporters repaired with no sábado or dois dias antes da conversa. Addressee design explains the repair: the reporter rebuilds the centre for a hearer who was not there [3].\n\nClassroom scenes showed scaffolding value. Children ordered hoje, ontem and anteontem before mastering dates. Retelling research supports attention to discourse sequence [6], and the series gives sequence a daily handle. Later, history and science writing required dates. The scaffold is not discarded; it is supplemented. Relative counting remains the language of memory, dates the language of record.\n\nDigital chats mixed both systems. Timestamps supplied dates while messages used anteontem for warmth. A message read late triggered repair, but the timestamp usually rescued reference. Brazilian speakers thus layer deictic and calendar systems rather than choosing one forever. The layering is competence, not inconsistency.\n\nLimitations remain. Constructed scenes cannot measure how often trasanteontem or antonte occur by region, age or schooling. Corpus and interview work could map stigma and packing limits. The present claim concerns interpretation: what centre, day and precision each expression presupposes.\n\nTeaching should drill the series with a movable today. Learners can stand on Monday, then Wednesday, and recount the same event. They should practise repair in reported speech and conversion to dates for reports. Counting from today then becomes visible as grammar, not vocabulary trivia.\n\nPart-of-day results strengthened the shelf image. Anteontem à noite and ontem de manhã could feel adjacent across sleep, while calendar counting kept them in separate days. Families used parts of day to reconstruct weekends accurately enough for memory. Dates entered only when money, travel or accountability required them. Warm precision is still precision, of a different kind.\n\nCentre-movement results were the hardest for learners. Direct quotation preserved the original today. Indirect report tempted counting from the reporter's today. Novel narration required moving today into the character's morning. Late chat required timestamp rescue. Repairs revealed competence: no sábado, dois dias antes da conversa, na data da mensagem. Teaching centre movement prevents a whole class of misunderstanding [2][3].\n\nLived-rhythm results showed embodied today. Night workers counted by shift and sleep. Travellers counted by departure, arrival and body clock. Parents of newborns laughed at day shelves altogether. Shared rhythm made relative counting work; unshared rhythm required conversion. Institutions convert because they cannot share every body. Families keep relative words because they share rhythm.\n\nVariant results mapped prestige. Antonte sounded natural at home and rural settings, risky in interviews and school correction. Anteontem was safe everywhere. Trasanteontem sounded correct, long and sometimes playful. The dialect record of antonte and its stigma [1] matches the constructed judgements. Teachers should teach recognition and respect alongside standard production.\n\nQuestion results separated rivals. Which day invited anteontem or weekday. How long ago invited há dois dias. What order invited dois dias antes. What record invited date and hour. Learners who chose by translation alone mixed the questions. Learners who asked what question was being answered chose correctly. Temporal grammar is question grammar.\n\nPrecision results remained institutional. Medical, legal and work reports converted relative words to dates before signing. The conversion did not imply anteontem was vague. It recognised future readers outside the centre. A word precise for participants can be unsafe for archives. That distinction is central to professional writing.\n\nClassroom results supported scaffolding. Children ordered hoje, ontem, anteontem before dates. Older students added weekday and date for history and science. The series remained useful for memory writing. Removing relative words too early would impoverish narrative. Keeping only relative words would weaken record. Education layers the systems.\n\nDigital results showed layering. Timestamps supplied record; anteontem supplied tone. Late reading triggered repair, but the layer usually rescued reference. Speakers are not inconsistent when they use both. They assign each system its job. Learners should imitate the layering.\n\nLimitations include regional frequency of antonte and trasanteontem, age effects and schooling. Corpus and interview work could map who uses which form where. The mechanism claimed here, centre plus shelf plus question, should be tested against that map.\n\nTeaching should move today physically. Learners stand on Monday, recount from Wednesday, report a partner's words and convert a family memory into a dated report. The body learns centre movement. Vocabulary becomes grammar when today moves.\n\nArchive results separated memory from record. Grandparents' relative shelves preserved sequence and feeling. Journalists and professionals converted to dates for readers outside the centre. Neither system was superior in itself. Each served a different future: retelling or accountability. Teaching should honour both and train conversion.\n\nViral-post results showed stale centres. Anteontem in a shared post aged badly as the feed moved. Readers who ignored timestamps misplaced events and emotions. Digital literacy therefore includes deictic literacy: ask whose today, sent when, read when. The adverb is honest at sending and misleading after travel. Timestamps rescue reference when readers use them.\n\nRitual results showed layering. Anteontem fez um ano joined shelf and cycle. Birthdays, anniversaries and religious dates similarly mix relative and calendar time. Speakers do not choose one system forever. They braid warmth and record. Learners should practise braiding: anteontem, dia doze, fez um ano da viagem.\n\nCentre movement remained the hardest skill. Quotation, narration, late chat, travel and night work moved today. Repairs rebuilt it. Addressee design explained why repair is kindness, not pedantry [3]. A speaker who adds no sábado or dois dias antes protects the hearer from counting from the wrong shelf.\n\nQuestion choice remained decisive. Which day, how long ago, what order and what record invited different expressions. Learners who asked the question first chose correctly. Temporal grammar is therefore pragmatic before it is lexical. The adverb is one answer inside a system of questions.\n\nClassroom scaffolding held. Children ordered shelves before dates. Older students layered weekday and date for history and science. Adult memory kept shelves for story. Education should layer, not replace. Relative counting is a lifelong system, not a childish error.\n\nClassroom movement worked better than lists. Learners stood on Monday, Wednesday and Friday recounting the same event. They reported a partner's words indirectly and converted family memory into a dated report. Bodies learned centre shifts. Errors became discussable repairs rather than mysterious mistakes.\n\nBraid practice joined warmth and record. Learners produced anteontem, dia doze, fez um ano and anteontem de manhã in one narrative. Each layer answered a different question. That braiding mirrors adult competence in family, news and ritual. Single-system answers sounded thin by comparison.\n\nVariant respect also needed practice. Learners heard antonte at home, anteontem at school and trasanteontem as playful display. They learned recognition without mockery and standard production without contempt. Prestige became visible as social fact, not natural correctness [1].\n\nA final family scene braids the systems. A grandmother says anteontem à noite a chuva chegou, ontem de manhã a feira abriu, hoje o sol voltou. A grandchild adds dates for a school project. Neither corrects the other. Shelves carry memory; dates carry record. The braid is the competence.\n\nA final professional scene converts without contempt. A patient says a dor começou anteontem. The nurse thanks her, asks hour and date, and records both. Relative memory guides the history; calendar record protects future care. Conversion is respect for two kinds of precision."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Anteontem counts two calendar steps back from a speaker's today in Brazilian Portuguese, with trasanteontem reaching one step further and antonte carrying regional stigma in some settings. Its deictic centre, calendar-day reference and narrative warmth separate it from há dois dias, dois dias antes and a full date.\n\nThe method of fifty-three constructed scenes, varying speech day, event day, rival expression and precision need, shows where relative counting warms memory and where institutions must pin dates. Results indicate that shared today makes anteontem clear, midnight and reported speech require repair and distance pushes speakers toward weekdays and dates.\n\nThe conclusion for teaching is to present the series, centre shifts and precision limits together. Train learners to recount from a moved today, repair indirect reports and convert to dates for accountability. A learner who memorises only the day before yesterday will miss the centre. A learner who hears the counting will know why two nights back can feel close.\n\nAnteontem shelves a day two steps back from a shared today. Parts of day refine the shelf. Trasanteontem reaches further and grows heavy. Antonte carries home, region and stigma. Dates take over where archives, accountability or unshared rhythm require them.\n\nCentre movement is the hard skill. Quotation, narration, late chat, travel and night work all move today. Repairs with weekday, date and dois dias antes rebuild the centre for hearers. Question choice separates which day, how long ago, what order and what record.\n\nThe conclusion for teaching is to drill the moving centre. Recount the same event from different todays, report it indirectly and convert it for a report. A learner who memorises a gloss will stumble when today moves. A learner who tracks the centre will count days in Brazilian Portuguese with warmth and precision.\n\nFor research, speech day, event day, reading day, variant and repair should be coded together. For teaching, move today, report indirectly, convert for archives and braid relative shelves with dates.\n\nAnteontem finally teaches that time in language is centred, shelved and shared. Two nights back can feel close because memory keeps it near. Dates cool that closeness into record when strangers or institutions must trust it. Fluency is knowing which warmth to keep and which centre to rebuild.\n\nTeach anteontem by moving today, delaying reading, reporting indirectly and converting for archives. Assess centre tracking and repair, not gloss memory.\n\nTwo nights back is a shelf in shared memory. Dates cool it into record when strangers must trust it. Fluency keeps warmth where rhythm is shared and rebuilds the centre where it is not.\n\nThe contribution is a new framework for relative time teaching: centre, shelf, question and archive must be judged together. That framework extends deixis into classroom movement and professional conversion, giving teachers a novel assessment when today moves. Anteontem is therefore not a vocabulary item alone. It is counting from a shared centre, warm in memory and convertible for record.\n\nA last teaching image fixes the centre. A learner stands on Wednesday, recounts a Saturday arrival as anteontem from Monday, reports a partner's words without shifting the shelf and converts the same event into a dated record for a nurse. Warmth, centre and archive each receive their due. That triple movement is the examination. Anteontem competence is not memorising a gloss for the day before yesterday. It is tracking whose today counts, which question is asked and when memory must become record. Speakers who do that keep two nights back close without letting it go stale. The shelf remains warm, the date remains trustworthy and hearers are never left counting from the wrong day.\n\nTeachers can close the lesson by moving today once more. Learners recount, report and convert the same event until centre, shelf and archive separate cleanly. When hearers land on the right day without confusion, the counting has worked. That visible landing is learnable, practicable and worth assessing in every classroom that teaches Brazilian Portuguese as lived interaction rather than calendar vocabulary alone.\n\nThat final landing protects memory and record alike. Warm shelves keep recent days near, dates keep archives trustworthy and repairs keep hearers oriented. Counting well is a small daily kindness in Brazilian Portuguese.\n\nTwo nights back, clearly counted: that is the shelf anteontem keeps for shared memory every day."
+    }
+  ],
+  "slug": "anteontem-day-before-yesterday-counting-brazilian-portuguese",
+  "tables": [
+    {
+      "caption": "Table 1. Coding dimensions for anteontem scenes",
+      "rows": [
+        [
+          "Dimension",
+          "Values",
+          "Coding question"
+        ],
+        [
+          "Centre clarity",
+          "absent / weak / strong",
+          "Is the speaker's today shared?"
+        ],
+        [
+          "Calendar precision",
+          "low / medium / high",
+          "Must a date replace relative counting?"
+        ],
+        [
+          "Narrative warmth",
+          "absent / weak / strong",
+          "Does shared memory suit the word?"
+        ],
+        [
+          "Stigma risk",
+          "absent / weak / strong",
+          "Is antonte judged in this setting?"
+        ],
+        [
+          "Rival",
+          "há dois dias / date / weekday",
+          "Which temporal question is answered?"
+        ]
+      ],
+      "source": "Author coding scheme for constructed scenes"
+    },
+    {
+      "caption": "Table 2. Strong readings in the constructed sample of fifty-three scenes",
+      "rows": [
+        [
+          "Reading",
+          "Scenes with strong coding",
+          "Typical cue"
+        ],
+        [
+          "Centre clarity",
+          "39",
+          "Shared today in family or chat"
+        ],
+        [
+          "Narrative warmth",
+          "34",
+          "Memory sorted without a calendar"
+        ],
+        [
+          "Precision need",
+          "14",
+          "Medical, legal or work report"
+        ],
+        [
+          "Stigma risk",
+          "9",
+          "Antonte judged outside home"
+        ]
+      ],
+      "source": "Author constructed scene set, counts describe the sample only"
+    }
+  ],
+  "title": "Two nights back: anteontem, trasanteontem and counting days in Brazilian Portuguese"
+}

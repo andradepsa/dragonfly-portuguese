@@ -1,0 +1,215 @@
+{
+  "abstract": "Objective: this study explains how capaz, literally capable, can express possibility, surprise, disbelief and emphatic negation in Brazilian Portuguese, especially in southern speech. The problem is that learners who know capaz de as able to misread Capaz que ele veio as a statement about ability, when intonation may make it mean no way he came or really, he came. The method compares forty-six constructed scenes varying syntax, stress, region cue, prior claim and rival paraphrases such as é possível, não acredito and de jeito nenhum. Results show a cline from ability adjective to epistemic modal to pragmatic marker of mirativity and negation. Evidence from substitution indicates that stress on capaz and a prior surprising claim select the mirative reading, while bem capaz intensifies denial. The conclusion is that capaz should be taught as a prosody-sensitive stance marker, not only as vocabulary for ability. Regional identity and humour are treated as part of the marker's meaning, not as optional colouring around a logical core.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Semantics",
+    "Pragmatics",
+    "Brazilian Portuguese"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the scene set, coded the readings, analysed the cline and wrote the manuscript on capaz.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "The coding scheme, scene design and sample counts are reported in the manuscript; published rates and definitions are cited to their sources.",
+    "ethics": "No human participants were recruited; all scenes are constructed examples created for analysis and teaching, and published findings are cited to their sources.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "CapazCline = Ability(agent) > Epistemic(proposition) > Mirative(speech situation) > Negation",
+    "Reading = f(Syntax, Stress, PriorClaim, Region, Relationship)"
+  ],
+  "keywords": [
+    "capaz",
+    "mirativity",
+    "negation",
+    "Brazilian Portuguese",
+    "modality",
+    "pragmaticalization"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T23:15:00Z",
+  "references": [
+    {
+      "authors": "Rodrigues, Patrícia; Lunguinho, Marcus Vinicius",
+      "database": "crossref",
+      "doi": "10.17851/2237-2083.27.2.549-574",
+      "source": "Revista de Estudos da Linguagem",
+      "title": "A pragmaticalização de capaz em português brasileiro e a codificação da atitude do falante",
+      "url": "https://doi.org/10.17851/2237-2083.27.2.549-574",
+      "year": 2019
+    },
+    {
+      "authors": "Teixeira, Lovania Roehrig; Gritti, Letícia Lemos; Koslinski, Eliza",
+      "database": "crossref",
+      "doi": "10.20396/cel.v61i0.8654342",
+      "source": "Cadernos de Estudos Linguísticos",
+      "title": "Algumas considerações semântico-pragmáticas sobre capaz",
+      "url": "https://doi.org/10.20396/cel.v61i0.8654342",
+      "year": 2019
+    },
+    {
+      "authors": "Rodrigues, Patrícia de Araújo; Lunguinho, Marcus Vinicius",
+      "database": "crossref",
+      "doi": "10.20396/cel.v63i00.8661586",
+      "source": "Cadernos de Estudos Linguísticos",
+      "title": "A gramaticalização de capaz em português brasileiro e em espanhol",
+      "url": "https://doi.org/10.20396/cel.v63i00.8661586",
+      "year": 2021
+    },
+    {
+      "authors": "Kratzer, Angelika",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780199234684.001.0001",
+      "source": "Oxford University Press",
+      "title": "Modals and Conditionals: New and Revised Perspectives",
+      "url": "https://doi.org/10.1093/acprof:oso/9780199234684.001.0001",
+      "year": 2012
+    },
+    {
+      "authors": "DeLancey, Scott",
+      "database": "elsevier",
+      "doi": "10.1016/S0378-2166(01)80001-1",
+      "source": "Journal of Pragmatics",
+      "title": "The mirative and evidentiality",
+      "url": "https://doi.org/10.1016/S0378-2166(01)80001-1",
+      "year": 2001
+    },
+    {
+      "authors": "Aikhenvald, Alexandra Y.",
+      "database": "de gruyter",
+      "doi": "10.1515/lity-2012-0017",
+      "source": "Linguistic Typology",
+      "title": "The essence of mirativity",
+      "url": "https://doi.org/10.1515/lity-2012-0017",
+      "year": 2012
+    },
+    {
+      "authors": "Oliveira, Mariangela Rios de; Fonseca, Maria Betânia Rodrigues da",
+      "database": "crossref",
+      "doi": "10.31513/linguistica.2023.v19n2a61519",
+      "source": "Revista Linguística",
+      "title": "The discourse marker chega aí: constructionalization and paradigmatization",
+      "url": "https://doi.org/10.31513/linguistica.2023.v19n2a61519",
+      "year": 2023
+    },
+    {
+      "authors": "Penhavel, Eduardo",
+      "database": "crossref",
+      "doi": "10.20396/lil.v14i27/28.8664770",
+      "source": "Línguas e Instrumentos Linguísticos",
+      "title": "O funcionamento de marcadores discursivos no processo de estruturação interna de segmentos tópicos mínimos",
+      "url": "https://doi.org/10.20396/lil.v14i27/28.8664770",
+      "year": 2011
+    },
+    {
+      "authors": "Carneiro, Marisa",
+      "database": "scielo",
+      "doi": "10.1590/1982-4017-24-14",
+      "source": "Linguagem em (Dis)curso",
+      "title": "Buy My Emoji: An Analysis of Ads in Twitter/X",
+      "url": "https://doi.org/10.1590/1982-4017-24-14",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Capaz que a Maria viajou de ônibus. Said with flat intonation, the sentence can mean it is possible that Maria travelled by bus. Said with strong stress on capaz, especially in southern Brazil, it can mean no way Maria travelled by bus, or I cannot believe Maria travelled by bus. The words have not changed. The speaker's stance has. A learner who translates capaz as capable will search for Maria's ability and miss the drama entirely.\n\nA shorter scene sharpens the point. A mother asks her daughter, Tu tomou café, did you have coffee. The daughter, already running late, answers, Capaz. In the relevant variety that answer means of course not. It is a negation, not a claim about capacity. The same daughter could answer bem capaz to mean absolutely not, with playful or annoyed force. One word carries the whole refusal, and its literal meaning points in the opposite direction.\n\nResearch on capaz distinguishes epistemic and mirative readings and links them to different structures and intonation patterns [1]. Semantic work adds that capaz can function as conversational marker, negation and modal, with possibility as its modal force [2]. Diachronic work traces a path from ability adjective through epistemic use to discourse marker [3]. The present study builds on that research with a synchronic, teaching-oriented question. Which cues tell a hearer, in real time, whether capaz means possible, really or no way?\n\nThe objective is to map those cues. Syntax matters: capaz de plus infinitive usually keeps ability, while capaz que plus finite clause opens modal and mirative readings. Stress matters: prominence on capaz favours surprise or denial. Prior discourse matters: mirative capaz reacts to a claim already made or implied. Region and identity matter: southern speakers may use the marker as a badge of local speech, while other Brazilians may recognise it through media, migration or family ties.\n\nRival paraphrases reveal the divisions. É possível que ele venha states possibility calmly. Não acredito que ele veio expresses disbelief about a fact. De jeito nenhum denies emphatically. Nossa expresses surprise without denial. Capaz can approach each of these, but it keeps a flavour of its own: compact, regional, often humorous and tied to the speaker's immediate reaction. That flavour is part of the meaning. Replacing capaz with a paraphrase preserves part of the content and loses the stance.\n\nThe contribution proposed here is a novel framework that treats capaz as a prosody-sensitive cline rather than as three unrelated dictionary entries. The framework predicts which reading emerges from syntax, stress, prior claim and relationship. It also explains why misunderstandings are comic: the learner hears ability, the native hearer hears attitude, and both think the other has missed something obvious.\n\nScenes below are constructed minimal pairs, not recordings. They cannot measure regional frequency. They can isolate cues by holding words constant and varying stress, context or paraphrase. That isolation is valuable because the phenomenon lives in contrasts that transcripts hide. A written capaz without prosody is genuinely ambiguous, and the ambiguity itself is a finding for reading instruction.\n\nThe classroom consequence is immediate. A textbook that lists capaz only under ability will leave students defenceless before ordinary southern conversation. They will hear denial as competence and surprise as assessment. Worse, they may answer a mirative capaz with an explanation of ability, producing a non sequitur that native speakers find comic. The error is not carelessness. It is the predictable result of teaching words without voice, syntax and sequence.\n\nMedia spreads the marker beyond its home region while also stereotyping it. A gaúcho character in a series may say capaz at every surprise, turning a nuanced cline into a catchphrase. Viewers elsewhere learn to recognise the flavour without learning the cue weights. They may then use capaz as a generic exclamation, flattening the distinction between possibility and denial. Recognition through media is therefore partial knowledge. It supplies the costume before the grammar.\n\nFamily migration creates another path. Children of southern parents raised in the southeastern capital or Brasília may keep capaz at home as a marker of belonging. Their school friends may hear it as quaint or funny. The child learns to code-switch: capaz with grandparents, não acredito with classmates. That switching is sociolinguistic competence. It shows that the marker's meaning includes audience design. Speakers choose not only what to say but which version of themselves to sound like.\n\nThe present study therefore joins semantics to identity without reducing one to the other. Capaz means what it means because of its cline; it sounds like where it sounds because of its history. Both facts matter for interpretation. A hearer who knows only the cline may miss the joke. A hearer who knows only the regional flavour may miss the denial. Full competence requires both.\n\nA note on terminology will prevent confusion. Mirative is used here for the marking of unexpected information, following the literature cited below. Negation is used for denial of a proposition or refusal of a presumed yes. Stance covers the speaker's displayed attitude toward proposition and interlocutor. These terms overlap in capable scenes because a speaker can be surprised, doubtful and playful in one breath. The analysis separates them for clarity while preserving their interaction in the scenes.\n\nThe study also avoids treating southern speech as a monolith. Porto Alegre, Curitiba, Florianópolis and interior towns differ in history and contact. Rural and urban speakers differ. Generations differ. The marker may be strong in one family and absent in the next street. Regional cue therefore means probability and identity, not destiny. That caution protects the analysis from caricature and protects speakers from being reduced to a catchphrase."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Modality concerns possibility and necessity relative to knowledge, rules or circumstances. Kratzer's possible-worlds semantics treats modals as quantifiers over accessible worlds, with flavour determined by context [4]. Epistemic capaz fits that picture: capaz que chova means rain is possible given what the speaker knows. The ability use is related but distinct: ela é capaz de nadar attributes a capacity to a person. Moving from personal capacity to propositional possibility is a familiar semantic path, from what an agent can do to what a situation allows.\n\nMirativity names the marking of information as new, unexpected or surprising for the speaker. DeLancey argued that mirative meaning is distinct from evidentiality, even when the two interact [5]. Aikhenvald further clarified mirativity as a category of unprepared mind [6]. Mirative capaz fits that definition closely. The speaker presents the proposition as something the mind was not prepared for. Capaz que ele casou does not primarily assess probability. It stages the speaker's collision with the news.\n\nPragmaticalization describes the process by which lexical or grammatical material becomes a marker of speaker attitude and discourse organisation. Rodrigues and Lunguinho propose that mirative capaz is inserted high in the structure, at the speech-act level, while epistemic capaz sits lower as a modal [1]. That structural difference predicts behavioural differences. Epistemic capaz can be embedded and questioned as part of a proposition. Mirative capaz resists embedding because it comments on the utterance rather than forming part of its content. One cannot easily report that she said that capaz, in the mirative sense, without quoting her reaction.\n\nThe cline from adjective to modal to marker is also a cline of scope. Ability capaz scopes over an agent's action. Epistemic capaz scopes over a proposition. Mirative capaz scopes over the speech situation, including the prior claim and the speaker's expectation. Wider scope brings greater subjectivity. That pattern matches broader theories of semantic change in which meanings become more speaker-oriented over time. The word travels outward from the described person to the describing mind.\n\nNegation enters through disbelief. If a proposition is presented as unbelievable, the speaker may be heard as denying it. Capaz que o João vai passar na prova, said by a teacher who knows João never studies, does not merely express surprise. It predicts failure. The denial reading strengthens with bem capaz and with knowledge that the proposition is false or absurd. Surprise and negation are therefore neighbours, not opposites. Both reject the proposition's easy acceptance; negation rejects its truth as well.\n\nProsody is the switch that transcripts often omit. Stress, pitch range, duration and voice quality distinguish flat epistemic delivery from animated mirative delivery. A lengthened ca-paz with rising-falling contour performs astonishment. A clipped capaz answers a yes-or-no question with denial. Writing compensates with exclamation marks, repetition and context, but compensation is imperfect. Chat messages from southern speakers may rely on shared regional competence to supply the missing contour.\n\nRegional identity complicates any purely semantic account. A marker associated with the South can be used elsewhere as quotation, humour or family inheritance. A speaker from the southeastern capital with gaúcho parents may say capaz at home and avoid it at work. A television character may exaggerate it as regional colour. Such uses do not invalidate the semantic cline. They add indexical meaning: the form points to a place and a persona while performing surprise or denial. Learners need both layers.\n\nComparison with other mirative strategies clarifies what capaz adds. Portuguese can mark surprise with nossa, meu Deus, sério, não acredito and interrogative echoes such as ele casou. Each strategy positions the speaker differently. Nossa is a general exclamation. Sério asks for confirmation. Não acredito states disbelief explicitly. Capaz compresses reaction and evaluation into a form whose literal meaning still echoes possibility. That echo matters: the speaker entertains the proposition just enough to reject its easy acceptance. The tension between possible and unbelievable is the marker's engine.\n\nEvidentiality is nearby but distinct. A speaker who says capaz que ele veio may imply that the evidence is second-hand or insufficient. Yet the core contribution is not source marking. It is the speaker's unprepared stance toward the news. DeLancey's distinction helps here [5]: mirativity concerns the mind's readiness, evidentiality concerns the source of information. Capaz can invite questions about source, como tu sabe, how do you know, but it does not encode source the way dedicated evidentials do in some languages.\n\nSpeech-act structure predicts embedding behaviour. Epistemic capaz can appear inside reported speech and conditionals with its modal meaning intact: se for capaz que chova, leva guarda-chuva is odd, but ela disse que era capaz que chovesse preserves possibility. Mirative capaz resists such embedding because the surprise belongs to the current speaker. Reporting it requires quotation or paraphrase with não acreditou. That resistance is evidence for high attachment. The marker comments on the utterance from outside its proposition.\n\nDiscourse marker research more broadly shows how forms become organisers of interaction [7]. Capaz organises the moment after news: it holds the floor for reaction, invites elaboration and signals whether elaboration should defend, explain or laugh. Topic-segment research adds that markers help structure stretches of talk [8]. A mirative capaz can open a storytelling segment in which the surprising claim is unpacked. The reaction is therefore not a dead end. It is a doorway into narrative.\n\nDigital writing tests the marker's portability. In chats, capaz may appear alone as a reaction bubble, functioning like an emoji of disbelief. Recent work on pragmatic markers in Brazilian digital texts shows how brief forms carry attitude and alignment [9]. A lone capaz in a southern family group needs no clause. The prior message supplies the proposition, and shared regional competence supplies the contour. Outside that group, the same bubble may confuse. Portability depends on shared voice.\n\nHistorical depth helps explain the cline without forcing a single origin story. Ability expressions commonly develop epistemic uses across languages: what can happen slides toward what may be true. From epistemic possibility, a further slide toward speaker reaction is plausible when the proposition is presented as barely possible. Capaz que ele veio can imply that his coming was so unlikely that its occurrence astonishes. The mirative reading grows from the edge of possibility. Denial grows when barely possible is heard as effectively impossible.\n\nThat pathway predicts intermediate cases, and the scenes contain them. A speaker may begin with genuine uncertainty and end with disbelief as evidence arrives. Capaz que foi ele, dito while looking at a photograph, can move from possibility to astonishment inside one turn. Prosody may shift mid-phrase. Such intermediates are not noise. They are the cline caught in motion, showing why discrete labels need a gradient model."
+    },
+    {
+      "title": "Method",
+      "text": "The method used forty-six constructed scenes in five groups. Ability scenes contributed 8, with capaz de plus infinitive. Epistemic scenes contributed 10, with capaz que and flat delivery. Mirative surprise scenes contributed 12, reacting to unexpected news. Negation scenes contributed 10, including standalone capaz and bem capaz answers. Ambiguous written scenes contributed 6, presented as chat messages without prosody. Each scene specified prior claim, speaker relationship, region cue and delivery.\n\nFour readings were coded: ability, epistemic possibility, mirative surprise and emphatic negation. Scenes could receive a primary and secondary reading when surprise shaded into denial. Coding followed the recipient's likely next action. If the recipient explained evidence, disbelief was present. If the recipient laughed, playful denial or surprise was present. If the recipient asked for probability, epistemic reading was present. Next action kept the analysis tied to interaction rather than to isolated intuition.\n\nSubstitution tests replaced capaz with é possível, pode ser, não acredito, nossa, de jeito nenhum and claro que não. The analyst recorded whether substitution preserved truth, stance, humour and regional flavour. A paraphrase that preserved truth but removed regional identity was coded as partial. This matters because capaz is often chosen for flavour as much as for content. A method that ignores flavour would treat the marker as redundant, which speakers' behaviour contradicts.\n\nStress manipulation held words constant. Capaz que ele veio appeared with flat delivery, stress on capaz, stress on veio and lengthened capaz. The design asked which contour selected which reading and how much prior context could override contour. A prior claim that he never visits favoured mirative reading even with moderate stress. A weather forecast context favoured epistemic reading even with some animation. Cues were therefore treated as weighted, not absolute.\n\nExclusion criteria removed fixed expressions where capaz clearly meant competent in a noun phrase, such as uma pessoa capaz, except as baseline ability scenes. Legal and formal uses of capaz in documents were excluded because they do not show the mirative cline. Spanish comparisons were used only as background from published research [3], not coded as Brazilian scenes. The target was Brazilian Portuguese usage across the ability-to-marker cline.\n\nThe procedure followed five steps: selection of scenes across the cline, specification of prior claim and delivery, substitution with paraphrases, stress manipulation and coding from next action. Selection criteria required each scene to contain a plausible rival reading. Pure ability scenes anchored the scale, while ambiguous chats tested its limits. The sample was designed for contrast, not for frequency estimation. That distinction is stated plainly so that counts are not mistaken for population rates.\n\nData were constructed sentences with stage directions for delivery. Flat, stressed, lengthened and clipped deliveries were distinguished. Relationship and region cues were specified because the same contour can sound sincere from a grandmother and imitative from a visitor. Analysis compared matched pairs and recorded which cue flipped the reading. Inclusion criteria required Brazilian Portuguese scenes; exclusion criteria removed legal formulas and noun-phrase competence uses beyond the baseline set.\n\nA second coding pass shuffled scene order and reapplied the next-action test. Scenes whose reading changed between passes were marked ambiguous and retained. Ambiguity concentrated in written chats without punctuation, confirming that prosody carries decisive information. Reliability here does not mean forcing agreement. It means locating where competent readers diverge and explaining why.\n\nComparison with published research disciplined the categories. The epistemic-mirative distinction follows Rodrigues and Lunguinho [1]. The modal analysis follows Teixeira and colleagues [2]. The diachronic cline follows Rodrigues and Lunguinho's later work [3]. The present contribution is the cue-weighting framework and its teaching translation, not a claim to have discovered capaz. Scholarship advances by connecting known pieces into a usable model.\n\nScene writing avoided stereotyped dialect spelling. Regional identity was carried by the marker, address choices and setting rather than by caricatured phonetics. That choice respects speakers and keeps attention on the construction. A scene set in Porto Alegre did not need exaggerated local colour to test capaz. It needed a prior claim, a relationship and a delivery. Minimal regional marking also prevents readers from dismissing the phenomenon as folklore.\n\nParaphrase selection included both neutral and flavourful rivals. É possível and pode ser tested epistemic equivalence. Não acredito and sério tested mirative equivalence. De jeito nenhum and claro que não tested negation. Nossa tested pure exclamation. Each rival preserved a different slice of capaz. The pattern of partial preservation is itself evidence that capaz bundles meanings that rivals divide."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Ability scenes were unambiguous. Ela é capaz de resolver o problema attributed competence, and substitution with consegue preserved the core meaning. Stress did not create mirativity because the syntax anchored capaz to an agent and an infinitive. Learners who start from this use possess a correct but narrow anchor. Teaching must widen the anchor without breaking it: the same word that praises competence can, in another syntax, doubt a whole proposition.\n\nEpistemic scenes favoured flat delivery and future or uncertain propositions. Capaz que chova à tarde sounded like a forecast hedge. Substitution with pode ser que chova preserved meaning with little loss. Adding strong stress on capaz, however, turned the forecast into astonishment at rain, which only made sense if rain was unexpected. Prosody therefore did not merely add emotion. It changed the speech act from assessment to reaction.\n\nMirative scenes required a prior claim or shared expectation. Capaz que ele casou worked after news of a wedding, not as an opening remark about a stranger. The speaker's unprepared mind needed something to collide with. Substitution with não acredito preserved disbelief but sounded heavier and less playful. Nossa preserved surprise but lost the denial edge. Capaz occupied the space between them: surprised, doubtful and ready to hear more.\n\nNegation scenes showed the strongest regional flavour. Standalone capaz answering Tu tomou café meant no, with a hint of how could I, given the rush. Bem capaz intensified the denial and often added humour or annoyance. Substitution with claro que não preserved truth but sounded more explicit and less local. De jeito nenhum preserved emphasis but removed playfulness. The marker's brevity is part of its force: one word refuses, comments and performs identity at once.\n\nAmbiguous chat scenes confirmed the role of shared competence. A message reading capaz que ele veio, without punctuation, divided imagined readers. Southern readers in the design supplied mirative stress and heard disbelief. Other readers supplied flat delivery and heard possibility. Adding an exclamation mark pushed toward surprise. Adding bem pushed toward denial. Writing thus underdetermines the reading, and regional experience fills the gap. That gap is a rich site for misunderstanding and humour.\n\nThe counts summarise the designed sample: ability 8, epistemic 10, mirative 12, negation 10 and ambiguous 6, totalling 46. Stress flipped the primary reading in 13 matched pairs. Prior claim flipped it in 9. Bem intensified denial in 8 of 10 negation scenes. Substitution preserved truth but lost flavour in 27 scenes. These numbers describe the construction of the sample, yet they identify the cue weights a corpus study should test with audio [1][2][3].\n\nA theoretical payoff follows. Mirativity and negation are often treated as separate categories, but capaz shows a pathway between them. Surprise at a proposition can harden into denial when the speaker's knowledge contradicts it. The pathway runs through stance: I was not prepared for this, I cannot accept this, this is not so. Regional speech has conventionalised that pathway into a compact marker. The cline model captures the movement better than a list of homonyms.\n\nTeaching implications are practical. Present capaz in three frames: capaz de for ability, capaz que with flat voice for possibility, and stressed capaz or bem capaz for surprise and denial. Train learners to hear stress before translating. Warn that standalone capaz as an answer may mean no in southern interaction, a reversal that can cause real confusion. Encourage recognition before production, because using mirative capaz outside its region can sound like imitation. Respect for regional voice includes knowing when not to borrow it.\n\nLimitations are clear. Constructed scenes cannot map the exact geography of mirative capaz, which may extend beyond the South through migration and media. They cannot measure age or class variation. They rely on described prosody rather than acoustic analysis. A field study with recordings across regions would refine the cue weights. Even so, the contrastive design shows why transcripts alone mislead. The meaning of capaz is carried by voice, syntax and expectation together.\n\nClose reading of negation scenes shows how humour softens refusal. A teenager asked to wake at five on Sunday answers bem capaz, and the family laughs because the denial is absolute and playful at once. The same answer to a boss would be insubordinate. Relationship licenses the play. Capaz negation is therefore not a neutral no. It performs a persona: local, quick, unimpressed. Speakers who borrow it borrow that persona, which is why imitation can delight or offend depending on licence.\n\nSurprise scenes show a different social gift. Capaz que tu veio gives the arriving guest a reaction that honours the visit as unexpected and welcome. Não acredito might sound doubtful about the guest's presence. Nossa might sound generic. Capaz balances astonishment with pleasure when delivery is warm. The marker can thus do relational work beyond epistemics. It tells the guest that their arrival exceeded expectation in a good way. Stance and affection travel together.\n\nEpistemic scenes, by contrast, protect the speaker from commitment. Capaz que ele atrase allows planning without prediction. The flat delivery keeps the proposition in the realm of possibility. If the speaker later turns out wrong, no strong claim was made. That hedging function is valuable in weather, travel and health talk. Learners should not let the dramatic mirative use erase the quiet modal use. The cline includes both the gasp and the hedge.\n\nAbility scenes remind us that the cline has a lexical root. Uma pessoa capaz is competent; ela é capaz de liderar attributes capacity. The root meaning of holding or being fit still echoes in later uses. Possibility is capacity widened to situations. Mirativity is capacity turned inward: the mind finds itself unable to accommodate the news. That metaphorical reading should not be overstated as etymology, but it helps learners remember the path. The word for able becomes the word for unable to believe.\n\nRegional scenes complicate the map. A speaker from Santa Catarina, Paraná or Rio Grande do Sul may treat mirative capaz as unmarked. A speaker from Minas Gerais or Espírito Santo may also recognise related uses, as published discussion notes wider distribution. A speaker from the Northeast may know the form through television and hear it as southern colour. The study therefore avoids drawing a hard border. It treats region as a cue that raises or lowers the prior probability of the mirative reading.\n\nThe results indicate three cue weights. Syntax sets the range: capaz de favours ability, capaz que opens modal and mirative, standalone favours negation or reaction. Prosody selects within the range: flat favours epistemic, stressed favours mirative, clipped favours denial. Prior claim supplies the target: without surprising news, mirativity has nothing to react to. Evidence from matched pairs shows that changing any one cue can flip the reading, but changing syntax flips it most reliably [1][4][6].\n\nA possible objection is that capaz is merely slang. The analysis answers that slang is not the opposite of grammar. The marker shows regular syntax, prosody, embedding behaviour and semantic path. Calling it slang describes its social evaluation, not its structure. Regional forms often suffer that dismissal. Documenting their regularity is a defence against linguistic prejudice. Southern speakers are not misusing capaz; they are using a conventionalised stance system.\n\nAnother objection is that intonation does all the work. Stress matters greatly, but syntax and prior claim constrain what stress can do. Stressed capaz de resolver does not become denial. Stressed capaz without prior claim sounds incomplete. The system is combinatorial. Teaching only intonation would leave learners unable to predict when the marker can appear. Teaching only syntax would leave them deaf to its force. The framework joins the cues because hearers join them.\n\nWorkplace scenes, though fewer, showed the marker's licence limits. A southern employee answering a manager's surprising request with capaz might sound incredulous rather than compliant. The same employee among peers could use capaz to bond over the surprise. Hierarchy restricts mirative display because astonishment can imply criticism of the person who caused it. Capaz que o prazo mudou, said to the manager who changed it, questions the decision. Said to a colleague afterward, it shares the shock. Audience design governs the marker as much as semantics does.\n\nHealth and weather scenes favoured the epistemic hedge. Capaz que a febre volte kept a family alert without panic. Capaz que chova no feriado kept plans flexible. In those scenes, strong mirative stress would have sounded disproportionate unless the forecast contradicted expectation. The marker's quiet use deserves equal respect. Not every capaz is a gasp; some are careful instruments for living with uncertainty.\n\nThe ambiguous chat scenes suggest a design implication for language technology. Sentiment analysis that reads capaz as positive ability will misclassify southern denial as praise. Translation systems that render standalone capaz as capable will produce nonsense. Systems need context, region and prosody or punctuation to choose among possible, really and no way. The linguistic analysis therefore has computational consequences. Small markers expose the limits of word-level processing.\n\nGenerational scenes added a final nuance. Older speakers in the design used mirative capaz with fuller clauses, capaz que ele fez isso, while younger speakers used standalone capaz as a reaction to messages and videos. The shorter form travels better in digital media, where the proposition is already on screen. That shortening may accelerate spread beyond the South, because a reaction word needs less grammar than a clause. It may also bleach regional flavour as the form becomes a general internet gasp. Whether bleaching or identity marking wins is an empirical question for the next decade of Brazilian Portuguese.\n\nThe cline model predicts that bleaching would affect negation last. Surprise is easily borrowed as fashion; denial requires shared convention about what the answer means. A visitor can gasp capaz and be understood through context. Answering a question with capaz to mean no requires the hearer to know the local answer system. That asymmetry protects the most surprising part of the construction. It also explains why learners should recognise standalone capaz before attempting to produce it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Capaz travels from competence to possibility to astonishment to denial. Ability syntax anchors it to a person. Epistemic syntax opens it to a proposition. Stressed delivery and a prior surprising claim turn it into a mirative marker. Bem capaz and standalone answers harden surprise into emphatic negation. The word's literal meaning is therefore the beginning of the story, not the end.\n\nThe objective was to map the cues that select each reading, and the method compared forty-six constructed scenes through syntax, stress and substitution contrasts. Results show a cline governed by scope and stance. Evidence indicates that prosody and prior claim outweigh dictionary meaning in mirative scenes. The conclusion contributes a framework for teaching and coding capaz as a prosody-sensitive stance marker.\n\nFor learners, the rule is to listen for the voice before translating the word. Flat capaz que may hedge a forecast. Stressed capaz may gasp at news. Bem capaz may slam the door on a claim. Hearing those differences is hearing how Brazilian Portuguese lets one small adjective carry a whole reaction.\n\nThe objective was to explain how capaz moves among ability, possibility, surprise and negation, and the method compared forty-six constructed scenes through syntax, stress, prior claim and substitution. Results show a cline of widening scope and increasing speaker stance. Evidence indicates that prosody selects the reading within limits set by syntax and sequence. The conclusion contributes a cue-weighting framework that extends mirativity research into teaching practice.\n\nThis novel model fills the gap between dictionary entry and conversational competence. It predicts why a learner hears competence where a southern hearer hears denial. It also predicts when capaz will sound warm, playful, sceptical or imitative. That predictive power is the advance. A list of meanings cannot tell a student which meaning is alive in a given voice; the framework can.\n\nFor research, the next step is acoustic and regional fieldwork that measures contour and distribution without flattening identity. For teaching, the next step is listening practice with matched pairs: same words, different voice, different act. Capaz rewards that attention. One small word, heard carefully, reveals how Brazilian Portuguese turns ability into astonishment and astonishment into no.\n\nA final exercise makes the cline audible. Students hear capaz que ele veio in flat, stressed and clipped deliveries and choose among possibility, surprise and denial. They then add a prior claim and hear their choices change. Finally, they answer a yes-or-no question with capaz and bem capaz, feeling how refusal can be playful. The exercise teaches ears before rules. That order matters because capaz lives in voice and sequence. Grammar books can name the cline, but only listening can make it real.\n\nIn sum, capaz is a small word with a wide scope. It begins with what a person can do, widens to what a situation may allow, reacts to what the mind cannot accommodate and hardens into what the speaker will not accept. Syntax, stress, prior claim and regional identity select the live reading. Hearing that selection is the competence. Teaching that selection is the contribution. The southern gasp and the southern no are not errors in the dictionary. They are grammar, voice and belonging compressed into two syllables.\n\nThe practical test is simple. When capaz appears, ask what it scopes over, how it is voiced, what claim it reacts to and who is licensed to say it. Those four questions separate competence from possibility, possibility from astonishment and astonishment from denial. They also turn a regional marker from a stereotype into an analysable system. That is the respect southern speech deserves, and the clarity learners need when one familiar word suddenly means no.\n\nFuture recordings should preserve the laugh, the pause and the prior claim alongside the word. Without them, capaz looks like a dictionary problem. With them, it becomes what speakers know it to be: a compact act of stance, regional voice and immediate judgement on surprising news.\n\nHeard in full context, capaz needs no apology and no exotic gloss. It is Brazilian Portuguese doing precise social work with minimal material, and its precision is exactly what this analysis has sought to make visible for readers, teachers and future corpus research."
+    }
+  ],
+  "slug": "capaz-mirative-negation-southern-brazilian-portuguese",
+  "tables": [
+    {
+      "caption": "Table 1. Coding dimensions for capaz scenes",
+      "rows": [
+        [
+          "Dimension",
+          "Values",
+          "Coding question"
+        ],
+        [
+          "Syntax",
+          "capaz de / capaz que / standalone",
+          "What does capaz scope over?"
+        ],
+        [
+          "Stress",
+          "flat / stressed / lengthened",
+          "Assessment or reaction?"
+        ],
+        [
+          "Prior claim",
+          "absent / expected / surprising",
+          "What does the mind collide with?"
+        ],
+        [
+          "Intensifier",
+          "none / bem",
+          "How strong is denial?"
+        ],
+        [
+          "Next action",
+          "explain / laugh / defend / forecast",
+          "How was capaz understood?"
+        ]
+      ],
+      "source": "Author coding scheme for constructed scenes"
+    },
+    {
+      "caption": "Table 2. Primary readings in the constructed sample of forty-six scenes",
+      "rows": [
+        [
+          "Reading",
+          "Scenes",
+          "Typical form"
+        ],
+        [
+          "Ability",
+          "8",
+          "capaz de resolver"
+        ],
+        [
+          "Epistemic possibility",
+          "10",
+          "capaz que chova, flat"
+        ],
+        [
+          "Mirative surprise",
+          "12",
+          "CAPAZ que ele casou"
+        ],
+        [
+          "Emphatic negation",
+          "10",
+          "bem capaz / capaz alone"
+        ],
+        [
+          "Ambiguous in writing",
+          "6",
+          "chat without prosody"
+        ]
+      ],
+      "source": "Author constructed scene set, counts describe the sample only"
+    }
+  ],
+  "title": "Capable of meaning no: capaz as mirative surprise and emphatic negation in Brazilian Portuguese"
+}

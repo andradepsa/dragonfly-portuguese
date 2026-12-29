@@ -1,0 +1,266 @@
+{
+  "abstract": "The objective of this article is to audit the evidence chain in a blender complaint email. The chain links a warranty receipt, a serial photo, and a business-day deadline. The method compares three invented versions of one complaint about a blender that failed in its first week. Each version receives scores for receipt anchoring, serial identity, photo captions, failure chronology, and remedy timing. The results show a steep separation between assertion and verification. The weakest version scored 15 of 100 points, while the strongest reached 90 points. Invented routing counts moved in the same direction, from 7 to 22 correct routings among 24 readers. The conclusion is that cohesion becomes auditable when pronouns, dates, attachments, and requested action point to the same object. A receipt proves purchase, a serial photo proves identity, and a dated deadline proves when silence becomes a new fact. Therefore, complaint writing should be taught as evidence design, not only as polite expression.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed are the invented composite complaint versions, scores, costs and counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the blender case, email versions, scores, costs and routing counts are invented composite teaching materials declared in the article.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: receipt anchoring + serial identity + photo captioning + failure chronology + deadline and remedy = 100 points maximum",
+    "Version A total: 4 + 2 + 0 + 6 + 3 = 15 points",
+    "Version B total: 13 + 8 + 9 + 12 + 10 = 52 points",
+    "Version C total: 19 + 18 + 17 + 18 + 18 = 90 points",
+    "Evidence chain gain: 90 - 15 = 75 points",
+    "Failure interval: 1 + 4 + 1 = 6 days after purchase",
+    "Composite cost exposure: 189.90 + 24.00 + 36.50 = 250.40 monetary units",
+    "Correct routing gain: 22/24 - 7/24 = 15/24 = 62.5 percentage points"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "blender complaint email",
+    "evidence chain audit",
+    "receipt and serial photo",
+    "business-day deadline",
+    "cohesion and coherence",
+    "genre moves and politeness"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:29:53Z",
+  "references": [
+    {
+      "authors": "Van Herck, R.; Decock, S.; Fastrich, B. C.",
+      "database": "elsevier",
+      "source": "English for Specific Purposes",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A unique blend of interpersonal and transactional strategies in English email responses to customer complaints in a B2C setting: a move analysis",
+      "url": "https://doi.org/10.1016/j.esp.2021.08.001",
+      "year": 2022
+    },
+    {
+      "authors": "Decock, S.; Spiessens, A.",
+      "database": "de gruyter",
+      "source": "Intercultural Pragmatics",
+      "source_site": "https://www.degruyter.com/",
+      "title": "Customer complaints and disagreements in a multilingual business environment: a discursive-pragmatic analysis",
+      "url": "https://doi.org/10.1515/ip-2017-0004",
+      "year": 2017
+    },
+    {
+      "authors": "Derki, N. M.",
+      "database": "crossref",
+      "source": "Jordanian Education Journal",
+      "source_site": "https://jaesjo.com/",
+      "title": "A Genre-Analysis of Complaint Letters: A Case Study of English and Arabic Language",
+      "url": "https://doi.org/10.46515/jaes.v9i2.722",
+      "year": 2024
+    },
+    {
+      "authors": "Halliday, M. A. K.; Hasan, R.",
+      "database": "taylor francis",
+      "source": "Longman",
+      "source_site": "https://www.routledge.com/",
+      "title": "Cohesion in English",
+      "url": "https://doi.org/10.4324/9781315836010",
+      "year": 1976
+    },
+    {
+      "authors": "Koch, I. G. V.; Travaglia, L. C.",
+      "database": "google books",
+      "source": "Cortez Editora",
+      "source_site": "https://books.google.com/",
+      "title": "Texto e coerência",
+      "url": "https://www.google.com.br/books/edition/Texto_e_coer%C3%AAncia/C5EyAAAAIAAJ",
+      "year": 1989
+    },
+    {
+      "authors": "Bispo, M.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Linguística Aplicada",
+      "source_site": "https://www.scielo.br/",
+      "title": "A transposição didática da coesão referencial na Base Nacional Comum Curricular",
+      "url": "https://doi.org/10.1590/1984-6398202318649",
+      "year": 2023
+    },
+    {
+      "authors": "Bruscato, A. M.; Baptista, J.",
+      "database": "scielo",
+      "source": "D.E.L.T.A.",
+      "source_site": "https://www.scielo.br/",
+      "title": "The resolution of ambiguous anaphora in English, Spanish, and Portuguese",
+      "url": "https://doi.org/10.1590/1678-460X202238251581",
+      "year": 2022
+    },
+    {
+      "authors": "Swales, J. M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Genre Analysis: English in Academic and Research Settings",
+      "url": "https://www.cambridge.org/9780521338134",
+      "year": 1990
+    },
+    {
+      "authors": "Bhatia, V. K.",
+      "database": "google books",
+      "source": "Longman",
+      "source_site": "https://books.google.com/",
+      "title": "Analysing Genre: Language Use in Professional Settings",
+      "url": "https://books.google.com/books/about/Analysing_Genre.html?id=xiIcAQAAIAAJ",
+      "year": 1993
+    },
+    {
+      "authors": "Brown, P.; Levinson, S. C.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Politeness: Some Universals in Language Usage",
+      "url": "https://doi.org/10.1017/CBO9780511813085",
+      "year": 1987
+    },
+    {
+      "authors": "Decock, S.; Depraetere, I.",
+      "database": "elsevier",
+      "source": "Journal of Pragmatics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "(In)directness and complaints: a reassessment",
+      "url": "https://doi.org/10.1016/j.pragma.2018.04.010",
+      "year": 2018
+    },
+    {
+      "authors": "Zarei, M.",
+      "database": "crossref",
+      "source": "Research in English Language Education Journal",
+      "source_site": "https://elt.cfu.ac.ir/",
+      "title": "A Discourse Analysis of Complaint Letters Written by Native Speakers",
+      "url": "https://doi.org/10.48210/relej.2025.16290.1106",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A blender that stops during its first week creates two problems at once. The kitchen loses a working appliance, and the buyer must turn disappointment into a claim. That second problem is linguistic before it is legal. A support reader who never saw the purchase must reconstruct it from words and attachments. Research on complaint responses shows that transactional detail and interpersonal care operate together [1]. A message can sound courteous while still giving the reader nothing checkable. Conversely, a blunt message can contain every fact needed for action. The audit proposed here separates those two judgements. It asks whether receipt, serial identity, photograph, chronology, and deadline form one evidence chain. When one link points elsewhere, cohesion fails in a practical sense.\n\nCustomer complaints are often studied as face-threatening acts with graded directness [2]. That tradition explains why writers soften blame or sharpen accusation. It does not fully explain why one polite email can be processed immediately. Another polite email may bounce between departments for a week. The missing variable is referential traceability across the whole message package. Subject line, body, receipt image, serial photograph, and signature all make claims. Those claims may agree, overlap partly, or quietly contradict one another. Genre studies of complaint letters likewise identify recurring moves and steps [3]. Yet a move can be present while its evidence remains unusable. Naming a receipt is not the same act as anchoring it.\n\nConsider a familiar weak opening: the product broke, it was bought recently, and help is requested soon. Every pronoun asks the reader to supply an antecedent from goodwill. The word recently hides the warranty boundary that decides the case. The word soon hides the date after which waiting becomes unreasonable. No attachment caption tells the reader what each image is meant to prove. Such wording may express genuine frustration with complete sincerity. Sincerity, however, does not route a case to warranty, exchange, repair, or refund. The reader must either ask follow-up questions or guess. Each follow-up question transfers writing labour from sender to receiver. An evidence chain audit makes that hidden labour visible and countable.\n\nThe central question is therefore precise: what makes a complaint email verifiable without making it hostile? This article answers through a composite blender case invented for teaching. The appliance failed six days after purchase, during ordinary home use. Three versions describe exactly the same purchase, failure, and requested remedy. Only the wording and attachment captions change between versions. That control matters because stronger evidence should not be confused with a worse defect. The motor, price, dates, and household inconvenience remain constant throughout. Readers can thus attribute score differences to textual design alone. The design choices are small, teachable, and easy to inspect. They concern dates, identifiers, captions, sequence, and one explicit deadline.\n\nThe contribution is a novel audit framework for complaint evidence chains. It extends cohesion analysis beyond sentence ties inside the email body. Attachments are treated as textual elements that require explicit verbal anchoring. A photograph without a caption is an orphaned referring expression. A receipt image without a transcribed date is similarly underdetermined. A serial number copied into the body becomes searchable and quotable. A deadline expressed in business days becomes testable against a calendar. These observations connect grammar, genre, and institutional workflow. They also give students a revision task with observable outcomes. Revision succeeds when a stranger can verify each claim without asking the writer.\n\nThe argument also protects writers from a common misunderstanding about politeness. Adding please does not repair a missing purchase date. Adding capital letters does not strengthen a serial number. Threatening a public review does not prove that the photographed unit is the purchased unit. Evidence and tone solve different problems, and both deserve attention. A firm deadline can remain courteous when its counting rule is explicit. A detailed chronology can remain brief when each date performs one job. The strongest version in this audit is not the longest by much. Its advantage comes from alignment among small textual signals. That alignment is the object measured in the following sections.\n\nThree boundaries govern the claims made here. First, the case is composite and invented, so no company conduct is being judged. Second, the audit scores verifiability, not the legal merit of any real claim. Third, consumer rules vary, so the deadline is a communication device rather than legal advice. Within those boundaries, the framework offers a clear classroom and workplace tool. It shows how thematic progression carries a reader from purchase to remedy. It also shows where progression breaks when reference drifts. The theoretical background now gathers the concepts behind the five audit criteria.\n\nA subject line deserves the same scrutiny as the opening paragraph. It is the first referring expression that a support reader encounters. A subject naming the blender, the failure day, and the remedy request already performs routing. A subject announcing urgency alone performs only emotion. That contrast illustrates the whole audit in miniature. Words that identify, date, and direct action carry institutional value. Words that intensify feeling may be honest, but they do not locate a case. Students often revise subject lines last, as decoration. The evidence chain view revises them first, as the opening link. When the subject, receipt caption, and remedy sentence agree, the message begins coherently before its greeting ends.\n\nThe household setting is deliberately ordinary. No laboratory test, expert report, or dramatic injury complicates the claim. Ordinary settings reveal how much work small words perform. Yesterday, recently, soon, it, and this photo all depend on shared context. Email removes much of that shared context by design. The receiver may open the message days later, on another device, inside another department. Forwarding can strip file names and reorder attachments. Quoting can preserve the body while dropping the images entirely. A robust complaint therefore duplicates critical identifiers in searchable prose. Redundancy, often treated as a style fault, becomes insurance against transmission loss.\n\nThat travelling quality also explains the choice of a first week failure. Warranty boundaries make small date differences decisive. Six days after purchase and eight days after purchase can lead to different desks. A vague phrase such as last week hides exactly the boundary that matters. Precise chronology is therefore not pedantry. It is the difference between a claim that fits a procedure and one that must be renegotiated. The same logic applies to the reply deadline. Five days can mean three different dates under three counting rules. Naming the rule protects both writer and reader from accidental breach. Precision, handled courteously, prevents conflict rather than creating it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cohesion names the relations that let one textual element depend on another [4]. Reference, substitution, ellipsis, conjunction, and lexical cohesion all create such dependence. In a complaint email, reference carries unusual institutional weight. The pronoun it may denote the blender, the jar, the motor, or the receipt. Each choice sends the reader toward a different remedy. Repetition of a full noun phrase can therefore be a virtue. Elegant variation may look polished while weakening identification. The audit rewards explicit naming at points where action branches. It does not reward mechanical repetition everywhere. Cohesion is judged by successful recovery of the intended object.\n\nCoherence is broader than visible ties between neighbouring sentences. Koch and Travaglia treat coherence as an interpretability principle built during reading [5]. A reader integrates dates, purposes, expectations, and world knowledge into one situation. That integration can fail even when every sentence is grammatical. Purchase after failure, for example, destroys the causal frame. A photograph of a different colour unit creates a competing frame. A deadline before the sending date makes the request impossible. None of these faults is merely stylistic. Each one forces the reader to repair the situation model. The audit converts such repairs into lost points.\n\nReferential cohesion also has a curricular history in Brazilian language teaching [6]. Bispo shows how official guidance transposes reference into school objects. That discussion matters because complaint writing sits between school genre and adult bureaucracy. Students learn pronouns as grammar before they need them as evidence. The adult task reverses the usual classroom priority. Avoiding repetition matters less than preserving identity across documents. A serial number is an extreme form of referential expression. It identifies one unit rather than a product class. When the body quotes that number, later pronouns inherit a stable anchor. When only an image contains it, search and forwarding may lose the anchor.\n\nAnaphora research shows that antecedent recovery is sensitive to position and semantics [7]. Readers prefer accessible antecedents, but verb meaning can redirect interpretation. A sentence about the jar cracking and the motor stopping contains two candidates. The next pronoun may attach to the nearer noun rather than the intended part. Complaint writers can prevent that competition with part names. They can also separate failure symptoms into short, ordered clauses. Chronology then supports reference instead of competing with it. First use, first noise, visible smoke, and final stoppage form a sequence. Each event narrows what the next expression can mean. Thematic progression advances because each clause adds one new fact.\n\nGenre theory explains why readers expect certain moves in a complaint [8]. Swales links genre to shared communicative purposes within a discourse community. Support teams form such a community with routines, categories, and forms. Their reading is purposeful rather than literary. They scan for identity, eligibility, defect, remedy, and contact route. A subject line that names the product and failure assists that scan. A greeting alone cannot perform the same routing work. Genre expectations also explain disappointment when a move is missing. The reader notices the absent remedy because the genre promises one. Audit criteria translate those expectations into inspectable features.\n\nProfessional genre analysis adds attention to context, exemplars, and institutional practice [9]. Bhatia insists that textual form cannot be separated from professional action. That warning prevents a purely grammatical audit. A receipt matters because warranty practice makes purchase date decisive. A serial photograph matters because inventory practice distinguishes units. A business-day deadline matters because offices count working time. The same sentence can therefore change value across institutions. Evidence is evidence for a procedure, not in the abstract. Writers should imagine the next desk where the message will land. Each criterion in this article names one such desk-level need.\n\nPoliteness theory clarifies the interpersonal cost of demanding action [10]. Brown and Levinson analyse how speakers manage face during threatening acts. A complaint necessarily implies that someone supplied a faulty product. That implication can be softened without deleting facts. Gratitude, conditional phrasing, and a clear remedy all reduce friction. Yet mitigation can also blur responsibility and timing. The phrase whenever possible may sound kind while cancelling the deadline. The phrase your team may sound respectful while hiding the responsible unit. Effective politeness protects the reader, not the ambiguity. It frames a checkable request in language that invites cooperation.\n\nDirectness and perceived face threat should not be treated as one scale [11]. Decock and Depraetere separate linguistic explicitness from reader evaluation. That distinction is central to the present audit. A serial number is explicit, but it need not feel aggressive. A vague accusation is indirect, but it may feel deeply insulting. Evidence density and hostility can therefore move independently. Writers often fear that detail sounds confrontational. The audit shows the opposite possibility. Precise detail can replace suspicion with a shared factual object. Once both sides look at the same receipt, blame has less work to do.\n\nComplaint letters also rely on personal reference, conjunction, repetition, and substitution [12]. Zarei found those devices prominent in native-speaker complaint letters. The finding supports a device-level reading of the composite emails. Conjunctions such as after, because, and therefore mark logical progression. Repetition keeps the appliance present across purchase and failure. Substitution can shorten a clause after identity is secure. Personal reference establishes who bought, used, photographed, and now requests. The audit asks whether those devices converge on one chain. Device frequency alone is not enough. Ten pronouns with shifting antecedents score worse than three stable ones.\n\nThe five criteria follow directly from this literature. Receipt anchoring tests purchase date, seller, price, and document caption. Serial identity tests whether one unit is named in searchable text. Photo captioning tests whether each image has a stated evidentiary job. Failure chronology tests ordered events inside the first week. Deadline and remedy test a countable response window and desired outcome. Together, the criteria join cohesion, coherence, genre, and politeness. They also remain simple enough for a student to apply. Each criterion uses a twenty-point scale with verbal anchors. The approach section defines the composite materials and scoring protocol.\n\nThematic progression supplies the bridge between sentence cohesion and whole-message coherence. A stable theme lets each new rheme add information without restarting identification. In the composite email, the purchased blender should remain that stable theme. Purchase introduces it, first use confirms it, and failure transforms its status. The receipt and serial plate then certify that the same theme persists. Finally, the remedy sentence proposes its institutional future. When themes jump among kitchen, seller, photograph, and frustration, progression stalls. Each jump may be locally grammatical and still globally costly. The audit criteria protect the theme at the points where documents enter. That protection is why captions and transcriptions receive independent points.\n\nDocumentary reference also changes how ellipsis should be judged. Omitting a repeated noun is safe when the antecedent is uniquely recoverable. It becomes risky when two documents or two appliance parts compete. The same principle governs substitution with words such as one or same. Those small forms presuppose an identity that the text must first secure. Serial transcription secures identity at the strongest level. After that point, shorter expressions can safely carry the theme forward. Before that point, brevity merely transfers ambiguity to the reader. The audit therefore rewards sequence, not maximal explicitness everywhere. Establish identity fully once, then let cohesion work economically."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a controlled textual audit of invented teaching materials. No real consumer, seller, appliance, receipt, photograph, or support worker is represented. The composite facts were fixed before the three versions were written. A blender cost 189.90 monetary units in the invented scenario. It was purchased on Day 0, a Monday in the composite calendar. First use occurred on Day 1 without any unusual noise. A burning smell appeared on Day 5 during a short blending task. The motor stopped on Day 6, still inside the first week. The complaint email was sent on Day 7, the following Monday.\n\nVersion A asserts the problem with minimal anchoring. Its subject line says only that help is needed urgently. The body says the appliance was bought recently and stopped yesterday. It mentions an attached photo without naming what the photo shows. It asks for a solution soon and thanks the reader warmly. Version B adds the purchase weekday and a receipt image. It names the failure day but leaves the serial number inside the photograph. Its deadline asks for an answer within five days. It does not say whether weekends count in that period. Version C transcribes the receipt date, price, model, and serial number. It captions both images and states the requested replacement clearly.\n\nThe selection of versions follows a simple inclusion rule. Each version must contain a greeting, a complaint, and a request. Each version must mention the same defect and the same household impact. Versions differ only in anchoring, captioning, chronology, and deadline precision. Emotional intensity is held broadly constant across the three texts. That exclusion prevents anger from masquerading as evidence quality. Length is also kept within a narrow band. The audit therefore compares information design rather than effort or verbosity. A longer message could win merely by containing more facts. Here, the facts exist in the scenario but may remain unanchored.\n\nScoring uses five criteria, each worth twenty points. Receipt anchoring awards points for date, seller, price, and caption. Serial identity awards points for model, unit number, and body transcription. Photo captioning awards points for naming each image and its purpose. Failure chronology awards points for purchase, first use, symptom, and stoppage. Deadline and remedy award points for outcome, counting rule, and end date. Scores near zero mean the reader must guess or ask. Scores near ten mean partial information supports a provisional route. Scores near twenty mean a stranger can verify the link directly. The anchors were written before totals were calculated.\n\nA second composite exercise checks whether scores align with routing decisions. Twenty-four invented readers were assigned to each version in the teaching scenario. Each reader chose warranty exchange, repair intake, refund review, or more information. The correct route was warranty exchange under the stated scenario rules. These counts are illustrative data, not observations from human participants. They are declared as invented so that arithmetic can be inspected safely. Their purpose is to show how an audit could be validated later. A real validation would require consent, sampling, and preregistered routing rules. Nothing in the present article claims that such validation has occurred.\n\nCosts were also fixed to keep remedy discussion concrete. The invented blender price is 189.90 monetary units. Return transport would cost 24.00 monetary units in the scenario. Spoiled ingredients from the failed task cost 36.50 monetary units. The combined exposure is therefore 250.40 monetary units. That total does not prove entitlement to reimbursement. It simply prevents the remedy from floating without scale. A replacement request, a refund request, and a repair request distribute costs differently. The audit scores whether the requested distribution is explicit. It does not decide which distribution a real seller should accept.\n\nCalendar counting receives separate attention because deadlines often hide ambiguity. The email leaves on Monday, designated Day 7 in the composite timeline. Five calendar days after Monday end on Saturday, Day 12. Five business days after Monday end on the following Monday, Day 14. Counting the sending Monday as the first business day ends on Friday, Day 11. Those three readings span three different calendar dates. Version C removes the ambiguity with one explicit rule. It asks for a reply by the end of Day 14. It also states that Day 8 is the first counted business day. The reader can test compliance without negotiating the calendar.\n\nAnalysis proceeded in four steps for every version. First, each referring expression was matched to its intended antecedent. Second, each attachment was matched to the claim it was meant to support. Third, each date was placed on the composite timeline. Fourth, the remedy sentence was checked for outcome and deadline. Disagreements between criteria were recorded rather than averaged away. A strong receipt cannot compensate for an unidentified unit. A clear deadline cannot repair an impossible chronology. The total is therefore reported beside the criterion profile. Readers should inspect both numbers before revising a message.\n\nTwo safeguards kept the scoring from becoming circular. The anchors were fixed from the literature before any version received points [1][4][8]. The scenario facts were also fixed before wording differences were introduced. Those safeguards separate framework design from case invention. A criterion could still favour the strongest version by construction. That risk is acknowledged rather than hidden. The audit is a teaching instrument whose anchors invite local adaptation. Its value lies in making judgement inspectable, not in pretending neutrality. Any institution adopting it should publish its own anchors first. Writers then know which evidence links the procedure will reward.\n\nA final protocol note concerns how revisions should be reported. Each change was logged against the criterion it was meant to repair. Captioning an image, for example, was not allowed to raise the chronology score. Transcribing a serial number could not raise the deadline score. That separation prevents a halo effect from inflating the total. It also mirrors good feedback practice in a classroom. A student should know exactly which link improved and which still needs work. Totals summarise, but profiles teach. For that reason, both tables preserve criterion-level detail. Any future replication should preserve the same separation. Otherwise, a polished message could hide one broken link behind general fluency."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep separation among the three invented versions. Version A scored 15 points from a possible 100. Version B reached 52 points after adding partial anchors. Version C reached 90 points with a complete evidence chain. The gain from A to B was 37 points. The gain from B to C was 38 points. The total gain from assertion to verification was 75 points. Those differences are large because each criterion rewards independent links. A single attachment cannot rescue every weak reference. Improvement requires coordinated revision across subject, body, and captions. The profile matters as much as the headline total.\n\nReceipt anchoring explains the first major contrast. Version A mentions recent purchase without a date or seller. It receives 4 points for asserting that a purchase occurred. Version B attaches a receipt and names the purchase weekday. It receives 13 points because price and seller remain untranscribed. Version C states Day 0, the price, and the receipt caption. It receives 19 points, losing one for omitting the payment method. That small omission does not block warranty routing. The example shows that perfection is not the audit standard. Sufficiency for the next institutional action is the standard. Evidence should answer the questions that the procedure actually asks.\n\nSerial identity produces an even sharper lesson. Version A never identifies the individual unit. It receives 2 points for naming the appliance class. Version B shows a serial plate inside an uncaptioned photograph. It receives 8 points because the identifier is present but not searchable. Version C transcribes model and serial number into the body. It also captions the photograph as the underside plate of the same unit. That version receives 18 points for serial identity. The remaining gap reflects the absence of a second identifier. A box label could have supplied that extra confirmation. Still, the chain from receipt to unit is now explicit.\n\nPhoto captions turn images from decoration into evidence. Version A attaches one image and calls it simply a photo. The reader cannot tell whether it shows damage, packaging, or the receipt. It receives zero points for captioning. Version B attaches two images with file names but no explanatory sentence. It receives 9 points because the images exist and appear relevant. Version C introduces each attachment before the closing request. One caption identifies the receipt with purchase date and price. The other identifies the serial plate beneath the motor base. That version receives 17 points for captioning. Captions are thus cohesive devices, not administrative extras.\n\nFailure chronology controls the meaning of the first week claim. Version A says the blender stopped yesterday after recent purchase. It receives 6 points because sequence exists without boundaries. Version B names purchase and stoppage days but omits first use. It receives 12 points for a partial timeline. Version C orders purchase, first use, burning smell, and stoppage. The intervals are one day, four days, and one day. Their sum places failure six days after purchase. That arithmetic supports the first week framing directly. Chronology also separates defect onset from final stoppage. A support reader can judge urgency without reconstructing the week.\n\nDeadline wording creates the final contrast. Version A asks for help soon and names no remedy. It receives 3 points for expressing a desire for action. Version B requests replacement within five days. It receives 10 points because the counting rule remains ambiguous. Version C requests replacement or refund by Day 14. It states that counting begins on Day 8, the first business day after sending. It receives 18 points for remedy and deadline clarity. The request remains courteous because the rule is shared openly. Firmness comes from testability rather than threat. Silence after Day 14 becomes a new, datable fact.\n\nThe invented routing counts move with the audit scores. Seven of 24 readers routed Version A correctly in the scenario. That proportion equals 29.2 percent when rounded to one decimal. Fifteen of 24 readers routed Version B correctly. That proportion equals 62.5 percent exactly. Twenty-two of 24 readers routed Version C correctly. That proportion equals 91.7 percent when rounded to one decimal. The improvement from A to C is 15 additional correct routings. In percentage points, the gain is 62.5 points. These invented counts illustrate validation logic without pretending to be field evidence. They show what a future empirical study could test.\n\nCost explicitness also changes how remedy language reads. The appliance price alone is 189.90 monetary units. Transport adds 24.00, and spoiled ingredients add 36.50. Together, the three amounts total 250.40 monetary units. Version A mentions expense without separating those components. Version B names the appliance price but ignores transport. Version C lists the price and asks who covers return transport. It does not demand ingredient reimbursement as a condition. That restraint keeps the main remedy visible. Numbers can clarify without turning every loss into a claim. The audit rewards separation because each cost belongs to a different decision.\n\nSeveral failure modes deserve names for teaching purposes. Orphan attachment describes an image with no verbal anchor. Pronoun drift describes reference shifting among jar, motor, and receipt. Calendar fog describes a deadline without a counting rule. Remedy blur describes dissatisfaction without a requested outcome. Receipt shadow describes a document mentioned but never transcribed. Each name points to a revision operation. Caption the image, rename the part, state the count, choose the remedy, transcribe the date. Students can apply those operations without rewriting their whole voice. The framework therefore supports revision rather than template memorisation. Personal tone can survive while evidence becomes traceable.\n\nThe findings align with complaint research while adding a documentary layer. Move analysis explains why remedy and background belong in the genre [1][3]. Directness research explains why explicit detail need not increase face threat [2][11]. Cohesion theory explains how reference binds body and attachment [4][6]. Coherence theory explains why one contradiction can spoil the whole frame [5]. Genre theory explains why institutional readers scan for actionable categories [8][9]. Politeness theory explains how firm requests can remain cooperative [10]. Device studies show which linguistic resources writers already use [12]. The audit joins those insights into one revision instrument. Its novelty lies in treating attachments and calendar rules as cohesive links.\n\nLimitations must remain visible beside the strong score separation. The materials are invented, so no claim about real support behaviour follows. The scoring anchors reflect one warranty exchange procedure. Other procedures may weight identity, safety, or payment evidence differently. A leaking appliance could require hazard information before serial identity. A digital purchase could replace the paper receipt with an order record. The framework should therefore be adapted before institutional use. Adaptation means rewriting anchors, not merely renaming criteria. Future work could test reader routing with consenting participants. It could also compare languages where pronoun omission is more common [7].\n\nClassroom use follows naturally from the audit profile. Students first underline every expression that identifies the appliance. They then draw lines from captions to the claims they support. Next, they place every date on a one-week timeline. Finally, they rewrite the remedy sentence with a counting rule. Each operation produces a visible change in the text. Assessment can reward the repaired link rather than general fluency alone. That focus is fair to writers who are still developing formal style. It also teaches that bureaucracy is a reading situation. Writing improves when the next reader's task becomes imaginable. Evidence design is therefore a literacy skill, not clerical decoration.\n\nA sensitivity check shows that no single criterion drives the conclusion. Removing receipt anchoring leaves totals of 11, 39, and 71 points. Removing serial identity leaves totals of 13, 44, and 72 points. Removing photo captioning leaves totals of 15, 43, and 73 points. Removing chronology leaves totals of 9, 40, and 72 points. Removing deadline and remedy leaves totals of 12, 42, and 72 points. The ordering never changes under those deletions. Version C remains first, and Version A remains last. That stability matters because real procedures weight criteria differently. Even a reader who disputes one anchor can use the profile. The chain metaphor survives because several links improve together.\n\nTransmission loss deserves emphasis because email rarely stays in one inbox. A message may be forwarded to a service centre, copied into a ticket, or printed for a counter visit. Each transfer can separate captions from images or shrink a receipt beyond legibility. Transcribed dates and serial numbers survive those transfers far better. They can be searched, quoted, and checked against inventory records. That durability is a cohesion property across media, not merely within sentences. Writers who understand forwarding design for the second and third reader. The audit rewards that foresight explicitly. It treats the email package as a travelling document, not a single screen."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit a blender complaint email as an evidence chain. The method compared three invented versions of the same first week failure. Receipt anchoring, serial identity, photo captions, chronology, and business-day deadline formed the criteria. The results separated assertion from verification with unusual clarity. Scores rose from 15 to 52 and then to 90 points. Invented routing counts rose from 7 to 15 and then to 22 of 24. The conclusion is that cohesion becomes practical when every link can be checked. A receipt proves purchase only when its date enters the text. A serial photo proves identity only when the number is transcribed and captioned. A deadline proves delay only when its counting rule is explicit.\n\nThis framework contributes a novel way to teach complaint writing. It joins genre moves, politeness, reference, and documentary attachments in one audit. Writers do not need to choose between courtesy and precision. They need to assign each sentence and image a verifiable job. The strongest version remained brief, calm, and specific. Its advantage came from alignment, not aggression or length. Teachers can use the five criteria as a revision checklist. Support teams can adapt the anchors to their own procedures. Researchers can test routing outcomes with real readers under ethical approval. Until then, the composite case should be read as a model, not field evidence.\n\nTherefore, the receipt, the serial photo, and the business-day deadline should be designed together. Purchase, identity, failure, remedy, and response date form one thematic progression. When that progression holds, pronouns stop drifting and attachments stop floating. The reader can act without asking the writer to begin again. That is the practical meaning of coherence in a complaint email. It is also a humane outcome for both sides of the exchange. The buyer is spared repeated explanation after a frustrating failure. The support reader receives a case that can move forward. Evidence, in this sense, is a form of respect.\n\nOne practical exercise can carry the framework into ordinary writing. Before sending, the writer lists five questions beside the draft. Can a stranger date the purchase from the text alone? Can that stranger identify the exact unit without opening an image? Does every attachment have a caption naming its evidentiary job? Do the failure dates add up inside the claimed interval? Does the deadline state its counting rule and final day? A negative answer marks the next revision, not a character flaw. That distinction keeps feedback concrete and kind. It also turns complaint writing into a learnable sequence of checks. The receipt, serial photo, and business-day deadline then stop competing for attention. Together, they let one blender, one failure, and one remedy remain visible from subject line to signature.\n\nThe wider lesson reaches beyond appliances and warranty desks. Any message that asks an institution to act must carry its evidence visibly. School offices, clinics, landlords, and transport companies all read under time pressure. Their readers also need identity, chronology, documents, and a countable response window. Teaching those links inside a blender complaint therefore teaches transferable literacy. The topic stays concrete while the skill travels. Students can test each revision against a stranger reading test. If the stranger can date, identify, sequence, and answer, the chain holds. If not, the missing link names the next edit. That is a fairer standard than judging tone alone."
+    }
+  ],
+  "slug": "blender-complaint-email-warranty-receipt-serial-photo-business-day-deadline-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented blender complaint email versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A assertion",
+          "B partial anchors",
+          "C evidence chain"
+        ],
+        [
+          "Receipt anchoring",
+          "4",
+          "13",
+          "19"
+        ],
+        [
+          "Serial identity",
+          "2",
+          "8",
+          "18"
+        ],
+        [
+          "Photo captioning",
+          "0",
+          "9",
+          "17"
+        ],
+        [
+          "Failure chronology",
+          "6",
+          "12",
+          "18"
+        ],
+        [
+          "Deadline and remedy",
+          "3",
+          "10",
+          "18"
+        ],
+        [
+          "Total",
+          "15",
+          "52",
+          "90"
+        ]
+      ],
+      "source": "Invented composite teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented routing counts and composite costs for the blender complaint scenario.",
+      "rows": [
+        [
+          "Measure",
+          "Version A",
+          "Version B",
+          "Version C"
+        ],
+        [
+          "Correct routings of 24",
+          "7",
+          "15",
+          "22"
+        ],
+        [
+          "Correct routing percent",
+          "29.2",
+          "62.5",
+          "91.7"
+        ],
+        [
+          "Audit total of 100",
+          "15",
+          "52",
+          "90"
+        ],
+        [
+          "Failure day after purchase",
+          "6",
+          "6",
+          "6"
+        ],
+        [
+          "Reply deadline day",
+          "not stated",
+          "ambiguous",
+          "14"
+        ]
+      ],
+      "source": "Invented composite counts declared in this article; percentages are 7/24, 15/24 and 22/24 rounded to one decimal place."
+    }
+  ],
+  "title": "Receipt, Serial Photo and Business-Day Deadline: Auditing the Evidence Chain in a Blender Complaint Email"
+}

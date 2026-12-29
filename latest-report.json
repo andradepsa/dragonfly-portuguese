@@ -1,45 +1,79 @@
 {
   "approved": [
     {
-      "slug": "atestado-medical-certificate-excuse-genre-portuguese",
-      "title": "The Atestado on the Desk: Medical Certificates as an Excuse Genre",
+      "slug": "author-purpose-persuasion-detection-school-texts",
+      "title": "Sponsored, Slanted or Straight: Interrogating Intent Behind Classroom Reading Matter",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T14:36:00Z",
+      "published_long": "21 December 2026, 14:36 UTC (GMT)",
+      "abstract": "This article examines the author purpose analysis through the connected lenses of author purpose, persuasion and critical reading in school literacy. The approach combines close analysis of classroom episodes, artefacts and wording such as 'compre agora' (buy now) hiding inside an article, with established research on author purpose and persuasion. The objective is to establish whether purpose detection grows from asking who benefits, who is addressed and what is omitted. The analysis finds that benefit and risk arise together: purpose awareness protects readers in commercial and political environments, while labelling exercises can substitute for evidence-based critique. A further finding concerns equity, because prior familiarity with omission differs sharply among students entering the same classroom. Evidence from observable traces, student talk and subsequent unaided performance can separate genuine growth in audience from mere compliance with routine. The conclusion therefore recommends explicit teaching, transparent criteria and gradual withdrawal of support around the author purpose analysis, and the article contributes a practical vocabulary for noticing sponsored content, genre and critique in everyday school texts. Keywords in the argument, author purpose, persuasion, critical reading, are treated as connected practices rather than isolated techniques.",
+      "keywords": [
+        "author purpose",
+        "persuasion",
+        "critical reading",
+        "media literacy",
+        "comprehension"
+      ],
+      "code": "nyqM8W8Iowbv",
+      "republished": true
+    },
+    {
+      "slug": "fortaleza-intonation-ceara-melody",
+      "title": "The Fortaleza Tune: Intonation and Identity in Ceará",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:17:00Z",
-      "published_long": "21 December 2026, 17:17 UTC (GMT)",
-      "abstract": "This article examines the medical certificate atestado presented to justify an absence at school or work, taking a secretary desk on Monday morning, with a stamped paper unfolded from a backpack as its guiding scene. The objective is to explain how the student, the school secretary, the doctor who signed and the teacher who must accept recognise the act, judge its timing and decide what response it obliges. Key terms from the title, atestado, desk, medical, certificates, excuse, genre, frame an analysis of form, force and audience. The method pairs a spoken excuse that invites doubt with a stamped document that transfers trust to an institution, varying wording, witnesses and delay while holding the scene steady. Examples such as “Segue atestado médico em anexo” (medical certificate attached) show the formula working under ordinary social pressure. Results show that the genre borrows medical authority so the bearer need not argue about the body at all, so success depends less on vocabulary than on uptake. Evidence from the contrasts indicates that refusal, repair and laughter reveal the hidden rule most clearly. The study therefore contributes a teachable account in which students learn how stamps, letterheads and formulas distribute credibility across people. In conclusion, the analysis offers classroom moves and a habit of asking who witnesses, who pays and who may refuse.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "Our objective is to explain intonation and identity in Ceará without reducing characteristic pitch movements in Fortaleza speech to a single prestige norm. Practical consequences follow for classrooms, clinics, studios and automated speech systems that meet real voices. An evidence-led approach is adopted, with regional, generational and register differences treated as data throughout. Everyday items including meu filho (my son) carry the pattern into kitchens, classrooms, streets and studios. Particular weight falls on street conversation and local radio, where the pattern carries practical and social consequences for speakers and listeners. Acoustic measures and identification tasks tell a consistent story once register is held constant. Against stereotypes circulated by national television comedy, the target forms emerge as one pole of a repertoire speakers actively control. Results show a conditioned, gradient system rather than a categorical rule or a random deviation from a norm. We conclude that variation of this kind is competence, and control of the range is the skill to teach. By joining mechanism to meaning, the article contributes a model that other pronunciation patterns can reuse.",
       "keywords": [
-        "genre",
-        "excuses",
-        "institutional documents",
-        "school discourse",
-        "authority"
+        "fortaleza intonation ceara",
+        "Portuguese phonetics",
+        "prosody and pronunciation",
+        "regional variation",
+        "Brazilian Portuguese"
       ],
-      "code": "pma3geHJNMi8",
-      "republished": true
+      "code": "qPvPMjuTeJDV"
     }
   ],
   "rejected": [
     {
-      "file": "ve-and-vem-in-verb-listening-between-spelling-and-pronunciation.json",
+      "file": "forro-dance-instructor-cues-northeast-portuguese.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'sarau-escolar-and-poetry-performance-between-activity-and-assessment' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ve-and-vem-in-verb-listening-between-spelling-and-pronunciation | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sarau-escolar-and-poetry-performance-between-activity-and-assessment' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: forro-dance-instructor-cues-northeast-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "forro-for-all-folk-etymology-check.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: forro-for-all-folk-etymology-check | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "fortaleza-lifeguard-voice-commands-beach-safety.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fortaleza-lifeguard-voice-commands-beach-safety | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 86934,
+  "batch_inbox_bytes": 225296,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-pma3geHJNMi8"
+    "Dragonfly-nyqM8W8Iowbv",
+    "Dragonfly-qPvPMjuTeJDV"
   ]
 }

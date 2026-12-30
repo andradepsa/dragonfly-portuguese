@@ -1,12 +1,85 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "internet-inter-network-english-loan-portuguese",
+      "title": "Internet in Portuguese: An English Network Name Goes Native",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:00:00Z",
+      "published_long": "21 December 2026, 18:00 UTC (GMT)",
+      "abstract": "How did internet, meaning the internet, reach its present shape and value? This study answers with documents, not anecdotes. Its objective is to trace internet in Portuguese: An English Network Name Goes Native through universities, cafés, and mobile phones after the 1990s and the speakers who carried it. The approach scores rival derivations of internet for sound, sense, chronology, and contact, with counterexamples kept visible. Evidence shows an English compound for interconnected networks adopted without translation linking households, institutions, and markets across several centuries. Findings separate documented steps for internet from probable ones and reject inherited stories that fail dated tests. In particular, the claim that that internet has an official Portuguese replacement in daily use does not survive comparison with rede and site. Results indicate prestige and frequency decided among variants of internet as much as phonology did. The original contribution extends etymology into social history for internet and its neighbours. A four-step protocol makes the internet analysis replicable for other words and other archives. The conclusion follows for internet: contact explains survival better than purity or single invention. Teachers, editors, and lexicographers gain a graded account of internet they can cite without overstating certainty. Small forms like internet, handled carefully, carry large and checkable history.",
+      "keywords": [
+        "internet",
+        "network",
+        "english loanwords",
+        "digital vocabulary",
+        "globalisation"
+      ],
+      "code": "LaMSFMgcw2c6"
+    },
+    {
+      "slug": "internet-maintenance-window-message-portuguese-subscribers",
+      "title": "Between Two and Five in the Morning: Internet Maintenance Messages in Portuguese",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:35:00Z",
+      "published_long": "21 December 2026, 15:35 UTC (GMT)",
+      "abstract": "This article examines the internet maintenance-window message as a Portuguese everyday genre whose wording decides work, classes and health appointments that depend on a connection. The objective is to explain how such a short text distributes duty, time, trust and blame among provider, night worker and student. The method compares situated examples, including “Manutenção programada” (scheduled maintenance), across the phone notification and router light and the channels through which subscribers planning around an invisible network actually receive them. Results show that a time window converts an outage from failure into promised care, so clarity depends on sequence, deadline and named responsibility rather than on politeness alone. The characteristic breakdown is vague windows that leave users refreshing a dead screen, and it is predictable from the wording before any individual error occurs. The conclusion recommends a concrete revision: name the neighbourhood, start, end and fallback channel. That change protects subscribers planning around an invisible network, reduces disputes about work, classes and health appointments that depend on a connection, and treats the internet maintenance-window message as public communication worthy of the same care as longer official documents. A novel contribution is a reader-condition test: wording passes only when it works for a hurried, distracted or worried reader, not merely for its author.",
+      "keywords": [
+        "internet maintenance-window message",
+        "Portuguese everyday genres",
+        "public communication",
+        "genre analysis",
+        "reader conditions"
+      ],
+      "code": "PM3qgwiGNea7"
+    },
+    {
+      "slug": "internet-verbs-cancelar-lacrar-mitar-flopar-portuguese",
+      "title": "Cancelar, Lacrar, Mitar, Flopar: Social-Media Verbs and Their Derivational Families",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:34:24Z",
+      "published_long": "21 December 2026, 17:34 UTC (GMT)",
+      "abstract": "The objective of this article is to examine social-media verbs such as cancelar, lacrar, mitar and flopar as a window on Portuguese word structure and lexical meaning. Forms such as cancelar (to cancel a person online), lacrar (to slay an argument) and mitar (to excel or show off) anchor an analysis that moves from form inventory to semantics, variation and use. The method combines morphological analysis of attested examples, comparison across registers and regions, and a review of theoretical accounts of derivation, inflection and lexicalisation. The central question is explicit: How fast does a platform verb build a derivational family and enter edited prose? Results show a coherent pattern with principled exceptions, since cancelar gained a reputational sense, while lacrar means to seal an argument and flopar means to fail publicly. Evidence from social media, entertainment journalism, fan culture and dictionary monitoring indicates that speakers exploit the pattern productively while stored items drift toward specialised senses. The article makes an original contribution by separating mechanism, meaning and social evaluation, three layers that textbook lists often merge. In conclusion, social-media verbs such as cancelar, lacrar, mitar and flopar demonstrates how Portuguese builds new vocabulary from old material, and the findings contribute a replicable framework for describing neighbouring formations in teaching, lexicography and terminology work.",
+      "keywords": [
+        "internet verbs",
+        "neologism",
+        "cancelar",
+        "Portuguese derivation"
+      ],
+      "code": "z4nQ3aAcs904"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "internship-agreement-termo-compromisso-portuguese.json",
+      "reasons": [
+        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'anote-protocolo-ouvidoria-digits-existence' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: internship-agreement-termo-compromisso-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'anote-protocolo-ouvidoria-digits-existence' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 182127,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-LaMSFMgcw2c6",
+    "Dragonfly-PM3qgwiGNea7",
+    "Dragonfly-z4nQ3aAcs904"
+  ]
 }

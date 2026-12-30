@@ -1,77 +1,93 @@
 {
   "approved": [
     {
-      "slug": "karaoke-lyrics-translation-portuguese-singalong",
-      "title": "Translating Karaoke Lyrics for Portuguese Singalong: Rhyme, Timing and Breath",
+      "slug": "keystroke-logging-post-editing-effort-portuguese",
+      "title": "Keystroke Logging and Post-Editing Effort in Portuguese Translation Workflows",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:59:00Z",
-      "published_long": "21 December 2026, 15:59 UTC (GMT)",
-      "abstract": "This article examines the adaptation of song lyrics for Portuguese karaoke and singalong versions, a problem situated in music streaming and karaoke platforms serving Portuguese-speaking users. Its objective is to explain how lyric translators, music supervisors and karaoke producers can make defensible decisions when fidelity, fluency, audience comprehension and institutional risk conflict. The method combines close comparison of representative cases, including a chorus whose hook must land on the downbeat and rhymes that carry a joke in the verse, with a structured audit of decisions, safeguards and failure modes drawn from professional guidance and scholarly literature. The results show that serious problems cluster at predictable points, notably where literal lines that cannot be sung to the melody and where rhymes forcing nonsense imagery, while explicit briefs, staged revision and documented terminology measurably improve consistency. Evidence from the coded cases indicates that mapping syllable counts to melodic phrases and prioritising hook singability over verse detail prevent more damage than late-stage polishing, because early choices constrain every later segment. The article therefore contributes a practical, auditable framework for training, quality assurance and professional judgement in Portuguese-language mediation. In conclusion, quality in this domain is not the absence of disagreement but the presence of explicit criteria, shared evidence and locatable responsibility, so that translating karaoke lyrics for portuguese singalong can be discussed, taught.",
+      "published_at": "2026-12-21T15:00:00Z",
+      "published_long": "21 December 2026, 15:00 UTC (GMT)",
+      "abstract": "This article examines the measurement of post-editing effort through keystrokes, pauses and revisions, a problem situated in language-service providers pricing machine-translation post-editing. Its objective is to explain how post-editors, project managers and translation researchers can handle keystroke logs, edit-distance scores and time records so that paying by the word while effort concentrates in a few broken sentences misprices the work. The method combines critical review of the literature with analysis of named cases, including 'pós-edição' and 'registro de teclas'. Keywords guiding the analysis are post-editing, keystroke logging, Portuguese, each treated as a practical commitment rather than a label. Results show that failure follows recognisable patterns, notably when edit distance treating a moved clause as heavy rewriting. Evidence from comparable practice indicates that quality improves once effort measures combine time, edits and self-report. The study therefore proposes explicit criteria, an audit routine and teaching points that small teams can adopt. Findings also demonstrate that quality target is fixed before logging begins, while undocumented judgement repeatedly produces avoidable error. The conclusion is that the measurement of post-editing effort through keystrokes, pauses and revisions deserves the same documented rigour as any safety-critical craft. This contribution should help practitioners defend decisions, help auditors test them and help teachers explain them.",
       "keywords": [
-        "audiovisual translation",
+        "post-editing",
+        "keystroke logging",
         "Portuguese",
-        "translation studies",
-        "quality assurance",
-        "professional practice"
+        "effort",
+        "machine translation"
       ],
-      "code": "nQ8a0zxqLvWH"
+      "code": "N873A3UQnsEU"
     },
     {
-      "slug": "kernel-sentence-expansion-adjective-adverbial-growth",
-      "title": "Kernel Sentence Expansion: Growing Bare Clauses with Adjectives, Adverbials and Purpose",
+      "slug": "keyword-extraction-portuguese-yake-textrank-abstracts",
+      "title": "Keyword Extraction from Portuguese Abstracts with YAKE and TextRank",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "This article examines kernel sentence expansion as a bridge from bare clauses to mature syntax, with attention to sentence expansion, syntax and kernel sentence. The objective is to explain how kernel clause identification and where-when-why expansions shape outcomes for writers whose sentences stay short and choppy. The approach is a structured review and classroom design analysis, comparing research evidence with artefacts such as a three-word kernel surrounded by expansion arrows. Worked examples, including the dog slept expanded with place and reason, show where ordinary routines succeed and where they quietly mislead. Results of the analysis indicate that small design decisions move words per sentence in free writing more than exhortation or extra drilling. Findings also show that the belief that longer sentences are always better survives mainly where evidence is never collected. A practical sequence is proposed in which teachers ask where, when and why questions aloud and then verify change with observable indicators. The conclusion is that kernel sentence expansion as a bridge from bare clauses to mature syntax should be taught explicitly, assessed fairly and revisited across the term. Therefore the article contributes a novel, evidence-aware framework that other teachers can adapt, test and extend in their own classrooms.",
+      "published_at": "2026-12-21T15:35:00Z",
+      "published_long": "21 December 2026, 15:35 UTC (GMT)",
+      "abstract": "By contrast, the objective of this paper is to clarify unsupervised keyword extraction for Portuguese abstracts for Portuguese language technology. The approach combines corpus analysis, procedure design and slice-based evaluation around acronym expansion. Findings from the protocol show that abstract duration bias can hide inside seemingly solid behavior. In conclusion, this line of work advances when Portuguese variability is treated as signal rather than noise. Admittedly, a novel contribution is an auditable protocol linking resilience, description, auditability, precision, licensing and memorability to decisions about repository indexing. The investigation also specifies sampling, labeling, exclusion and replication requirements for future Portuguese collections. Therefore the paper contributes standards for developers, evaluators and corpus designers working in Portuguese. Evidence from failure taxonomy, robustness checks and calibration therefore matters as much as headline accuracy. The analysis compares embedding-based selection with embedding-based selection, using exact match F1 and exact match F1 as complementary standards. On inspection, the objective of this paper is to clarify unsupervised keyword extraction for Portuguese abstracts for Portuguese language technology. Collections such as news articles and news articles ground the analysis in attested Portuguese usage.",
       "keywords": [
-        "sentence expansion",
-        "syntax",
-        "kernel sentence",
-        "writing development",
-        "grammar in context"
+        "keyword extraction",
+        "YAKE",
+        "TextRank",
+        "Portuguese",
+        "abstracts"
       ],
-      "code": "gEtCL6FDnnJX"
-    },
-    {
-      "slug": "kernel-sentence-expansion-syntactic-maturity-portuguese",
-      "title": "Expanding Kernel Sentences: Syntactic Maturity in Portuguese Writing",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:50:00Z",
-      "published_long": "21 December 2026, 12:50 UTC (GMT)",
-      "abstract": "The study addresses expanding kernel sentences into mature Portuguese syntax as a teachable component of reading, writing, language study, and assessment. The goal is a model departments can trial within one term and judge from student artefacts. Results are specified as staged evidence: unprompted strategy naming, artefact change in which drafts show varied subordination expressing relations, not only longer sentences, and transfer to new texts. The design links research on literacy and assessment to a four-move cycle: kernel expansion, combining with relations, draft mining, and read-aloud test. The article argues that sentence expansion and combining exercises build syntactic control that transfers to independent writing. Failure modes, misconceptions, overload, feedback inflation, and assessment drift are analysed as predictable hazards with remedies. The gap addressed is that students write chains of kernel sentences without subordination, so relations between ideas stay implicit. The article contributes a usable model with stated limits, local testability, and departmental moderation routines. Keywords for classroom use include sentence expansion, syntax, writing development, each tied to observable student behaviour.",
-      "keywords": [
-        "sentence expansion",
-        "syntax",
-        "writing development",
-        "grammar",
-        "composition"
-      ],
-      "code": "Xzvga2qIC84H"
+      "code": "RvrsHwTyyw5I"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "kettle-whistle-kitchen-talk-closing-portuguese.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: kettle-whistle-kitchen-talk-closing-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "keyness-log-likelihood-portuguese-corpus-comparison.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: keyness-log-likelihood-portuguese-corpus-comparison | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "keystroke-logging-writing-bursts-pauses-portuguese.json",
+      "reasons": [
+        "theme already published or too similar to published 'emergent-writing-drawing-letters-preschool-portuguese' title 'Drawing, Scribble or Writing: Emergent Writing Assessment in Portuguese Preschool' (title word overlap 43%/25%, must be under 40%; shared words: ['assessment', 'portuguese', 'writing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: keystroke-logging-writing-bursts-pauses-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'emergent-writing-drawing-letters-preschool-portuguese' title 'Drawing, Scribble or Writing: Emergent Writing Assessment in Portuguese Preschool' (title word overlap 43%/25%, must be under 40%; shared words: ['assessment', 'portuguese', 'writing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "keyword-selection-discoverability-academic-writing.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: keyword-selection-discoverability-academic-writing | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "kharja-mozarabic-romance-refrains-andalusian-poetry.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'alphabet-kwy-2009-portuguese-letters-return' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: kharja-mozarabic-romance-refrains-andalusian-poetry | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'alphabet-kwy-2009-portuguese-letters-return' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 131659,
+  "batch_inbox_bytes": 316494,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-nQ8a0zxqLvWH",
-    "Dragonfly-gEtCL6FDnnJX",
-    "Dragonfly-Xzvga2qIC84H"
+    "Dragonfly-N873A3UQnsEU",
+    "Dragonfly-RvrsHwTyyw5I"
   ]
 }

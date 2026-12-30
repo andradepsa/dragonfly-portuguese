@@ -1,86 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "neighbourhood-app-crime-reports-fear-profiling-portuguese-residents",
-      "title": "Neighbourhood App Crime Reports in Portuguese: Fear, Evidence and Profiling",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T14:19:15Z",
-      "published_long": "21 December 2026, 14:19 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how Portuguese neighbourhood-app crime reports negotiate safety, fear language, racial profiling and community trust. The method combines theoretical review of digital discourse, politeness, platform society and community safety communication with structured analysis of composite incident posts, alert threads, correction comments and moderator interventions. The results show that description specificity, verification status, location precision, suspect-language restraint, accessibility format and moderation decide whether reports protect neighbours or manufacture panic and profiling. A safety alert can warn street or stigmatise person. The conclusion is that crime-report literacy belongs in Portuguese digital and civic education. This original contribution offers a new framework linking evidence, fear and governance in everyday neighbourhood media. Residents deserve alerts that honour regional expression, disability access, newcomer neighbours and honest verification disclosure. Responsible communities can teach reporting as reasoning about observation, uncertainty, timing, consent and repair, rather than rumour domination, mockery or vigilante pressure during shared safety moments.",
-      "keywords": [
-        "neighbourhood app",
-        "crime reports",
-        "fear language",
-        "racial profiling",
-        "community trust"
-      ],
-      "code": "NNBsbc1iiEOf"
-    },
-    {
-      "slug": "neighbourhood-newsletter-notices-meetings",
-      "title": "Small Print on the Noticeboard: Neighbourhood Newsletter Reading",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:00:00Z",
-      "published_long": "21 December 2026, 15:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine prioritising meeting dates, works notices and contact details among many items among residents receiving a residents association newsletter who must act on a neighbourhood newsletter written in Portuguese. The title states the problem plainly: small print on the noticeboard: neighbourhood newsletter reading. The approach combines document analysis of items such as 'assembleia de moradores', 'interdição da rua' and 'coleta seletiva' notices, a review of reading research, and the design of teachable checking routines. The central mechanism is scanning-and-prioritising reading, where relevance depends on street and date. Evidence from the literature shows that comprehension fails predictably when readers practise reading the newsletter as entertainment and missing the road closure. Results of the proposed analysis indicate that performance should be judged through relevant notice detection, date accuracy, and action recall, rather than through a single total score. The contribution is a novel framework linking document anatomy, guided practice and decision rules for residents receiving a residents association newsletter. In conclusion, prioritising meeting dates, works notices and contact details among many items is teachable, observable and worth explicit attention wherever a neighbourhood newsletter governs a real decision. Teachers, advisers and front-line workers therefore gain a new approach that respects both the document and the reader.",
-      "keywords": [
-        "newsletters",
-        "notices",
-        "Portuguese",
-        "neighbourhood reading",
-        "scanning"
-      ],
-      "code": "G7vUjatTXf1H"
-    },
-    {
-      "slug": "neighbourhood-petition-abaixo-assinado-portuguese",
-      "title": "Neighbourhood Petitions in Portuguese: Demands, Signatures and Delivery to Authority",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:37:00Z",
-      "published_long": "21 December 2026, 12:37 UTC (GMT)",
-      "abstract": "The neighbourhood petition known as abaixo-assinado is examined as an everyday genre whose wording shapes decisions in the bakery counter, the school gate and the council office, touching portuguese, demands, signatures, delivery. The objective is to identify the moves readers depend on, the risks that undermine them and the revisions that help most. The method combines genre analysis, comparison of current versions and evaluation against task completion by residents organising around a local problem. The result shows that early, explicit treatment of the problem in two sentences and the specific demand and addressee separates usable versions from confusing ones. Evidence indicates that demands so broad no authority can grant them and document numbers collected without a privacy notice are the failure modes readers meet most often in practice. The conclusion recommends that issuers address one demand to one authority and explain why document data is collected before attempting larger redesign of the document. This contribution extends the study of institutional genres to a text read under pressure and rarely analysed. Therefore clarity in the neighbourhood petition known as abaixo-assinado should be treated as service quality, measured by whether readers can act, verify and appeal.",
-      "keywords": [
-        "neighbourhood",
-        "petition",
-        "genre analysis",
-        "plain language",
-        "brazilian portuguese"
-      ],
-      "code": "xpgeRGOWKuqT"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "neighbour-noise-complaint-note-portuguese-buildings.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'neighbour-noise-apology-note-portuguese' title 'Notes to Neighbours in Portuguese: Noise Apologies, Party Warnings and Living Alongside' (title word overlap 44%/29%, must be under 40%; shared words: ['neighbours', 'noise', 'notes', 'portuguese']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neighbour-noise-complaint-note-portuguese-buildings | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'neighbour-noise-apology-note-portuguese' title 'Notes to Neighbours in Portuguese: Noise Apologies, Party Warnings and Living Alongside' (title word overlap 44%/29%, must be under 40%; shared words: ['neighbours', 'noise', 'notes', 'portuguese']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 172721,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-NNBsbc1iiEOf",
-    "Dragonfly-G7vUjatTXf1H",
-    "Dragonfly-xpgeRGOWKuqT"
-  ]
+  "code_check": []
 }

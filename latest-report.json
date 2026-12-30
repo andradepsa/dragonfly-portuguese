@@ -1,117 +1,50 @@
 {
   "approved": [
     {
-      "slug": "building-multilingual-welcome-signs-for-school-libraries-with-translation-and-register-choices",
-      "title": "Building multilingual welcome signs for school libraries with translation and register choices",
+      "slug": "neural-tts-prosody-portuguese-question-intonation",
+      "title": "Prosody Prediction for Portuguese Questions in Neural Text-to-Speech",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:19:00Z",
-      "published_long": "21 December 2026, 18:19 UTC (GMT)",
-      "abstract": "The objective of this appraisal is to examine building multilingual welcome signs for school libraries with translation and register choices as an interdisciplinary boundary routine. It asks how welcome sign translation in school libraries can join Portuguese with English without reducing neighborhood knowledge to decoration. The approach is a structured appraisal and comparative analysis of citizen science, situated education, museum and library routine, and open science guidance. The method compares protocols, artifacts, measures, risks, and governance choices across school and neighborhood settings. The results show that welcome signs and comprehension check results become trustworthy when contributors calibrate concepts, document decisions, invite correction, and preserve material in visible. Material also shows that inclusion, consent, maintenance, and plain language decide whether participation survives after novelty fades. The conclusion is that welcome sign translation contributes a novel and original framework for boundary work between disciplines and neighborhoods. This contribution extends classroom inquiry into school libraries while keeping claims modest, replicable, and open to scrutiny by partners. If effect grows, readers should interview welcome signs, market comprehension check results, and document the measured transport. Facilitators paste prosody, sustain formulaic, and keep the ochre eave open to correction, provided the regional gutter stays open to photographers.",
+      "published_at": "2026-12-21T15:27:00Z",
+      "published_long": "21 December 2026, 15:27 UTC (GMT)",
+      "abstract": "The objective of this paper is to clarify prosody prediction for Portuguese interrogative sentences for Portuguese language technology. The approach combines corpus analysis, protocol design and slice-based assessment around pause before subordinate clauses. For clarity, findings from the framework indicate that accent mismatch can hide inside apparently solid performance. In conclusion, this line of research advances when Portuguese variation is treated as cue rather than noise. Notably, the analysis compares FastSpeech-style variance adaptors with duration prediction, using pitch RMSE and duration error as complementary criteria. The investigation also specifies sampling, annotation, exclusion and replication requirements for future Portuguese resources. Findings indicate conditional recommendations: choose approaches by slice behavior, expense and failure price. Collections such as speech corpora and podcast audio ground the analysis in attested Portuguese usage. A novel contribution is an auditable procedure linking consistency, deliberation, correlation, confidentiality, stability and observation to decisions about education media. Support from error taxonomy, robustness checks and calibration consequently matters as much as headline accuracy. The objective of this article is to clarify this Portuguese task for Portuguese language technology.",
       "keywords": [
-        "welcome sign translation",
-        "school libraries",
-        "portuguese",
-        "english",
-        "citizen science"
-      ],
-      "code": "dDVDp3svh9fH",
-      "republished": true
-    },
-    {
-      "slug": "contrastive-focus-stress-repair-review",
-      "title": "Heavy stress on one word when speakers repair a mistaken assumption",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:18:00Z",
-      "published_long": "21 December 2026, 18:18 UTC (GMT)",
-      "abstract": "Examining heavy stress on one word when participants repair a mistaken assumption is the aim of this article, which centres on contrastive focus stress in repair in Brazilian Portuguese. The study design is a comparative review of phonetics and phonology work, opposing written emphasis against spoken prominence in negotiation. Examples such as ela mora aqui with prominence against a distant place and a gente vai hoje with the day placed under contrast are read through social tone and shared context. The observed usage found supports repair plus givenness, while weakening the claim that focus needs a special word order. Procedures like testing whether audiences recover the rejected alternative demonstrate that audiences use context before they judge configuration. Its novel contribution is to link alternative with textual and schooling selections in teaching feedback. The conclusion therefore favours assessing spoken interaction fairly grounded in observed alternation around contrastive focus stress in repair. This new approach advances routine by separating characterization, evaluation and intervention. Notice to position in the sentence and givenness also clarifies why ela mora aqui with prominence against a feels natural to some audiences and salient to others in news interviews.",
-      "keywords": [
-        "focus stress",
-        "contrast",
-        "repair",
+        "text-to-speech",
         "prosody",
-        "information structure"
+        "intonation",
+        "Portuguese",
+        "questions"
       ],
-      "code": "ipJOB9qAxIoF",
-      "republished": true
-    },
-    {
-      "slug": "syncope-proparoxytones-xicara-review",
-      "title": "A swallowed middle vowel in xicara and abobora at conversational speed",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:21:00Z",
-      "published_long": "21 December 2026, 18:21 UTC (GMT)",
-      "abstract": "This review takes a swallowed middle vowel in xicara and abobora at conversational speed as its objective and asks how syncope in proparoxytone words is conditioned in Brazilian Portuguese. Its method surveys phonetics and phonology literature and collections stressed syllable against deletable unstressed vowel beside material from radio speech. Central illustrations are fosforo and numero in relaxed pronunciation together with arvore and passaro with variable vowel retention, interpreted through consonant surroundings. Results favour an account built on proparoxytone and reduction, not on the idea that every written vowel must be heard. Probe documentation, notably comparing frequent and rare proparoxytones, demonstrates that discourse type and talker history reshape the assessment. The original contribution connects frequency with syncope for judgements in family talk. We conclude that teaching stress patterns gains when variation is read as information about syncope in proparoxytone words. The advance is applied as well as conceptual, because it names decisions that speakers already monitor. Regard to speech rate and recognition also clarifies why musica and fabrica across speech rates feels natural to some listeners and conspicuous to others in market conversation.",
-      "keywords": [
-        "syncope",
-        "proparoxytones",
-        "vowel deletion",
-        "speech rate",
-        "lexical reduction"
-      ],
-      "code": "WCMKRq8eSajs",
-      "republished": true
+      "code": "5AVkRLPDUglp"
     }
   ],
   "rejected": [
     {
-      "file": "editing-community-radio-scripts-for-clarity-cohesion-and-respectful-address-forms.json",
+      "file": "newark-ironbound-portuguese-heritage-speech.json",
       "reasons": [
-        "theme already published or too similar to published 'coimbra-student-serenade-address-forms-portuguese' title 'Address Forms in Coimbra Student Serenades' (title word overlap 40%/17%, must be under 40%; shared words: ['address', 'forms']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "abstract too similar to published 'angolan-sign-language-luanda-deaf-community' (abstract similarity 0.50, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: editing-community-radio-scripts-for-clarity-cohesion-and-respectful-address-forms | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'coimbra-student-serenade-address-forms-portuguese' title 'Address Forms in Coimbra Student Serenades' (title word overlap 40%/17%, must be under 40%; shared words: ['address', 'forms']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: newark-ironbound-portuguese-heritage-speech | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'angolan-sign-language-luanda-deaf-community' (abstract similarity 0.50, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "neoclassical-combining-forms-logia-grafia-cracia-portuguese.json",
+      "file": "reversative-des-prefix-desfazer-review.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "abstract too similar to published 'abstract-nouns-ez-eza-idade-competition-portuguese' (abstract similarity 0.74, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xbe in position 15663: invalid start byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neoclassical-combining-forms-logia-grafia-cracia-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'abstract-nouns-ez-eza-idade-competition-portuguese' (abstract similarity 0.74, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "neoclassical-linking-vowel-hidro-termo-psico-stems.json",
-      "reasons": [
-        "abstract too similar to published 'acronym-plural-gender-ongs-cpis-onu-inss' (abstract similarity 0.75, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neoclassical-linking-vowel-hidro-termo-psico-stems | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'acronym-plural-gender-ongs-cpis-onu-inss' (abstract similarity 0.75, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "neologism-observatory-corpus-monitoring-portuguese.json",
-      "reasons": [
-        "theme already published or too similar to published 'collocation-dictionary-portuguese-verb-noun' title 'A Collocation Dictionary for Portuguese Verb-Noun Pairs: Corpus Evidence and Learner Errors' (title word overlap 43%/21%, must be under 40%; shared words: ['corpus', 'dictionary', 'portuguese']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neologism-observatory-corpus-monitoring-portuguese | discipline: Portuguese | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'collocation-dictionary-portuguese-verb-noun' title 'A Collocation Dictionary for Portuguese Verb-Noun Pairs: Corpus Evidence and Learner Errors' (title word overlap 43%/21%, must be under 40%; shared words: ['corpus', 'dictionary', 'portuguese']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "ner-football-transfers-portuguese-news.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ner-football-transfers-portuguese-news | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: reversative-des-prefix-desfazer-review | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xbe in position 15663: invalid start byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 381331,
+  "batch_inbox_bytes": 144523,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-dDVDp3svh9fH",
-    "Dragonfly-ipJOB9qAxIoF",
-    "Dragonfly-WCMKRq8eSajs"
+    "Dragonfly-5AVkRLPDUglp"
   ]
 }

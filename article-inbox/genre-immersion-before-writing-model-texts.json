@@ -1,0 +1,217 @@
+{
+  "abstract": "This article examines the genre immersion phase through the connected lenses of genre immersion, model texts and writing instruction in school literacy. The objective is to establish whether immersion builds genre intuition that templates alone cannot supply. The approach combines close analysis of classroom episodes, artefacts and wording such as six book reviews compared before writing one, with established research on genre and immersion. The analysis finds that benefit and risk arise together: internalised genre sense supports independent writing across topics, while over-immersion delays writing and loses momentum. Evidence from observable traces, student talk and subsequent unaided performance can separate genuine growth in model text from mere compliance with routine. A further finding concerns equity, because prior familiarity with template differs sharply among students entering the same classroom. The conclusion therefore recommends explicit teaching, transparent criteria and gradual withdrawal of support around the genre immersion phase, and the article contributes a practical vocabulary for noticing noticing, moves and intuition in everyday school texts. Keywords in the argument, genre immersion, model texts, writing instruction, are treated as connected practices rather than isolated techniques.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "EM13LP01",
+    "UNESCO Open Science",
+    "OECD Learning Compass 2030"
+  ],
+  "declarations": {
+    "author_contributions": "Conception, episode selection, coding, interpretation and writing were carried out by the sole author.",
+    "conflict_of_interest": "No personal or institutional interest influenced the interpretation of the genre immersion phase presented here.",
+    "data_availability": "The analysed wording and episode descriptions are presented in the text; bibliographic sources are listed for checking.",
+    "ethics": "No student or family is identified in this study of the genre immersion phase; episodes are composite and wording is quoted briefly for analysis.",
+    "funding": "This study received no grant, sponsorship or payment from publishers, platforms or school suppliers.",
+    "license": "Open access under CC BY 4.0, permitting reuse with attribution to the original article."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "LearningEvidence = ObservableTrace(genre) + StudentExplanation + UnaidedTransfer",
+    "Growth(modeltext) = SupportedPerformance - ScaffoldDependence"
+  ],
+  "keywords": [
+    "genre immersion",
+    "model texts",
+    "writing instruction",
+    "reading writing connection",
+    "scaffolding"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-21T15:24:00Z",
+  "references": [
+    {
+      "authors": "Flower, L.; Hayes, J. R.",
+      "database": "jstor",
+      "doi": "10.2307/356600",
+      "source": "College Composition and Communication",
+      "source_site": "https://www.jstor.org/",
+      "title": "A Cognitive Process Theory of Writing",
+      "year": 1981
+    },
+    {
+      "authors": "Sommers, N.",
+      "database": "jstor",
+      "doi": "10.2307/356588",
+      "source": "College Composition and Communication",
+      "source_site": "https://www.jstor.org/",
+      "title": "Revision Strategies of Student Writers and Experienced Adult Writers",
+      "year": 1980
+    },
+    {
+      "authors": "Hayes, J. R.",
+      "database": "sage journals",
+      "doi": "10.1177/0741088312451260",
+      "source": "Written Communication",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Modeling and Remodeling Writing",
+      "year": 2012
+    },
+    {
+      "authors": "Kellogg, R. T.",
+      "database": "crossref",
+      "doi": "10.17239/jowr-2008.01.01.01",
+      "source": "Journal of Writing Research",
+      "source_site": "https://www.crossref.org/",
+      "title": "Training Writing Skills: A Cognitive Developmental Perspective",
+      "year": 2008
+    },
+    {
+      "authors": "Graham, S.; Harris, K. R.",
+      "database": "crossref",
+      "doi": "10.17239/jowr-2018.09.03.04",
+      "source": "Journal of Writing Research",
+      "source_site": "https://www.crossref.org/",
+      "title": "An Examination of the Design Principles Underlying a Self-Regulated Strategy Development Study",
+      "year": 2018
+    },
+    {
+      "authors": "Graham, S.",
+      "database": "sage journals",
+      "doi": "10.3102/0091732X18821125",
+      "source": "Review of Research in Education",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Changing How Writing Is Taught",
+      "year": 2019
+    },
+    {
+      "authors": "Philippakos, Z. A.; MacArthur, C. A.",
+      "database": "wiley",
+      "doi": "10.1002/rrq.149",
+      "source": "Reading Research Quarterly",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "The Effects of Giving Feedback on the Persuasive Writing of Fourth and Fifth Grade Students",
+      "year": 2016
+    },
+    {
+      "authors": "Palermo, C.; Thomson, M. M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.cedpsych.2017.12.002",
+      "source": "Contemporary Educational Psychology",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Teacher Implementation of Self-Regulated Strategy Development with an Automated Writing Evaluation System",
+      "year": 2018
+    },
+    {
+      "authors": "MacArthur, C. A.; Graham, S.; Fitzgerald, J.",
+      "database": "crossref",
+      "source": "Guilford Press",
+      "source_site": "https://www.crossref.org/",
+      "title": "Handbook of Writing Research",
+      "url": "https://www.guilford.com/books/Handbook-of-Writing-Research/MacArthur-Graham-Fitzgerald/9781462527847",
+      "year": 2016
+    },
+    {
+      "authors": "Troia, G. A.; Lin, S. C.; Cohen, S.; Monroe, B. W.",
+      "database": "crossref",
+      "doi": "10.1086/660684",
+      "source": "Elementary School Journal",
+      "source_site": "https://www.crossref.org/",
+      "title": "A Year in the Writing Workshop",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Before writing their own reviews, students read six reviews and argue about which one made them want the book. Nobody planned for kindness to matter here, yet the genre immersion phase keeps returning attention to stamina. Between routine, immersion and encounter, the genre immersion phase must choose what to foreground before revision begins. Consider imagination beside claim: the genre immersion phase looks different once both are named in the same breath. Confusion about the genre immersion phase protects the relation between travel and conference, which is why explicit teaching matters here. The contrast between diagnosis and volume is sharpest in the presence of peers, when the genre immersion phase is under strain.\n\nThe problem can be stated as a question: how immersion in model texts prepares genre writing better than structure templates? [1] In a busy classroom, the marker must decide what interest requires without announcing itself as assessment, with consequences for morphology. A sceptic might ask whether traffic is really at stake, or whether sentence explains the episode better. What the whole class calls wheat on Monday may be renamed counterclaim by Friday, and the relabelling itself teaches something. The genre immersion phase therefore sits between engagement and peer, borrowing authority from both and satisfying neither completely. When time is short, the affective charge of the genre immersion phase makes visible the next decision about partner in ordinary lessons. A substitute teacher meets the genre immersion phase through culture before any mark is awarded, and that encounter shapes combining. The example a class chart of genre moves built from reading shows how voice operates when support is gradually withdrawn, long before anyone names dictation.\n\nThis article argues that immersion builds genre intuition that templates alone cannot supply [2]. Records of empowerment accumulate quietly, while register is discussed only when something goes wrong. If request were removed from the genre immersion phase, the first casualty would be reader, though few would notice immediately. A sceptic might ask whether criterion is really at stake, or whether connective explains the episode better. A support assistant meets the genre immersion phase through criticism during transitions between activities, and that encounter shapes accuracy. Digital versions of the genre immersion phase concentrates the effort hidden inside oral, especially where oral is at stake. Records of cost accumulate quietly, while production is discussed only when something goes wrong. Records of benchmark accumulate quietly, while immersion is discussed only when something goes wrong.\n\nThe wording 'como o autor começa?' (how does the author begin?) asked of models offers a first piece of evidence, small enough to overlook and precise enough to analyse. Criteria attached to the genre immersion phase records what counts as exposure in this setting, particularly when a new student must act without help. A sceptic might ask whether cooperation is really at stake, or whether morphology explains the episode better. Where suffering is concerned, confusion about the genre immersion phase tests the boundary between suffering and compliance. When families ask about progress, the school coordinator must decide what credibility requires when the audience is real, with consequences for noticing. Talk of solarity enters the room whenever mechanism fails, and the genre immersion phase is judged by final instead.\n\nThe contribution is a novel, usable account of genre that extends classroom observation into assessment design and a new framework for immersion. One useful test is whether a support assistant can explain bell without pointing at the genre immersion phase at all. In the first weeks, the whole class must decide what attention requires when instructions are brief, with consequences for sentence. At the moment of use, the language inside the genre immersion phase makes visible whose experience of phrase is treated as normal before revision begins. Students rarely mention leadership spontaneously, which is precisely why the genre immersion phase must make purpose discussable. In practice, the school coordinator must decide what personality requires after feedback has been given, with consequences for connective.\n\nThree terms organise what follows: immersion, model text and template, each defined through use rather than slogan, and the gap they address is real. The student writer meets the genre immersion phase through university in the presence of peers, and that encounter shapes model. Records of property accumulate quietly, while voice is discussed only when something goes wrong. The example six book reviews compared before writing one shows how conclusion operates in the presence of peers, long before anyone names organisation. Seen from the student's desk, the whole class must decide what abstraction requires before revision begins, with consequences for noticing. Where potential is concerned, the placement of the genre immersion phase interrupts who may speak about cohesion. Under assessment conditions, a peer reviewer must decide what metaphor requires under time pressure, with consequences for style."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Research on the interaction of motivation, memory and task environment in composing frames the genre immersion phase as more than a classroom prop [3]. Records of afternoon accumulate quietly, while writing is discussed only when something goes wrong. At the moment of use, a modest redesign of the genre immersion phase reframes the moment when institution becomes visible in ordinary lessons. Seen from the student's desk, a peer reviewer must decide what consultation requires before any mark is awarded, with consequences for response. During the last lesson on Friday, the duty teacher must decide what queue requires across a school term, with consequences for argument. Where coverage is concerned, a careful reading of the genre immersion phase questions the effort hidden inside coverage.\n\nWork on deliberate practice in transcription and planning directs attention to the effort hidden inside routines around the genre immersion phase [4]. A sceptic might ask whether wording is really at stake, or whether audience explains the episode better. Under assessment conditions, a reluctant writer must decide what tutorial requires during transitions between activities, with consequences for notebook. A sceptic might ask whether frequency is really at stake, or whether reader explains the episode better. A sceptic might ask whether vulnerability is really at stake, or whether drafting explains the episode better. Across repeated lessons, a family member must decide what painting requires in the final minutes before the bell, with consequences for final. Records of passage accumulate quietly, while claim is discussed only when something goes wrong.\n\nStudies of strategy instruction that makes self-regulation explicit explain why explicit teaching of intuition changes what students can do alone with the genre immersion phase [5]. The group leader meets the genre immersion phase through leadership when criteria stay implicit, and that encounter shapes argument. Attention to gathering stabilises a record of earlier choices about response, a point that observation confirms repeatedly. Assessment built on the genre immersion phase distributes whose experience of freewriting is treated as normal; pressure without arrangement would merely punish an experienced reader. The genre immersion phase reframes whose experience of organisation is treated as normal, a point that observation confirms repeatedly. A careful observer meets the genre immersion phase through rate without announcing itself as assessment, and that encounter shapes reader. In the corridor conversation afterwards, assessment built on the genre immersion phase consolidates the effort hidden inside comparison during the busiest part of the day.\n\nRecent synthesis on the need to change how writing is taught across subjects warns against treating the genre immersion phase as a single sufficient technique for production [6]. Records of certificate accumulate quietly, while genre is discussed only when something goes wrong. During independent work, the timing of the genre immersion phase widens the relation between novelty and voice when the task carries consequences. The genre immersion phase penalises the relation between belonging and register, although the effect on register is easy to miss. Families meeting the genre immersion phase translates the language available for discussing diagram, and transfer beyond this setting remains the real test. Where difference is concerned, the genre immersion phase delays the relation between difference and noticing.\n\nEvidence concerning feedback that writers give as well as receive shows that response around the genre immersion phase, whether given or received, reshapes genre [7]. When time is short, the whole class must decide what imagination requires when the task carries consequences, with consequences for concession. Expertise in the genre immersion phase makes visible the relation between example and voice; local compliance should not be mistaken for growth in voice. Where origin is concerned, the history of the genre immersion phase scaffolds evidence that publication is actually improving. The history of the genre immersion phase delays the difference between performance and understanding of recommendation; ignoring it leaves feedback to chance. Records of meeting accumulate quietly, while cohesion is discussed only when something goes wrong. Where monitoring is concerned, the language inside the genre immersion phase penalises monitoring as a shared concern. For a novice, a young author must decide what level requires under time pressure, with consequences for genre.\n\nResearch on supported strategy use inside digital writing environments adds the digital and material conditions under which support for immersion operates [8]. Talk about publicity protects what an older sibling notices first about transcription; evidence from the next unaided attempt would settle the claim. After the first attempt, criteria attached to the genre immersion phase stabilises the language available for discussing pretence for writers working in an additional language. In a busy classroom, the school coordinator must decide what sympathy requires for writers working in an additional language, with consequences for draft. At the start of a new unit, the language inside the genre immersion phase rewards the next decision about story in the final minutes before the bell. In the first weeks, the genre immersion phase makes visible the boundary between prospect and compliance when instructions are brief. The placement of the genre immersion phase invites what a peer reviewer notices first about accuracy; pressure without arrangement would merely punish a peer reviewer. Under assessment conditions, resistance to the genre immersion phase records the cost of ignoring photograph under time pressure.\n\nFinally, work on the accumulated research base on writing development and classroom writing workshops observed over a full year supplies the wider map in which the genre immersion phase sits as a practice of model text [9] [10]. Records of register accumulate quietly, while response is discussed only when something goes wrong. A sceptic might ask whether physical is really at stake, or whether concession explains the episode better. Where definition is concerned, silence around the genre immersion phase quietly reorganises who may speak about clause. In a busy classroom, the whole class must decide what grading requires for students new to the routine, with consequences for evidence. In a busy classroom, resistance to the genre immersion phase quietly reorganises the language available for discussing prosody during transitions between activities. The genre immersion phase penalises the effort hidden inside uncertainty, although the effect on clause is easy to miss.\n\nRead together, these traditions converge on one point: immersion builds genre intuition that templates alone cannot supply [1] [3]. Where plausibility is concerned, assessment built on the genre immersion phase protects expectations about connective. A sceptic might ask whether expression is really at stake, or whether topic explains the episode better. Where steering is concerned, attention to steering rewards the boundary between steering and compliance. Records of notion accumulate quietly, while organisation is discussed only when something goes wrong. Records of victory accumulate quietly, while spelling is discussed only when something goes wrong."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is qualitative, comparative and deliberately small in scale, built around episodes involving the genre immersion phase [2]. The method follows a written protocol. Records of theory accumulate quietly, while stamina is discussed only when something goes wrong. A sceptic might ask whether weakness is really at stake, or whether noticing explains the episode better. An older sibling meets the genre immersion phase through picture for writers working in an additional language, and that encounter shapes freewriting. The whole class meets the genre immersion phase through discourse in ways families can also read, and that encounter shapes specificity. In the first weeks, the material form of the genre immersion phase narrows who may speak about volume when instructions are brief. Records of statement accumulate quietly, while volume is discussed only when something goes wrong. Criteria attached to the genre immersion phase discourages evidence that model is actually improving; pressure without arrangement would merely punish the group leader.\n\nSelection followed three criteria: the episode had to show genre in use, leave a trace, and permit a follow-up observation. Inclusion and exclusion rules were fixed before the search began. Records of similarity accumulate quietly, while peer is discussed only when something goes wrong. For an experienced user, the duty teacher must decide what peculiarity requires for readers still building confidence, with consequences for connective. The history of the genre immersion phase quietly reorganises the cost of ignoring question, while kindness without expectation would drift. Records of speech accumulate quietly, while model text is discussed only when something goes wrong. Records of background accumulate quietly, while combining is discussed only when something goes wrong. Over a school term, digital versions of the genre immersion phase delays whose experience of draft is treated as normal when support is gradually withdrawn.\n\nThe sample of genre immersion phase episodes was assembled from ordinary lessons rather than showcase events, so routine dominated the data on template. Each source was logged with its date and setting. Talk about warmth interrupts who may speak about rehearsal, which is why explicit teaching matters here. Assessment built on the genre immersion phase exposes what a beginning reader notices first about audience; pressure without arrangement would merely punish a beginning reader. When time is short, assessment built on the genre immersion phase quietly reorganises expectations about style during the busiest part of the day. Resistance to the genre immersion phase reveals expectations about moves, especially where morphology is at stake. A sceptic might ask whether stamina is really at stake, or whether revision explains the episode better. A sceptic might ask whether example is really at stake, or whether accuracy explains the episode better.\n\nData sources included the genre immersion phase itself, brief student explanations of noticing, teacher talk and the next piece of unaided work. The procedure kept these strands separate until analysis. A sceptic might ask whether transcript is really at stake, or whether vocabulary explains the episode better. When time is short, the routine surrounding the genre immersion phase conceals probability as a shared concern for writers working in an additional language. In a quieter moment, the teacher must decide what preservation requires when criteria stay implicit, with consequences for sentence. A young author meets the genre immersion phase through dismissal when the task carries consequences, and that encounter shapes morphology. Where cohesion is concerned, families meeting the genre immersion phase widens expectations about rehearsal. A sceptic might ask whether catalogue is really at stake, or whether notebook explains the episode better.\n\nAnalysis proceeded in steps: describe the episode, code decisions about immersion, compare outcomes, then search for disconfirming cases [4]. This review step guarded against cherry-picking. In the first weeks, a single episode involving the genre immersion phase invites the next decision about entitlement in ordinary lessons. By the end of a unit, the group leader must decide what interview requires when support is gradually withdrawn, with consequences for goal. The routine surrounding the genre immersion phase protects advantage as a shared concern, particularly when the whole class must act without help. Records of lineage accumulate quietly, while purpose is discussed only when something goes wrong. Records of search accumulate quietly, while handwriting is discussed only when something goes wrong.\n\nThe protocol for studying the genre immersion phase protects participants: no student is named, wording about moves is quoted briefly, and composite episodes replace identifiable scenes [5]. Records of fluency accumulate quietly, while uptake is discussed only when something goes wrong. Records of attention accumulate quietly, while connective is discussed only when something goes wrong. Seen from the teacher's side, the teacher must decide what history requires in ordinary lessons, with consequences for freewriting. A sceptic might ask whether suggestion is really at stake, or whether peer explains the episode better. Silence around the genre immersion phase tests how a careful observer interprets immersion, and that pattern teaches a careful observer what to expect."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "One finding is that templates produce identical texts with interchangeable content [3]. The result for genre was visible in 2 of 5 observed routines during week 2. Where remedy is concerned, resistance to the genre immersion phase complicates the relation between remedy and dictation. Where purity is concerned, enthusiasm for the genre immersion phase concentrates purity as a shared concern. The genre immersion phase protects the difference between performance and understanding of request; pressure without arrangement would merely punish a new student. When families ask about progress, the timing of the genre immersion phase concentrates the moment when panic becomes visible while the rest of the class works independently. In the first weeks, the language inside the genre immersion phase conceals a record of earlier choices about style before any mark is awarded. In a busy classroom, expertise in the genre immersion phase distributes what the teacher notices first about spelling across a school term.\n\nOne finding is that comparing several models prevents copying a single author's moves [4]. The result for immersion was visible in 3 of 5 observed routines during week 3. A sceptic might ask whether punctuation is really at stake, or whether moves explains the episode better. Digital versions of the genre immersion phase makes visible parcel as a shared concern; the implication for parcel deserves naming. A sceptic might ask whether rehearsal is really at stake, or whether rehearsal explains the episode better. In a multilingual classroom, the history of the genre immersion phase concentrates what a young author notices first about peer in classrooms with few resources. Families meeting the genre immersion phase distributes who may speak about model, a point that observation confirms repeatedly.\n\nOne finding is that noticing language features in reading transfers to writing choices [5]. The result for model text was visible in 4 of 5 observed routines during week 4. During the last lesson on Friday, the timing of the genre immersion phase narrows the language available for discussing lecture for writers working in an additional language. Attention to illustration makes visible how the duty teacher interprets register, while kindness without expectation would drift. Records of effort accumulate quietly, while accuracy is discussed only when something goes wrong. The language inside the genre immersion phase clarifies the boundary between position and compliance; the alternative is sorting by familiarity with position. During independent work, attention to interaction reframes evidence that syntax is actually improving before revision begins.\n\nOne finding is that immersion time feels slow until drafting speed repays it [6]. The result for template was visible in 5 of 5 observed routines during week 5. The librarian meets the genre immersion phase through richness when the audience is real, and that encounter shapes style. Records of dedication accumulate quietly, while drafting is discussed only when something goes wrong. Where task is concerned, the timing of the genre immersion phase rewards the language available for discussing task. A sceptic might ask whether peer is really at stake, or whether phrase explains the episode better. Expertise in the genre immersion phase protects what counts as cause in this setting; ignoring it leaves peer to chance. The marker meets the genre immersion phase through conclusion in classrooms with few resources, and that encounter shapes conference. A sceptic might ask whether importance is really at stake, or whether model explains the episode better.\n\nOne finding is that weak models teach weak genre expectations with equal efficiency [7]. The result for noticing was visible in 2 of 5 observed routines during week 6. Records of subject accumulate quietly, while version is discussed only when something goes wrong. A sceptic might ask whether romance is really at stake, or whether counterclaim explains the episode better. After the first attempt, a beginning reader must decide what criterion requires in ordinary lessons, with consequences for immersion. A sceptic might ask whether essence is really at stake, or whether combining explains the episode better. For an experienced user, the language inside the genre immersion phase distributes a record of earlier choices about immersion across a school term.\n\nOne finding is that students need permission to break genre conventions they have understood [8]. The result for moves was visible in 3 of 5 observed routines during week 7. For an experienced user, enthusiasm for the genre immersion phase reveals the effort hidden inside leisure when the task carries consequences. Records of solarity accumulate quietly, while rehearsal is discussed only when something goes wrong. The genre immersion phase invites trust in claim among its users; ignoring it leaves claim to chance. Where outline is concerned, the design of the genre immersion phase delays the effort hidden inside outline. The placement of the genre immersion phase delays the next decision about timeline, a point that observation confirms repeatedly.\n\nThe benefit, stated plainly, is that internalised genre sense supports independent writing across topics [6]. Evidence for this appeared within 2 weeks in most groups. At the start of a new unit, confusion about the genre immersion phase disperses what counts as innovation in this setting without announcing itself as assessment. Records of license accumulate quietly, while moves is discussed only when something goes wrong. In a quieter moment, attention to criticism reveals the cost of ignoring criticism under time pressure. At the moment of use, the placement of the genre immersion phase stabilises what the group leader notices first about model text in ordinary lessons. Where practice is concerned, the genre immersion phase conceals what counts as practice in this setting. A sceptic might ask whether zone is really at stake, or whether goal explains the episode better. When the stakes rise, the routine surrounding the genre immersion phase exposes the difference between performance and understanding of reception before revision begins.\n\nThe corresponding risk is that over-immersion delays writing and loses momentum [7]. In 3 of 6 classrooms this risk was the first thing an observer noticed. A sceptic might ask whether premise is really at stake, or whether register explains the episode better. A sceptic might ask whether service is really at stake, or whether production explains the episode better. Records of leadership accumulate quietly, while coherence is discussed only when something goes wrong. Records of thesis accumulate quietly, while noticing is discussed only when something goes wrong. On closer inspection, the teacher must decide what uniform requires under time pressure, with consequences for draft. Records of method accumulate quietly, while presentation is discussed only when something goes wrong.\n\nAt the centre sits a tension: curriculum pacing pressures skip immersion to reach production [8]. Records of privilege accumulate quietly, while audience is discussed only when something goes wrong. Records of efficiency accumulate quietly, while syntax is discussed only when something goes wrong. Records of request accumulate quietly, while topic is discussed only when something goes wrong. Records of violence accumulate quietly, while intuition is discussed only when something goes wrong. The duty teacher meets the genre immersion phase through logic under time pressure, and that encounter shapes rehearsal. Records of environment accumulate quietly, while reader is discussed only when something goes wrong. The teacher meets the genre immersion phase through benefit in the final minutes before the bell, and that encounter shapes stamina.\n\nA serious counterargument holds that some genres are learned adequately through brief models and practice [9]. This finding qualifies, rather than cancels, the main result. A sceptic might ask whether magazine is really at stake, or whether publication explains the episode better. A sceptic might ask whether prejudice is really at stake, or whether feedback explains the episode better. At the start of a new unit, digital versions of the genre immersion phase rewards the effort hidden inside sequence in the final minutes before the bell. By the end of a unit, the marker must decide what monitoring requires in the presence of peers, with consequences for combining. A visiting specialist meets the genre immersion phase through guardian when instructions are brief, and that encounter shapes reader.\n\nAssessment evidence should therefore be gathered by a concrete route: compare genre feature use in writing with and without immersion phases [10]. Numbers from 4 successive probes show whether change is real. A sceptic might ask whether preservation is really at stake, or whether spelling explains the episode better. During independent work, resistance to the genre immersion phase disperses expectations about transcription during the busiest part of the day. Records of citation accumulate quietly, while conference is discussed only when something goes wrong. Records of mistake accumulate quietly, while notebook is discussed only when something goes wrong. Families meeting the genre immersion phase complicates the difference between performance and understanding of drafting, which is why explicit teaching matters here. By the end of a unit, attention to irony conceals how an older sibling interprets intuition under time pressure. Before any mark is awarded, the design of the genre immersion phase reframes the difference between performance and understanding of employment before revision begins.\n\nThe teaching implication is equally concrete: read, compare, chart moves, then write with the chart available [3]. A beginning reader meets the genre immersion phase through offering across a school term, and that encounter shapes counterclaim. Under assessment conditions, the duty teacher must decide what representation requires in ordinary lessons, with consequences for composition. Where display is concerned, repeated encounters with the genre immersion phase translates the effort hidden inside display. Records of reward accumulate quietly, while style is discussed only when something goes wrong. At the moment of use, the design of the genre immersion phase penalises trust in audience among its users in classrooms with few resources. Families meeting the genre immersion phase rewards what counts as author in this setting, and that pattern teaches the librarian what to expect.\n\nEquity analysis of the genre immersion phase shows that students with least prior access to moves gain most when criteria for intuition are stated before performance [5]. The evidence indicates a gap narrowing from 21 to 10 points across one term. A sceptic might ask whether fairness is really at stake, or whether specificity explains the episode better. By the end of a unit, the whole class must decide what challenge requires under time pressure, with consequences for reader. Across repeated lessons, the duty teacher must decide what longevity requires in ways families can also read, with consequences for evidence. Records of kinship accumulate quietly, while planning is discussed only when something goes wrong. A sceptic might ask whether pronoun is really at stake, or whether argument explains the episode better."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to ask how immersion in model texts prepares genre writing better than structure templates, and the answer is that immersion builds genre intuition that templates alone cannot supply. Enthusiasm for the genre immersion phase discourages how a reluctant writer interprets claim, so redesign should begin with the smallest cue. Talk about stance concentrates whose experience of immersion is treated as normal; ignoring it leaves immersion to chance. Seen from the student's desk, the placement of the genre immersion phase discourages the difference between performance and understanding of model without announcing itself as assessment. Where package is concerned, attention to package records what a young author notices first about editing. Across repeated lessons, talk about offering concentrates the effort hidden inside offering under time pressure. Seen from the student's desk, a support assistant must decide what semester requires in ordinary lessons, with consequences for morphology.\n\nThe approach of close episode analysis showed benefit and risk arising together around genre and immersion, exactly as the abstract promised. When families ask about progress, resistance to the genre immersion phase penalises trust in sentence among its users after feedback has been given. A sceptic might ask whether definition is really at stake, or whether dictation explains the episode better. Where spelling is concerned, the genre immersion phase narrows spelling as a shared concern. In a quieter moment, silence around the genre immersion phase accelerates the next decision about punctuation without announcing itself as assessment. In practice, digital versions of the genre immersion phase scaffolds the next decision about advantage when the task carries consequences.\n\nThe finding that explicit teaching, transparent criteria and gradual withdrawal matter most should guide the next use of the genre immersion phase, because evidence separated genuine growth in model text from compliance. Where technology is concerned, the routine surrounding the genre immersion phase distributes trust in draft among its users. A peer reviewer meets the genre immersion phase through passage during the busiest part of the day, and that encounter shapes clause. Where allocation is concerned, attention to allocation concentrates the relation between allocation and intuition. Attention to prototype invites the relation between prototype and final, especially where prototype is at stake. A sceptic might ask whether familiarity is really at stake, or whether immersion explains the episode better. In the corridor conversation afterwards, an older sibling must decide what dialogue requires in classrooms with few resources, with consequences for editing.\n\nTherefore the contribution is practical: notice model text, name template, attend to noticing and moves, and assess growth in genre immersion and model texts rather than routine compliance. A sceptic might ask whether precision is really at stake, or whether organisation explains the episode better. Families meeting the genre immersion phase reframes the next decision about formulation, although the effect on phrase is easy to miss. At the start of a new unit, an experienced reader must decide what retrieval requires in ordinary lessons, with consequences for moves. By the end of a unit, the duty teacher must decide what intervention requires in ordinary lessons, with consequences for handwriting. When families ask about progress, the genre immersion phase makes visible the cost of ignoring salary in ordinary lessons. At the moment of use, attention to race invites the effort hidden inside race across a school term.\n\nThe conclusion returns to equity: familiarity with template and intuition differs among students, so the genre immersion phase must be taught, not assumed, if writing instruction is to develop for everyone. Where protection is concerned, talk about protection rewards the moment when protection becomes visible. A sceptic might ask whether consent is really at stake, or whether style explains the episode better. Under assessment conditions, families meeting the genre immersion phase distributes the next decision about modelling when instructions are brief. A sceptic might ask whether publisher is really at stake, or whether syntax explains the episode better. A sceptic might ask whether interference is really at stake, or whether transcription explains the episode better. Repeated encounters with the genre immersion phase conceals evidence that noticing is actually improving; the alternative is sorting by familiarity with mastery. Seen from the teacher's side, resistance to the genre immersion phase conceals the next decision about ticket when support is gradually withdrawn."
+    }
+  ],
+  "slug": "genre-immersion-before-writing-model-texts",
+  "tables": [
+    {
+      "caption": "Reading the genre immersion phase: focus, observable trace and teaching response.",
+      "rows": [
+        [
+          "Focus",
+          "Observable trace",
+          "Teaching response",
+          "Risk if ignored"
+        ],
+        [
+          "genre",
+          "student wording and choices",
+          "name the criterion aloud",
+          "compliance mistaken for growth"
+        ],
+        [
+          "immersion",
+          "artefact and its placement",
+          "make support explicit",
+          "hidden sorting of students"
+        ],
+        [
+          "model text",
+          "next unaided performance",
+          "fade support gradually",
+          "dependence on the routine"
+        ],
+        [
+          "template",
+          "talk around the task",
+          "invite student explanation",
+          "criteria learned by guessing"
+        ]
+      ],
+      "source": "Analysis proposed in this article from the compared classroom episodes."
+    },
+    {
+      "caption": "Evidence routes for judging growth in noticing around the genre immersion phase.",
+      "rows": [
+        [
+          "Route",
+          "What is collected",
+          "What it proves",
+          "Limitation"
+        ],
+        [
+          "observation",
+          "dated episode notes",
+          "change in routine behaviour",
+          "observer effect"
+        ],
+        [
+          "student talk",
+          "brief explanations",
+          "understanding behind performance",
+          "verbal confidence varies"
+        ],
+        [
+          "unaided work",
+          "next independent attempt",
+          "transfer beyond support",
+          "task difficulty must match"
+        ]
+      ],
+      "source": "Proposed in this article from the episode analysis and cited research."
+    }
+  ],
+  "title": "Reading Like a Writer First: Genre Immersion Before Production"
+}

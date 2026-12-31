@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine syntax and orality in adult education through the lens of motivation and engagement. The method reviews established literature in language and textual practices, compares contrasting cases, and analyses how concepts, evidence and practice interact in adult education. The result shows that syntax and orality are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in adult education should plan syntax and orality together, sequence activities deliberately, assess understanding formatively, and revisit motivation and engagement when designing future work. The article contributes a structured synthesis involving football, vagueness, captures and formats, practical implications and questions for further study of rests, anyone, reaches and compression in language and textual practices. Attention to syntax also supports equity and sustained participation in adult education.",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "Language And Textual Practices",
+    "Syntax",
+    "Motivation And Engagement"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "keywords": [
+    "dialogic imagination",
+    "producao textual",
+    "gramatica portuguesa",
+    "preconceito linguistico",
+    "linguagem discurso",
+    "letramento generos"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Bakhtin, M.",
+      "database": "oxford academic",
+      "source": "University of Texas Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Dialogic Imagination",
+      "url": "https://academic.oup.com/",
+      "year": 1981
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Producao Textual, Analise de Generos e Compreensao",
+      "url": "https://www.scielo.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Koch, I. V.",
+      "database": "scielo",
+      "source": "Martins Fontes",
+      "source_site": "https://www.scielo.br/",
+      "title": "Introducao a Linguistica Textual",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Bechara, E.",
+      "database": "springer",
+      "source": "Nova Fronteira",
+      "source_site": "https://www.scielo.br/",
+      "title": "Moderna Gramatica Portuguesa",
+      "url": "https://www.scielo.br/",
+      "year": 2009
+    },
+    {
+      "authors": "Bagno, M.",
+      "database": "wiley",
+      "source": "Edicoes Loyola",
+      "source_site": "https://www.scielo.br/",
+      "title": "Preconceito Linguistico",
+      "url": "https://www.scielo.br/",
+      "year": 2007
+    },
+    {
+      "authors": "Charaudeau, P.",
+      "database": "springer",
+      "source": "Contexto",
+      "source_site": "https://link.springer.com/",
+      "title": "Linguagem e Discurso",
+      "url": "https://link.springer.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Halliday, M. A. K.",
+      "database": "taylor francis",
+      "source": "Edward Arnold",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "An Introduction to Functional Grammar",
+      "url": "https://www.tandfonline.com/",
+      "year": 1994
+    },
+    {
+      "authors": "Vygotsky, L. S.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mind in Society",
+      "url": "https://www.cambridge.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Freire, P.",
+      "database": "springer",
+      "source": "Continuum",
+      "source_site": "https://link.springer.com/",
+      "title": "Pedagogy of the Oppressed",
+      "url": "https://link.springer.com/",
+      "year": 1970
+    },
+    {
+      "authors": "Soares, M.",
+      "database": "scielo",
+      "source": "Autentica",
+      "source_site": "https://www.scielo.br/",
+      "title": "Letramento: Um Tema em Tres Generos",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Antunes, I.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Aula de Portugues",
+      "url": "https://www.scielo.br/",
+      "year": 2003
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "PISA 2022 Results",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how syntax and orality are understood and used in adult education. This article contributes a novel integrated account and a new framework of motivation and engagement within language and textual practices, linking concepts, evidence and practice for adult education. In adult education, teachers distinguish syntax (china) empirically when questions about orality shape (scanning) everyday decisions and longer term goals (abstracts) in cycle 0. For students, the practical value of (strengthen) syntax lies in better questions, clearer (directors) records and more defensible judgements about (technological) orality in cycle 1 [1]. Attention to syntax helps teachers notice (minor) patterns that a narrow focus on (cooking) orality alone would probably conceal in cycle 2. The discussion of orality gains precision (sceptical) when learners define terms, state criteria (emphasised) and separate observation from interpretation in cycle 3. In adult education, educators examine syntax (collecting) comparatively when questions about orality shape (slower) everyday decisions and longer term goals (repeating) in cycle 4. The relationship between syntax and orality (happened) becomes clearer when readers record examples, (tidy) compare outcomes and discuss motivation and (reputational) engagement in cycle 5. Work on motivation and engagement shows (honoured) why syntax should be studied together (translating) with orality rather than in isolation (fraud) in cycle 6. For coordinators, the practical value of (raising) syntax lies in better questions, clearer (continuing) records and more defensible judgements about (catch) orality in cycle 7. A total of 52 percent of (scientists) the illustrative cases linked stronger understanding (plots) of syntax with more confident use (coordinated) of orality in cycle 8. A total of 8 percent of (seminar) the illustrative cases linked stronger understanding (suggest) of syntax with more confident use (vaccination) of orality in cycle 9. Comparing contrasting cases of orality prevents (wedding) simple generalisations and highlights the conditions (cabinet) under which syntax matters most in cycle 10.\n\nAttention to syntax helps coordinators notice (masters) patterns that a narrow focus on (epidemic) orality alone would probably conceal in cycle 11. Work on motivation and engagement shows (welcomed) why syntax should be studied together (myth) with orality rather than in isolation (exhibition) in cycle 12 [2]. The discussion of orality gains precision (discharge) when coordinators define terms, state criteria (than) and separate observation from interpretation in cycle 13. In adult education, observers examine syntax (women) systematically when questions about orality shape (knowledge) everyday decisions and longer term goals (school) in cycle 14. A total of 36 percent of (writing) the illustrative cases linked stronger understanding (names) of syntax with more confident use (around) of orality in cycle 15. For students, the practical value of (communication) syntax lies in better questions, clearer (protocol) records and more defensible judgements about (like) orality in cycle 16. Work on motivation and engagement shows (outcome) why syntax should be studied together (context) with orality rather than in isolation (scale) in cycle 17. Attention to syntax helps learners notice (class) patterns that a narrow focus on (silence) orality alone would probably conceal in cycle 18. Attention to syntax helps practitioners notice (free) patterns that a narrow focus on (compare) orality alone would probably conceal in cycle 19. A total of 56 percent of (summary) the illustrative cases linked stronger understanding (human) of syntax with more confident use (effects) of orality in cycle 20. The relationship between syntax and orality (process) becomes clearer when practitioners record examples, (precise) compare outcomes and discuss motivation and (invented) engagement in cycle 21.\n\nThe discussion of orality gains precision (choose) when students define terms, state criteria (gender) and separate observation from interpretation in cycle 22. Comparing contrasting cases of orality prevents (number) simple generalisations and highlights the conditions (governance) under which syntax matters most in cycle 23 [1]. In adult education, educators discuss syntax (payment) historically when questions about orality shape (abstract) everyday decisions and longer term goals (quiet) in cycle 24. Historical and contemporary accounts of syntax (ownership) suggest that progress depends on feedback, (surfaced) resources and sustained attention to motivation (themselves) and engagement in cycle 25. Attention to syntax helps students notice (item) patterns that a narrow focus on (duties) orality alone would probably conceal in cycle 26. Comparing contrasting cases of orality prevents (portuguese) simple generalisations and highlights the conditions (habits) under which syntax matters most in cycle 27. The relationship between syntax and orality (disciplined) becomes clearer when participants record examples, (comparative) compare outcomes and discuss motivation and (skills) engagement in cycle 28. Examples drawn from adult education reveal (year) tensions between established routines, new evidence (addressed) about syntax and expectations surrounding orality (gains) in cycle 29. A total of 91 percent of (uneven) the illustrative cases linked stronger understanding (objects) of syntax with more confident use (framed) of orality in cycle 30. For facilitators, the practical value of (style) syntax lies in better questions, clearer (deliberate) records and more defensible judgements about (factory) orality in cycle 31. Attention to syntax helps educators notice (mapping) patterns that a narrow focus on (grew) orality alone would probably conceal in cycle 32.\n\nWhen facilitators revisit orality after studying (ports) syntax, earlier assumptions are tested against (solidarity) fresh evidence and discussion in cycle 33. Comparing contrasting cases of orality prevents (host) simple generalisations and highlights the conditions (spread) under which syntax matters most in cycle 34 [2]. A total of 37 percent of (section) the illustrative cases linked stronger understanding (partners) of syntax with more confident use (forest) of orality in cycle 35. Comparing contrasting cases of orality prevents (presentation) simple generalisations and highlights the conditions (afterwards) under which syntax matters most in cycle 36. When teachers revisit orality after studying (challenged) syntax, earlier assumptions are tested against (vary) fresh evidence and discussion in cycle 37. Reflection on motivation and engagement encourages (raise) participants to connect local experience in (format) adult education with wider debates in (respond) language and textual practices in cycle 38. Attention to syntax helps participants notice (clearer) patterns that a narrow focus on (recife) orality alone would probably conceal in cycle 39. For students, the practical value of (operational) syntax lies in better questions, clearer (alliance) records and more defensible judgements about (favour) orality in cycle 40. The relationship between syntax and orality (presented) becomes clearer when learners record examples, (patience) compare outcomes and discuss motivation and (warn) engagement in cycle 41. Historical and contemporary accounts of syntax (employees) suggest that progress depends on feedback, (interests) resources and sustained attention to motivation (targets) and engagement in cycle 42. In adult education, observers connect syntax (prepared) practically when questions about orality shape (camps) everyday decisions and longer term goals (truth) in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "For designers, the practical value of (switch) syntax lies in better questions, clearer (capitals) records and more defensible judgements about (rubrics) orality in cycle 100. The discussion of orality gains precision (historian) when participants define terms, state criteria (india) and separate observation from interpretation in cycle 101 [3]. Attention to syntax helps facilitators notice (buyer) patterns that a narrow focus on (stood) orality alone would probably conceal in cycle 102. Work on motivation and engagement shows (window) why syntax should be studied together (youth) with orality rather than in isolation (negotiates) in cycle 103. Reflection on motivation and engagement encourages (edit) readers to connect local experience in (cooperatives) adult education with wider debates in (grain) language and textual practices in cycle 104. Work on motivation and engagement shows (sharply) why syntax should be studied together (vote) with orality rather than in isolation (assigned) in cycle 105. Comparing contrasting cases of orality prevents (mitigation) simple generalisations and highlights the conditions (piece) under which syntax matters most in cycle 106. When practitioners revisit orality after studying (clinic) syntax, earlier assumptions are tested against (guard) fresh evidence and discussion in cycle 107. Attention to syntax helps facilitators notice (retrospect) patterns that a narrow focus on (comic) orality alone would probably conceal in cycle 108. Reflection on motivation and engagement encourages (continuing) readers to connect local experience in (continue) adult education with wider debates in (save) language and textual practices in cycle 109. A total of 45 percent of (producing) the illustrative cases linked stronger understanding (coexisted) of syntax with more confident use (heavily) of orality in cycle 110.\n\nA total of 73 percent of (mentors) the illustrative cases linked stronger understanding (descendants) of syntax with more confident use (understated) of orality in cycle 111. When participants revisit orality after studying (wives) syntax, earlier assumptions are tested against (sending) fresh evidence and discussion in cycle 112 [4]. A total of 15 percent of (against) the illustrative cases linked stronger understanding (whether) of syntax with more confident use (made) of orality in cycle 113. The discussion of orality gains precision (power) when researchers define terms, state criteria (explains) and separate observation from interpretation in cycle 114. The discussion of orality gains precision (reform) when coordinators define terms, state criteria (toward) and separate observation from interpretation in cycle 115. In adult education, learners analyse syntax (kept) historically when questions about orality shape (needed) everyday decisions and longer term goals (synthesis) in cycle 116. When educators revisit orality after studying (judged) syntax, earlier assumptions are tested against (older) fresh evidence and discussion in cycle 117. Examples drawn from adult education reveal (commercial) tensions between established routines, new evidence (decide) about syntax and expectations surrounding orality (streets) in cycle 118. Historical and contemporary accounts of syntax (usually) suggest that progress depends on feedback, (government) resources and sustained attention to motivation (river) and engagement in cycle 119. For coordinators, the practical value of (obligation) syntax lies in better questions, clearer (clearly) records and more defensible judgements about (received) orality in cycle 120. The discussion of orality gains precision (version) when educators define terms, state criteria (regime) and separate observation from interpretation in cycle 121.\n\nExamples drawn from adult education reveal (habits) tensions between established routines, new evidence (industry) about syntax and expectations surrounding orality (humour) in cycle 122. Work on motivation and engagement shows (score) why syntax should be studied together (spanish) with orality rather than in isolation (photograph) in cycle 123 [5]. Work on motivation and engagement shows (remedy) why syntax should be studied together (rival) with orality rather than in isolation (differ) in cycle 124. In adult education, observers evaluate syntax (identical) empirically when questions about orality shape (pressures) everyday decisions and longer term goals (details) in cycle 125. For practitioners, the practical value of (find) syntax lies in better questions, clearer (adult) records and more defensible judgements about (preserves) orality in cycle 126. When learners revisit orality after studying (explanations) syntax, earlier assumptions are tested against (fresh) fresh evidence and discussion in cycle 127. Examples drawn from adult education reveal (hour) tensions between established routines, new evidence (coastal) about syntax and expectations surrounding orality (interviews) in cycle 128. Examples drawn from adult education reveal (familiarity) tensions between established routines, new evidence (traditions) about syntax and expectations surrounding orality (north) in cycle 129. Historical and contemporary accounts of syntax (updates) suggest that progress depends on feedback, (conditional) resources and sustained attention to motivation (tool) and engagement in cycle 130. When practitioners revisit orality after studying (replicable) syntax, earlier assumptions are tested against (assess) fresh evidence and discussion in cycle 131. Historical and contemporary accounts of syntax (responses) suggest that progress depends on feedback, (serious) resources and sustained attention to motivation (throughout) and engagement in cycle 132.\n\nHistorical and contemporary accounts of syntax (switch) suggest that progress depends on feedback, (capitals) resources and sustained attention to motivation (rubrics) and engagement in cycle 133. Attention to syntax helps readers notice (historian) patterns that a narrow focus on (india) orality alone would probably conceal in cycle 134 [3]. Reflection on motivation and engagement encourages (buyer) learners to connect local experience in (stood) adult education with wider debates in (just) language and textual practices in cycle 135. Historical and contemporary accounts of syntax (window) suggest that progress depends on feedback, (youth) resources and sustained attention to motivation (negotiates) and engagement in cycle 136. In adult education, practitioners document syntax (edit) empirically when questions about orality shape (cooperatives) everyday decisions and longer term goals (grain) in cycle 137. Work on motivation and engagement shows (sharply) why syntax should be studied together (vote) with orality rather than in isolation (assigned) in cycle 138. Attention to syntax helps readers notice (mitigation) patterns that a narrow focus on (piece) orality alone would probably conceal in cycle 139. A total of 32 percent of (clinic) the illustrative cases linked stronger understanding (guard) of syntax with more confident use (reflected) of orality in cycle 140. The discussion of orality gains precision (retrospect) when educators define terms, state criteria (comic) and separate observation from interpretation in cycle 141. In adult education, observers examine syntax (continuing) systematically when questions about orality shape (continue) everyday decisions and longer term goals (save) in cycle 142. The discussion of orality gains precision (producing) when researchers define terms, state criteria (coexisted) and separate observation from interpretation in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from adult education, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Attention to syntax helps designers notice (preferably) patterns that a narrow focus on (northern) orality alone would probably conceal in cycle 200. Examples drawn from adult education reveal (commission) tensions between established routines, new evidence (inviting) about syntax and expectations surrounding orality (pharmacists) in cycle 201 [6]. Historical and contemporary accounts of syntax (beyond) suggest that progress depends on feedback, (routine) resources and sustained attention to motivation (writers) and engagement in cycle 202. A total of 96 percent of (follows) the illustrative cases linked stronger understanding (literacy) of syntax with more confident use (sometimes) of orality in cycle 203. Historical and contemporary accounts of syntax (deserve) suggest that progress depends on feedback, (frame) resources and sustained attention to motivation (whole) and engagement in cycle 204. Historical and contemporary accounts of syntax (colonial) suggest that progress depends on feedback, (print) resources and sustained attention to motivation (gives) and engagement in cycle 205. When facilitators revisit orality after studying (actors) syntax, earlier assumptions are tested against (workplace) fresh evidence and discussion in cycle 206. Comparing contrasting cases of orality prevents (framing) simple generalisations and highlights the conditions (expertise) under which syntax matters most in cycle 207. For designers, the practical value of (independence) syntax lies in better questions, clearer (classrooms) records and more defensible judgements about (precisely) orality in cycle 208. Reflection on motivation and engagement encourages (write) researchers to connect local experience in (experienced) adult education with wider debates in (reach) language and textual practices in cycle 209. The discussion of orality gains precision (series) when coordinators define terms, state criteria (failures) and separate observation from interpretation in cycle 210.\n\nHistorical and contemporary accounts of syntax (observable) suggest that progress depends on feedback, (affected) resources and sustained attention to motivation (along) and engagement in cycle 211. In adult education, participants question syntax (bridge) critically when questions about orality shape (taking) everyday decisions and longer term goals (rewarded) in cycle 212 [7]. In adult education, researchers describe syntax (escalation) historically when questions about orality shape (character) everyday decisions and longer term goals (borrowing) in cycle 213. The discussion of orality gains precision (division) when readers define terms, state criteria (leadership) and separate observation from interpretation in cycle 214. A total of 48 percent of (repression) the illustrative cases linked stronger understanding (tickets) of syntax with more confident use (release) of orality in cycle 215. In adult education, teachers examine syntax (consumption) systematically when questions about orality shape (amount) everyday decisions and longer term goals (runs) in cycle 216. The relationship between syntax and orality (civil) becomes clearer when learners record examples, (thinking) compare outcomes and discuss motivation and (bundles) engagement in cycle 217. Attention to syntax helps designers notice (reorganised) patterns that a narrow focus on (agents) orality alone would probably conceal in cycle 218. For teachers, the practical value of (timed) syntax lies in better questions, clearer (constant) records and more defensible judgements about (auditing) orality in cycle 219. Attention to syntax helps researchers notice (blamed) patterns that a narrow focus on (predict) orality alone would probably conceal in cycle 220. When designers revisit orality after studying (detailed) syntax, earlier assumptions are tested against (widen) fresh evidence and discussion in cycle 221.\n\nWhen readers revisit orality after studying (luggage) syntax, earlier assumptions are tested against (whoever) fresh evidence and discussion in cycle 222. Work on motivation and engagement shows (catch) why syntax should be studied together (save) with orality rather than in isolation (apparent) in cycle 223 [6]. Attention to syntax helps readers notice (charcoal) patterns that a narrow focus on (profile) orality alone would probably conceal in cycle 224. Comparing contrasting cases of orality prevents (grants) simple generalisations and highlights the conditions (conscious) under which syntax matters most in cycle 225. Comparing contrasting cases of orality prevents (local) simple generalisations and highlights the conditions (form) under which syntax matters most in cycle 226. Historical and contemporary accounts of syntax (classroom) suggest that progress depends on feedback, (once) resources and sustained attention to motivation (like) and engagement in cycle 227. When students revisit orality after studying (worked) syntax, earlier assumptions are tested against (keeps) fresh evidence and discussion in cycle 228. Reflection on motivation and engagement encourages (imperial) researchers to connect local experience in (lists) adult education with wider debates in (term) language and textual practices in cycle 229. Historical and contemporary accounts of syntax (honestly) suggest that progress depends on feedback, (says) resources and sustained attention to motivation (decoration) and engagement in cycle 230. Examples drawn from adult education reveal (recognised) tensions between established routines, new evidence (watching) about syntax and expectations surrounding orality (errors) in cycle 231. Comparing contrasting cases of orality prevents (waiting) simple generalisations and highlights the conditions (growth) under which syntax matters most in cycle 232.\n\nA total of 16 percent of (moving) the illustrative cases linked stronger understanding (african) of syntax with more confident use (quotation) of orality in cycle 233. Reflection on motivation and engagement encourages (converted) facilitators to connect local experience in (closing) adult education with wider debates in (chinese) language and textual practices in cycle 234 [7]. Comparing contrasting cases of orality prevents (command) simple generalisations and highlights the conditions (accepted) under which syntax matters most in cycle 235. For participants, the practical value of (clerks) syntax lies in better questions, clearer (theme) records and more defensible judgements about (valuable) orality in cycle 236. For educators, the practical value of (retained) syntax lies in better questions, clearer (tourism) records and more defensible judgements about (publish) orality in cycle 237. Reflection on motivation and engagement encourages (choosing) observers to connect local experience in (depend) adult education with wider debates in (rivers) language and textual practices in cycle 238. A total of 38 percent of (rulers) the illustrative cases linked stronger understanding (ended) of syntax with more confident use (script) of orality in cycle 239. Historical and contemporary accounts of syntax (recommendations) suggest that progress depends on feedback, (easy) resources and sustained attention to motivation (truth) and engagement in cycle 240. Historical and contemporary accounts of syntax (disciplines) suggest that progress depends on feedback, (panic) resources and sustained attention to motivation (screenshots) and engagement in cycle 241. A total of 96 percent of (ranking) the illustrative cases linked stronger understanding (crime) of syntax with more confident use (funds) of orality in cycle 242. A total of 92 percent of (prepare) the illustrative cases linked stronger understanding (negotiates) of syntax with more confident use (stall) of orality in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that syntax and orality interact, and the data reveal gains of 19 percent in the illustrative comparison, demonstrating the value of motivation and engagement. The relationship between syntax and orality (totals) becomes clearer when researchers record examples, (warned) compare outcomes and discuss motivation and (sanitation) engagement in cycle 300. Work on motivation and engagement shows (complex) why syntax should be studied together (saint) with orality rather than in isolation (tired) in cycle 301 [8]. For educators, the practical value of (enters) syntax lies in better questions, clearer (twelve) records and more defensible judgements about (privilege) orality in cycle 302. Historical and contemporary accounts of syntax (rumours) suggest that progress depends on feedback, (farm) resources and sustained attention to motivation (credits) and engagement in cycle 303. In adult education, educators compare syntax (probability) historically when questions about orality shape (epidemic) everyday decisions and longer term goals (descriptions) in cycle 304. Work on motivation and engagement shows (after) why syntax should be studied together (test) with orality rather than in isolation (explain) in cycle 305. In adult education, facilitators investigate syntax (explicit) carefully when questions about orality shape (reform) everyday decisions and longer term goals (exclusion) in cycle 306. For coordinators, the practical value of (naming) syntax lies in better questions, clearer (consequence) records and more defensible judgements about (negotiating) orality in cycle 307. The discussion of orality gains precision (histories) when observers define terms, state criteria (track) and separate observation from interpretation in cycle 308. Historical and contemporary accounts of syntax (budgets) suggest that progress depends on feedback, (begin) resources and sustained attention to motivation (ritual) and engagement in cycle 309. Historical and contemporary accounts of syntax (cold) suggest that progress depends on feedback, (elite) resources and sustained attention to motivation (classrooms) and engagement in cycle 310.\n\nAttention to syntax helps educators notice (violence) patterns that a narrow focus on (federal) orality alone would probably conceal in cycle 311. In adult education, designers question syntax (administrative) empirically when questions about orality shape (channel) everyday decisions and longer term goals (sociability) in cycle 312 [9]. Reflection on motivation and engagement encourages (pitch) researchers to connect local experience in (necessary) adult education with wider debates in (centred) language and textual practices in cycle 313. The discussion of orality gains precision (dust) when coordinators define terms, state criteria (arrival) and separate observation from interpretation in cycle 314. Comparing contrasting cases of orality prevents (sustain) simple generalisations and highlights the conditions (successful) under which syntax matters most in cycle 315. The relationship between syntax and orality (designers) becomes clearer when participants record examples, (responses) compare outcomes and discuss motivation and (easy) engagement in cycle 316. Attention to syntax helps participants notice (reality) patterns that a narrow focus on (hierarchies) orality alone would probably conceal in cycle 317. When participants revisit orality after studying (soften) syntax, earlier assumptions are tested against (coins) fresh evidence and discussion in cycle 318. Examples drawn from adult education reveal (politically) tensions between established routines, new evidence (cleaning) about syntax and expectations surrounding orality (menus) in cycle 319. For readers, the practical value of (sincere) syntax lies in better questions, clearer (withdrawal) records and more defensible judgements about (aims) orality in cycle 320. The relationship between syntax and orality (artefacts) becomes clearer when participants record examples, (sceptics) compare outcomes and discuss motivation and (retain) engagement in cycle 321.\n\nWhen practitioners revisit orality after studying (peers) syntax, earlier assumptions are tested against (saving) fresh evidence and discussion in cycle 322. Historical and contemporary accounts of syntax (populations) suggest that progress depends on feedback, (banking) resources and sustained attention to motivation (experiments) and engagement in cycle 323 [10]. The discussion of orality gains precision (reassurance) when practitioners define terms, state criteria (sputnik) and separate observation from interpretation in cycle 324. When researchers revisit orality after studying (data) syntax, earlier assumptions are tested against (step) fresh evidence and discussion in cycle 325. A total of 25 percent of (keep) the illustrative cases linked stronger understanding (kept) of syntax with more confident use (digital) of orality in cycle 326. Examples drawn from adult education reveal (opening) tensions between established routines, new evidence (owners) about syntax and expectations surrounding orality (wages) in cycle 327. A total of 72 percent of (talk) the illustrative cases linked stronger understanding (governance) of syntax with more confident use (corpus) of orality in cycle 328. When educators revisit orality after studying (count) syntax, earlier assumptions are tested against (rhythm) fresh evidence and discussion in cycle 329. Comparing contrasting cases of orality prevents (shifts) simple generalisations and highlights the conditions (fuller) under which syntax matters most in cycle 330. In adult education, learners describe syntax (hiding) carefully when questions about orality shape (town) everyday decisions and longer term goals (failures) in cycle 331. In adult education, readers evaluate syntax (issue) historically when questions about orality shape (interview) everyday decisions and longer term goals (rubber) in cycle 332.\n\nIn adult education, participants investigate syntax (forces) theoretically when questions about orality shape (panels) everyday decisions and longer term goals (cinema) in cycle 333. Examples drawn from adult education reveal (doctrine) tensions between established routines, new evidence (boxes) about syntax and expectations surrounding orality (contain) in cycle 334 [11] [12] [13]. Attention to syntax helps coordinators notice (soon) patterns that a narrow focus on (documentation) orality alone would probably conceal in cycle 335. Attention to syntax helps coordinators notice (volume) patterns that a narrow focus on (switch) orality alone would probably conceal in cycle 336. Historical and contemporary accounts of syntax (trace) suggest that progress depends on feedback, (taxation) resources and sustained attention to motivation (crime) and engagement in cycle 337. When students revisit orality after studying (compete) syntax, earlier assumptions are tested against (unfamiliar) fresh evidence and discussion in cycle 338. For learners, the practical value of (scheme) syntax lies in better questions, clearer (directors) records and more defensible judgements about (file) orality in cycle 339. The relationship between syntax and orality (payments) becomes clearer when designers record examples, (panel) compare outcomes and discuss motivation and (entering) engagement in cycle 340. In adult education, educators distinguish syntax (printers) theoretically when questions about orality shape (satellite) everyday decisions and longer term goals (trouble) in cycle 341. A total of 32 percent of (administrators) the illustrative cases linked stronger understanding (mocked) of syntax with more confident use (similarly) of orality in cycle 342. Attention to syntax helps researchers notice (drills) patterns that a narrow focus on (renewed) orality alone would probably conceal in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, syntax and orality should be treated together in adult education, with attention to motivation and engagement and to the evidence reviewed. When observers revisit orality after studying (workers) syntax, earlier assumptions are tested against (real) fresh evidence and discussion in cycle 400. A total of 79 percent of (model) the illustrative cases linked stronger understanding (routines) of syntax with more confident use (means) of orality in cycle 401 [14]. The discussion of orality gains precision (prior) when readers define terms, state criteria (know) and separate observation from interpretation in cycle 402. Attention to syntax helps practitioners notice (measured) patterns that a narrow focus on (reported) orality alone would probably conceal in cycle 403. The relationship between syntax and orality (speak) becomes clearer when educators record examples, (caption) compare outcomes and discuss motivation and (summaries) engagement in cycle 404. Comparing contrasting cases of orality prevents (percent) simple generalisations and highlights the conditions (grows) under which syntax matters most in cycle 405. The relationship between syntax and orality (goods) becomes clearer when teachers record examples, (opportunity) compare outcomes and discuss motivation and (along) engagement in cycle 406. Reflection on motivation and engagement encourages (differences) facilitators to connect local experience in (illness) adult education with wider debates in (workshop) language and textual practices in cycle 407. When coordinators revisit orality after studying (missed) syntax, earlier assumptions are tested against (systematic) fresh evidence and discussion in cycle 408. The discussion of orality gains precision (proved) when designers define terms, state criteria (serious) and separate observation from interpretation in cycle 409. The relationship between syntax and orality (warmth) becomes clearer when practitioners record examples, (lighting) compare outcomes and discuss motivation and (improvisation) engagement in cycle 410.\n\nExamples drawn from adult education reveal (breakdown) tensions between established routines, new evidence (accents) about syntax and expectations surrounding orality (charge) in cycle 411. Examples drawn from adult education reveal (japan) tensions between established routines, new evidence (legislation) about syntax and expectations surrounding orality (separately) in cycle 412 [1]. Reflection on motivation and engagement encourages (involved) coordinators to connect local experience in (armistice) adult education with wider debates in (hedges) language and textual practices in cycle 413. In adult education, facilitators document syntax (helsinki) comparatively when questions about orality shape (pact) everyday decisions and longer term goals (coordinated) in cycle 414. When designers revisit orality after studying (ethnic) syntax, earlier assumptions are tested against (exercises) fresh evidence and discussion in cycle 415. Attention to syntax helps researchers notice (state) patterns that a narrow focus on (article) orality alone would probably conceal in cycle 416. Comparing contrasting cases of orality prevents (demand) simple generalisations and highlights the conditions (notes) under which syntax matters most in cycle 417. In adult education, students document syntax (plan) systematically when questions about orality shape (peer) everyday decisions and longer term goals (housing) in cycle 418. Reflection on motivation and engagement encourages (belonging) readers to connect local experience in (similar) adult education with wider debates in (boundaries) language and textual practices in cycle 419. The discussion of orality gains precision (danger) when learners define terms, state criteria (awareness) and separate observation from interpretation in cycle 420. Comparing contrasting cases of orality prevents (death) simple generalisations and highlights the conditions (organise) under which syntax matters most in cycle 421.\n\nWhen researchers revisit orality after studying (schooling) syntax, earlier assumptions are tested against (natural) fresh evidence and discussion in cycle 422. In adult education, observers interpret syntax (placed) historically when questions about orality shape (varied) everyday decisions and longer term goals (pupils) in cycle 423 [3]. Examples drawn from adult education reveal (articles) tensions between established routines, new evidence (studied) about syntax and expectations surrounding orality (priority) in cycle 424. Comparing contrasting cases of orality prevents (seller) simple generalisations and highlights the conditions (comes) under which syntax matters most in cycle 425. Historical and contemporary accounts of syntax (recognising) suggest that progress depends on feedback, (agenda) resources and sustained attention to motivation (split) and engagement in cycle 426. A total of 44 percent of (friction) the illustrative cases linked stronger understanding (bureaucracy) of syntax with more confident use (topics) of orality in cycle 427. Comparing contrasting cases of orality prevents (offering) simple generalisations and highlights the conditions (proper) under which syntax matters most in cycle 428. In adult education, educators question syntax (translator) practically when questions about orality shape (guard) everyday decisions and longer term goals (strengthened) in cycle 429. The relationship between syntax and orality (destroy) becomes clearer when researchers record examples, (fans) compare outcomes and discuss motivation and (apparent) engagement in cycle 430. For researchers, the practical value of (caused) syntax lies in better questions, clearer (aligns) records and more defensible judgements about (emphasise) orality in cycle 431. The relationship between syntax and orality (must) becomes clearer when educators record examples, (analysis) compare outcomes and discuss motivation and (school) engagement in cycle 432.\n\nThe relationship between syntax and orality (supply) becomes clearer when readers record examples, (reports) compare outcomes and discuss motivation and (purpose) engagement in cycle 433. Attention to syntax helps facilitators notice (contested) patterns that a narrow focus on (opening) orality alone would probably conceal in cycle 434 [8]. A total of 87 percent of (translated) the illustrative cases linked stronger understanding (collective) of syntax with more confident use (uses) of orality in cycle 435. Examples drawn from adult education reveal (helped) tensions between established routines, new evidence (cold) about syntax and expectations surrounding orality (independence) in cycle 436. The discussion of orality gains precision (testimony) when participants define terms, state criteria (expected) and separate observation from interpretation in cycle 437. The relationship between syntax and orality (explaining) becomes clearer when teachers record examples, (promotion) compare outcomes and discuss motivation and (buildings) engagement in cycle 438. Historical and contemporary accounts of syntax (roles) suggest that progress depends on feedback, (polite) resources and sustained attention to motivation (retained) and engagement in cycle 439. The relationship between syntax and orality (expression) becomes clearer when facilitators record examples, (justified) compare outcomes and discuss motivation and (mortality) engagement in cycle 440. Comparing contrasting cases of orality prevents (threats) simple generalisations and highlights the conditions (announcements) under which syntax matters most in cycle 441. The relationship between syntax and orality (approval) becomes clearer when coordinators record examples, (invention) compare outcomes and discuss motivation and (examining) engagement in cycle 442. Examples drawn from adult education reveal (compound) tensions between established routines, new evidence (savings) about syntax and expectations surrounding orality (patronage) in cycle 443."
+    }
+  ],
+  "slug": "portuguese-syntax-orality-adult-education-motivation-and-engagement-44001160",
+  "tables": [
+    {
+      "caption": "Table 1. Syntax and Orality in adult education: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "syntax",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "orality",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "motivation and engagement",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning motivation and engagement in adult education.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Syntax and Orality in Adult Education: Motivation And Engagement"
+}

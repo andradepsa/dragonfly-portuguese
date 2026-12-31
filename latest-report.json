@@ -1,77 +1,202 @@
 {
   "approved": [
     {
-      "slug": "opinion-letter-editor-structure-school-writing",
-      "title": "Dear Editor: Structure and Stance in the School Opinion Letter",
+      "slug": "backup-runbook-restauracao-portuguese",
+      "title": "Restoring Under Fire: The Runbook de Backup e Restauração",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:10:00Z",
+      "published_long": "21 December 2026, 16:10 UTC (GMT)",
+      "abstract": "The objective of this article is to examine the runbook de restauração as a professional genre of Brazilian Portuguese, produced in an overnight failure where the operator follows text, not memory. The method is a structured move analysis of composite specimens, coding six recurrent moves, four failure patterns and the checks that the on-call engineer executing under pressure can apply before acting. Attention falls on how the infrastructure team writing for its future tired selves uses formulaic openings, dated facts, named responsibilities and closing formulas to settle the exact sequence that returns data and service safely. The main result is that the runbook de restauração succeeds or fails at its joints: identification, evidence, deadline, responsibility and signature carry consequences that elegant prose cannot repair. Examples such as “confirmar incidente, congelar gravações, avisar usuários” and “se a verificação falhar, retornar ao ponto anterior” show how small wording choices allocate risk between the parties. The conclusion is that professional literacy in Portuguese means reading this genre against the grain, verifying each move against the decision it must support. The contribution is a reusable audit protocol for backup, checksums and dependencies, transferable to teaching, supervision and document redesign. Keywords mark the terrain: backup, checksums, dependencies, restore.",
+      "keywords": [
+        "runbook de restauração",
+        "backup",
+        "checksums",
+        "dependencies",
+        "restore"
+      ],
+      "code": "M9mwopOVK1Wb",
+      "republished": true
+    },
+    {
+      "slug": "bispo-episcopus-overseer-bishop-portuguese",
+      "title": "Bispo from Episcopus: The Overseer Whose Title Shrank",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:00:00Z",
+      "published_long": "21 December 2026, 18:00 UTC (GMT)",
+      "abstract": "How did bispo, meaning bishop, reach its present shape and value? This study answers with documents, not anecdotes. Its objective is to trace bispo from Episcopus: The Overseer Whose Title Shrank through dioceses, cathedrals, and royal courts and the speakers who carried it. The approach scores rival derivations of bispo for sound, sense, chronology, and contact, with counterexamples kept visible. Evidence shows a Greek overseer title compressed by centuries of sound change linking households, institutions, and markets across several centuries. Findings separate documented steps for bispo from probable ones and reject inherited stories that fail dated tests. In particular, the claim that that bispo was shortened recently by informal speech does not survive comparison with episcopus and episcopal. Results indicate prestige and frequency decided among variants of bispo as much as phonology did. The original contribution extends etymology into social history for bispo and its neighbours. A four-step protocol makes the bispo analysis replicable for other words and other archives. The conclusion follows for bispo: contact explains survival better than purity or single invention. Teachers, editors, and lexicographers gain a graded account of bispo they can cite without overstating certainty. Small forms like bispo, handled carefully, carry large and checkable history.",
+      "keywords": [
+        "bispo",
+        "bishop",
+        "episcopus",
+        "church hierarchy",
+        "sound change"
+      ],
+      "code": "Ft2C7MpE6qZ6",
+      "republished": true
+    },
+    {
+      "slug": "campsite-notice-shake-sand-shower-mats",
+      "title": "Campsite notice asks campers to shake sand from shower mats",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T13:17:00Z",
-      "published_long": "21 December 2026, 13:17 UTC (GMT)",
-      "abstract": "This paper investigates how structuring opinion letters to the editor for school publication can be taught explicitly rather than left to tacit expectation. The goal is a model departments can trial within one term and judge from student artefacts. The expected result is visible strategy use, followed by product change, then independence on unfamiliar material. Its contribution rests on the proposition that teaching letter structure, occasion, position, evidence, and request, builds civic argument. The method combines a three-part analysis, occasion, position, and request, with modelling, guided practice, independent attempt, and revision. Evidence from lessons and drafts shows that students write opinion letters as complaint lists without thesis, evidence, or proposal. Failure modes, misconceptions, overload, feedback inflation, and assessment drift are analysed as predictable hazards with remedies. Therefore, a modest monitored trial is recommended over both hype and inaction. Keywords for classroom use include opinion letter, argumentation, genre, each tied to observable student behaviour. Teachers can begin with one cycle, one indicator, and one moderation conversation with colleagues.",
+      "published_at": "2026-12-26T10:15:00Z",
+      "published_long": "26 December 2026, 10:15 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a campsite notice asking campers to shake sand from shower mats and to ask what polite wording must do when a shared shower block depends on strangers performing one small act with wet feet. The method reviews research on modalisation, genre and public notices, then tests notice variants against a declared scene in which the mats clog the drain by noon, the cleaner arrives at dawn, and every camper believes the sand came from somebody else. The result is a four part standard: ask for the shake before the rinse, show where sand should fall, thank campers in advance without scolding, and say what a clear drain protects. The review also distinguishes a request that recruits help from a rule that manufactures offenders, a distinction that matters most where nobody can be fined and everybody must shower tomorrow. The conclusion is that a notice succeeds when its politeness carries a picture of the act, because campers obey images faster than obligations.",
       "keywords": [
-        "opinion letter",
-        "argumentation",
-        "genre",
-        "audience",
-        "civic writing"
+        "campsite notice",
+        "shower mats",
+        "polite request",
+        "modalisation",
+        "shared facilities"
       ],
-      "code": "A7i6DgckBUeD"
+      "code": "egPtsYvkDUoQ",
+      "republished": true
     },
     {
-      "slug": "opinion-writing-reasons-elaboration-young-writers",
-      "title": "Because Is Not Enough: Reasons and Elaboration in Young Portuguese Opinion Writers",
+      "slug": "cedo-ou-tarde-and-the-seed-that-answers-after-the-dry-season",
+      "title": "Cedo ou tarde and the seed that answers after the dry season",
       "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
+      "bncc": "EM13LGG102",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:00:00Z",
-      "published_long": "21 December 2026, 15:00 UTC (GMT)",
-      "abstract": "The objective of this article is to specify how opinion writing elaboration can serve children stating preferences without support in persuasive writing in years three and four without overstating what one probe proves The discussion of because enough reasons elaboration young portuguese keeps Portuguese examples, learner profiles and classroom constraints in the same frame. The method combines item design, standardised administration, error coding and profile interpretation around opinion paragraphs coded for claim, reason and example Examples including «Eu acho que»; «porque na minha escola» show how behaviour at item level changes the teaching decision that follows Results from the assessment literature indicate that claims repeated instead of reasons elaborated, while global scores conceal that pattern The analysis therefore separates accuracy, fluency, knowledge and opportunity to learn before any inference is drawn A central finding is that sentence starters filling space without argument whenever administration, scoring or interpretation rules remain tacit The article contributes a replicable protocol, decision rules and cautions for moderation among teachers In conclusion, opinion writing elaboration is defensible as formative evidence when reasons and elaborations per opinion text is reported with examples and a next step",
+      "published_at": "2026-12-24T02:30:00Z",
+      "published_long": "24 December 2026, 02:30 UTC (GMT)",
+      "abstract": "This review examines cedo ou tarde and the seed that answers after the dry season through scenes where cedo ou tarde carries a certainty whose hour stays unknown. The objective is explaining cedo ou tarde by patience grounded in experience, set against mais cedo ou mais tarde and the same certainty with fuller wording. The method stages examples such as Quem planta, cedo ou tarde, colhe in rain returning to dry land, holding facts constant while audience and register change. Comparison, inclusion criteria, and scenario records keep hope confused with forecast visible instead of forcing every token into one class. Results show that cedo ou tarde foregrounds faith in slow learning where mais cedo ou mais tarde would suggest the same certainty with fuller wording. Evidence from staged scenes indicates that pause, audience, and setting decide the reading more than a bare gloss. The conclusion is that a certainty whose hour stays unknown is learned scene by scene, with seasons trusted after drought checked against named risks. The novel contribution is a teachable vocabulary of scenes, signs, risks, and rival forms for cedo ou tarde. Therefore learners can compare cedo ou tarde and mais cedo ou mais tarde, predict reward promised without work, and choose wording with steadier confidence.",
       "keywords": [
-        "writing elaboration",
-        "Portuguese literacy",
-        "writing assessment",
-        "formative assessment",
-        "Brazilian education"
+        "time",
+        "adverbs",
+        "certainty",
+        "proverb"
       ],
-      "code": "CS5yQO5ryBlB"
+      "code": "1oOLBjqthoOX",
+      "republished": true
     },
     {
-      "slug": "opponent-nickname-labeling-brazilian-politics",
-      "title": "Give Him a Nickname: Opponent Labelling in Brazilian Political Discourse",
+      "slug": "optar-por-nao-corporate-statements-portuguese",
+      "title": "Optamos por Não Renovar: Corporate Opting-Out Statements in Portuguese",
       "discipline": "Portuguese",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:33:27Z",
-      "published_long": "21 December 2026, 11:33 UTC (GMT)",
-      "abstract": "This research takes nicknames that label political opponents seriously as craft, habit and power. Cases such as “O homem das promessas vazias apareceu de novo” show metonymic labelling, repetition and character compression operating together in Brazilian Portuguese. The goal is to move beyond denunciation toward conditions under which persuasion remains inspectable. The analysis examines composite campaign lines built around opponent nicknames and contrasts each pattern with using the opponent's name and record with sources. Evidence shows that journalists who quote labels amplify them even in denial; results also indicate that labels survive corrections because they are easier to repeat. The article therefore concludes that fairer wording is available without surrendering energy or clarity. Its contribution is an original framework for candidates, supporters, journalists and the labelled opponent and for classroom critical reading. Future work can test it beside the accusation, the solemn fatigue and longitudinal audience data. The discussion also weighs exile, bicycle and the standing of the patient in each case. The discussion also weighs monologue, prayer and the standing of the stable in each case. The discussion also weighs dysphemism, tattoo and the standing of the stranger in each case.",
+      "published_at": "2026-12-21T12:17:00Z",
+      "published_long": "21 December 2026, 12:17 UTC (GMT)",
+      "abstract": "This article examines corporate Opting-Out Statements in Portuguese through the form optar por não and its everyday consequences. The objective is to explain how opting-out implicature operates inside corporate public statements and why hearers accept its effects. The method is a close analysis of four composite examples, each glossed, contrasted with a near alternative, and tested against possible repair. Taken together, the cases show that optar por não asserts a decision and implicates deliberation, voluntariness and control. The pattern suggests that the correction pattern shows that voluntariness, not the outcome, is the contested content. The findings show that wording around optar por não allocates responsibility, credibility and care before explicit argument begins. The conclusion is that making this background work visible gives readers, teachers and institutions a practical lever, and the article contributes a novel account of opting-out implicature in corporate public statements. Key terms include optar por não, corporate statements, implicature, Brazilian Portuguese, each tied to observable choices speakers and writers make.",
       "keywords": [
-        "nickname",
-        "labelling",
-        "opponent",
-        "Brazilian politics",
-        "framing"
+        "optar por não",
+        "corporate statements",
+        "implicature",
+        "Brazilian Portuguese",
+        "public relations"
       ],
-      "code": "rprnlj2HtGY0"
+      "code": "Gz8O24zWVOSP"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "capitalisation-restoration-portuguese-headlines-ner.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xb5 in position 21076: invalid start byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: capitalisation-restoration-portuguese-headlines-ner | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xb5 in position 21076: invalid start byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "church-bulletin-announcements-and-the-ordering-of-community-needs.json",
+      "reasons": [
+        "theme already published or too similar to published 'boletim-igreja-avisos-church-bulletin-portuguese' title 'Avisos da Semana: The Church Bulletin as Community Noticeboard' (title word overlap 50%/30%, must be under 40%; shared words: ['bulletin', 'church', 'community']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: church-bulletin-announcements-and-the-ordering-of-community-needs | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'boletim-igreja-avisos-church-bulletin-portuguese' title 'Avisos da Semana: The Church Bulletin as Community Noticeboard' (title word overlap 50%/30%, must be under 40%; shared words: ['bulletin', 'church', 'community']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "option-elimination-annotation-multiple-choice.json",
+      "reasons": [
+        "theme already published or too similar to published 'book-tasting-rotation-preview-sampling-choices' title 'Book Tastings in the Library: Preview Sampling, First Pages and Informed Reading Choice' (title word overlap 40%/15%, must be under 40%; shared words: ['choice', 'reading']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'independent-reading-time-volume-choice-accountability' title 'Twenty Protected Minutes: Independent Reading Volume, Choice, and Access' (title word overlap 40%/18%, must be under 40%; shared words: ['choice', 'reading']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: option-elimination-annotation-multiple-choice | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'book-tasting-rotation-preview-sampling-choices' title 'Book Tastings in the Library: Preview Sampling, First Pages and Informed Reading Choice' (title word overlap 40%/15%, must be under 40%; shared words: ['choice', 'reading']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'independent-reading-time-volume-choice-accountability' title 'Twenty Protected Minutes: Independent Reading Volume, Choice, and Access' (title word overlap 40%/18%, must be under 40%; shared words: ['choice', 'reading']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "opus-codec-fricative-degradation-portuguese-voice-notes.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 156.\n\n[7]\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 169.\n\n[8]\n\nLaTeX Warning: Citation `ref3' on page 9 undefined on input line 171.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: opus-codec-fricative-degradation-portuguese-voice-notes | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 156.\n\n[7]\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 169.\n\n[8]\n\nLaTeX Warning: Citation `ref3' on page 9 undefined on input line 171.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "opus-portuguese-parallel-corpora-subtitle-bias.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'azevedo-analogical-dictionary-idea-groups' (abstract similarity 0.79, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: opus-portuguese-parallel-corpora-subtitle-bias | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'azevedo-analogical-dictionary-idea-groups' (abstract similarity 0.79, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-argumentation-reading-university-classrooms-collaboration-and-dialogue-61227048.json",
+      "reasons": [
+        "abstract too similar to published 'portuguese-writing-register-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-argumentation-reading-university-classrooms-collaboration-and-dialogue-61227048 | discipline: Portuguese | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portuguese-writing-register-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-discourse-reading-university-classrooms-collaboration-and-dialogue-61227045.json",
+      "reasons": [
+        "abstract too similar to published 'portuguese-writing-register-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-discourse-reading-university-classrooms-collaboration-and-dialogue-61227045 | discipline: Portuguese | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portuguese-writing-register-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-genre-reading-university-classrooms-collaboration-and-dialogue-61227046.json",
+      "reasons": [
+        "abstract too similar to published 'portuguese-writing-register-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-genre-reading-university-classrooms-collaboration-and-dialogue-61227046 | discipline: Portuguese | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portuguese-writing-register-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-morphology-reading-university-classrooms-collaboration-and-dialogue-61227044.json",
+      "reasons": [
+        "abstract too similar to published 'portuguese-writing-register-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-morphology-reading-university-classrooms-collaboration-and-dialogue-61227044 | discipline: Portuguese | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portuguese-writing-register-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-narrative-reading-university-classrooms-collaboration-and-dialogue-61227047.json",
+      "reasons": [
+        "abstract too similar to published 'portuguese-writing-register-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-narrative-reading-university-classrooms-collaboration-and-dialogue-61227047 | discipline: Portuguese | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portuguese-writing-register-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "portuguese-phonology-reading-university-classrooms-collaboration-and-dialogue-61227043.json",
+      "reasons": [
+        "abstract too similar to published 'portuguese-writing-register-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-phonology-reading-university-classrooms-collaboration-and-dialogue-61227043 | discipline: Portuguese | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'portuguese-writing-register-evening-classes-collaboration-and-dialogue-157' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 133346,
+  "batch_inbox_bytes": 752692,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-A7i6DgckBUeD",
-    "Dragonfly-CS5yQO5ryBlB",
-    "Dragonfly-rprnlj2HtGY0"
+    "Dragonfly-M9mwopOVK1Wb",
+    "Dragonfly-Ft2C7MpE6qZ6",
+    "Dragonfly-egPtsYvkDUoQ",
+    "Dragonfly-1oOLBjqthoOX",
+    "Dragonfly-Gz8O24zWVOSP"
   ]
 }

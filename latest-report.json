@@ -1,99 +1,77 @@
 {
   "approved": [
     {
-      "slug": "occupational-health-aso-certificate-portuguese",
-      "title": "Occupational Health Certificates in Portuguese: Fitness, Restrictions and Privacy at Work",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:28:00Z",
-      "published_long": "21 December 2026, 12:28 UTC (GMT)",
-      "abstract": "The occupational health certificate known as ASO is examined as an everyday genre whose wording shapes decisions in the clinic, the human resources file and the worker wallet, touching certificates, portuguese, fitness, restrictions. The objective is to identify the moves readers depend on, the risks that undermine them and the revisions that help most. The method combines genre analysis, comparison of current versions and evaluation against task completion by workers, employers and examining doctors. The result shows that early, explicit treatment of worker and role identification and examination type such as admission or periodic separates usable versions from confusing ones. Evidence indicates that diagnoses leaking into a document managers read and restrictions stated without practical meaning are the failure modes readers meet most often in practice. The conclusion recommends that issuers limit the certificate to fitness and restrictions and translate restrictions into task language before attempting larger redesign of the document. This contribution extends the study of institutional genres to a text read under pressure and rarely analysed. Therefore clarity in the occupational health certificate known as ASO should be treated as service quality, measured by whether readers can act, verify and appeal.",
-      "keywords": [
-        "occupational",
-        "health",
-        "genre analysis",
-        "plain language",
-        "brazilian portuguese"
-      ],
-      "code": "LmnxDPi5kVCF"
-    },
-    {
-      "slug": "opinion-column-stance-markers-portuguese",
-      "title": "Stance Markers in Opinion Columns: Certainly, Perhaps, Unfortunately",
+      "slug": "opinion-letter-editor-structure-school-writing",
+      "title": "Dear Editor: Structure and Stance in the School Opinion Letter",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T10:12:00Z",
-      "published_long": "21 December 2026, 10:12 UTC (GMT)",
-      "abstract": "The objective of this article is to examine detecting author stance through adverbs, evaluative adjectives and rhetorical questions among eighth and ninth graders. Its title names the problem directly: stance markers in opinion columns: certainly, perhaps, unfortunately. The approach combines analysis of opinion columns where facts are shared but stance markers pull in opposite directions with classroom assessment design and a review of reading research. The central mechanism is evaluative language awareness, where small words carry the author's position. Evidence reviewed here shows that small, well-targeted observations can separate genuine understanding from memorised performance. Results from the proposed tasks would be read through stance accuracy, marker evidence, and quality of neutral paraphrase. The contribution is a novel, practical framework that links diagnosis, teaching moves and decision rules in one cycle. In conclusion, teachers should treat detecting author stance through adverbs, evaluative adjectives and rhetorical questions as teachable, measurable and worth explicit attention. The article therefore offers a new approach for eighth and ninth graders, their teachers and the specialists who support them. It also warns against one common misreading of the evidence, discussed in detail below.",
+      "published_at": "2026-12-21T13:17:00Z",
+      "published_long": "21 December 2026, 13:17 UTC (GMT)",
+      "abstract": "This paper investigates how structuring opinion letters to the editor for school publication can be taught explicitly rather than left to tacit expectation. The goal is a model departments can trial within one term and judge from student artefacts. The expected result is visible strategy use, followed by product change, then independence on unfamiliar material. Its contribution rests on the proposition that teaching letter structure, occasion, position, evidence, and request, builds civic argument. The method combines a three-part analysis, occasion, position, and request, with modelling, guided practice, independent attempt, and revision. Evidence from lessons and drafts shows that students write opinion letters as complaint lists without thesis, evidence, or proposal. Failure modes, misconceptions, overload, feedback inflation, and assessment drift are analysed as predictable hazards with remedies. Therefore, a modest monitored trial is recommended over both hype and inaction. Keywords for classroom use include opinion letter, argumentation, genre, each tied to observable student behaviour. Teachers can begin with one cycle, one indicator, and one moderation conversation with colleagues.",
       "keywords": [
-        "stance",
-        "opinion text",
-        "evaluative language",
-        "Portuguese",
-        "critical reading"
+        "opinion letter",
+        "argumentation",
+        "genre",
+        "audience",
+        "civic writing"
       ],
-      "code": "v1xNnVlQldLp"
+      "code": "A7i6DgckBUeD"
+    },
+    {
+      "slug": "opinion-writing-reasons-elaboration-young-writers",
+      "title": "Because Is Not Enough: Reasons and Elaboration in Young Portuguese Opinion Writers",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:00:00Z",
+      "published_long": "21 December 2026, 15:00 UTC (GMT)",
+      "abstract": "The objective of this article is to specify how opinion writing elaboration can serve children stating preferences without support in persuasive writing in years three and four without overstating what one probe proves The discussion of because enough reasons elaboration young portuguese keeps Portuguese examples, learner profiles and classroom constraints in the same frame. The method combines item design, standardised administration, error coding and profile interpretation around opinion paragraphs coded for claim, reason and example Examples including «Eu acho que»; «porque na minha escola» show how behaviour at item level changes the teaching decision that follows Results from the assessment literature indicate that claims repeated instead of reasons elaborated, while global scores conceal that pattern The analysis therefore separates accuracy, fluency, knowledge and opportunity to learn before any inference is drawn A central finding is that sentence starters filling space without argument whenever administration, scoring or interpretation rules remain tacit The article contributes a replicable protocol, decision rules and cautions for moderation among teachers In conclusion, opinion writing elaboration is defensible as formative evidence when reasons and elaborations per opinion text is reported with examples and a next step",
+      "keywords": [
+        "writing elaboration",
+        "Portuguese literacy",
+        "writing assessment",
+        "formative assessment",
+        "Brazilian education"
+      ],
+      "code": "CS5yQO5ryBlB"
+    },
+    {
+      "slug": "opponent-nickname-labeling-brazilian-politics",
+      "title": "Give Him a Nickname: Opponent Labelling in Brazilian Political Discourse",
+      "discipline": "Portuguese",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T11:33:27Z",
+      "published_long": "21 December 2026, 11:33 UTC (GMT)",
+      "abstract": "This research takes nicknames that label political opponents seriously as craft, habit and power. Cases such as “O homem das promessas vazias apareceu de novo” show metonymic labelling, repetition and character compression operating together in Brazilian Portuguese. The goal is to move beyond denunciation toward conditions under which persuasion remains inspectable. The analysis examines composite campaign lines built around opponent nicknames and contrasts each pattern with using the opponent's name and record with sources. Evidence shows that journalists who quote labels amplify them even in denial; results also indicate that labels survive corrections because they are easier to repeat. The article therefore concludes that fairer wording is available without surrendering energy or clarity. Its contribution is an original framework for candidates, supporters, journalists and the labelled opponent and for classroom critical reading. Future work can test it beside the accusation, the solemn fatigue and longitudinal audience data. The discussion also weighs exile, bicycle and the standing of the patient in each case. The discussion also weighs monologue, prayer and the standing of the stable in each case. The discussion also weighs dysphemism, tattoo and the standing of the stranger in each case.",
+      "keywords": [
+        "nickname",
+        "labelling",
+        "opponent",
+        "Brazilian politics",
+        "framing"
+      ],
+      "code": "rprnlj2HtGY0"
     }
   ],
-  "rejected": [
-    {
-      "file": "obstrucao-filibuster-delay-legislative-discourse-brazil.json",
-      "reasons": [
-        "abstract too similar to published 'ajuste-fiscal-austerity-euphemism-brazilian-budget-talk' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: obstrucao-filibuster-delay-legislative-discourse-brazil | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ajuste-fiscal-austerity-euphemism-brazilian-budget-talk' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "obviamente-shared-knowledge-pressure-classroom-portuguese.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text; weak/generic theme: title 'Obviamente: Shared Knowledge and Social Pressure in the Classroom' uses a generic teaching mould ['in the classroom']; choose an unpublished, strong theme: specific, with a real anchor in the discipline (a named place, person, organism, mechanism, work, event or concrete problem), not a generic mould and not a repeated series)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: obviamente-shared-knowledge-pressure-classroom-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text; weak/generic theme: title 'Obviamente: Shared Knowledge and Social Pressure in the Classroom' uses a generic teaching mould ['in the classroom']; choose an unpublished, strong theme: specific, with a real anchor in the discipline (a named place, person, organism, mechanism, work, event or concrete problem), not a generic mould and not a repeated series)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "occlusion-effect-earbuds-own-voice-portuguese.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 164.\n\n[8]\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 173.\n\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 175.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: occlusion-effect-earbuds-own-voice-portuguese | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 164.\n\n[8]\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 173.\n\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 175.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "occupational-therapy-avaliacao-atividades-portuguese.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n[4]\n\nLaTeX Warning: Citation `ref8' on page 5 undefined on input line 123.\n\n\nLaTeX Warning: Citation `ref7' on page 5 undefined on input line 125.\n\n\nLaTeX Warning: Citation `ref8' on page 5 undefined on input line 128.\n\n[5]\n\nLaTeX Warning: Citation `ref9' on page 6 undefined on input line 132.\n\n\nLaTeX Warning: Citation `ref10' on page 6 undefined on input line 136.\n\n[6]\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 140.\n\n\nLaTeX Warning:; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: occupational-therapy-avaliacao-atividades-portuguese | discipline: Portuguese | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n[4]\n\nLaTeX Warning: Citation `ref8' on page 5 undefined on input line 123.\n\n\nLaTeX Warning: Citation `ref7' on page 5 undefined on input line 125.\n\n\nLaTeX Warning: Citation `ref8' on page 5 undefined on input line 128.\n\n[5]\n\nLaTeX Warning: Citation `ref9' on page 6 undefined on input line 132.\n\n\nLaTeX Warning: Citation `ref10' on page 6 undefined on input line 136.\n\n[6]\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 140.\n\n\nLaTeX Warning:; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "ocr-historical-portuguese-newspapers-orthography-normalization.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ocr-historical-portuguese-newspapers-orthography-normalization | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "ocr-parish-registers-portuguese-handwriting.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ocr-parish-registers-portuguese-handwriting | discipline: Portuguese | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 356299,
+  "batch_inbox_bytes": 133346,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-LmnxDPi5kVCF",
-    "Dragonfly-v1xNnVlQldLp"
+    "Dragonfly-A7i6DgckBUeD",
+    "Dragonfly-CS5yQO5ryBlB",
+    "Dragonfly-rprnlj2HtGY0"
   ]
 }

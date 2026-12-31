@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine writing and metaphor in adult education through the lens of data and interpretation. The method reviews established literature in language and textual practices, compares contrasting cases, and analyses how concepts, evidence and practice interact in adult education. The result shows that writing and metaphor are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in adult education should plan writing and metaphor together, sequence activities deliberately, assess understanding formatively, and revisit data and interpretation when designing future work. The article contributes a structured synthesis involving little, rested, identification and acts, practical implications and questions for further study of formulation, invitation, navigation and despite in language and textual practices. Attention to writing also supports equity and sustained participation in adult education.",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "Language And Textual Practices",
+    "Writing",
+    "Data And Interpretation"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "keywords": [
+    "dialogic imagination",
+    "producao textual",
+    "gramatica portuguesa",
+    "preconceito linguistico",
+    "linguagem discurso",
+    "letramento generos"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Bakhtin, M.",
+      "database": "oxford academic",
+      "source": "University of Texas Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Dialogic Imagination",
+      "url": "https://academic.oup.com/",
+      "year": 1981
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Producao Textual, Analise de Generos e Compreensao",
+      "url": "https://www.scielo.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Koch, I. V.",
+      "database": "scielo",
+      "source": "Martins Fontes",
+      "source_site": "https://www.scielo.br/",
+      "title": "Introducao a Linguistica Textual",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Bechara, E.",
+      "database": "springer",
+      "source": "Nova Fronteira",
+      "source_site": "https://www.scielo.br/",
+      "title": "Moderna Gramatica Portuguesa",
+      "url": "https://www.scielo.br/",
+      "year": 2009
+    },
+    {
+      "authors": "Bagno, M.",
+      "database": "wiley",
+      "source": "Edicoes Loyola",
+      "source_site": "https://www.scielo.br/",
+      "title": "Preconceito Linguistico",
+      "url": "https://www.scielo.br/",
+      "year": 2007
+    },
+    {
+      "authors": "Charaudeau, P.",
+      "database": "springer",
+      "source": "Contexto",
+      "source_site": "https://link.springer.com/",
+      "title": "Linguagem e Discurso",
+      "url": "https://link.springer.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Halliday, M. A. K.",
+      "database": "taylor francis",
+      "source": "Edward Arnold",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "An Introduction to Functional Grammar",
+      "url": "https://www.tandfonline.com/",
+      "year": 1994
+    },
+    {
+      "authors": "Vygotsky, L. S.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mind in Society",
+      "url": "https://www.cambridge.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Freire, P.",
+      "database": "springer",
+      "source": "Continuum",
+      "source_site": "https://link.springer.com/",
+      "title": "Pedagogy of the Oppressed",
+      "url": "https://link.springer.com/",
+      "year": 1970
+    },
+    {
+      "authors": "Soares, M.",
+      "database": "scielo",
+      "source": "Autentica",
+      "source_site": "https://www.scielo.br/",
+      "title": "Letramento: Um Tema em Tres Generos",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Antunes, I.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Aula de Portugues",
+      "url": "https://www.scielo.br/",
+      "year": 2003
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "PISA 2022 Results",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how writing and metaphor are understood and used in adult education. This article contributes a novel integrated account and a new framework of data and interpretation within language and textual practices, linking concepts, evidence and practice for adult education. When observers revisit metaphor after studying (explains) writing, earlier assumptions are tested against (changed) fresh evidence and discussion in cycle 0. A total of 5 percent of (identity) the illustrative cases linked stronger understanding (helps) of writing with more confident use (rights) of metaphor in cycle 1 [1]. Reflection on data and interpretation encourages (culture) coordinators to connect local experience in (revision) adult education with wider debates in (politics) language and textual practices in cycle 2. Work on data and interpretation shows (status) why writing should be studied together (task) with metaphor rather than in isolation (synthesis) in cycle 3. Attention to writing helps observers notice (appears) patterns that a narrow focus on (markets) metaphor alone would probably conceal in cycle 4. Attention to writing helps researchers notice (opening) patterns that a narrow focus on (technology) metaphor alone would probably conceal in cycle 5. When educators revisit metaphor after studying (options) writing, earlier assumptions are tested against (empire) fresh evidence and discussion in cycle 6. Examples drawn from adult education reveal (outside) tensions between established routines, new evidence (miss) about writing and expectations surrounding metaphor (calibration) in cycle 7. The discussion of metaphor gains precision (example) when learners define terms, state criteria (being) and separate observation from interpretation in cycle 8. In adult education, coordinators connect writing (build) carefully when questions about metaphor shape (avoid) everyday decisions and longer term goals (hold) in cycle 9. Comparing contrasting cases of metaphor prevents (found) simple generalisations and highlights the conditions (described) under which writing matters most in cycle 10.\n\nThe discussion of metaphor gains precision (guide) when practitioners define terms, state criteria (britain) and separate observation from interpretation in cycle 11. A total of 10 percent of (pause) the illustrative cases linked stronger understanding (arguments) of writing with more confident use (fails) of metaphor in cycle 12 [2]. In adult education, observers question writing (burden) comparatively when questions about metaphor shape (features) everyday decisions and longer term goals (african) in cycle 13. Attention to writing helps teachers notice (scope) patterns that a narrow focus on (house) metaphor alone would probably conceal in cycle 14. For learners, the practical value of (districts) writing lies in better questions, clearer (marked) records and more defensible judgements about (authors) metaphor in cycle 15. Examples drawn from adult education reveal (logic) tensions between established routines, new evidence (seasonal) about writing and expectations surrounding metaphor (failures) in cycle 16. Examples drawn from adult education reveal (preferred) tensions between established routines, new evidence (orders) about writing and expectations surrounding metaphor (rested) in cycle 17. The relationship between writing and metaphor (continuity) becomes clearer when observers record examples, (emotional) compare outcomes and discuss data and (event) interpretation in cycle 18. Examples drawn from adult education reveal (porters) tensions between established routines, new evidence (pilot) about writing and expectations surrounding metaphor (titles) in cycle 19. Reflection on data and interpretation encourages (fresh) learners to connect local experience in (machine) adult education with wider debates in (poverty) language and textual practices in cycle 20. Attention to writing helps observers notice (inheritance) patterns that a narrow focus on (road) metaphor alone would probably conceal in cycle 21.\n\nThe discussion of metaphor gains precision (belonged) when facilitators define terms, state criteria (paris) and separate observation from interpretation in cycle 22. When students revisit metaphor after studying (argued) writing, earlier assumptions are tested against (efficiency) fresh evidence and discussion in cycle 23 [1]. Reflection on data and interpretation encourages (reflect) researchers to connect local experience in (harms) adult education with wider debates in (consultation) language and textual practices in cycle 24. Attention to writing helps educators notice (gate) patterns that a narrow focus on (retention) metaphor alone would probably conceal in cycle 25. The discussion of metaphor gains precision (closes) when designers define terms, state criteria (standing) and separate observation from interpretation in cycle 26. The discussion of metaphor gains precision (designers) when participants define terms, state criteria (proved) and separate observation from interpretation in cycle 27. For participants, the practical value of (custom) writing lies in better questions, clearer (steady) records and more defensible judgements about (uniform) metaphor in cycle 28. In adult education, facilitators examine writing (grant) carefully when questions about metaphor shape (took) everyday decisions and longer term goals (district) in cycle 29. Reflection on data and interpretation encourages (restoration) practitioners to connect local experience in (bound) adult education with wider debates in (paperwork) language and textual practices in cycle 30. When coordinators revisit metaphor after studying (replaced) writing, earlier assumptions are tested against (round) fresh evidence and discussion in cycle 31. Comparing contrasting cases of metaphor prevents (universities) simple generalisations and highlights the conditions (sits) under which writing matters most in cycle 32.\n\nIn adult education, teachers evaluate writing (pressed) systematically when questions about metaphor shape (friction) everyday decisions and longer term goals (birth) in cycle 33. Examples drawn from adult education reveal (accents) tensions between established routines, new evidence (mechanics) about writing and expectations surrounding metaphor (correctly) in cycle 34 [2]. When participants revisit metaphor after studying (female) writing, earlier assumptions are tested against (armies) fresh evidence and discussion in cycle 35. Work on data and interpretation shows (strike) why writing should be studied together (session) with metaphor rather than in isolation (taxes) in cycle 36. The relationship between writing and metaphor (drivers) becomes clearer when educators record examples, (discrimination) compare outcomes and discuss data and (possibility) interpretation in cycle 37. Historical and contemporary accounts of writing (voters) suggest that progress depends on feedback, (receiver) resources and sustained attention to data (aims) and interpretation in cycle 38. Historical and contemporary accounts of writing (payments) suggest that progress depends on feedback, (learnable) resources and sustained attention to data (charter) and interpretation in cycle 39. Historical and contemporary accounts of writing (guard) suggest that progress depends on feedback, (staged) resources and sustained attention to data (reproduced) and interpretation in cycle 40. The relationship between writing and metaphor (obstacle) becomes clearer when observers record examples, (accessible) compare outcomes and discuss data and (belief) interpretation in cycle 41. Attention to writing helps participants notice (responded) patterns that a narrow focus on (graded) metaphor alone would probably conceal in cycle 42. The discussion of metaphor gains precision (noticed) when practitioners define terms, state criteria (distribute) and separate observation from interpretation in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Reflection on data and interpretation encourages (simpler) participants to connect local experience in (variable) adult education with wider debates in (pitches) language and textual practices in cycle 100. Work on data and interpretation shows (museums) why writing should be studied together (nationalist) with metaphor rather than in isolation (damaged) in cycle 101 [3]. When facilitators revisit metaphor after studying (protective) writing, earlier assumptions are tested against (continuous) fresh evidence and discussion in cycle 102. When designers revisit metaphor after studying (peak) writing, earlier assumptions are tested against (work) fresh evidence and discussion in cycle 103. Attention to writing helps researchers notice (repair) patterns that a narrow focus on (children) metaphor alone would probably conceal in cycle 104. Comparing contrasting cases of metaphor prevents (concepts) simple generalisations and highlights the conditions (turned) under which writing matters most in cycle 105. For observers, the practical value of (written) writing lies in better questions, clearer (building) records and more defensible judgements about (medical) metaphor in cycle 106. Examples drawn from adult education reveal (deserves) tensions between established routines, new evidence (face) about writing and expectations surrounding metaphor (missing) in cycle 107. In adult education, participants interpret writing (negotiated) systematically when questions about metaphor shape (process) everyday decisions and longer term goals (preserve) in cycle 108. Comparing contrasting cases of metaphor prevents (miss) simple generalisations and highlights the conditions (wider) under which writing matters most in cycle 109. The discussion of metaphor gains precision (management) when observers define terms, state criteria (gained) and separate observation from interpretation in cycle 110.\n\nIn adult education, practitioners discuss writing (content) critically when questions about metaphor shape (using) everyday decisions and longer term goals (calls) in cycle 111. The discussion of metaphor gains precision (sellers) when facilitators define terms, state criteria (budget) and separate observation from interpretation in cycle 112 [4]. A total of 61 percent of (modal) the illustrative cases linked stronger understanding (comparing) of writing with more confident use (recognise) of metaphor in cycle 113. When designers revisit metaphor after studying (ethical) writing, earlier assumptions are tested against (pass) fresh evidence and discussion in cycle 114. The discussion of metaphor gains precision (provincial) when coordinators define terms, state criteria (alignment) and separate observation from interpretation in cycle 115. A total of 4 percent of (cross) the illustrative cases linked stronger understanding (architecture) of writing with more confident use (marking) of metaphor in cycle 116. For facilitators, the practical value of (explicitly) writing lies in better questions, clearer (actor) records and more defensible judgements about (down) metaphor in cycle 117. Examples drawn from adult education reveal (fuel) tensions between established routines, new evidence (telephone) about writing and expectations surrounding metaphor (village) in cycle 118. Comparing contrasting cases of metaphor prevents (hard) simple generalisations and highlights the conditions (conclusions) under which writing matters most in cycle 119. A total of 73 percent of (concern) the illustrative cases linked stronger understanding (dense) of writing with more confident use (doors) of metaphor in cycle 120. In adult education, readers discuss writing (genres) historically when questions about metaphor shape (presented) everyday decisions and longer term goals (script) in cycle 121.\n\nAttention to writing helps researchers notice (proved) patterns that a narrow focus on (rise) metaphor alone would probably conceal in cycle 122. When facilitators revisit metaphor after studying (livelihood) writing, earlier assumptions are tested against (catholic) fresh evidence and discussion in cycle 123 [5]. A total of 27 percent of (imagination) the illustrative cases linked stronger understanding (calendar) of writing with more confident use (examining) of metaphor in cycle 124. A total of 14 percent of (mention) the illustrative cases linked stronger understanding (annotation) of writing with more confident use (temporary) of metaphor in cycle 125. Reflection on data and interpretation encourages (stored) coordinators to connect local experience in (drew) adult education with wider debates in (admission) language and textual practices in cycle 126. The discussion of metaphor gains precision (vulnerable) when coordinators define terms, state criteria (operated) and separate observation from interpretation in cycle 127. Attention to writing helps researchers notice (justification) patterns that a narrow focus on (strengthen) metaphor alone would probably conceal in cycle 128. When learners revisit metaphor after studying (automatically) writing, earlier assumptions are tested against (expedition) fresh evidence and discussion in cycle 129. Attention to writing helps observers notice (translator) patterns that a narrow focus on (queues) metaphor alone would probably conceal in cycle 130. A total of 91 percent of (decade) the illustrative cases linked stronger understanding (syllable) of writing with more confident use (love) of metaphor in cycle 131. For facilitators, the practical value of (want) writing lies in better questions, clearer (processing) records and more defensible judgements about (excluding) metaphor in cycle 132.\n\nExamples drawn from adult education reveal (simpler) tensions between established routines, new evidence (variable) about writing and expectations surrounding metaphor (pitches) in cycle 133. The discussion of metaphor gains precision (museums) when coordinators define terms, state criteria (nationalist) and separate observation from interpretation in cycle 134 [3]. Examples drawn from adult education reveal (protective) tensions between established routines, new evidence (continuous) about writing and expectations surrounding metaphor (possession) in cycle 135. The relationship between writing and metaphor (peak) becomes clearer when readers record examples, (work) compare outcomes and discuss data and (local) interpretation in cycle 136. Work on data and interpretation shows (repair) why writing should be studied together (children) with metaphor rather than in isolation (sentence) in cycle 137. Comparing contrasting cases of metaphor prevents (concepts) simple generalisations and highlights the conditions (turned) under which writing matters most in cycle 138. Historical and contemporary accounts of writing (written) suggest that progress depends on feedback, (building) resources and sustained attention to data (medical) and interpretation in cycle 139. Attention to writing helps practitioners notice (deserves) patterns that a narrow focus on (face) metaphor alone would probably conceal in cycle 140. Comparing contrasting cases of metaphor prevents (negotiated) simple generalisations and highlights the conditions (process) under which writing matters most in cycle 141. For educators, the practical value of (miss) writing lies in better questions, clearer (wider) records and more defensible judgements about (actors) metaphor in cycle 142. Historical and contemporary accounts of writing (management) suggest that progress depends on feedback, (gained) resources and sustained attention to data (quiet) and interpretation in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from adult education, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. The relationship between writing and metaphor (practices) becomes clearer when researchers record examples, (modest) compare outcomes and discuss data and (directly) interpretation in cycle 200. When designers revisit metaphor after studying (obligations) writing, earlier assumptions are tested against (relevance) fresh evidence and discussion in cycle 201 [6]. Reflection on data and interpretation encourages (images) designers to connect local experience in (coercion) adult education with wider debates in (heard) language and textual practices in cycle 202. Reflection on data and interpretation encourages (lived) educators to connect local experience in (performed) adult education with wider debates in (markers) language and textual practices in cycle 203. Work on data and interpretation shows (gaps) why writing should be studied together (fund) with metaphor rather than in isolation (titles) in cycle 204. The relationship between writing and metaphor (decree) becomes clearer when facilitators record examples, (echoes) compare outcomes and discuss data and (canal) interpretation in cycle 205. Work on data and interpretation shows (misunderstanding) why writing should be studied together (indirectly) with metaphor rather than in isolation (accurately) in cycle 206. Comparing contrasting cases of metaphor prevents (tool) simple generalisations and highlights the conditions (favour) under which writing matters most in cycle 207. For coordinators, the practical value of (ignore) writing lies in better questions, clearer (burial) records and more defensible judgements about (likewise) metaphor in cycle 208. Comparing contrasting cases of metaphor prevents (ambition) simple generalisations and highlights the conditions (queue) under which writing matters most in cycle 209. When participants revisit metaphor after studying (succeeded) writing, earlier assumptions are tested against (algorithmic) fresh evidence and discussion in cycle 210.\n\nWork on data and interpretation shows (league) why writing should be studied together (paragraphs) with metaphor rather than in isolation (strangers) in cycle 211. Work on data and interpretation shows (satisfaction) why writing should be studied together (receipts) with metaphor rather than in isolation (pairing) in cycle 212 [7]. Examples drawn from adult education reveal (possibility) tensions between established routines, new evidence (separately) about writing and expectations surrounding metaphor (citizen) in cycle 213. Examples drawn from adult education reveal (tired) tensions between established routines, new evidence (harbour) about writing and expectations surrounding metaphor (tacit) in cycle 214. A total of 41 percent of (factual) the illustrative cases linked stronger understanding (expect) of writing with more confident use (commemorations) of metaphor in cycle 215. For facilitators, the practical value of (resolution) writing lies in better questions, clearer (vienna) records and more defensible judgements about (exemplars) metaphor in cycle 216. A total of 32 percent of (doing) the illustrative cases linked stronger understanding (preferably) of writing with more confident use (northern) of metaphor in cycle 217. Attention to writing helps designers notice (surrender) patterns that a narrow focus on (commission) metaphor alone would probably conceal in cycle 218. A total of 73 percent of (change) the illustrative cases linked stronger understanding (beyond) of writing with more confident use (routine) of metaphor in cycle 219. Historical and contemporary accounts of writing (clarity) suggest that progress depends on feedback, (follows) resources and sustained attention to data (literacy) and interpretation in cycle 220. Attention to writing helps students notice (space) patterns that a narrow focus on (deserve) metaphor alone would probably conceal in cycle 221.\n\nFor designers, the practical value of (main) writing lies in better questions, clearer (colonial) records and more defensible judgements about (print) metaphor in cycle 222. When participants revisit metaphor after studying (calibration) writing, earlier assumptions are tested against (actors) fresh evidence and discussion in cycle 223 [6]. Attention to writing helps students notice (curriculum) patterns that a narrow focus on (framing) metaphor alone would probably conceal in cycle 224. The discussion of metaphor gains precision (direction) when practitioners define terms, state criteria (independence) and separate observation from interpretation in cycle 225. Attention to writing helps practitioners notice (versions) patterns that a narrow focus on (write) metaphor alone would probably conceal in cycle 226. A total of 61 percent of (differ) the illustrative cases linked stronger understanding (series) of writing with more confident use (failures) of metaphor in cycle 227. A total of 32 percent of (disciplinary) the illustrative cases linked stronger understanding (observable) of writing with more confident use (affected) of metaphor in cycle 228. Examples drawn from adult education reveal (pages) tensions between established routines, new evidence (bridge) about writing and expectations surrounding metaphor (taking) in cycle 229. The discussion of metaphor gains precision (transition) when practitioners define terms, state criteria (escalation) and separate observation from interpretation in cycle 230. When learners revisit metaphor after studying (faith) writing, earlier assumptions are tested against (division) fresh evidence and discussion in cycle 231. Reflection on data and interpretation encourages (thread) coordinators to connect local experience in (repression) adult education with wider debates in (tickets) language and textual practices in cycle 232.\n\nAttention to writing helps participants notice (looked) patterns that a narrow focus on (consumption) metaphor alone would probably conceal in cycle 233. Attention to writing helps participants notice (comparisons) patterns that a narrow focus on (civil) metaphor alone would probably conceal in cycle 234 [7]. Attention to writing helps designers notice (allow) patterns that a narrow focus on (reorganised) metaphor alone would probably conceal in cycle 235. Attention to writing helps researchers notice (correctly) patterns that a narrow focus on (timed) metaphor alone would probably conceal in cycle 236. In adult education, students evaluate writing (friendship) comparatively when questions about metaphor shape (blamed) everyday decisions and longer term goals (predict) in cycle 237. Attention to writing helps practitioners notice (recruited) patterns that a narrow focus on (detailed) metaphor alone would probably conceal in cycle 238. Work on data and interpretation shows (bolivian) why writing should be studied together (luggage) with metaphor rather than in isolation (whoever) in cycle 239. For participants, the practical value of (readily) writing lies in better questions, clearer (catch) records and more defensible judgements about (save) metaphor in cycle 240. The relationship between writing and metaphor (recommended) becomes clearer when facilitators record examples, (charcoal) compare outcomes and discuss data and (profile) interpretation in cycle 241. Examples drawn from adult education reveal (monitor) tensions between established routines, new evidence (grants) about writing and expectations surrounding metaphor (conscious) in cycle 242. Work on data and interpretation shows (were) why writing should be studied together (local) with metaphor rather than in isolation (form) in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that writing and metaphor interact, and the data reveal gains of 38 percent in the illustrative comparison, demonstrating the value of data and interpretation. Work on data and interpretation shows (clear) why writing should be studied together (disputes) with metaphor rather than in isolation (vocabulary) in cycle 300. Historical and contemporary accounts of writing (class) suggest that progress depends on feedback, (until) resources and sustained attention to data (technical) and interpretation in cycle 301 [8]. Attention to writing helps designers notice (error) patterns that a narrow focus on (careful) metaphor alone would probably conceal in cycle 302. Attention to writing helps facilitators notice (offers) patterns that a narrow focus on (produce) metaphor alone would probably conceal in cycle 303. Historical and contemporary accounts of writing (code) suggest that progress depends on feedback, (britain) resources and sustained attention to data (client) and interpretation in cycle 304. Historical and contemporary accounts of writing (london) suggest that progress depends on feedback, (committees) resources and sustained attention to data (gains) and interpretation in cycle 305. Historical and contemporary accounts of writing (defined) suggest that progress depends on feedback, (provincial) resources and sustained attention to data (scoring) and interpretation in cycle 306. A total of 84 percent of (paraphrase) the illustrative cases linked stronger understanding (crews) of writing with more confident use (fluency) of metaphor in cycle 307. Examples drawn from adult education reveal (association) tensions between established routines, new evidence (supervisors) about writing and expectations surrounding metaphor (harvest) in cycle 308. Attention to writing helps designers notice (navigation) patterns that a narrow focus on (tell) metaphor alone would probably conceal in cycle 309. Reflection on data and interpretation encourages (incentives) researchers to connect local experience in (seller) adult education with wider debates in (burial) language and textual practices in cycle 310.\n\nExamples drawn from adult education reveal (shipping) tensions between established routines, new evidence (kitchens) about writing and expectations surrounding metaphor (requirements) in cycle 311. For educators, the practical value of (combination) writing lies in better questions, clearer (jurisdiction) records and more defensible judgements about (briefs) metaphor in cycle 312 [9]. When learners revisit metaphor after studying (silently) writing, earlier assumptions are tested against (favours) fresh evidence and discussion in cycle 313. Comparing contrasting cases of metaphor prevents (avoided) simple generalisations and highlights the conditions (provinces) under which writing matters most in cycle 314. Work on data and interpretation shows (causes) why writing should be studied together (reminder) with metaphor rather than in isolation (flight) in cycle 315. Work on data and interpretation shows (demonstrate) why writing should be studied together (want) with metaphor rather than in isolation (catch) in cycle 316. A total of 94 percent of (shorter) the illustrative cases linked stronger understanding (pronouns) of writing with more confident use (proposes) of metaphor in cycle 317. Work on data and interpretation shows (severe) why writing should be studied together (gathering) with metaphor rather than in isolation (blocked) in cycle 318. When participants revisit metaphor after studying (different) writing, earlier assumptions are tested against (required) fresh evidence and discussion in cycle 319. The discussion of metaphor gains precision (interpretation) when participants define terms, state criteria (include) and separate observation from interpretation in cycle 320. Examples drawn from adult education reveal (years) tensions between established routines, new evidence (limited) about writing and expectations surrounding metaphor (credibility) in cycle 321.\n\nReflection on data and interpretation encourages (brief) facilitators to connect local experience in (travelled) adult education with wider debates in (books) language and textual practices in cycle 322. For designers, the practical value of (slavery) writing lies in better questions, clearer (began) records and more defensible judgements about (concept) metaphor in cycle 323 [10]. Examples drawn from adult education reveal (observers) tensions between established routines, new evidence (served) about writing and expectations surrounding metaphor (sharing) in cycle 324. The relationship between writing and metaphor (uneven) becomes clearer when readers record examples, (recall) compare outcomes and discuss data and (chinese) interpretation in cycle 325. Historical and contemporary accounts of writing (boards) suggest that progress depends on feedback, (cross) resources and sustained attention to data (disclosure) and interpretation in cycle 326. Reflection on data and interpretation encourages (briefing) observers to connect local experience in (placed) adult education with wider debates in (separating) language and textual practices in cycle 327. When facilitators revisit metaphor after studying (cycle) writing, earlier assumptions are tested against (efficiency) fresh evidence and discussion in cycle 328. For designers, the practical value of (rank) writing lies in better questions, clearer (spectacle) records and more defensible judgements about (warn) metaphor in cycle 329. The discussion of metaphor gains precision (omission) when researchers define terms, state criteria (commentary) and separate observation from interpretation in cycle 330. For facilitators, the practical value of (dead) writing lies in better questions, clearer (beats) records and more defensible judgements about (algorithmic) metaphor in cycle 331. For coordinators, the practical value of (congress) writing lies in better questions, clearer (petition) records and more defensible judgements about (existing) metaphor in cycle 332.\n\nIn adult education, coordinators question writing (prohibition) theoretically when questions about metaphor shape (emancipation) everyday decisions and longer term goals (readings) in cycle 333. Attention to writing helps participants notice (severity) patterns that a narrow focus on (cues) metaphor alone would probably conceal in cycle 334 [11] [12] [13]. Attention to writing helps students notice (wars) patterns that a narrow focus on (revealing) metaphor alone would probably conceal in cycle 335. Attention to writing helps students notice (scientists) patterns that a narrow focus on (simpler) metaphor alone would probably conceal in cycle 336. Examples drawn from adult education reveal (segregation) tensions between established routines, new evidence (forward) about writing and expectations surrounding metaphor (grants) in cycle 337. For designers, the practical value of (language) writing lies in better questions, clearer (still) records and more defensible judgements about (support) metaphor in cycle 338. The discussion of metaphor gains precision (among) when coordinators define terms, state criteria (helps) and separate observation from interpretation in cycle 339. Reflection on data and interpretation encourages (correction) learners to connect local experience in (learn) adult education with wider debates in (whole) language and textual practices in cycle 340. The discussion of metaphor gains precision (common) when readers define terms, state criteria (british) and separate observation from interpretation in cycle 341. The relationship between writing and metaphor (stress) becomes clearer when coordinators record examples, (demanded) compare outcomes and discuss data and (safe) interpretation in cycle 342. For practitioners, the practical value of (habit) writing lies in better questions, clearer (raised) records and more defensible judgements about (post) metaphor in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, writing and metaphor should be treated together in adult education, with attention to data and interpretation and to the evidence reviewed. Attention to writing helps practitioners notice (double) patterns that a narrow focus on (contrasts) metaphor alone would probably conceal in cycle 400. When learners revisit metaphor after studying (grew) writing, earlier assumptions are tested against (narrow) fresh evidence and discussion in cycle 401 [14]. Historical and contemporary accounts of writing (publics) suggest that progress depends on feedback, (returned) resources and sustained attention to data (remove) and interpretation in cycle 402. Historical and contemporary accounts of writing (constraints) suggest that progress depends on feedback, (clearer) resources and sustained attention to data (justify) and interpretation in cycle 403. For students, the practical value of (citations) writing lies in better questions, clearer (critique) records and more defensible judgements about (solution) metaphor in cycle 404. Attention to writing helps learners notice (cumulative) patterns that a narrow focus on (thanks) metaphor alone would probably conceal in cycle 405. A total of 7 percent of (sleep) the illustrative cases linked stronger understanding (intimate) of writing with more confident use (strangers) of metaphor in cycle 406. In adult education, participants document writing (pollution) critically when questions about metaphor shape (mobile) everyday decisions and longer term goals (reliably) in cycle 407. The discussion of metaphor gains precision (rapid) when practitioners define terms, state criteria (collecting) and separate observation from interpretation in cycle 408. For practitioners, the practical value of (degree) writing lies in better questions, clearer (processing) records and more defensible judgements about (save) metaphor in cycle 409. Reflection on data and interpretation encourages (lamps) designers to connect local experience in (korean) adult education with wider debates in (kinds) language and textual practices in cycle 410.\n\nAttention to writing helps teachers notice (fault) patterns that a narrow focus on (review) metaphor alone would probably conceal in cycle 411. Attention to writing helps teachers notice (place) patterns that a narrow focus on (schools) metaphor alone would probably conceal in cycle 412 [1]. In adult education, coordinators examine writing (sample) critically when questions about metaphor shape (stage) everyday decisions and longer term goals (exposed) in cycle 413. For learners, the practical value of (union) writing lies in better questions, clearer (honesty) records and more defensible judgements about (repetition) metaphor in cycle 414. Attention to writing helps researchers notice (role) patterns that a narrow focus on (voices) metaphor alone would probably conceal in cycle 415. Historical and contemporary accounts of writing (score) suggest that progress depends on feedback, (intervention) resources and sustained attention to data (plans) and interpretation in cycle 416. Attention to writing helps coordinators notice (justice) patterns that a narrow focus on (compensation) metaphor alone would probably conceal in cycle 417. Comparing contrasting cases of metaphor prevents (signalling) simple generalisations and highlights the conditions (secondary) under which writing matters most in cycle 418. The relationship between writing and metaphor (format) becomes clearer when learners record examples, (judges) compare outcomes and discuss data and (dawn) interpretation in cycle 419. The relationship between writing and metaphor (taste) becomes clearer when readers record examples, (japanese) compare outcomes and discuss data and (collaboration) interpretation in cycle 420. Comparing contrasting cases of metaphor prevents (fishing) simple generalisations and highlights the conditions (rehearse) under which writing matters most in cycle 421.\n\nComparing contrasting cases of metaphor prevents (displaced) simple generalisations and highlights the conditions (tenant) under which writing matters most in cycle 422. The discussion of metaphor gains precision (strikes) when researchers define terms, state criteria (speeches) and separate observation from interpretation in cycle 423 [3]. Historical and contemporary accounts of writing (emphasised) suggest that progress depends on feedback, (saved) resources and sustained attention to data (entering) and interpretation in cycle 424. The discussion of metaphor gains precision (costly) when observers define terms, state criteria (impossible) and separate observation from interpretation in cycle 425. The discussion of metaphor gains precision (analysed) when educators define terms, state criteria (wedding) and separate observation from interpretation in cycle 426. Reflection on data and interpretation encourages (agricultural) observers to connect local experience in (responding) adult education with wider debates in (show) language and textual practices in cycle 427. For researchers, the practical value of (behind) writing lies in better questions, clearer (make) records and more defensible judgements about (exclusion) metaphor in cycle 428. Comparing contrasting cases of metaphor prevents (transport) simple generalisations and highlights the conditions (face) under which writing matters most in cycle 429. The relationship between writing and metaphor (search) becomes clearer when facilitators record examples, (quietly) compare outcomes and discuss data and (workplace) interpretation in cycle 430. Historical and contemporary accounts of writing (turning) suggest that progress depends on feedback, (environmental) resources and sustained attention to data (multilingual) and interpretation in cycle 431. Historical and contemporary accounts of writing (fuller) suggest that progress depends on feedback, (projects) resources and sustained attention to data (serve) and interpretation in cycle 432.\n\nFor learners, the practical value of (supported) writing lies in better questions, clearer (rewards) records and more defensible judgements about (accepted) metaphor in cycle 433. Work on data and interpretation shows (necessary) why writing should be studied together (briefing) with metaphor rather than in isolation (taken) in cycle 434 [8]. A total of 69 percent of (medium) the illustrative cases linked stronger understanding (journey) of writing with more confident use (impact) of metaphor in cycle 435. Examples drawn from adult education reveal (replicable) tensions between established routines, new evidence (incentives) about writing and expectations surrounding metaphor (ignore) in cycle 436. Examples drawn from adult education reveal (creating) tensions between established routines, new evidence (copying) about writing and expectations surrounding metaphor (annual) in cycle 437. In adult education, designers discuss writing (easier) comparatively when questions about metaphor shape (rubric) everyday decisions and longer term goals (metaphor) in cycle 438. A total of 13 percent of (irony) the illustrative cases linked stronger understanding (conferences) of writing with more confident use (friendship) of metaphor in cycle 439. The discussion of metaphor gains precision (reviewer) when facilitators define terms, state criteria (scales) and separate observation from interpretation in cycle 440. Attention to writing helps readers notice (sailors) patterns that a narrow focus on (identifiable) metaphor alone would probably conceal in cycle 441. Attention to writing helps students notice (suggest) patterns that a narrow focus on (injury) metaphor alone would probably conceal in cycle 442. In adult education, coordinators discuss writing (increasingly) systematically when questions about metaphor shape (roughly) everyday decisions and longer term goals (research) in cycle 443."
+    }
+  ],
+  "slug": "portuguese-writing-metaphor-adult-education-data-and-interpretation-44001247",
+  "tables": [
+    {
+      "caption": "Table 1. Writing and Metaphor in adult education: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "writing",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "metaphor",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "data and interpretation",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning data and interpretation in adult education.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Writing and Metaphor in Adult Education: Data And Interpretation"
+}

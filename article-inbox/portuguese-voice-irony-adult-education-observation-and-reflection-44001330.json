@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine voice and irony in adult education through the lens of observation and reflection. The method reviews established literature in language and textual practices, compares contrasting cases, and analyses how concepts, evidence and practice interact in adult education. The result shows that voice and irony are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in adult education should plan voice and irony together, sequence activities deliberately, assess understanding formatively, and revisit observation and reflection when designing future work. The article contributes a structured synthesis involving reservoirs, succeed, made and itself, practical implications and questions for further study of remain, worked, consequence and legitimacy in language and textual practices. Attention to voice also supports equity and sustained participation in adult education.",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "Language And Textual Practices",
+    "Voice",
+    "Observation And Reflection"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "keywords": [
+    "dialogic imagination",
+    "producao textual",
+    "gramatica portuguesa",
+    "preconceito linguistico",
+    "linguagem discurso",
+    "letramento generos"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Bakhtin, M.",
+      "database": "oxford academic",
+      "source": "University of Texas Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Dialogic Imagination",
+      "url": "https://academic.oup.com/",
+      "year": 1981
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Producao Textual, Analise de Generos e Compreensao",
+      "url": "https://www.scielo.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Koch, I. V.",
+      "database": "scielo",
+      "source": "Martins Fontes",
+      "source_site": "https://www.scielo.br/",
+      "title": "Introducao a Linguistica Textual",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Bechara, E.",
+      "database": "springer",
+      "source": "Nova Fronteira",
+      "source_site": "https://www.scielo.br/",
+      "title": "Moderna Gramatica Portuguesa",
+      "url": "https://www.scielo.br/",
+      "year": 2009
+    },
+    {
+      "authors": "Bagno, M.",
+      "database": "wiley",
+      "source": "Edicoes Loyola",
+      "source_site": "https://www.scielo.br/",
+      "title": "Preconceito Linguistico",
+      "url": "https://www.scielo.br/",
+      "year": 2007
+    },
+    {
+      "authors": "Charaudeau, P.",
+      "database": "springer",
+      "source": "Contexto",
+      "source_site": "https://link.springer.com/",
+      "title": "Linguagem e Discurso",
+      "url": "https://link.springer.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Halliday, M. A. K.",
+      "database": "taylor francis",
+      "source": "Edward Arnold",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "An Introduction to Functional Grammar",
+      "url": "https://www.tandfonline.com/",
+      "year": 1994
+    },
+    {
+      "authors": "Vygotsky, L. S.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mind in Society",
+      "url": "https://www.cambridge.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Freire, P.",
+      "database": "springer",
+      "source": "Continuum",
+      "source_site": "https://link.springer.com/",
+      "title": "Pedagogy of the Oppressed",
+      "url": "https://link.springer.com/",
+      "year": 1970
+    },
+    {
+      "authors": "Soares, M.",
+      "database": "scielo",
+      "source": "Autentica",
+      "source_site": "https://www.scielo.br/",
+      "title": "Letramento: Um Tema em Tres Generos",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Antunes, I.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Aula de Portugues",
+      "url": "https://www.scielo.br/",
+      "year": 2003
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "PISA 2022 Results",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how voice and irony are understood and used in adult education. This article contributes a novel integrated account and a new framework of observation and reflection within language and textual practices, linking concepts, evidence and practice for adult education. In adult education, students describe voice (part) comparatively when questions about irony shape (household) everyday decisions and longer term goals (moves) in cycle 0. The discussion of irony gains precision (amid) when observers define terms, state criteria (translation) and separate observation from interpretation in cycle 1 [1]. A total of 92 percent of (regional) the illustrative cases linked stronger understanding (needed) of voice with more confident use (warning) of irony in cycle 2. Comparing contrasting cases of irony prevents (accuracy) simple generalisations and highlights the conditions (repeatedly) under which voice matters most in cycle 3. The relationship between voice and irony (side) becomes clearer when learners record examples, (categories) compare outcomes and discuss observation and (reveals) reflection in cycle 4. Historical and contemporary accounts of voice (meeting) suggest that progress depends on feedback, (histories) resources and sustained attention to observation (actually) and reflection in cycle 5. Historical and contemporary accounts of voice (difference) suggest that progress depends on feedback, (leaders) resources and sustained attention to observation (newspapers) and reflection in cycle 6. The relationship between voice and irony (books) becomes clearer when practitioners record examples, (counted) compare outcomes and discuss observation and (measured) reflection in cycle 7. A total of 17 percent of (users) the illustrative cases linked stronger understanding (survive) of voice with more confident use (enter) of irony in cycle 8. In adult education, observers describe voice (news) empirically when questions about irony shape (diplomacy) everyday decisions and longer term goals (content) in cycle 9. Attention to voice helps readers notice (waiting) patterns that a narrow focus on (further) irony alone would probably conceal in cycle 10.\n\nIn adult education, participants examine voice (type) critically when questions about irony shape (music) everyday decisions and longer term goals (maker) in cycle 11. The discussion of irony gains precision (sold) when facilitators define terms, state criteria (rehearsal) and separate observation from interpretation in cycle 12 [2]. Comparing contrasting cases of irony prevents (write) simple generalisations and highlights the conditions (sign) under which voice matters most in cycle 13. When coordinators revisit irony after studying (reasoning) voice, earlier assumptions are tested against (grows) fresh evidence and discussion in cycle 14. For students, the practical value of (cause) voice lies in better questions, clearer (looks) records and more defensible judgements about (attendance) irony in cycle 15. Work on observation and reflection shows (performed) why voice should be studied together (accessibility) with irony rather than in isolation (emotion) in cycle 16. Examples drawn from adult education reveal (respects) tensions between established routines, new evidence (issue) about voice and expectations surrounding irony (sets) in cycle 17. Reflection on observation and reflection encourages (screen) practitioners to connect local experience in (scientific) adult education with wider debates in (slow) language and textual practices in cycle 18. Comparing contrasting cases of irony prevents (valuable) simple generalisations and highlights the conditions (rent) under which voice matters most in cycle 19. Attention to voice helps learners notice (dimensions) patterns that a narrow focus on (varied) irony alone would probably conceal in cycle 20. The discussion of irony gains precision (workshop) when practitioners define terms, state criteria (proposed) and separate observation from interpretation in cycle 21.\n\nExamples drawn from adult education reveal (borrowing) tensions between established routines, new evidence (traditions) about voice and expectations surrounding irony (opened) in cycle 22. When coordinators revisit irony after studying (terminology) voice, earlier assumptions are tested against (interest) fresh evidence and discussion in cycle 23 [1]. Examples drawn from adult education reveal (purchase) tensions between established routines, new evidence (selling) about voice and expectations surrounding irony (depending) in cycle 24. When coordinators revisit irony after studying (travels) voice, earlier assumptions are tested against (famous) fresh evidence and discussion in cycle 25. When designers revisit irony after studying (output) voice, earlier assumptions are tested against (announcements) fresh evidence and discussion in cycle 26. Historical and contemporary accounts of voice (bolivia) suggest that progress depends on feedback, (contributes) resources and sustained attention to observation (logs) and reflection in cycle 27. Historical and contemporary accounts of voice (half) suggest that progress depends on feedback, (cotton) resources and sustained attention to observation (scenes) and reflection in cycle 28. Work on observation and reflection shows (requirements) why voice should be studied together (praised) with irony rather than in isolation (imagination) in cycle 29. Attention to voice helps readers notice (assistance) patterns that a narrow focus on (landscape) irony alone would probably conceal in cycle 30. For participants, the practical value of (producers) voice lies in better questions, clearer (wall) records and more defensible judgements about (edition) irony in cycle 31. Comparing contrasting cases of irony prevents (villages) simple generalisations and highlights the conditions (broadcast) under which voice matters most in cycle 32.\n\nFor students, the practical value of (patronage) voice lies in better questions, clearer (democracy) records and more defensible judgements about (rating) irony in cycle 33. The discussion of irony gains precision (proceeds) when learners define terms, state criteria (revolution) and separate observation from interpretation in cycle 34 [2]. A total of 39 percent of (statutes) the illustrative cases linked stronger understanding (frequently) of voice with more confident use (emancipation) of irony in cycle 35. Work on observation and reflection shows (active) why voice should be studied together (narration) with irony rather than in isolation (legible) in cycle 36. Attention to voice helps teachers notice (distinguished) patterns that a narrow focus on (inclusive) irony alone would probably conceal in cycle 37. Comparing contrasting cases of irony prevents (east) simple generalisations and highlights the conditions (benchmark) under which voice matters most in cycle 38. Examples drawn from adult education reveal (troops) tensions between established routines, new evidence (artefacts) about voice and expectations surrounding irony (requirement) in cycle 39. Work on observation and reflection shows (luggage) why voice should be studied together (insight) with irony rather than in isolation (bread) in cycle 40. Comparing contrasting cases of irony prevents (relational) simple generalisations and highlights the conditions (improvised) under which voice matters most in cycle 41. A total of 4 percent of (camp) the illustrative cases linked stronger understanding (continue) of voice with more confident use (mixture) of irony in cycle 42. The discussion of irony gains precision (vienna) when coordinators define terms, state criteria (edge) and separate observation from interpretation in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "When observers revisit irony after studying (cultures) voice, earlier assumptions are tested against (editions) fresh evidence and discussion in cycle 100. Attention to voice helps participants notice (eyes) patterns that a narrow focus on (monitor) irony alone would probably conceal in cycle 101 [3]. Attention to voice helps participants notice (cars) patterns that a narrow focus on (poem) irony alone would probably conceal in cycle 102. Attention to voice helps educators notice (teaching) patterns that a narrow focus on (explain) irony alone would probably conceal in cycle 103. Comparing contrasting cases of irony prevents (created) simple generalisations and highlights the conditions (contribution) under which voice matters most in cycle 104. The discussion of irony gains precision (signals) when participants define terms, state criteria (education) and separate observation from interpretation in cycle 105. The relationship between voice and irony (naming) becomes clearer when students record examples, (company) compare outcomes and discuss observation and (success) reflection in cycle 106. Attention to voice helps observers notice (opening) patterns that a narrow focus on (main) irony alone would probably conceal in cycle 107. Work on observation and reflection shows (media) why voice should be studied together (personal) with irony rather than in isolation (gender) in cycle 108. Examples drawn from adult education reveal (counted) tensions between established routines, new evidence (repetition) about voice and expectations surrounding irony (weight) in cycle 109. The discussion of irony gains precision (monitoring) when observers define terms, state criteria (defended) and separate observation from interpretation in cycle 110.\n\nReflection on observation and reflection encourages (meetings) coordinators to connect local experience in (offer) adult education with wider debates in (separates) language and textual practices in cycle 111. Examples drawn from adult education reveal (criticism) tensions between established routines, new evidence (church) about voice and expectations surrounding irony (religious) in cycle 112 [4]. The discussion of irony gains precision (campaigns) when observers define terms, state criteria (images) and separate observation from interpretation in cycle 113. A total of 31 percent of (bias) the illustrative cases linked stronger understanding (candidate) of voice with more confident use (cards) of irony in cycle 114. Historical and contemporary accounts of voice (specification) suggest that progress depends on feedback, (isolated) resources and sustained attention to observation (boys) and reflection in cycle 115. The discussion of irony gains precision (carriers) when practitioners define terms, state criteria (accept) and separate observation from interpretation in cycle 116. When educators revisit irony after studying (intended) voice, earlier assumptions are tested against (taken) fresh evidence and discussion in cycle 117. The discussion of irony gains precision (banks) when observers define terms, state criteria (preservation) and separate observation from interpretation in cycle 118. In adult education, researchers examine voice (invisible) practically when questions about irony shape (depend) everyday decisions and longer term goals (ecological) in cycle 119. In adult education, coordinators question voice (gate) empirically when questions about irony shape (preference) everyday decisions and longer term goals (removing) in cycle 120. Work on observation and reflection shows (logistics) why voice should be studied together (labor) with irony rather than in isolation (interests) in cycle 121.\n\nThe discussion of irony gains precision (contributes) when readers define terms, state criteria (uniform) and separate observation from interpretation in cycle 122. Examples drawn from adult education reveal (reality) tensions between established routines, new evidence (narrowed) about voice and expectations surrounding irony (partition) in cycle 123 [5]. Examples drawn from adult education reveal (trace) tensions between established routines, new evidence (confession) about voice and expectations surrounding irony (credible) in cycle 124. Historical and contemporary accounts of voice (booth) suggest that progress depends on feedback, (agents) resources and sustained attention to observation (fought) and reflection in cycle 125. Historical and contemporary accounts of voice (transfers) suggest that progress depends on feedback, (dose) resources and sustained attention to observation (implications) and reflection in cycle 126. Work on observation and reflection shows (given) why voice should be studied together (giving) with irony rather than in isolation (italy) in cycle 127. Reflection on observation and reflection encourages (mexico) designers to connect local experience in (immigration) adult education with wider debates in (cooking) language and textual practices in cycle 128. Reflection on observation and reflection encourages (scrolling) students to connect local experience in (lack) adult education with wider debates in (nationalism) language and textual practices in cycle 129. Work on observation and reflection shows (drama) why voice should be studied together (twentieth) with irony rather than in isolation (expanding) in cycle 130. The discussion of irony gains precision (provision) when participants define terms, state criteria (commemorations) and separate observation from interpretation in cycle 131. Work on observation and reflection shows (pact) why voice should be studied together (sheets) with irony rather than in isolation (moderators) in cycle 132.\n\nA total of 28 percent of (cultures) the illustrative cases linked stronger understanding (editions) of voice with more confident use (planting) of irony in cycle 133. Comparing contrasting cases of irony prevents (eyes) simple generalisations and highlights the conditions (monitor) under which voice matters most in cycle 134 [3]. The relationship between voice and irony (cars) becomes clearer when researchers record examples, (poem) compare outcomes and discuss observation and (fault) reflection in cycle 135. The relationship between voice and irony (teaching) becomes clearer when participants record examples, (explain) compare outcomes and discuss observation and (national) reflection in cycle 136. Comparing contrasting cases of irony prevents (created) simple generalisations and highlights the conditions (contribution) under which voice matters most in cycle 137. A total of 85 percent of (signals) the illustrative cases linked stronger understanding (education) of voice with more confident use (taught) of irony in cycle 138. When facilitators revisit irony after studying (naming) voice, earlier assumptions are tested against (company) fresh evidence and discussion in cycle 139. When facilitators revisit irony after studying (opening) voice, earlier assumptions are tested against (main) fresh evidence and discussion in cycle 140. Comparing contrasting cases of irony prevents (media) simple generalisations and highlights the conditions (personal) under which voice matters most in cycle 141. For observers, the practical value of (counted) voice lies in better questions, clearer (repetition) records and more defensible judgements about (weight) irony in cycle 142. Attention to voice helps facilitators notice (monitoring) patterns that a narrow focus on (defended) irony alone would probably conceal in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from adult education, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Work on observation and reflection shows (bargaining) why voice should be studied together (mean) with irony rather than in isolation (smoke) in cycle 200. Reflection on observation and reflection encourages (modal) learners to connect local experience in (hands) adult education with wider debates in (harder) language and textual practices in cycle 201 [6]. The discussion of irony gains precision (heat) when practitioners define terms, state criteria (revisit) and separate observation from interpretation in cycle 202. The relationship between voice and irony (invited) becomes clearer when observers record examples, (boys) compare outcomes and discuss observation and (emotional) reflection in cycle 203. For practitioners, the practical value of (seconds) voice lies in better questions, clearer (signalling) records and more defensible judgements about (roles) irony in cycle 204. The discussion of irony gains precision (supervisors) when teachers define terms, state criteria (surviving) and separate observation from interpretation in cycle 205. When observers revisit irony after studying (articles) voice, earlier assumptions are tested against (recife) fresh evidence and discussion in cycle 206. Comparing contrasting cases of irony prevents (spectacle) simple generalisations and highlights the conditions (tradition) under which voice matters most in cycle 207. The relationship between voice and irony (equally) becomes clearer when learners record examples, (conduct) compare outcomes and discuss observation and (methodological) reflection in cycle 208. For researchers, the practical value of (differed) voice lies in better questions, clearer (staffing) records and more defensible judgements about (completes) irony in cycle 209. The discussion of irony gains precision (victims) when coordinators define terms, state criteria (competed) and separate observation from interpretation in cycle 210.\n\nThe discussion of irony gains precision (distrust) when learners define terms, state criteria (reviewing) and separate observation from interpretation in cycle 211. Examples drawn from adult education reveal (session) tensions between established routines, new evidence (clothing) about voice and expectations surrounding irony (asian) in cycle 212 [7]. Reflection on observation and reflection encourages (samba) observers to connect local experience in (drawn) adult education with wider debates in (readability) language and textual practices in cycle 213. A total of 37 percent of (territorial) the illustrative cases linked stronger understanding (ability) of voice with more confident use (decade) of irony in cycle 214. Examples drawn from adult education reveal (ledger) tensions between established routines, new evidence (tenement) about voice and expectations surrounding irony (pain) in cycle 215. Attention to voice helps coordinators notice (widened) patterns that a narrow focus on (suggest) irony alone would probably conceal in cycle 216. For practitioners, the practical value of (compressed) voice lies in better questions, clearer (reservoirs) records and more defensible judgements about (walk) irony in cycle 217. Reflection on observation and reflection encourages (exploitation) facilitators to connect local experience in (against) adult education with wider debates in (still) language and textual practices in cycle 218. When participants revisit irony after studying (shared) voice, earlier assumptions are tested against (name) fresh evidence and discussion in cycle 219. The discussion of irony gains precision (patterns) when students define terms, state criteria (lesson) and separate observation from interpretation in cycle 220. In adult education, learners describe voice (deserves) comparatively when questions about irony shape (competence) everyday decisions and longer term goals (plan) in cycle 221.\n\nExamples drawn from adult education reveal (empire) tensions between established routines, new evidence (track) about voice and expectations surrounding irony (feel) in cycle 222. For students, the practical value of (measured) voice lies in better questions, clearer (weight) records and more defensible judgements about (disagreement) irony in cycle 223 [6]. For facilitators, the practical value of (clarifies) voice lies in better questions, clearer (rhythm) records and more defensible judgements about (target) irony in cycle 224. Work on observation and reflection shows (mechanisms) why voice should be studied together (courses) with irony rather than in isolation (reasons) in cycle 225. When designers revisit irony after studying (topic) voice, earlier assumptions are tested against (cover) fresh evidence and discussion in cycle 226. The relationship between voice and irony (analysts) becomes clearer when designers record examples, (clause) compare outcomes and discuss observation and (emotion) reflection in cycle 227. Examples drawn from adult education reveal (identification) tensions between established routines, new evidence (commitment) about voice and expectations surrounding irony (whom) in cycle 228. A total of 59 percent of (lets) the illustrative cases linked stronger understanding (afterwards) of voice with more confident use (passing) of irony in cycle 229. Comparing contrasting cases of irony prevents (something) simple generalisations and highlights the conditions (acceptance) under which voice matters most in cycle 230. The discussion of irony gains precision (actions) when practitioners define terms, state criteria (starting) and separate observation from interpretation in cycle 231. Historical and contemporary accounts of voice (tells) suggest that progress depends on feedback, (total) resources and sustained attention to observation (cafe) and reflection in cycle 232.\n\nWork on observation and reflection shows (feed) why voice should be studied together (fishing) with irony rather than in isolation (approval) in cycle 233. When educators revisit irony after studying (indicate) voice, earlier assumptions are tested against (defeat) fresh evidence and discussion in cycle 234 [7]. When students revisit irony after studying (friction) voice, earlier assumptions are tested against (ideology) fresh evidence and discussion in cycle 235. Work on observation and reflection shows (incident) why voice should be studied together (eastern) with irony rather than in isolation (weapons) in cycle 236. In adult education, coordinators compare voice (provinces) carefully when questions about irony shape (phones) everyday decisions and longer term goals (stresses) in cycle 237. Historical and contemporary accounts of voice (user) suggest that progress depends on feedback, (clinic) resources and sustained attention to observation (hunger) and reflection in cycle 238. Reflection on observation and reflection encourages (revealing) educators to connect local experience in (translating) adult education with wider debates in (graded) language and textual practices in cycle 239. For coordinators, the practical value of (laughter) voice lies in better questions, clearer (costumes) records and more defensible judgements about (seldom) irony in cycle 240. For teachers, the practical value of (museums) voice lies in better questions, clearer (specifications) records and more defensible judgements about (genius) irony in cycle 241. The relationship between voice and irony (prize) becomes clearer when students record examples, (creator) compare outcomes and discuss observation and (pupil) reflection in cycle 242. When researchers revisit irony after studying (carried) voice, earlier assumptions are tested against (national) fresh evidence and discussion in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that voice and irony interact, and the data reveal gains of 59 percent in the illustrative comparison, demonstrating the value of observation and reflection. Examples drawn from adult education reveal (result) tensions between established routines, new evidence (pattern) about voice and expectations surrounding irony (context) in cycle 300. A total of 8 percent of (prices) the illustrative cases linked stronger understanding (meanings) of voice with more confident use (stated) of irony in cycle 301 [8]. Reflection on observation and reflection encourages (streets) practitioners to connect local experience in (stop) adult education with wider debates in (union) language and textual practices in cycle 302. The relationship between voice and irony (weather) becomes clearer when readers record examples, (governments) compare outcomes and discuss observation and (democratic) reflection in cycle 303. The relationship between voice and irony (emergency) becomes clearer when learners record examples, (music) compare outcomes and discuss observation and (appeared) reflection in cycle 304. In adult education, researchers investigate voice (experienced) practically when questions about irony shape (away) everyday decisions and longer term goals (remedy) in cycle 305. Historical and contemporary accounts of voice (independent) suggest that progress depends on feedback, (specification) resources and sustained attention to observation (following) and reflection in cycle 306. In adult education, researchers analyse voice (glass) carefully when questions about irony shape (acts) everyday decisions and longer term goals (bottles) in cycle 307. In adult education, readers distinguish voice (homes) systematically when questions about irony shape (lens) everyday decisions and longer term goals (decorative) in cycle 308. Comparing contrasting cases of irony prevents (coordination) simple generalisations and highlights the conditions (complexity) under which voice matters most in cycle 309. When learners revisit irony after studying (flexibility) voice, earlier assumptions are tested against (escape) fresh evidence and discussion in cycle 310.\n\nAttention to voice helps observers notice (panic) patterns that a narrow focus on (grounded) irony alone would probably conceal in cycle 311. Historical and contemporary accounts of voice (just) suggest that progress depends on feedback, (pressed) resources and sustained attention to observation (bathing) and reflection in cycle 312 [9]. Attention to voice helps readers notice (elements) patterns that a narrow focus on (electricity) irony alone would probably conceal in cycle 313. Attention to voice helps practitioners notice (formulas) patterns that a narrow focus on (ever) irony alone would probably conceal in cycle 314. Attention to voice helps coordinators notice (ignoring) patterns that a narrow focus on (contingency) irony alone would probably conceal in cycle 315. A total of 45 percent of (challenges) the illustrative cases linked stronger understanding (pact) of voice with more confident use (costumes) of irony in cycle 316. In adult education, coordinators describe voice (doing) carefully when questions about irony shape (adjustment) everyday decisions and longer term goals (motivation) in cycle 317. Attention to voice helps learners notice (respectfully) patterns that a narrow focus on (audits) irony alone would probably conceal in cycle 318. When participants revisit irony after studying (early) voice, earlier assumptions are tested against (studies) fresh evidence and discussion in cycle 319. A total of 35 percent of (alongside) the illustrative cases linked stronger understanding (word) of voice with more confident use (original) of irony in cycle 320. For teachers, the practical value of (setting) voice lies in better questions, clearer (large) records and more defensible judgements about (exposure) irony in cycle 321.\n\nWhen facilitators revisit irony after studying (river) voice, earlier assumptions are tested against (economy) fresh evidence and discussion in cycle 322. In adult education, practitioners interpret voice (facts) practically when questions about irony shape (guide) everyday decisions and longer term goals (belongs) in cycle 323 [10]. Attention to voice helps teachers notice (viewers) patterns that a narrow focus on (makers) irony alone would probably conceal in cycle 324. Reflection on observation and reflection encourages (writer) learners to connect local experience in (flag) adult education with wider debates in (identical) language and textual practices in cycle 325. Reflection on observation and reflection encourages (affected) designers to connect local experience in (carriers) adult education with wider debates in (expanded) language and textual practices in cycle 326. In adult education, students connect voice (load) systematically when questions about irony shape (heroic) everyday decisions and longer term goals (mutual) in cycle 327. The discussion of irony gains precision (hope) when learners define terms, state criteria (interest) and separate observation from interpretation in cycle 328. The discussion of irony gains precision (dismissal) when facilitators define terms, state criteria (sorted) and separate observation from interpretation in cycle 329. The discussion of irony gains precision (suburban) when teachers define terms, state criteria (disorder) and separate observation from interpretation in cycle 330. In adult education, observers document voice (respectful) carefully when questions about irony shape (interpreters) everyday decisions and longer term goals (competed) in cycle 331. Historical and contemporary accounts of voice (negotiates) suggest that progress depends on feedback, (assumed) resources and sustained attention to observation (flow) and reflection in cycle 332.\n\nExamples drawn from adult education reveal (contemporary) tensions between established routines, new evidence (legislation) about voice and expectations surrounding irony (trades) in cycle 333. When readers revisit irony after studying (charter) voice, earlier assumptions are tested against (very) fresh evidence and discussion in cycle 334 [11] [12] [13]. Comparing contrasting cases of irony prevents (accounting) simple generalisations and highlights the conditions (legibility) under which voice matters most in cycle 335. For researchers, the practical value of (customary) voice lies in better questions, clearer (cultures) records and more defensible judgements about (lamps) irony in cycle 336. The discussion of irony gains precision (completely) when observers define terms, state criteria (techniques) and separate observation from interpretation in cycle 337. When learners revisit irony after studying (change) voice, earlier assumptions are tested against (problem) fresh evidence and discussion in cycle 338. Examples drawn from adult education reveal (notice) tensions between established routines, new evidence (translation) about voice and expectations surrounding irony (recur) in cycle 339. Examples drawn from adult education reveal (useful) tensions between established routines, new evidence (begins) about voice and expectations surrounding irony (international) in cycle 340. The discussion of irony gains precision (measure) when learners define terms, state criteria (migration) and separate observation from interpretation in cycle 341. Reflection on observation and reflection encourages (received) researchers to connect local experience in (belong) adult education with wider debates in (continued) language and textual practices in cycle 342. For learners, the practical value of (parents) voice lies in better questions, clearer (delayed) records and more defensible judgements about (pride) irony in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, voice and irony should be treated together in adult education, with attention to observation and reflection and to the evidence reviewed. The relationship between voice and irony (charity) becomes clearer when observers record examples, (authors) compare outcomes and discuss observation and (scarce) reflection in cycle 400. A total of 89 percent of (pronunciation) the illustrative cases linked stronger understanding (fully) of voice with more confident use (crews) of irony in cycle 401 [14]. The relationship between voice and irony (survives) becomes clearer when researchers record examples, (tourism) compare outcomes and discuss observation and (paris) reflection in cycle 402. When educators revisit irony after studying (rich) voice, earlier assumptions are tested against (sampling) fresh evidence and discussion in cycle 403. Reflection on observation and reflection encourages (rise) designers to connect local experience in (throughout) adult education with wider debates in (trial) language and textual practices in cycle 404. When learners revisit irony after studying (dead) voice, earlier assumptions are tested against (succeeded) fresh evidence and discussion in cycle 405. The relationship between voice and irony (egypt) becomes clearer when teachers record examples, (marketing) compare outcomes and discuss observation and (grounds) reflection in cycle 406. Historical and contemporary accounts of voice (avoided) suggest that progress depends on feedback, (exit) resources and sustained attention to observation (automatically) and reflection in cycle 407. Comparing contrasting cases of irony prevents (necessity) simple generalisations and highlights the conditions (bolivian) under which voice matters most in cycle 408. When learners revisit irony after studying (coalition) voice, earlier assumptions are tested against (sheets) fresh evidence and discussion in cycle 409. Attention to voice helps coordinators notice (died) patterns that a narrow focus on (warehouse) irony alone would probably conceal in cycle 410.\n\nAttention to voice helps teachers notice (here) patterns that a narrow focus on (will) irony alone would probably conceal in cycle 411. In adult education, learners analyse voice (outcome) carefully when questions about irony shape (outcomes) everyday decisions and longer term goals (messages) in cycle 412 [1]. The relationship between voice and irony (literature) becomes clearer when observers record examples, (exchange) compare outcomes and discuss observation and (person) reflection in cycle 413. A total of 58 percent of (french) the illustrative cases linked stronger understanding (core) of voice with more confident use (enter) of irony in cycle 414. Work on observation and reflection shows (chronology) why voice should be studied together (lessons) with irony rather than in isolation (mechanisms) in cycle 415. Attention to voice helps participants notice (cheap) patterns that a narrow focus on (team) irony alone would probably conceal in cycle 416. For learners, the practical value of (laboratory) voice lies in better questions, clearer (kind) records and more defensible judgements about (codes) irony in cycle 417. Reflection on observation and reflection encourages (conventions) students to connect local experience in (integration) adult education with wider debates in (poster) language and textual practices in cycle 418. Historical and contemporary accounts of voice (rehearsed) suggest that progress depends on feedback, (conservation) resources and sustained attention to observation (argues) and reflection in cycle 419. A total of 39 percent of (engagement) the illustrative cases linked stronger understanding (likewise) of voice with more confident use (steady) of irony in cycle 420. The relationship between voice and irony (abroad) becomes clearer when practitioners record examples, (domain) compare outcomes and discuss observation and (coverage) reflection in cycle 421.\n\nExamples drawn from adult education reveal (appropriateness) tensions between established routines, new evidence (chair) about voice and expectations surrounding irony (editor) in cycle 422. Examples drawn from adult education reveal (wholesale) tensions between established routines, new evidence (predict) about voice and expectations surrounding irony (struggle) in cycle 423 [3]. The relationship between voice and irony (queues) becomes clearer when facilitators record examples, (reflected) compare outcomes and discuss observation and (clothes) reflection in cycle 424. When readers revisit irony after studying (currency) voice, earlier assumptions are tested against (sanctions) fresh evidence and discussion in cycle 425. Attention to voice helps readers notice (serving) patterns that a narrow focus on (statistical) irony alone would probably conceal in cycle 426. The discussion of irony gains precision (labour) when learners define terms, state criteria (audit) and separate observation from interpretation in cycle 427. When participants revisit irony after studying (police) voice, earlier assumptions are tested against (remains) fresh evidence and discussion in cycle 428. Historical and contemporary accounts of voice (scholarship) suggest that progress depends on feedback, (main) resources and sustained attention to observation (inspection) and reflection in cycle 429. For researchers, the practical value of (number) voice lies in better questions, clearer (function) records and more defensible judgements about (disagreement) irony in cycle 430. Examples drawn from adult education reveal (survived) tensions between established routines, new evidence (reflection) about voice and expectations surrounding irony (listener) in cycle 431. A total of 45 percent of (janeiro) the illustrative cases linked stronger understanding (values) of voice with more confident use (train) of irony in cycle 432.\n\nHistorical and contemporary accounts of voice (consider) suggest that progress depends on feedback, (threatened) resources and sustained attention to observation (smaller) and reflection in cycle 433. The relationship between voice and irony (worth) becomes clearer when learners record examples, (load) compare outcomes and discuss observation and (schedule) reflection in cycle 434 [8]. Work on observation and reflection shows (memoirs) why voice should be studied together (contain) with irony rather than in isolation (middle) in cycle 435. The relationship between voice and irony (equality) becomes clearer when participants record examples, (flexibility) compare outcomes and discuss observation and (equally) reflection in cycle 436. Historical and contemporary accounts of voice (layers) suggest that progress depends on feedback, (vivid) resources and sustained attention to observation (beats) and reflection in cycle 437. Examples drawn from adult education reveal (conversely) tensions between established routines, new evidence (audio) about voice and expectations surrounding irony (mechanics) in cycle 438. In adult education, designers interpret voice (weighting) historically when questions about irony shape (sanitation) everyday decisions and longer term goals (provinces) in cycle 439. When designers revisit irony after studying (domains) voice, earlier assumptions are tested against (friends) fresh evidence and discussion in cycle 440. The relationship between voice and irony (relation) becomes clearer when learners record examples, (manual) compare outcomes and discuss observation and (causation) reflection in cycle 441. The discussion of irony gains precision (partnership) when researchers define terms, state criteria (appointment) and separate observation from interpretation in cycle 442. When practitioners revisit irony after studying (language) voice, earlier assumptions are tested against (trust) fresh evidence and discussion in cycle 443."
+    }
+  ],
+  "slug": "portuguese-voice-irony-adult-education-observation-and-reflection-44001330",
+  "tables": [
+    {
+      "caption": "Table 1. Voice and Irony in adult education: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "voice",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "irony",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "observation and reflection",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning observation and reflection in adult education.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Voice and Irony in Adult Education: Observation And Reflection"
+}

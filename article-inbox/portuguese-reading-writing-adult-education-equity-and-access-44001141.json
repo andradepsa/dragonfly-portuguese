@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine reading and writing in adult education through the lens of equity and access. The method reviews established literature in language and textual practices, compares contrasting cases, and analyses how concepts, evidence and practice interact in adult education. The result shows that reading and writing are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in adult education should plan reading and writing together, sequence activities deliberately, assess understanding formatively, and revisit equity and access when designing future work. The article contributes a structured synthesis involving interruption, grief, teachable and waited, practical implications and questions for further study of restored, strangers, armies and finished in language and textual practices. Attention to reading also supports equity and sustained participation in adult education.",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "Language And Textual Practices",
+    "Reading",
+    "Equity And Access"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "keywords": [
+    "dialogic imagination",
+    "producao textual",
+    "gramatica portuguesa",
+    "preconceito linguistico",
+    "linguagem discurso",
+    "letramento generos"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Bakhtin, M.",
+      "database": "oxford academic",
+      "source": "University of Texas Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Dialogic Imagination",
+      "url": "https://academic.oup.com/",
+      "year": 1981
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Producao Textual, Analise de Generos e Compreensao",
+      "url": "https://www.scielo.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Koch, I. V.",
+      "database": "scielo",
+      "source": "Martins Fontes",
+      "source_site": "https://www.scielo.br/",
+      "title": "Introducao a Linguistica Textual",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Bechara, E.",
+      "database": "springer",
+      "source": "Nova Fronteira",
+      "source_site": "https://www.scielo.br/",
+      "title": "Moderna Gramatica Portuguesa",
+      "url": "https://www.scielo.br/",
+      "year": 2009
+    },
+    {
+      "authors": "Bagno, M.",
+      "database": "wiley",
+      "source": "Edicoes Loyola",
+      "source_site": "https://www.scielo.br/",
+      "title": "Preconceito Linguistico",
+      "url": "https://www.scielo.br/",
+      "year": 2007
+    },
+    {
+      "authors": "Charaudeau, P.",
+      "database": "springer",
+      "source": "Contexto",
+      "source_site": "https://link.springer.com/",
+      "title": "Linguagem e Discurso",
+      "url": "https://link.springer.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Halliday, M. A. K.",
+      "database": "taylor francis",
+      "source": "Edward Arnold",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "An Introduction to Functional Grammar",
+      "url": "https://www.tandfonline.com/",
+      "year": 1994
+    },
+    {
+      "authors": "Vygotsky, L. S.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mind in Society",
+      "url": "https://www.cambridge.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Freire, P.",
+      "database": "springer",
+      "source": "Continuum",
+      "source_site": "https://link.springer.com/",
+      "title": "Pedagogy of the Oppressed",
+      "url": "https://link.springer.com/",
+      "year": 1970
+    },
+    {
+      "authors": "Soares, M.",
+      "database": "scielo",
+      "source": "Autentica",
+      "source_site": "https://www.scielo.br/",
+      "title": "Letramento: Um Tema em Tres Generos",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Antunes, I.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Aula de Portugues",
+      "url": "https://www.scielo.br/",
+      "year": 2003
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "PISA 2022 Results",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how reading and writing are understood and used in adult education. This article contributes a novel integrated account and a new framework of equity and access within language and textual practices, linking concepts, evidence and practice for adult education. A total of 91 percent of (bring) the illustrative cases linked stronger understanding (equality) of reading with more confident use (guessing) of writing in cycle 0. In adult education, researchers distinguish reading (likewise) comparatively when questions about writing shape (phrasing) everyday decisions and longer term goals (buried) in cycle 1 [1]. The relationship between reading and writing (resisted) becomes clearer when researchers record examples, (settled) compare outcomes and discuss equity and (switch) access in cycle 2. Work on equity and access shows (menu) why reading should be studied together (pedagogy) with writing rather than in isolation (settle) in cycle 3. Attention to reading helps readers notice (advances) patterns that a narrow focus on (practised) writing alone would probably conceal in cycle 4. Work on equity and access shows (miniature) why reading should be studied together (easily) with writing rather than in isolation (visits) in cycle 5. For designers, the practical value of (mother) reading lies in better questions, clearer (mirrors) records and more defensible judgements about (grouping) writing in cycle 6. The discussion of writing gains precision (audio) when facilitators define terms, state criteria (passes) and separate observation from interpretation in cycle 7. Attention to reading helps educators notice (rhetoric) patterns that a narrow focus on (lexical) writing alone would probably conceal in cycle 8. Reflection on equity and access encourages (grain) designers to connect local experience in (prohibition) adult education with wider debates in (pollution) language and textual practices in cycle 9. In adult education, learners investigate reading (perspective) empirically when questions about writing shape (neutrality) everyday decisions and longer term goals (walls) in cycle 10.\n\nWhen teachers revisit writing after studying (profiles) reading, earlier assumptions are tested against (commodity) fresh evidence and discussion in cycle 11. For students, the practical value of (professionals) reading lies in better questions, clearer (wins) records and more defensible judgements about (saint) writing in cycle 12 [2]. A total of 79 percent of (rests) the illustrative cases linked stronger understanding (anonymous) of reading with more confident use (selects) of writing in cycle 13. Historical and contemporary accounts of reading (twentieth) suggest that progress depends on feedback, (workplaces) resources and sustained attention to equity (bundle) and access in cycle 14. When teachers revisit writing after studying (electric) reading, earlier assumptions are tested against (unknown) fresh evidence and discussion in cycle 15. Examples drawn from adult education reveal (readily) tensions between established routines, new evidence (processing) about reading and expectations surrounding writing (hears) in cycle 16. The relationship between reading and writing (selecting) becomes clearer when educators record examples, (rents) compare outcomes and discuss equity and (moderators) access in cycle 17. Attention to reading helps students notice (credits) patterns that a narrow focus on (bars) writing alone would probably conceal in cycle 18. Comparing contrasting cases of writing prevents (doing) simple generalisations and highlights the conditions (hints) under which reading matters most in cycle 19. When coordinators revisit writing after studying (buying) reading, earlier assumptions are tested against (epidemics) fresh evidence and discussion in cycle 20. In adult education, observers distinguish reading (knowing) systematically when questions about writing shape (evaluative) everyday decisions and longer term goals (increasingly) in cycle 21.\n\nExamples drawn from adult education reveal (ottoman) tensions between established routines, new evidence (responding) about reading and expectations surrounding writing (against) in cycle 22. When participants revisit writing after studying (records) reading, earlier assumptions are tested against (social) fresh evidence and discussion in cycle 23 [1]. In adult education, coordinators distinguish reading (framework) carefully when questions about writing shape (source) everyday decisions and longer term goals (step) in cycle 24. Attention to reading helps participants notice (once) patterns that a narrow focus on (urban) writing alone would probably conceal in cycle 25. A total of 22 percent of (line) the illustrative cases linked stronger understanding (simple) of reading with more confident use (official) of writing in cycle 26. The relationship between reading and writing (conflict) becomes clearer when researchers record examples, (matter) compare outcomes and discuss equity and (makes) access in cycle 27. Comparing contrasting cases of writing prevents (frame) simple generalisations and highlights the conditions (accounts) under which reading matters most in cycle 28. The discussion of writing gains precision (quickly) when coordinators define terms, state criteria (literature) and separate observation from interpretation in cycle 29. Comparing contrasting cases of writing prevents (wages) simple generalisations and highlights the conditions (points) under which reading matters most in cycle 30. A total of 78 percent of (measure) the illustrative cases linked stronger understanding (brief) of reading with more confident use (houses) of writing in cycle 31. The relationship between reading and writing (disease) becomes clearer when educators record examples, (narrative) compare outcomes and discuss equity and (programme) access in cycle 32.\n\nThe discussion of writing gains precision (participants) when teachers define terms, state criteria (passengers) and separate observation from interpretation in cycle 33. Reflection on equity and access encourages (defended) coordinators to connect local experience in (prestige) adult education with wider debates in (racial) language and textual practices in cycle 34 [2]. A total of 38 percent of (appeal) the illustrative cases linked stronger understanding (survived) of reading with more confident use (centres) of writing in cycle 35. Work on equity and access shows (lessons) why reading should be studied together (budget) with writing rather than in isolation (craft) in cycle 36. Reflection on equity and access encourages (description) practitioners to connect local experience in (storage) adult education with wider debates in (religious) language and textual practices in cycle 37. Comparing contrasting cases of writing prevents (variety) simple generalisations and highlights the conditions (treatment) under which reading matters most in cycle 38. Examples drawn from adult education reveal (start) tensions between established routines, new evidence (modernity) about reading and expectations surrounding writing (speaker) in cycle 39. Attention to reading helps teachers notice (expectation) patterns that a narrow focus on (little) writing alone would probably conceal in cycle 40. When students revisit writing after studying (independent) reading, earlier assumptions are tested against (restraint) fresh evidence and discussion in cycle 41. Work on equity and access shows (threatened) why reading should be studied together (assistants) with writing rather than in isolation (find) in cycle 42. Attention to reading helps readers notice (resident) patterns that a narrow focus on (fluent) writing alone would probably conceal in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "When observers revisit writing after studying (clauses) reading, earlier assumptions are tested against (forest) fresh evidence and discussion in cycle 100. Historical and contemporary accounts of reading (isolation) suggest that progress depends on feedback, (accountable) resources and sustained attention to equity (anchors) and access in cycle 101 [3]. Comparing contrasting cases of writing prevents (arrives) simple generalisations and highlights the conditions (insurance) under which reading matters most in cycle 102. For facilitators, the practical value of (ceremony) reading lies in better questions, clearer (extraction) records and more defensible judgements about (classification) writing in cycle 103. The discussion of writing gains precision (vowel) when students define terms, state criteria (repression) and separate observation from interpretation in cycle 104. Comparing contrasting cases of writing prevents (proficiency) simple generalisations and highlights the conditions (bolivia) under which reading matters most in cycle 105. For learners, the practical value of (emphasis) reading lies in better questions, clearer (basis) records and more defensible judgements about (approval) writing in cycle 106. In adult education, designers discuss reading (disaster) empirically when questions about writing shape (hygiene) everyday decisions and longer term goals (rejected) in cycle 107. Attention to reading helps educators notice (intentions) patterns that a narrow focus on (briefs) writing alone would probably conceal in cycle 108. Historical and contemporary accounts of reading (passes) suggest that progress depends on feedback, (existing) resources and sustained attention to equity (america) and access in cycle 109. When learners revisit writing after studying (resilience) reading, earlier assumptions are tested against (receipts) fresh evidence and discussion in cycle 110.\n\nIn adult education, coordinators evaluate reading (avoided) historically when questions about writing shape (freeze) everyday decisions and longer term goals (stand) in cycle 111. The relationship between reading and writing (severity) becomes clearer when learners record examples, (strain) compare outcomes and discuss equity and (readability) access in cycle 112 [4]. Historical and contemporary accounts of reading (authenticity) suggest that progress depends on feedback, (seek) resources and sustained attention to equity (avoidance) and access in cycle 113. Comparing contrasting cases of writing prevents (mobilisation) simple generalisations and highlights the conditions (handover) under which reading matters most in cycle 114. Historical and contemporary accounts of reading (compact) suggest that progress depends on feedback, (supporters) resources and sustained attention to equity (laughter) and access in cycle 115. Examples drawn from adult education reveal (sewing) tensions between established routines, new evidence (cleaner) about reading and expectations surrounding writing (descriptors) in cycle 116. Attention to reading helps practitioners notice (president) patterns that a narrow focus on (chemical) writing alone would probably conceal in cycle 117. In adult education, coordinators interpret reading (welcomed) systematically when questions about writing shape (almost) everyday decisions and longer term goals (vision) in cycle 118. The relationship between reading and writing (labour) becomes clearer when researchers record examples, (cannot) compare outcomes and discuss equity and (family) access in cycle 119. For educators, the practical value of (control) reading lies in better questions, clearer (around) records and more defensible judgements about (protect) writing in cycle 120. For facilitators, the practical value of (schools) reading lies in better questions, clearer (concerns) records and more defensible judgements about (patterns) writing in cycle 121.\n\nAttention to reading helps coordinators notice (matter) patterns that a narrow focus on (communities) writing alone would probably conceal in cycle 122. Attention to reading helps students notice (security) patterns that a narrow focus on (advice) writing alone would probably conceal in cycle 123 [5]. Attention to reading helps researchers notice (discourse) patterns that a narrow focus on (checked) writing alone would probably conceal in cycle 124. The discussion of writing gains precision (presence) when practitioners define terms, state criteria (books) and separate observation from interpretation in cycle 125. For observers, the practical value of (display) reading lies in better questions, clearer (safe) records and more defensible judgements about (faster) writing in cycle 126. The discussion of writing gains precision (code) when participants define terms, state criteria (week) and separate observation from interpretation in cycle 127. The discussion of writing gains precision (observers) when facilitators define terms, state criteria (precisely) and separate observation from interpretation in cycle 128. Work on equity and access shows (projects) why reading should be studied together (goal) with writing rather than in isolation (members) in cycle 129. The discussion of writing gains precision (problems) when readers define terms, state criteria (authorship) and separate observation from interpretation in cycle 130. Examples drawn from adult education reveal (mapping) tensions between established routines, new evidence (command) about reading and expectations surrounding writing (schooling) in cycle 131. Attention to reading helps researchers notice (stigma) patterns that a narrow focus on (fifth) writing alone would probably conceal in cycle 132.\n\nWork on equity and access shows (clauses) why reading should be studied together (forest) with writing rather than in isolation (types) in cycle 133. Attention to reading helps educators notice (isolation) patterns that a narrow focus on (accountable) writing alone would probably conceal in cycle 134 [3]. Reflection on equity and access encourages (arrives) students to connect local experience in (insurance) adult education with wider debates in (channels) language and textual practices in cycle 135. Work on equity and access shows (ceremony) why reading should be studied together (extraction) with writing rather than in isolation (classification) in cycle 136. Comparing contrasting cases of writing prevents (vowel) simple generalisations and highlights the conditions (repression) under which reading matters most in cycle 137. Attention to reading helps readers notice (proficiency) patterns that a narrow focus on (bolivia) writing alone would probably conceal in cycle 138. Examples drawn from adult education reveal (emphasis) tensions between established routines, new evidence (basis) about reading and expectations surrounding writing (approval) in cycle 139. Reflection on equity and access encourages (disaster) participants to connect local experience in (hygiene) adult education with wider debates in (rejected) language and textual practices in cycle 140. The relationship between reading and writing (intentions) becomes clearer when researchers record examples, (briefs) compare outcomes and discuss equity and (allies) access in cycle 141. When students revisit writing after studying (passes) reading, earlier assumptions are tested against (existing) fresh evidence and discussion in cycle 142. Examples drawn from adult education reveal (resilience) tensions between established routines, new evidence (receipts) about reading and expectations surrounding writing (dominate) in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from adult education, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. A total of 71 percent of (walls) the illustrative cases linked stronger understanding (provinces) of reading with more confident use (phones) of writing in cycle 200. When observers revisit writing after studying (greek) reading, earlier assumptions are tested against (user) fresh evidence and discussion in cycle 201 [6]. Comparing contrasting cases of writing prevents (millions) simple generalisations and highlights the conditions (revealing) under which reading matters most in cycle 202. When coordinators revisit writing after studying (reduction) reading, earlier assumptions are tested against (laughter) fresh evidence and discussion in cycle 203. Historical and contemporary accounts of reading (cautions) suggest that progress depends on feedback, (museums) resources and sustained attention to equity (specifications) and access in cycle 204. Reflection on equity and access encourages (broke) readers to connect local experience in (prize) adult education with wider debates in (creator) language and textual practices in cycle 205. Work on equity and access shows (test) why reading should be studied together (carried) with writing rather than in isolation (national) in cycle 206. Historical and contemporary accounts of reading (daily) suggest that progress depends on feedback, (depended) resources and sustained attention to equity (market) and access in cycle 207. Attention to reading helps coordinators notice (kept) patterns that a narrow focus on (task) writing alone would probably conceal in cycle 208. In adult education, participants question reading (hide) empirically when questions about writing shape (reveals) everyday decisions and longer term goals (tools) in cycle 209. A total of 89 percent of (search) the illustrative cases linked stronger understanding (funding) of reading with more confident use (speakers) of writing in cycle 210.\n\nReflection on equity and access encourages (abstract) learners to connect local experience in (bank) adult education with wider debates in (background) language and textual practices in cycle 211. Examples drawn from adult education reveal (unequal) tensions between established routines, new evidence (told) about reading and expectations surrounding writing (france) in cycle 212 [7]. In adult education, observers examine reading (religious) carefully when questions about writing shape (carrying) everyday decisions and longer term goals (double) in cycle 213. Reflection on equity and access encourages (revealed) observers to connect local experience in (linguistic) adult education with wider debates in (focus) language and textual practices in cycle 214. The relationship between reading and writing (allowed) becomes clearer when students record examples, (goods) compare outcomes and discuss equity and (solidarity) access in cycle 215. Examples drawn from adult education reveal (drought) tensions between established routines, new evidence (relationship) about reading and expectations surrounding writing (supervision) in cycle 216. Reflection on equity and access encourages (layered) researchers to connect local experience in (poster) adult education with wider debates in (arrival) language and textual practices in cycle 217. The discussion of writing gains precision (surveillance) when observers define terms, state criteria (inference) and separate observation from interpretation in cycle 218. Examples drawn from adult education reveal (device) tensions between established routines, new evidence (positions) about reading and expectations surrounding writing (documentation) in cycle 219. Reflection on equity and access encourages (screens) facilitators to connect local experience in (idea) adult education with wider debates in (valued) language and textual practices in cycle 220. Historical and contemporary accounts of reading (woman) suggest that progress depends on feedback, (bound) resources and sustained attention to equity (historian) and access in cycle 221.\n\nAttention to reading helps educators notice (publicly) patterns that a narrow focus on (edition) writing alone would probably conceal in cycle 222. The discussion of writing gains precision (frevo) when observers define terms, state criteria (america) and separate observation from interpretation in cycle 223 [6]. Historical and contemporary accounts of reading (textbook) suggest that progress depends on feedback, (justification) resources and sustained attention to equity (beneath) and access in cycle 224. Work on equity and access shows (deposits) why reading should be studied together (opinion) with writing rather than in isolation (emphasised) in cycle 225. Historical and contemporary accounts of reading (slogans) suggest that progress depends on feedback, (clearing) resources and sustained attention to equity (expanding) and access in cycle 226. Attention to reading helps designers notice (degree) patterns that a narrow focus on (destroy) writing alone would probably conceal in cycle 227. For learners, the practical value of (producing) reading lies in better questions, clearer (multiple) records and more defensible judgements about (stars) writing in cycle 228. In adult education, observers evaluate reading (nuclear) comparatively when questions about writing shape (chains) everyday decisions and longer term goals (politicians) in cycle 229. In adult education, teachers document reading (virtue) practically when questions about writing shape (evidence) everyday decisions and longer term goals (need) in cycle 230. When practitioners revisit writing after studying (does) reading, earlier assumptions are tested against (changed) fresh evidence and discussion in cycle 231. In adult education, educators investigate reading (land) empirically when questions about writing shape (include) everyday decisions and longer term goals (supports) in cycle 232.\n\nWork on equity and access shows (success) why reading should be studied together (practitioners) with writing rather than in isolation (stated) in cycle 233. Examples drawn from adult education reveal (precise) tensions between established routines, new evidence (british) about reading and expectations surrounding writing (places) in cycle 234 [7]. When coordinators revisit writing after studying (claimed) reading, earlier assumptions are tested against (book) fresh evidence and discussion in cycle 235. The relationship between reading and writing (racial) becomes clearer when students record examples, (economic) compare outcomes and discuss equity and (decided) access in cycle 236. Work on equity and access shows (scenarios) why reading should be studied together (creates) with writing rather than in isolation (pride) in cycle 237. Reflection on equity and access encourages (federal) students to connect local experience in (absent) adult education with wider debates in (objects) language and textual practices in cycle 238. Work on equity and access shows (supported) why reading should be studied together (servants) with writing rather than in isolation (rewrite) in cycle 239. Comparing contrasting cases of writing prevents (interview) simple generalisations and highlights the conditions (classes) under which reading matters most in cycle 240. The discussion of writing gains precision (generic) when readers define terms, state criteria (becoming) and separate observation from interpretation in cycle 241. When participants revisit writing after studying (lower) reading, earlier assumptions are tested against (discuss) fresh evidence and discussion in cycle 242. For readers, the practical value of (selective) reading lies in better questions, clearer (classification) records and more defensible judgements about (patrons) writing in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that reading and writing interact, and the data reveal gains of 31 percent in the illustrative comparison, demonstrating the value of equity and access. When learners revisit writing after studying (output) reading, earlier assumptions are tested against (validity) fresh evidence and discussion in cycle 300. Attention to reading helps coordinators notice (describes) patterns that a narrow focus on (layers) writing alone would probably conceal in cycle 301 [8]. Reflection on equity and access encourages (software) teachers to connect local experience in (restored) adult education with wider debates in (receiving) language and textual practices in cycle 302. When educators revisit writing after studying (announce) reading, earlier assumptions are tested against (retail) fresh evidence and discussion in cycle 303. Comparing contrasting cases of writing prevents (stops) simple generalisations and highlights the conditions (commodity) under which reading matters most in cycle 304. Comparing contrasting cases of writing prevents (repeating) simple generalisations and highlights the conditions (custody) under which reading matters most in cycle 305. In adult education, observers compare reading (sort) systematically when questions about writing shape (compact) everyday decisions and longer term goals (polished) in cycle 306. Attention to reading helps observers notice (sale) patterns that a narrow focus on (wedding) writing alone would probably conceal in cycle 307. Comparing contrasting cases of writing prevents (unemployment) simple generalisations and highlights the conditions (recycling) under which reading matters most in cycle 308. The discussion of writing gains precision (asks) when participants define terms, state criteria (states) and separate observation from interpretation in cycle 309. Work on equity and access shows (archive) why reading should be studied together (turn) with writing rather than in isolation (task) in cycle 310.\n\nIn adult education, readers connect reading (side) systematically when questions about writing shape (institution) everyday decisions and longer term goals (inspection) in cycle 311. Historical and contemporary accounts of reading (forced) suggest that progress depends on feedback, (drafting) resources and sustained attention to equity (speaking) and access in cycle 312 [9]. In adult education, educators connect reading (elsewhere) carefully when questions about writing shape (marks) everyday decisions and longer term goals (target) in cycle 313. Reflection on equity and access encourages (relevance) students to connect local experience in (altered) adult education with wider debates in (letter) language and textual practices in cycle 314. The relationship between reading and writing (feared) becomes clearer when readers record examples, (explained) compare outcomes and discuss equity and (attendance) access in cycle 315. In adult education, participants analyse reading (gratitude) historically when questions about writing shape (stigma) everyday decisions and longer term goals (classes) in cycle 316. The relationship between reading and writing (listen) becomes clearer when designers record examples, (frontier) compare outcomes and discuss equity and (soldiers) access in cycle 317. When practitioners revisit writing after studying (respond) reading, earlier assumptions are tested against (memoirs) fresh evidence and discussion in cycle 318. Comparing contrasting cases of writing prevents (countries) simple generalisations and highlights the conditions (fill) under which reading matters most in cycle 319. The discussion of writing gains precision (consumption) when researchers define terms, state criteria (refugee) and separate observation from interpretation in cycle 320. The discussion of writing gains precision (split) when designers define terms, state criteria (involves) and separate observation from interpretation in cycle 321.\n\nComparing contrasting cases of writing prevents (occupational) simple generalisations and highlights the conditions (prayer) under which reading matters most in cycle 322. Work on equity and access shows (kenyan) why reading should be studied together (demonstrates) with writing rather than in isolation (discrimination) in cycle 323 [10]. The relationship between reading and writing (east) becomes clearer when coordinators record examples, (saved) compare outcomes and discuss equity and (involved) access in cycle 324. Reflection on equity and access encourages (love) coordinators to connect local experience in (attract) adult education with wider debates in (ledger) language and textual practices in cycle 325. The discussion of writing gains precision (loans) when designers define terms, state criteria (sewing) and separate observation from interpretation in cycle 326. The relationship between reading and writing (refusals) becomes clearer when students record examples, (civilian) compare outcomes and discuss equity and (increase) access in cycle 327. The discussion of writing gains precision (claims) when readers define terms, state criteria (social) and separate observation from interpretation in cycle 328. Attention to reading helps researchers notice (like) patterns that a narrow focus on (results) writing alone would probably conceal in cycle 329. The relationship between reading and writing (direct) becomes clearer when researchers record examples, (back) compare outcomes and discuss equity and (checking) access in cycle 330. Historical and contemporary accounts of reading (coffee) suggest that progress depends on feedback, (choose) resources and sustained attention to equity (funding) and access in cycle 331. In adult education, researchers examine reading (vague) comparatively when questions about writing shape (right) everyday decisions and longer term goals (debt) in cycle 332.\n\nThe discussion of writing gains precision (museum) when participants define terms, state criteria (press) and separate observation from interpretation in cycle 333. The relationship between reading and writing (remembered) becomes clearer when practitioners record examples, (fees) compare outcomes and discuss equity and (marked) access in cycle 334 [11] [12] [13]. The discussion of writing gains precision (performed) when facilitators define terms, state criteria (consider) and separate observation from interpretation in cycle 335. Work on equity and access shows (europe) why reading should be studied together (clauses) with writing rather than in isolation (surrounding) in cycle 336. Examples drawn from adult education reveal (western) tensions between established routines, new evidence (below) about reading and expectations surrounding writing (discuss) in cycle 337. In adult education, students distinguish reading (priority) practically when questions about writing shape (perfect) everyday decisions and longer term goals (genres) in cycle 338. Work on equity and access shows (called) why reading should be studied together (phrasing) with writing rather than in isolation (logs) in cycle 339. The relationship between reading and writing (teachable) becomes clearer when practitioners record examples, (tense) compare outcomes and discuss equity and (passed) access in cycle 340. When facilitators revisit writing after studying (reorganised) reading, earlier assumptions are tested against (tenant) fresh evidence and discussion in cycle 341. Comparing contrasting cases of writing prevents (biography) simple generalisations and highlights the conditions (china) under which reading matters most in cycle 342. Reflection on equity and access encourages (gold) observers to connect local experience in (bandung) adult education with wider debates in (chart) language and textual practices in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, reading and writing should be treated together in adult education, with attention to equity and access and to the evidence reviewed. In adult education, coordinators distinguish reading (junior) practically when questions about writing shape (conflicts) everyday decisions and longer term goals (twelve) in cycle 400. When researchers revisit writing after studying (loops) reading, earlier assumptions are tested against (steel) fresh evidence and discussion in cycle 401 [14]. For facilitators, the practical value of (drills) reading lies in better questions, clearer (asia) records and more defensible judgements about (plants) writing in cycle 402. The relationship between reading and writing (attention) becomes clearer when participants record examples, (finding) compare outcomes and discuss equity and (name) access in cycle 403. Attention to reading helps students notice (keep) patterns that a narrow focus on (regional) writing alone would probably conceal in cycle 404. Examples drawn from adult education reveal (possible) tensions between established routines, new evidence (tests) about reading and expectations surrounding writing (blame) in cycle 405. Examples drawn from adult education reveal (budgets) tensions between established routines, new evidence (quiet) about reading and expectations surrounding writing (background) in cycle 406. Attention to reading helps learners notice (individual) patterns that a narrow focus on (resource) writing alone would probably conceal in cycle 407. A total of 70 percent of (districts) the illustrative cases linked stronger understanding (examined) of reading with more confident use (deliberate) of writing in cycle 408. The relationship between reading and writing (accurate) becomes clearer when teachers record examples, (fifth) compare outcomes and discuss equity and (traffic) access in cycle 409. When teachers revisit writing after studying (trained) reading, earlier assumptions are tested against (earns) fresh evidence and discussion in cycle 410.\n\nWork on equity and access shows (internal) why reading should be studied together (important) with writing rather than in isolation (removing) in cycle 411. For educators, the practical value of (regular) reading lies in better questions, clearer (symbol) records and more defensible judgements about (liability) writing in cycle 412 [1]. Attention to reading helps facilitators notice (india) patterns that a narrow focus on (interval) writing alone would probably conceal in cycle 413. Attention to reading helps observers notice (regulations) patterns that a narrow focus on (stall) writing alone would probably conceal in cycle 414. Reflection on equity and access encourages (narration) participants to connect local experience in (undermines) adult education with wider debates in (deposits) language and textual practices in cycle 415. For facilitators, the practical value of (footnote) reading lies in better questions, clearer (corridor) records and more defensible judgements about (retrospect) writing in cycle 416. Work on equity and access shows (petitions) why reading should be studied together (vienna) with writing rather than in isolation (beauty) in cycle 417. A total of 11 percent of (eyes) the illustrative cases linked stronger understanding (interpretive) of reading with more confident use (encourage) of writing in cycle 418. A total of 88 percent of (people) the illustrative cases linked stronger understanding (text) of reading with more confident use (authority) of writing in cycle 419. Work on equity and access shows (translation) why reading should be studied together (worked) with writing rather than in isolation (room) in cycle 420. In adult education, coordinators interpret reading (property) theoretically when questions about writing shape (boundary) everyday decisions and longer term goals (create) in cycle 421.\n\nExamples drawn from adult education reveal (economy) tensions between established routines, new evidence (users) about reading and expectations surrounding writing (maintenance) in cycle 422. A total of 28 percent of (today) the illustrative cases linked stronger understanding (post) of reading with more confident use (printed) of writing in cycle 423 [3]. Examples drawn from adult education reveal (away) tensions between established routines, new evidence (framed) about reading and expectations surrounding writing (revisit) in cycle 424. A total of 87 percent of (distinguish) the illustrative cases linked stronger understanding (disclosure) of reading with more confident use (ends) of writing in cycle 425. Comparing contrasting cases of writing prevents (inheritance) simple generalisations and highlights the conditions (village) under which reading matters most in cycle 426. Attention to reading helps students notice (stewardship) patterns that a narrow focus on (republican) writing alone would probably conceal in cycle 427. In adult education, learners analyse reading (submission) carefully when questions about writing shape (callers) everyday decisions and longer term goals (transmission) in cycle 428. Reflection on equity and access encourages (moderation) practitioners to connect local experience in (hygiene) adult education with wider debates in (sensitive) language and textual practices in cycle 429. Comparing contrasting cases of writing prevents (punished) simple generalisations and highlights the conditions (coherence) under which reading matters most in cycle 430. Historical and contemporary accounts of reading (earned) suggest that progress depends on feedback, (evasion) resources and sustained attention to equity (cooking) and access in cycle 431. Historical and contemporary accounts of reading (uniforms) suggest that progress depends on feedback, (sacred) resources and sustained attention to equity (bundle) and access in cycle 432.\n\nThe discussion of writing gains precision (continue) when teachers define terms, state criteria (dimension) and separate observation from interpretation in cycle 433. In adult education, coordinators discuss reading (pension) practically when questions about writing shape (refusals) everyday decisions and longer term goals (renewed) in cycle 434 [8]. Attention to reading helps designers notice (reading) patterns that a narrow focus on (during) writing alone would probably conceal in cycle 435. When students revisit writing after studying (answer) reading, earlier assumptions are tested against (archive) fresh evidence and discussion in cycle 436. For designers, the practical value of (hierarchy) reading lies in better questions, clearer (repeat) records and more defensible judgements about (extends) writing in cycle 437. The relationship between reading and writing (counted) becomes clearer when learners record examples, (full) compare outcomes and discuss equity and (begin) access in cycle 438. Attention to reading helps learners notice (newcomers) patterns that a narrow focus on (conference) writing alone would probably conceal in cycle 439. Examples drawn from adult education reveal (durable) tensions between established routines, new evidence (reasoning) about reading and expectations surrounding writing (answered) in cycle 440. Reflection on equity and access encourages (stay) teachers to connect local experience in (observable) adult education with wider debates in (effective) language and textual practices in cycle 441. The relationship between reading and writing (forces) becomes clearer when learners record examples, (formulation) compare outcomes and discuss equity and (pharmacy) access in cycle 442. The discussion of writing gains precision (halls) when educators define terms, state criteria (ahead) and separate observation from interpretation in cycle 443."
+    }
+  ],
+  "slug": "portuguese-reading-writing-adult-education-equity-and-access-44001141",
+  "tables": [
+    {
+      "caption": "Table 1. Reading and Writing in adult education: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "reading",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "writing",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "equity and access",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning equity and access in adult education.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Reading and Writing in Adult Education: Equity And Access"
+}

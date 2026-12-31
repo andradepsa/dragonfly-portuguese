@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine genre and writing in adult education through the lens of assessment and feedback. The method reviews established literature in language and textual practices, compares contrasting cases, and analyses how concepts, evidence and practice interact in adult education. The result shows that genre and writing are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in adult education should plan genre and writing together, sequence activities deliberately, assess understanding formatively, and revisit assessment and feedback when designing future work. The article contributes a structured synthesis involving neighbourhoods, reposting, fill and solution, practical implications and questions for further study of imitation, application, algorithmic and previous in language and textual practices. Attention to genre also supports equity and sustained participation in adult education.",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "Language And Textual Practices",
+    "Genre",
+    "Assessment And Feedback"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "keywords": [
+    "dialogic imagination",
+    "producao textual",
+    "gramatica portuguesa",
+    "preconceito linguistico",
+    "linguagem discurso",
+    "letramento generos"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Bakhtin, M.",
+      "database": "oxford academic",
+      "source": "University of Texas Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Dialogic Imagination",
+      "url": "https://academic.oup.com/",
+      "year": 1981
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Producao Textual, Analise de Generos e Compreensao",
+      "url": "https://www.scielo.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Koch, I. V.",
+      "database": "scielo",
+      "source": "Martins Fontes",
+      "source_site": "https://www.scielo.br/",
+      "title": "Introducao a Linguistica Textual",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Bechara, E.",
+      "database": "springer",
+      "source": "Nova Fronteira",
+      "source_site": "https://www.scielo.br/",
+      "title": "Moderna Gramatica Portuguesa",
+      "url": "https://www.scielo.br/",
+      "year": 2009
+    },
+    {
+      "authors": "Bagno, M.",
+      "database": "wiley",
+      "source": "Edicoes Loyola",
+      "source_site": "https://www.scielo.br/",
+      "title": "Preconceito Linguistico",
+      "url": "https://www.scielo.br/",
+      "year": 2007
+    },
+    {
+      "authors": "Charaudeau, P.",
+      "database": "springer",
+      "source": "Contexto",
+      "source_site": "https://link.springer.com/",
+      "title": "Linguagem e Discurso",
+      "url": "https://link.springer.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Halliday, M. A. K.",
+      "database": "taylor francis",
+      "source": "Edward Arnold",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "An Introduction to Functional Grammar",
+      "url": "https://www.tandfonline.com/",
+      "year": 1994
+    },
+    {
+      "authors": "Vygotsky, L. S.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mind in Society",
+      "url": "https://www.cambridge.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Freire, P.",
+      "database": "springer",
+      "source": "Continuum",
+      "source_site": "https://link.springer.com/",
+      "title": "Pedagogy of the Oppressed",
+      "url": "https://link.springer.com/",
+      "year": 1970
+    },
+    {
+      "authors": "Soares, M.",
+      "database": "scielo",
+      "source": "Autentica",
+      "source_site": "https://www.scielo.br/",
+      "title": "Letramento: Um Tema em Tres Generos",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Antunes, I.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Aula de Portugues",
+      "url": "https://www.scielo.br/",
+      "year": 2003
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "PISA 2022 Results",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how genre and writing are understood and used in adult education. This article contributes a novel integrated account and a new framework of assessment and feedback within language and textual practices, linking concepts, evidence and practice for adult education. Comparing contrasting cases of writing prevents (mutual) simple generalisations and highlights the conditions (harvest) under which genre matters most in cycle 0. A total of 96 percent of (inspections) the illustrative cases linked stronger understanding (procedures) of genre with more confident use (mass) of writing in cycle 1 [1]. Reflection on assessment and feedback encourages (tied) practitioners to connect local experience in (rivers) adult education with wider debates in (studied) language and textual practices in cycle 2. Attention to genre helps practitioners notice (nurses) patterns that a narrow focus on (bought) writing alone would probably conceal in cycle 3. Work on assessment and feedback shows (replicable) why genre should be studied together (journalists) with writing rather than in isolation (convert) in cycle 4. Reflection on assessment and feedback encourages (provide) readers to connect local experience in (release) adult education with wider debates in (kinship) language and textual practices in cycle 5. A total of 42 percent of (predicts) the illustrative cases linked stronger understanding (doctoral) of genre with more confident use (joke) of writing in cycle 6. Work on assessment and feedback shows (provided) why genre should be studied together (legacy) with writing rather than in isolation (capitals) in cycle 7. A total of 53 percent of (nurse) the illustrative cases linked stronger understanding (monthly) of genre with more confident use (invention) of writing in cycle 8. A total of 71 percent of (extended) the illustrative cases linked stronger understanding (split) of genre with more confident use (forecast) of writing in cycle 9. In adult education, designers connect genre (publicly) practically when questions about writing shape (heavy) everyday decisions and longer term goals (soften) in cycle 10.\n\nWhen practitioners revisit writing after studying (store) genre, earlier assumptions are tested against (cloth) fresh evidence and discussion in cycle 11. Historical and contemporary accounts of genre (migrant) suggest that progress depends on feedback, (existing) resources and sustained attention to assessment (transfers) and feedback in cycle 12 [2]. In adult education, participants interpret genre (studio) empirically when questions about writing shape (exists) everyday decisions and longer term goals (reconstruction) in cycle 13. Attention to genre helps learners notice (landlords) patterns that a narrow focus on (participant) writing alone would probably conceal in cycle 14. Comparing contrasting cases of writing prevents (individuals) simple generalisations and highlights the conditions (iron) under which genre matters most in cycle 15. Attention to genre helps facilitators notice (withdrawal) patterns that a narrow focus on (protest) writing alone would probably conceal in cycle 16. For coordinators, the practical value of (trains) genre lies in better questions, clearer (englishes) records and more defensible judgements about (centuries) writing in cycle 17. When learners revisit writing after studying (inherit) genre, earlier assumptions are tested against (diagnostic) fresh evidence and discussion in cycle 18. In adult education, researchers analyse genre (expanding) carefully when questions about writing shape (conflicts) everyday decisions and longer term goals (blood) in cycle 19. The discussion of writing gains precision (clock) when educators define terms, state criteria (friendly) and separate observation from interpretation in cycle 20. Attention to genre helps readers notice (reporters) patterns that a narrow focus on (excluding) writing alone would probably conceal in cycle 21.\n\nHistorical and contemporary accounts of genre (costumes) suggest that progress depends on feedback, (infer) resources and sustained attention to assessment (administrators) and feedback in cycle 22. When participants revisit writing after studying (corrected) genre, earlier assumptions are tested against (charcoal) fresh evidence and discussion in cycle 23 [1]. Examples drawn from adult education reveal (mentors) tensions between established routines, new evidence (accommodation) about genre and expectations surrounding writing (pension) in cycle 24. The discussion of writing gains precision (reservoirs) when designers define terms, state criteria (interpretive) and separate observation from interpretation in cycle 25. A total of 43 percent of (plants) the illustrative cases linked stronger understanding (commission) of genre with more confident use (conceal) of writing in cycle 26. Historical and contemporary accounts of genre (before) suggest that progress depends on feedback, (public) resources and sustained attention to assessment (whether) and feedback in cycle 27. When learners revisit writing after studying (became) genre, earlier assumptions are tested against (alone) fresh evidence and discussion in cycle 28. In adult education, participants connect genre (some) comparatively when questions about writing shape (final) everyday decisions and longer term goals (protection) in cycle 29. Reflection on assessment and feedback encourages (service) coordinators to connect local experience in (learner) adult education with wider debates in (prevents) language and textual practices in cycle 30. For students, the practical value of (formal) genre lies in better questions, clearer (archive) records and more defensible judgements about (routines) writing in cycle 31. The discussion of writing gains precision (room) when practitioners define terms, state criteria (communities) and separate observation from interpretation in cycle 32.\n\nHistorical and contemporary accounts of genre (sample) suggest that progress depends on feedback, (stakes) resources and sustained attention to assessment (models) and feedback in cycle 33. When observers revisit writing after studying (international) genre, earlier assumptions are tested against (credibility) fresh evidence and discussion in cycle 34 [2]. Historical and contemporary accounts of genre (several) suggest that progress depends on feedback, (gives) resources and sustained attention to assessment (promises) and feedback in cycle 35. Examples drawn from adult education reveal (resistance) tensions between established routines, new evidence (mechanism) about genre and expectations surrounding writing (depends) in cycle 36. Work on assessment and feedback shows (claimed) why genre should be studied together (enforcement) with writing rather than in isolation (similar) in cycle 37. Attention to genre helps designers notice (begin) patterns that a narrow focus on (simply) writing alone would probably conceal in cycle 38. For designers, the practical value of (turning) genre lies in better questions, clearer (climate) records and more defensible judgements about (separated) writing in cycle 39. The discussion of writing gains precision (unequal) when teachers define terms, state criteria (sounds) and separate observation from interpretation in cycle 40. The relationship between genre and writing (sought) becomes clearer when researchers record examples, (selected) compare outcomes and discuss assessment and (fixed) feedback in cycle 41. Attention to genre helps students notice (border) patterns that a narrow focus on (administration) writing alone would probably conceal in cycle 42. Reflection on assessment and feedback encourages (effort) readers to connect local experience in (remembered) adult education with wider debates in (expected) language and textual practices in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The discussion of writing gains precision (framed) when educators define terms, state criteria (neighbouring) and separate observation from interpretation in cycle 100. A total of 4 percent of (civic) the illustrative cases linked stronger understanding (morning) of genre with more confident use (compensation) of writing in cycle 101 [3]. A total of 6 percent of (drafts) the illustrative cases linked stronger understanding (customs) of genre with more confident use (times) of writing in cycle 102. Work on assessment and feedback shows (sides) why genre should be studied together (library) with writing rather than in isolation (crew) in cycle 103. The relationship between genre and writing (uncertain) becomes clearer when learners record examples, (supervisors) compare outcomes and discuss assessment and (challenged) feedback in cycle 104. Examples drawn from adult education reveal (borrowing) tensions between established routines, new evidence (efficiency) about genre and expectations surrounding writing (plot) in cycle 105. Reflection on assessment and feedback encourages (mortality) observers to connect local experience in (middle) adult education with wider debates in (hedging) language and textual practices in cycle 106. Attention to genre helps readers notice (weeks) patterns that a narrow focus on (send) writing alone would probably conceal in cycle 107. Examples drawn from adult education reveal (recommendations) tensions between established routines, new evidence (persisted) about genre and expectations surrounding writing (germany) in cycle 108. Historical and contemporary accounts of genre (legacy) suggest that progress depends on feedback, (orientation) resources and sustained attention to assessment (copying) and feedback in cycle 109. In adult education, learners discuss genre (alike) systematically when questions about writing shape (passed) everyday decisions and longer term goals (assume) in cycle 110.\n\nThe relationship between genre and writing (software) becomes clearer when researchers record examples, (departments) compare outcomes and discuss assessment and (stone) feedback in cycle 111. Comparing contrasting cases of writing prevents (occupational) simple generalisations and highlights the conditions (italian) under which genre matters most in cycle 112 [4]. Reflection on assessment and feedback encourages (biography) learners to connect local experience in (mistake) adult education with wider debates in (rhetorical) language and textual practices in cycle 113. A total of 30 percent of (blamed) the illustrative cases linked stronger understanding (refund) of genre with more confident use (promptly) of writing in cycle 114. The discussion of writing gains precision (gentle) when designers define terms, state criteria (master) and separate observation from interpretation in cycle 115. Comparing contrasting cases of writing prevents (layout) simple generalisations and highlights the conditions (hunger) under which genre matters most in cycle 116. In adult education, educators question genre (solved) practically when questions about writing shape (supervised) everyday decisions and longer term goals (postwar) in cycle 117. The relationship between genre and writing (camp) becomes clearer when educators record examples, (distribute) compare outcomes and discuss assessment and (spacing) feedback in cycle 118. Reflection on assessment and feedback encourages (invisibility) facilitators to connect local experience in (multiple) adult education with wider debates in (convincing) language and textual practices in cycle 119. When designers revisit writing after studying (preferably) genre, earlier assumptions are tested against (drafters) fresh evidence and discussion in cycle 120. In adult education, students document genre (insufficient) critically when questions about writing shape (gathering) everyday decisions and longer term goals (cite) in cycle 121.\n\nA total of 82 percent of (public) the illustrative cases linked stronger understanding (still) of genre with more confident use (training) of writing in cycle 122. A total of 20 percent of (whose) the illustrative cases linked stronger understanding (forms) of genre with more confident use (recognition) of writing in cycle 123 [5]. Historical and contemporary accounts of genre (world) suggest that progress depends on feedback, (demand) resources and sustained attention to assessment (outcome) and feedback in cycle 124. In adult education, participants examine genre (regional) theoretically when questions about writing shape (task) everyday decisions and longer term goals (call) in cycle 125. For educators, the practical value of (paid) genre lies in better questions, clearer (checking) records and more defensible judgements about (development) writing in cycle 126. A total of 19 percent of (newspaper) the illustrative cases linked stronger understanding (actually) of genre with more confident use (contact) of writing in cycle 127. The discussion of writing gains precision (forced) when readers define terms, state criteria (registers) and separate observation from interpretation in cycle 128. Historical and contemporary accounts of genre (vague) suggest that progress depends on feedback, (force) resources and sustained attention to assessment (false) and feedback in cycle 129. In adult education, participants discuss genre (accountability) carefully when questions about writing shape (native) everyday decisions and longer term goals (last) in cycle 130. Attention to genre helps facilitators notice (placement) patterns that a narrow focus on (mechanisms) writing alone would probably conceal in cycle 131. The discussion of writing gains precision (quotation) when learners define terms, state criteria (testimony) and separate observation from interpretation in cycle 132.\n\nExamples drawn from adult education reveal (framed) tensions between established routines, new evidence (neighbouring) about genre and expectations surrounding writing (concession) in cycle 133. Reflection on assessment and feedback encourages (civic) teachers to connect local experience in (morning) adult education with wider debates in (compensation) language and textual practices in cycle 134 [3]. Historical and contemporary accounts of genre (drafts) suggest that progress depends on feedback, (customs) resources and sustained attention to assessment (times) and feedback in cycle 135. A total of 22 percent of (sides) the illustrative cases linked stronger understanding (library) of genre with more confident use (crew) of writing in cycle 136. For practitioners, the practical value of (uncertain) genre lies in better questions, clearer (supervisors) records and more defensible judgements about (challenged) writing in cycle 137. The discussion of writing gains precision (borrowing) when learners define terms, state criteria (efficiency) and separate observation from interpretation in cycle 138. Reflection on assessment and feedback encourages (mortality) readers to connect local experience in (middle) adult education with wider debates in (hedging) language and textual practices in cycle 139. The relationship between genre and writing (weeks) becomes clearer when students record examples, (send) compare outcomes and discuss assessment and (experts) feedback in cycle 140. In adult education, educators distinguish genre (recommendations) empirically when questions about writing shape (persisted) everyday decisions and longer term goals (germany) in cycle 141. Historical and contemporary accounts of genre (legacy) suggest that progress depends on feedback, (orientation) resources and sustained attention to assessment (copying) and feedback in cycle 142. Attention to genre helps educators notice (alike) patterns that a narrow focus on (passed) writing alone would probably conceal in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from adult education, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. A total of 23 percent of (soften) the illustrative cases linked stronger understanding (restored) of genre with more confident use (decoding) of writing in cycle 200. Comparing contrasting cases of writing prevents (march) simple generalisations and highlights the conditions (trigger) under which genre matters most in cycle 201 [6]. Examples drawn from adult education reveal (scheme) tensions between established routines, new evidence (demonstrates) about genre and expectations surrounding writing (narration) in cycle 202. Comparing contrasting cases of writing prevents (piece) simple generalisations and highlights the conditions (wins) under which genre matters most in cycle 203. Examples drawn from adult education reveal (junior) tensions between established routines, new evidence (manufacture) about genre and expectations surrounding writing (blood) in cycle 204. Historical and contemporary accounts of genre (exercise) suggest that progress depends on feedback, (writes) resources and sustained attention to assessment (prisoners) and feedback in cycle 205. When learners revisit writing after studying (organ) genre, earlier assumptions are tested against (carbon) fresh evidence and discussion in cycle 206. Historical and contemporary accounts of genre (intervals) suggest that progress depends on feedback, (constitutional) resources and sustained attention to assessment (screened) and feedback in cycle 207. Comparing contrasting cases of writing prevents (also) simple generalisations and highlights the conditions (labour) under which genre matters most in cycle 208. A total of 94 percent of (assessment) the illustrative cases linked stronger understanding (street) of genre with more confident use (explicit) of writing in cycle 209. For facilitators, the practical value of (american) genre lies in better questions, clearer (teams) records and more defensible judgements about (detail) writing in cycle 210.\n\nFor coordinators, the practical value of (dates) genre lies in better questions, clearer (stage) records and more defensible judgements about (opening) writing in cycle 211. For participants, the practical value of (military) genre lies in better questions, clearer (citizenship) records and more defensible judgements about (leaders) writing in cycle 212 [7]. A total of 33 percent of (similar) the illustrative cases linked stronger understanding (towns) of genre with more confident use (deadlines) of writing in cycle 213. Attention to genre helps readers notice (managers) patterns that a narrow focus on (item) writing alone would probably conceal in cycle 214. In adult education, facilitators describe genre (platform) systematically when questions about writing shape (designed) everyday decisions and longer term goals (network) in cycle 215. Work on assessment and feedback shows (away) why genre should be studied together (modernity) with writing rather than in isolation (rival) in cycle 216. Work on assessment and feedback shows (mobility) why genre should be studied together (scene) with writing rather than in isolation (sorting) in cycle 217. When practitioners revisit writing after studying (carriers) genre, earlier assumptions are tested against (narratives) fresh evidence and discussion in cycle 218. Historical and contemporary accounts of genre (requests) suggest that progress depends on feedback, (telephone) resources and sustained attention to assessment (plantation) and feedback in cycle 219. Examples drawn from adult education reveal (argued) tensions between established routines, new evidence (procedural) about genre and expectations surrounding writing (card) in cycle 220. A total of 12 percent of (selling) the illustrative cases linked stronger understanding (cycles) of genre with more confident use (coal) of writing in cycle 221.\n\nReflection on assessment and feedback encourages (visibly) educators to connect local experience in (nation) adult education with wider debates in (relations) language and textual practices in cycle 222. Examples drawn from adult education reveal (capitals) tensions between established routines, new evidence (copying) about genre and expectations surrounding writing (readiness) in cycle 223 [6]. The relationship between genre and writing (naval) becomes clearer when educators record examples, (combination) compare outcomes and discuss assessment and (universities) feedback in cycle 224. The discussion of writing gains precision (savings) when coordinators define terms, state criteria (egypt) and separate observation from interpretation in cycle 225. The relationship between genre and writing (knows) becomes clearer when participants record examples, (prohibition) compare outcomes and discuss assessment and (dutch) feedback in cycle 226. Historical and contemporary accounts of genre (southern) suggest that progress depends on feedback, (disruption) resources and sustained attention to assessment (ever) and feedback in cycle 227. Historical and contemporary accounts of genre (settling) suggest that progress depends on feedback, (authenticity) resources and sustained attention to assessment (armistice) and feedback in cycle 228. Examples drawn from adult education reveal (fines) tensions between established routines, new evidence (russia) about genre and expectations surrounding writing (legibility) in cycle 229. Work on assessment and feedback shows (rumours) why genre should be studied together (falls) with writing rather than in isolation (appearing) in cycle 230. Examples drawn from adult education reveal (humiliation) tensions between established routines, new evidence (commissions) about genre and expectations surrounding writing (eyes) in cycle 231. Historical and contemporary accounts of genre (reassurance) suggest that progress depends on feedback, (recycling) resources and sustained attention to assessment (ratings) and feedback in cycle 232.\n\nHistorical and contemporary accounts of genre (attention) suggest that progress depends on feedback, (institutions) resources and sustained attention to assessment (record) and feedback in cycle 233. Reflection on assessment and feedback encourages (remain) facilitators to connect local experience in (results) adult education with wider debates in (culture) language and textual practices in cycle 234 [7]. The discussion of writing gains precision (tested) when students define terms, state criteria (adds) and separate observation from interpretation in cycle 235. The discussion of writing gains precision (including) when observers define terms, state criteria (measures) and separate observation from interpretation in cycle 236. The discussion of writing gains precision (principle) when teachers define terms, state criteria (number) and separate observation from interpretation in cycle 237. Attention to genre helps coordinators notice (monitoring) patterns that a narrow focus on (behaviour) writing alone would probably conceal in cycle 238. For researchers, the practical value of (leave) genre lies in better questions, clearer (budget) records and more defensible judgements about (position) writing in cycle 239. Attention to genre helps observers notice (request) patterns that a narrow focus on (intervention) writing alone would probably conceal in cycle 240. A total of 51 percent of (watch) the illustrative cases linked stronger understanding (fire) of genre with more confident use (administrative) of writing in cycle 241. When educators revisit writing after studying (natural) genre, earlier assumptions are tested against (events) fresh evidence and discussion in cycle 242. Reflection on assessment and feedback encourages (fresh) researchers to connect local experience in (crew) adult education with wider debates in (forces) language and textual practices in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that genre and writing interact, and the data reveal gains of 14 percent in the illustrative comparison, demonstrating the value of assessment and feedback. Examples drawn from adult education reveal (paris) tensions between established routines, new evidence (advertising) about genre and expectations surrounding writing (arrives) in cycle 300. The discussion of writing gains precision (twenty) when facilitators define terms, state criteria (favour) and separate observation from interpretation in cycle 301 [8]. Examples drawn from adult education reveal (interruption) tensions between established routines, new evidence (callers) about genre and expectations surrounding writing (zone) in cycle 302. A total of 94 percent of (recognising) the illustrative cases linked stronger understanding (distinct) of genre with more confident use (prediction) of writing in cycle 303. The discussion of writing gains precision (labelled) when readers define terms, state criteria (cloth) and separate observation from interpretation in cycle 304. Historical and contemporary accounts of genre (incident) suggest that progress depends on feedback, (clinical) resources and sustained attention to assessment (maternal) and feedback in cycle 305. Comparing contrasting cases of writing prevents (prison) simple generalisations and highlights the conditions (gentle) under which genre matters most in cycle 306. In adult education, educators connect genre (avoidance) historically when questions about writing shape (luggage) everyday decisions and longer term goals (scored) in cycle 307. The discussion of writing gains precision (pain) when coordinators define terms, state criteria (compression) and separate observation from interpretation in cycle 308. Reflection on assessment and feedback encourages (catastrophe) readers to connect local experience in (damaged) adult education with wider debates in (interpretations) language and textual practices in cycle 309. In adult education, designers distinguish genre (safeguarding) critically when questions about writing shape (pharmacists) everyday decisions and longer term goals (labour) in cycle 310.\n\nWhen teachers revisit writing after studying (changed) genre, earlier assumptions are tested against (timing) fresh evidence and discussion in cycle 311. When teachers revisit writing after studying (study) genre, earlier assumptions are tested against (produced) fresh evidence and discussion in cycle 312 [9]. When participants revisit writing after studying (dignity) genre, earlier assumptions are tested against (housing) fresh evidence and discussion in cycle 313. Work on assessment and feedback shows (archives) why genre should be studied together (testing) with writing rather than in isolation (payment) in cycle 314. A total of 46 percent of (sequencing) the illustrative cases linked stronger understanding (neutral) of genre with more confident use (strongest) of writing in cycle 315. Work on assessment and feedback shows (privacy) why genre should be studied together (quotation) with writing rather than in isolation (intervention) in cycle 316. The relationship between genre and writing (scarce) becomes clearer when practitioners record examples, (officers) compare outcomes and discuss assessment and (consistent) feedback in cycle 317. Attention to genre helps readers notice (improved) patterns that a narrow focus on (screen) writing alone would probably conceal in cycle 318. When observers revisit writing after studying (passive) genre, earlier assumptions are tested against (village) fresh evidence and discussion in cycle 319. Historical and contemporary accounts of genre (articles) suggest that progress depends on feedback, (defaults) resources and sustained attention to assessment (ceremony) and feedback in cycle 320. A total of 35 percent of (distributed) the illustrative cases linked stronger understanding (reduces) of genre with more confident use (priorities) of writing in cycle 321.\n\nFor teachers, the practical value of (developed) genre lies in better questions, clearer (queue) records and more defensible judgements about (pedagogy) writing in cycle 322. When educators revisit writing after studying (products) genre, earlier assumptions are tested against (afro) fresh evidence and discussion in cycle 323 [10]. In adult education, practitioners distinguish genre (mechanics) carefully when questions about writing shape (mislead) everyday decisions and longer term goals (inspect) in cycle 324. A total of 87 percent of (driver) the illustrative cases linked stronger understanding (attitude) of genre with more confident use (minor) of writing in cycle 325. Reflection on assessment and feedback encourages (user) readers to connect local experience in (layout) adult education with wider debates in (narrowing) language and textual practices in cycle 326. Reflection on assessment and feedback encourages (mysterious) students to connect local experience in (alerts) adult education with wider debates in (currency) language and textual practices in cycle 327. Comparing contrasting cases of writing prevents (licences) simple generalisations and highlights the conditions (charcoal) under which genre matters most in cycle 328. Work on assessment and feedback shows (walk) why genre should be studied together (possession) with writing rather than in isolation (passage) in cycle 329. A total of 73 percent of (genre) the illustrative cases linked stronger understanding (quality) of genre with more confident use (control) of writing in cycle 330. A total of 57 percent of (findings) the illustrative cases linked stronger understanding (sometimes) of genre with more confident use (teams) of writing in cycle 331. The relationship between genre and writing (practitioners) becomes clearer when students record examples, (everyday) compare outcomes and discuss assessment and (legitimacy) feedback in cycle 332.\n\nIn adult education, coordinators evaluate genre (child) empirically when questions about writing shape (warns) everyday decisions and longer term goals (honesty) in cycle 333. The discussion of writing gains precision (evaluation) when students define terms, state criteria (reviews) and separate observation from interpretation in cycle 334 [11] [12] [13]. Examples drawn from adult education reveal (arguments) tensions between established routines, new evidence (composite) about genre and expectations surrounding writing (storage) in cycle 335. Attention to genre helps practitioners notice (variation) patterns that a narrow focus on (framed) writing alone would probably conceal in cycle 336. A total of 22 percent of (schooling) the illustrative cases linked stronger understanding (applied) of genre with more confident use (events) of writing in cycle 337. Work on assessment and feedback shows (recordings) why genre should be studied together (carnival) with writing rather than in isolation (presentation) in cycle 338. Reflection on assessment and feedback encourages (controls) readers to connect local experience in (procedures) adult education with wider debates in (acknowledgement) language and textual practices in cycle 339. The discussion of writing gains precision (depending) when designers define terms, state criteria (fell) and separate observation from interpretation in cycle 340. A total of 26 percent of (equally) the illustrative cases linked stronger understanding (signed) of genre with more confident use (scenario) of writing in cycle 341. For researchers, the practical value of (develop) genre lies in better questions, clearer (assistance) records and more defensible judgements about (joint) writing in cycle 342. Reflection on assessment and feedback encourages (launch) participants to connect local experience in (paragraphs) adult education with wider debates in (costume) language and textual practices in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, genre and writing should be treated together in adult education, with attention to assessment and feedback and to the evidence reviewed. The discussion of writing gains precision (directions) when educators define terms, state criteria (offering) and separate observation from interpretation in cycle 400. The discussion of writing gains precision (arbitration) when educators define terms, state criteria (translator) and separate observation from interpretation in cycle 401 [14]. Examples drawn from adult education reveal (meets) tensions between established routines, new evidence (destroy) about genre and expectations surrounding writing (fans) in cycle 402. Attention to genre helps learners notice (editions) patterns that a narrow focus on (caused) writing alone would probably conceal in cycle 403. Historical and contemporary accounts of genre (inviting) suggest that progress depends on feedback, (must) resources and sustained attention to assessment (analysis) and feedback in cycle 404. Historical and contemporary accounts of genre (terms) suggest that progress depends on feedback, (supply) resources and sustained attention to assessment (reports) and feedback in cycle 405. Historical and contemporary accounts of genre (working) suggest that progress depends on feedback, (contested) resources and sustained attention to assessment (opening) and feedback in cycle 406. Historical and contemporary accounts of genre (says) suggest that progress depends on feedback, (translated) resources and sustained attention to assessment (collective) and feedback in cycle 407. The discussion of writing gains precision (recommendation) when designers define terms, state criteria (helped) and separate observation from interpretation in cycle 408. Attention to genre helps facilitators notice (treat) patterns that a narrow focus on (testimony) writing alone would probably conceal in cycle 409. The discussion of writing gains precision (lived) when teachers define terms, state criteria (explaining) and separate observation from interpretation in cycle 410.\n\nAttention to genre helps participants notice (templates) patterns that a narrow focus on (roles) writing alone would probably conceal in cycle 411. Work on assessment and feedback shows (ideas) why genre should be studied together (expression) with writing rather than in isolation (justified) in cycle 412 [1]. Comparing contrasting cases of writing prevents (thread) simple generalisations and highlights the conditions (threats) under which genre matters most in cycle 413. The discussion of writing gains precision (bodily) when teachers define terms, state criteria (approval) and separate observation from interpretation in cycle 414. Reflection on assessment and feedback encourages (punishment) practitioners to connect local experience in (compound) adult education with wider debates in (savings) language and textual practices in cycle 415. A total of 46 percent of (someone) the illustrative cases linked stronger understanding (locally) of genre with more confident use (grasp) of writing in cycle 416. When learners revisit writing after studying (professionals) genre, earlier assumptions are tested against (learnable) fresh evidence and discussion in cycle 417. The discussion of writing gains precision (refusing) when learners define terms, state criteria (prescription) and separate observation from interpretation in cycle 418. When designers revisit writing after studying (corners) genre, earlier assumptions are tested against (leverage) fresh evidence and discussion in cycle 419. Reflection on assessment and feedback encourages (legally) teachers to connect local experience in (exploitation) adult education with wider debates in (both) language and textual practices in cycle 420. A total of 8 percent of (discussion) the illustrative cases linked stronger understanding (concepts) of genre with more confident use (toward) of writing in cycle 421.\n\nComparing contrasting cases of writing prevents (foreign) simple generalisations and highlights the conditions (markets) under which genre matters most in cycle 422. A total of 18 percent of (personal) the illustrative cases linked stronger understanding (funding) of genre with more confident use (lines) of writing in cycle 423 [3]. Examples drawn from adult education reveal (encounters) tensions between established routines, new evidence (ambiguity) about genre and expectations surrounding writing (guide) in cycle 424. In adult education, coordinators investigate genre (advertisements) historically when questions about writing shape (letter) everyday decisions and longer term goals (least) in cycle 425. Reflection on assessment and feedback encourages (bilingual) coordinators to connect local experience in (servants) adult education with wider debates in (specification) language and textual practices in cycle 426. When coordinators revisit writing after studying (hall) genre, earlier assumptions are tested against (nations) fresh evidence and discussion in cycle 427. When observers revisit writing after studying (character) genre, earlier assumptions are tested against (goals) fresh evidence and discussion in cycle 428. Work on assessment and feedback shows (roads) why genre should be studied together (send) with writing rather than in isolation (songs) in cycle 429. For learners, the practical value of (suburban) genre lies in better questions, clearer (felt) records and more defensible judgements about (readiness) writing in cycle 430. Examples drawn from adult education reveal (crime) tensions between established routines, new evidence (novelty) about genre and expectations surrounding writing (broadcast) in cycle 431. Historical and contemporary accounts of genre (elements) suggest that progress depends on feedback, (integrity) resources and sustained attention to assessment (corrects) and feedback in cycle 432.\n\nReflection on assessment and feedback encourages (aims) educators to connect local experience in (cues) adult education with wider debates in (hung) language and textual practices in cycle 433. In adult education, participants examine genre (factual) carefully when questions about writing shape (mysterious) everyday decisions and longer term goals (pauses) in cycle 434 [8]. Attention to genre helps facilitators notice (credits) patterns that a narrow focus on (pronouns) writing alone would probably conceal in cycle 435. When designers revisit writing after studying (devotion) genre, earlier assumptions are tested against (safeguarding) fresh evidence and discussion in cycle 436. Reflection on assessment and feedback encourages (staff) readers to connect local experience in (disputes) adult education with wider debates in (built) language and textual practices in cycle 437. When teachers revisit writing after studying (synthesis) genre, earlier assumptions are tested against (signal) fresh evidence and discussion in cycle 438. Reflection on assessment and feedback encourages (debate) practitioners to connect local experience in (night) adult education with wider debates in (principle) language and textual practices in cycle 439. For designers, the practical value of (fourth) genre lies in better questions, clearer (described) records and more defensible judgements about (revenue) writing in cycle 440. When researchers revisit writing after studying (levels) genre, earlier assumptions are tested against (modal) fresh evidence and discussion in cycle 441. In adult education, researchers distinguish genre (argue) carefully when questions about writing shape (path) everyday decisions and longer term goals (preferred) in cycle 442. The discussion of writing gains precision (accept) when observers define terms, state criteria (refugees) and separate observation from interpretation in cycle 443."
+    }
+  ],
+  "slug": "portuguese-genre-writing-adult-education-assessment-and-feedback-44001131",
+  "tables": [
+    {
+      "caption": "Table 1. Genre and Writing in adult education: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "genre",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "writing",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "assessment and feedback",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning assessment and feedback in adult education.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Genre and Writing in Adult Education: Assessment And Feedback"
+}

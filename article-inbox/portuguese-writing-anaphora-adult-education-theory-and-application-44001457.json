@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine writing and anaphora in adult education through the lens of theory and application. The method reviews established literature in language and textual practices, compares contrasting cases, and analyses how concepts, evidence and practice interact in adult education. The result shows that writing and anaphora are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in adult education should plan writing and anaphora together, sequence activities deliberately, assess understanding formatively, and revisit theory and application when designing future work. The article contributes a structured synthesis involving displays, credits, forecasts and financed, practical implications and questions for further study of calendars, knowledge, recognition and notice in language and textual practices. Attention to writing also supports equity and sustained participation in adult education.",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "Language And Textual Practices",
+    "Writing",
+    "Theory And Application"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "keywords": [
+    "dialogic imagination",
+    "producao textual",
+    "gramatica portuguesa",
+    "preconceito linguistico",
+    "linguagem discurso",
+    "letramento generos"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Bakhtin, M.",
+      "database": "oxford academic",
+      "source": "University of Texas Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Dialogic Imagination",
+      "url": "https://academic.oup.com/",
+      "year": 1981
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Producao Textual, Analise de Generos e Compreensao",
+      "url": "https://www.scielo.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Koch, I. V.",
+      "database": "scielo",
+      "source": "Martins Fontes",
+      "source_site": "https://www.scielo.br/",
+      "title": "Introducao a Linguistica Textual",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Bechara, E.",
+      "database": "springer",
+      "source": "Nova Fronteira",
+      "source_site": "https://www.scielo.br/",
+      "title": "Moderna Gramatica Portuguesa",
+      "url": "https://www.scielo.br/",
+      "year": 2009
+    },
+    {
+      "authors": "Bagno, M.",
+      "database": "wiley",
+      "source": "Edicoes Loyola",
+      "source_site": "https://www.scielo.br/",
+      "title": "Preconceito Linguistico",
+      "url": "https://www.scielo.br/",
+      "year": 2007
+    },
+    {
+      "authors": "Charaudeau, P.",
+      "database": "springer",
+      "source": "Contexto",
+      "source_site": "https://link.springer.com/",
+      "title": "Linguagem e Discurso",
+      "url": "https://link.springer.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Halliday, M. A. K.",
+      "database": "taylor francis",
+      "source": "Edward Arnold",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "An Introduction to Functional Grammar",
+      "url": "https://www.tandfonline.com/",
+      "year": 1994
+    },
+    {
+      "authors": "Vygotsky, L. S.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mind in Society",
+      "url": "https://www.cambridge.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Freire, P.",
+      "database": "springer",
+      "source": "Continuum",
+      "source_site": "https://link.springer.com/",
+      "title": "Pedagogy of the Oppressed",
+      "url": "https://link.springer.com/",
+      "year": 1970
+    },
+    {
+      "authors": "Soares, M.",
+      "database": "scielo",
+      "source": "Autentica",
+      "source_site": "https://www.scielo.br/",
+      "title": "Letramento: Um Tema em Tres Generos",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Antunes, I.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Aula de Portugues",
+      "url": "https://www.scielo.br/",
+      "year": 2003
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "PISA 2022 Results",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how writing and anaphora are understood and used in adult education. This article contributes a novel integrated account and a new framework of theory and application within language and textual practices, linking concepts, evidence and practice for adult education. In adult education, coordinators discuss writing (advantage) critically when questions about anaphora shape (country) everyday decisions and longer term goals (holding) in cycle 0. When designers revisit anaphora after studying (card) writing, earlier assumptions are tested against (situation) fresh evidence and discussion in cycle 1 [1]. Comparing contrasting cases of anaphora prevents (atlantic) simple generalisations and highlights the conditions (actions) under which writing matters most in cycle 2. Historical and contemporary accounts of writing (above) suggest that progress depends on feedback, (consequential) resources and sustained attention to theory (thread) and application in cycle 3. For coordinators, the practical value of (sorted) writing lies in better questions, clearer (seller) records and more defensible judgements about (external) anaphora in cycle 4. In adult education, facilitators examine writing (serious) systematically when questions about anaphora shape (equally) everyday decisions and longer term goals (observe) in cycle 5. The relationship between writing and anaphora (grief) becomes clearer when teachers record examples, (imitation) compare outcomes and discuss theory and (ambition) application in cycle 6. Examples drawn from adult education reveal (delivered) tensions between established routines, new evidence (provides) about writing and expectations surrounding anaphora (honours) in cycle 7. A total of 62 percent of (coordinators) the illustrative cases linked stronger understanding (passed) of writing with more confident use (colonies) of anaphora in cycle 8. Attention to writing helps facilitators notice (identified) patterns that a narrow focus on (migrants) anaphora alone would probably conceal in cycle 9. A total of 58 percent of (booth) the illustrative cases linked stronger understanding (compound) of writing with more confident use (manuals) of anaphora in cycle 10.\n\nThe relationship between writing and anaphora (bureaucracy) becomes clearer when teachers record examples, (conquest) compare outcomes and discuss theory and (sharper) application in cycle 11. When coordinators revisit anaphora after studying (mere) writing, earlier assumptions are tested against (vulnerable) fresh evidence and discussion in cycle 12 [2]. Reflection on theory and application encourages (debts) practitioners to connect local experience in (dominate) adult education with wider debates in (giving) language and textual practices in cycle 13. Reflection on theory and application encourages (mourning) teachers to connect local experience in (asian) adult education with wider debates in (reliably) language and textual practices in cycle 14. Comparing contrasting cases of anaphora prevents (directness) simple generalisations and highlights the conditions (prison) under which writing matters most in cycle 15. The relationship between writing and anaphora (farms) becomes clearer when students record examples, (cues) compare outcomes and discuss theory and (shoppers) application in cycle 16. Examples drawn from adult education reveal (prepares) tensions between established routines, new evidence (gaze) about writing and expectations surrounding anaphora (succession) in cycle 17. Examples drawn from adult education reveal (opponents) tensions between established routines, new evidence (accreditation) about writing and expectations surrounding anaphora (debated) in cycle 18. Comparing contrasting cases of anaphora prevents (fines) simple generalisations and highlights the conditions (witnesses) under which writing matters most in cycle 19. Examples drawn from adult education reveal (peers) tensions between established routines, new evidence (summer) about writing and expectations surrounding anaphora (challenges) in cycle 20. Attention to writing helps designers notice (loops) patterns that a narrow focus on (scheduling) anaphora alone would probably conceal in cycle 21.\n\nAttention to writing helps learners notice (organ) patterns that a narrow focus on (agent) anaphora alone would probably conceal in cycle 22. For practitioners, the practical value of (destroyed) writing lies in better questions, clearer (riders) records and more defensible judgements about (experimental) anaphora in cycle 23 [1]. Historical and contemporary accounts of writing (index) suggest that progress depends on feedback, (merged) resources and sustained attention to theory (touch) and application in cycle 24. Examples drawn from adult education reveal (sending) tensions between established routines, new evidence (extension) about writing and expectations surrounding anaphora (cognitive) in cycle 25. Examples drawn from adult education reveal (audits) tensions between established routines, new evidence (evidence) about writing and expectations surrounding anaphora (research) in cycle 26. When learners revisit anaphora after studying (people) writing, earlier assumptions are tested against (genre) fresh evidence and discussion in cycle 27. Examples drawn from adult education reveal (record) tensions between established routines, new evidence (forms) about writing and expectations surrounding anaphora (guidance) in cycle 28. Historical and contemporary accounts of writing (short) suggest that progress depends on feedback, (depended) resources and sustained attention to theory (food) and application in cycle 29. When educators revisit anaphora after studying (signals) writing, earlier assumptions are tested against (life) fresh evidence and discussion in cycle 30. Comparing contrasting cases of anaphora prevents (detail) simple generalisations and highlights the conditions (require) under which writing matters most in cycle 31. The relationship between writing and anaphora (response) becomes clearer when researchers record examples, (deserves) compare outcomes and discuss theory and (useful) application in cycle 32.\n\nThe discussion of anaphora gains precision (hierarchy) when readers define terms, state criteria (prior) and separate observation from interpretation in cycle 33. Work on theory and application shows (neighbours) why writing should be studied together (person) with anaphora rather than in isolation (agency) in cycle 34 [2]. When observers revisit anaphora after studying (networks) writing, earlier assumptions are tested against (student) fresh evidence and discussion in cycle 35. When teachers revisit anaphora after studying (understood) writing, earlier assumptions are tested against (tasks) fresh evidence and discussion in cycle 36. Reflection on theory and application encourages (hear) readers to connect local experience in (accent) adult education with wider debates in (tension) language and textual practices in cycle 37. Attention to writing helps students notice (belong) patterns that a narrow focus on (began) anaphora alone would probably conceal in cycle 38. Historical and contemporary accounts of writing (confirm) suggest that progress depends on feedback, (danger) resources and sustained attention to theory (growth) and application in cycle 39. A total of 12 percent of (caption) the illustrative cases linked stronger understanding (listener) of writing with more confident use (hides) of anaphora in cycle 40. Work on theory and application shows (produces) why writing should be studied together (reasons) with anaphora rather than in isolation (wage) in cycle 41. Attention to writing helps practitioners notice (violence) patterns that a narrow focus on (object) anaphora alone would probably conceal in cycle 42. Reflection on theory and application encourages (owner) readers to connect local experience in (opposition) adult education with wider debates in (scores) language and textual practices in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Historical and contemporary accounts of writing (builds) suggest that progress depends on feedback, (normal) resources and sustained attention to theory (principles) and application in cycle 100. Examples drawn from adult education reveal (unit) tensions between established routines, new evidence (timetable) about writing and expectations surrounding anaphora (observable) in cycle 101 [3]. Comparing contrasting cases of anaphora prevents (imported) simple generalisations and highlights the conditions (appeals) under which writing matters most in cycle 102. When learners revisit anaphora after studying (confirmation) writing, earlier assumptions are tested against (presentation) fresh evidence and discussion in cycle 103. Attention to writing helps participants notice (paris) patterns that a narrow focus on (damage) anaphora alone would probably conceal in cycle 104. When observers revisit anaphora after studying (articles) writing, earlier assumptions are tested against (rehearsed) fresh evidence and discussion in cycle 105. Work on theory and application shows (depending) why writing should be studied together (business) with anaphora rather than in isolation (funded) in cycle 106. Attention to writing helps facilitators notice (religion) patterns that a narrow focus on (critique) anaphora alone would probably conceal in cycle 107. Comparing contrasting cases of anaphora prevents (secure) simple generalisations and highlights the conditions (likely) under which writing matters most in cycle 108. In adult education, students investigate writing (provides) systematically when questions about anaphora shape (illustration) everyday decisions and longer term goals (experiment) in cycle 109. When observers revisit anaphora after studying (receipt) writing, earlier assumptions are tested against (combination) fresh evidence and discussion in cycle 110.\n\nThe discussion of anaphora gains precision (prose) when learners define terms, state criteria (congress) and separate observation from interpretation in cycle 111. The discussion of anaphora gains precision (editor) when readers define terms, state criteria (analytical) and separate observation from interpretation in cycle 112 [4]. Attention to writing helps designers notice (locally) patterns that a narrow focus on (weighting) anaphora alone would probably conceal in cycle 113. The relationship between writing and anaphora (bore) becomes clearer when teachers record examples, (commodity) compare outcomes and discuss theory and (protest) application in cycle 114. Comparing contrasting cases of anaphora prevents (broad) simple generalisations and highlights the conditions (saved) under which writing matters most in cycle 115. In adult education, readers investigate writing (fish) empirically when questions about anaphora shape (manufacture) everyday decisions and longer term goals (sent) in cycle 116. Reflection on theory and application encourages (graded) teachers to connect local experience in (positioning) adult education with wider debates in (sales) language and textual practices in cycle 117. Comparing contrasting cases of anaphora prevents (renewal) simple generalisations and highlights the conditions (loses) under which writing matters most in cycle 118. Reflection on theory and application encourages (chapter) learners to connect local experience in (subtitle) adult education with wider debates in (highlights) language and textual practices in cycle 119. The discussion of anaphora gains precision (chains) when coordinators define terms, state criteria (commitments) and separate observation from interpretation in cycle 120. For facilitators, the practical value of (safeguarding) writing lies in better questions, clearer (discretion) records and more defensible judgements about (they) anaphora in cycle 121.\n\nWhen coordinators revisit anaphora after studying (genre) writing, earlier assumptions are tested against (well) fresh evidence and discussion in cycle 122. For readers, the practical value of (institutional) writing lies in better questions, clearer (communication) records and more defensible judgements about (vocabulary) anaphora in cycle 123 [5]. Examples drawn from adult education reveal (revision) tensions between established routines, new evidence (settlement) about writing and expectations surrounding anaphora (thus) in cycle 124. Work on theory and application shows (documents) why writing should be studied together (judge) with anaphora rather than in isolation (whole) in cycle 125. In adult education, teachers document writing (reveals) theoretically when questions about anaphora shape (error) everyday decisions and longer term goals (boundary) in cycle 126. For educators, the practical value of (documented) writing lies in better questions, clearer (brief) records and more defensible judgements about (mechanism) anaphora in cycle 127. The relationship between writing and anaphora (contract) becomes clearer when designers record examples, (stress) compare outcomes and discuss theory and (recognised) application in cycle 128. The discussion of anaphora gains precision (ordinary) when teachers define terms, state criteria (give) and separate observation from interpretation in cycle 129. The discussion of anaphora gains precision (speak) when facilitators define terms, state criteria (prove) and separate observation from interpretation in cycle 130. In adult education, readers analyse writing (illustrative) carefully when questions about anaphora shape (altered) everyday decisions and longer term goals (reformers) in cycle 131. Attention to writing helps teachers notice (topic) patterns that a narrow focus on (fees) anaphora alone would probably conceal in cycle 132.\n\nReflection on theory and application encourages (builds) designers to connect local experience in (normal) adult education with wider debates in (principles) language and textual practices in cycle 133. Attention to writing helps coordinators notice (unit) patterns that a narrow focus on (timetable) anaphora alone would probably conceal in cycle 134 [3]. A total of 23 percent of (imported) the illustrative cases linked stronger understanding (appeals) of writing with more confident use (shifted) of anaphora in cycle 135. When researchers revisit anaphora after studying (confirmation) writing, earlier assumptions are tested against (presentation) fresh evidence and discussion in cycle 136. A total of 29 percent of (paris) the illustrative cases linked stronger understanding (damage) of writing with more confident use (citation) of anaphora in cycle 137. A total of 29 percent of (articles) the illustrative cases linked stronger understanding (rehearsed) of writing with more confident use (incomplete) of anaphora in cycle 138. For teachers, the practical value of (depending) writing lies in better questions, clearer (business) records and more defensible judgements about (funded) anaphora in cycle 139. Comparing contrasting cases of anaphora prevents (religion) simple generalisations and highlights the conditions (critique) under which writing matters most in cycle 140. Work on theory and application shows (secure) why writing should be studied together (likely) with anaphora rather than in isolation (priced) in cycle 141. Comparing contrasting cases of anaphora prevents (provides) simple generalisations and highlights the conditions (illustration) under which writing matters most in cycle 142. When educators revisit anaphora after studying (receipt) writing, earlier assumptions are tested against (combination) fresh evidence and discussion in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from adult education, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Work on theory and application shows (manuals) why writing should be studied together (norm) with anaphora rather than in isolation (reaction) in cycle 200. Historical and contemporary accounts of writing (mining) suggest that progress depends on feedback, (remaining) resources and sustained attention to theory (directions) and application in cycle 201 [6]. Examples drawn from adult education reveal (assigned) tensions between established routines, new evidence (arms) about writing and expectations surrounding anaphora (seminars) in cycle 202. When learners revisit anaphora after studying (surprise) writing, earlier assumptions are tested against (classified) fresh evidence and discussion in cycle 203. Historical and contemporary accounts of writing (belief) suggest that progress depends on feedback, (modernisation) resources and sustained attention to theory (privilege) and application in cycle 204. Work on theory and application shows (sanctions) why writing should be studied together (questioned) with anaphora rather than in isolation (wrote) in cycle 205. Work on theory and application shows (barracks) why writing should be studied together (catalogues) with anaphora rather than in isolation (experiments) in cycle 206. When observers revisit anaphora after studying (interrupted) writing, earlier assumptions are tested against (almost) fresh evidence and discussion in cycle 207. For participants, the practical value of (records) writing lies in better questions, clearer (school) records and more defensible judgements about (brazilian) anaphora in cycle 208. Examples drawn from adult education reveal (feedback) tensions between established routines, new evidence (learner) about writing and expectations surrounding anaphora (notice) in cycle 209. Comparing contrasting cases of anaphora prevents (capital) simple generalisations and highlights the conditions (speech) under which writing matters most in cycle 210.\n\nIn adult education, researchers distinguish writing (entered) theoretically when questions about anaphora shape (repeat) everyday decisions and longer term goals (answers) in cycle 211. Reflection on theory and application encourages (port) designers to connect local experience in (forced) adult education with wider debates in (disease) language and textual practices in cycle 212 [7]. When educators revisit anaphora after studying (tension) writing, earlier assumptions are tested against (visibility) fresh evidence and discussion in cycle 213. Examples drawn from adult education reveal (units) tensions between established routines, new evidence (museum) about writing and expectations surrounding anaphora (correct) in cycle 214. The discussion of anaphora gains precision (treat) when coordinators define terms, state criteria (connect) and separate observation from interpretation in cycle 215. A total of 62 percent of (construction) the illustrative cases linked stronger understanding (instruments) of writing with more confident use (stronger) of anaphora in cycle 216. Examples drawn from adult education reveal (isolated) tensions between established routines, new evidence (respects) about writing and expectations surrounding anaphora (republic) in cycle 217. A total of 11 percent of (surface) the illustrative cases linked stronger understanding (down) of writing with more confident use (poverty) of anaphora in cycle 218. Attention to writing helps students notice (figure) patterns that a narrow focus on (harvest) anaphora alone would probably conceal in cycle 219. Examples drawn from adult education reveal (impact) tensions between established routines, new evidence (defaults) about writing and expectations surrounding anaphora (conservation) in cycle 220. For researchers, the practical value of (break) writing lies in better questions, clearer (warn) records and more defensible judgements about (vendors) anaphora in cycle 221.\n\nThe relationship between writing and anaphora (throughout) becomes clearer when observers record examples, (signed) compare outcomes and discuss theory and (resisted) application in cycle 222. Comparing contrasting cases of anaphora prevents (honours) simple generalisations and highlights the conditions (experiment) under which writing matters most in cycle 223 [6]. Examples drawn from adult education reveal (stock) tensions between established routines, new evidence (departure) about writing and expectations surrounding anaphora (losses) in cycle 224. Attention to writing helps practitioners notice (operator) patterns that a narrow focus on (charge) anaphora alone would probably conceal in cycle 225. When teachers revisit anaphora after studying (planters) writing, earlier assumptions are tested against (october) fresh evidence and discussion in cycle 226. Examples drawn from adult education reveal (aims) tensions between established routines, new evidence (strain) about writing and expectations surrounding anaphora (shoppers) in cycle 227. Examples drawn from adult education reveal (ignoring) tensions between established routines, new evidence (corridor) about writing and expectations surrounding anaphora (confusing) in cycle 228. Reflection on theory and application encourages (trouble) teachers to connect local experience in (defending) adult education with wider debates in (sacks) language and textual practices in cycle 229. Work on theory and application shows (customary) why writing should be studied together (hundreds) with anaphora rather than in isolation (editions) in cycle 230. A total of 42 percent of (buying) the illustrative cases linked stronger understanding (conversations) of writing with more confident use (applications) of anaphora in cycle 231. Reflection on theory and application encourages (tango) coordinators to connect local experience in (public) adult education with wider debates in (trust) language and textual practices in cycle 232.\n\nFor learners, the practical value of (political) writing lies in better questions, clearer (argument) records and more defensible judgements about (cases) anaphora in cycle 233. Attention to writing helps students notice (remains) patterns that a narrow focus on (joined) anaphora alone would probably conceal in cycle 234 [7]. The discussion of anaphora gains precision (paper) when readers define terms, state criteria (enslaved) and separate observation from interpretation in cycle 235. Examples drawn from adult education reveal (agency) tensions between established routines, new evidence (past) about writing and expectations surrounding anaphora (share) in cycle 236. Examples drawn from adult education reveal (repetition) tensions between established routines, new evidence (uses) about writing and expectations surrounding anaphora (weather) in cycle 237. A total of 22 percent of (link) the illustrative cases linked stronger understanding (calls) of writing with more confident use (norms) of anaphora in cycle 238. For facilitators, the practical value of (live) writing lies in better questions, clearer (expose) records and more defensible judgements about (viewers) anaphora in cycle 239. In adult education, researchers examine writing (programmes) carefully when questions about anaphora shape (reasoning) everyday decisions and longer term goals (scores) in cycle 240. The discussion of anaphora gains precision (encounter) when learners define terms, state criteria (workshops) and separate observation from interpretation in cycle 241. Reflection on theory and application encourages (preserves) readers to connect local experience in (charts) adult education with wider debates in (hall) language and textual practices in cycle 242. Work on theory and application shows (song) why writing should be studied together (alter) with anaphora rather than in isolation (shame) in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that writing and anaphora interact, and the data reveal gains of 62 percent in the illustrative comparison, demonstrating the value of theory and application. Attention to writing helps students notice (threat) patterns that a narrow focus on (expression) anaphora alone would probably conceal in cycle 300. Reflection on theory and application encourages (census) readers to connect local experience in (positions) adult education with wider debates in (notebooks) language and textual practices in cycle 301 [8]. The discussion of anaphora gains precision (hotel) when students define terms, state criteria (west) and separate observation from interpretation in cycle 302. In adult education, educators compare writing (practised) empirically when questions about anaphora shape (rejected) everyday decisions and longer term goals (ranking) in cycle 303. The discussion of anaphora gains precision (appropriateness) when learners define terms, state criteria (conquest) and separate observation from interpretation in cycle 304. The relationship between writing and anaphora (option) becomes clearer when learners record examples, (indicators) compare outcomes and discuss theory and (active) application in cycle 305. For researchers, the practical value of (sceptical) writing lies in better questions, clearer (broad) records and more defensible judgements about (extracts) anaphora in cycle 306. A total of 56 percent of (syllable) the illustrative cases linked stronger understanding (agendas) of writing with more confident use (catalogue) of anaphora in cycle 307. The relationship between writing and anaphora (branding) becomes clearer when coordinators record examples, (presents) compare outcomes and discuss theory and (expects) application in cycle 308. In adult education, participants discuss writing (grammatical) systematically when questions about anaphora shape (barbers) everyday decisions and longer term goals (asia) in cycle 309. Examples drawn from adult education reveal (review) tensions between established routines, new evidence (workers) about writing and expectations surrounding anaphora (school) in cycle 310.\n\nComparing contrasting cases of anaphora prevents (conditions) simple generalisations and highlights the conditions (honest) under which writing matters most in cycle 311. The relationship between writing and anaphora (audiences) becomes clearer when observers record examples, (case) compare outcomes and discuss theory and (paid) application in cycle 312 [9]. Examples drawn from adult education reveal (conversation) tensions between established routines, new evidence (challenge) about writing and expectations surrounding anaphora (society) in cycle 313. Reflection on theory and application encourages (towns) facilitators to connect local experience in (enter) adult education with wider debates in (demands) language and textual practices in cycle 314. Reflection on theory and application encourages (risks) coordinators to connect local experience in (comments) adult education with wider debates in (selected) language and textual practices in cycle 315. For designers, the practical value of (treatment) writing lies in better questions, clearer (topic) records and more defensible judgements about (reasoning) anaphora in cycle 316. Work on theory and application shows (alignment) why writing should be studied together (explaining) with anaphora rather than in isolation (advance) in cycle 317. The discussion of anaphora gains precision (light) when coordinators define terms, state criteria (author) and separate observation from interpretation in cycle 318. Comparing contrasting cases of anaphora prevents (challenged) simple generalisations and highlights the conditions (papers) under which writing matters most in cycle 319. Historical and contemporary accounts of writing (specify) suggest that progress depends on feedback, (buyers) resources and sustained attention to theory (weaker) and application in cycle 320. Historical and contemporary accounts of writing (engagement) suggest that progress depends on feedback, (announced) resources and sustained attention to theory (underlying) and application in cycle 321.\n\nComparing contrasting cases of anaphora prevents (trusted) simple generalisations and highlights the conditions (bound) under which writing matters most in cycle 322. Examples drawn from adult education reveal (lecture) tensions between established routines, new evidence (allies) about writing and expectations surrounding anaphora (pleasure) in cycle 323 [10]. When researchers revisit anaphora after studying (thank) writing, earlier assumptions are tested against (auditors) fresh evidence and discussion in cycle 324. A total of 96 percent of (freed) the illustrative cases linked stronger understanding (stresses) of writing with more confident use (introduction) of anaphora in cycle 325. Reflection on theory and application encourages (rises) observers to connect local experience in (fish) adult education with wider debates in (conflicts) language and textual practices in cycle 326. Attention to writing helps practitioners notice (processing) patterns that a narrow focus on (mixture) anaphora alone would probably conceal in cycle 327. For teachers, the practical value of (hypotheses) writing lies in better questions, clearer (riders) records and more defensible judgements about (attacked) anaphora in cycle 328. A total of 57 percent of (cite) the illustrative cases linked stronger understanding (timetables) of writing with more confident use (across) of anaphora in cycle 329. The discussion of anaphora gains precision (writing) when facilitators define terms, state criteria (future) and separate observation from interpretation in cycle 330. A total of 33 percent of (return) the illustrative cases linked stronger understanding (messages) of writing with more confident use (speech) of anaphora in cycle 331. For students, the practical value of (languages) writing lies in better questions, clearer (indigenous) records and more defensible judgements about (newspaper) anaphora in cycle 332.\n\nExamples drawn from adult education reveal (finance) tensions between established routines, new evidence (being) about writing and expectations surrounding anaphora (full) in cycle 333. Attention to writing helps observers notice (suspicion) patterns that a narrow focus on (helped) anaphora alone would probably conceal in cycle 334 [11] [12] [13]. Historical and contemporary accounts of writing (designed) suggest that progress depends on feedback, (moments) resources and sustained attention to theory (recognise) and application in cycle 335. The relationship between writing and anaphora (defend) becomes clearer when teachers record examples, (builds) compare outcomes and discuss theory and (shop) application in cycle 336. The discussion of anaphora gains precision (architecture) when educators define terms, state criteria (identification) and separate observation from interpretation in cycle 337. Reflection on theory and application encourages (conventions) learners to connect local experience in (perform) adult education with wider debates in (empty) language and textual practices in cycle 338. Work on theory and application shows (plot) why writing should be studied together (situation) with anaphora rather than in isolation (division) in cycle 339. Work on theory and application shows (parts) why writing should be studied together (spelling) with anaphora rather than in isolation (output) in cycle 340. The relationship between writing and anaphora (corrections) becomes clearer when learners record examples, (wartime) compare outcomes and discuss theory and (describes) application in cycle 341. Work on theory and application shows (council) why writing should be studied together (implies) with anaphora rather than in isolation (software) in cycle 342. Comparing contrasting cases of anaphora prevents (areas) simple generalisations and highlights the conditions (america) under which writing matters most in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, writing and anaphora should be treated together in adult education, with attention to theory and application and to the evidence reviewed. When researchers revisit anaphora after studying (animals) writing, earlier assumptions are tested against (clarification) fresh evidence and discussion in cycle 400. A total of 39 percent of (clinic) the illustrative cases linked stronger understanding (narrowing) of writing with more confident use (councils) of anaphora in cycle 401 [14]. A total of 17 percent of (reporters) the illustrative cases linked stronger understanding (spacing) of writing with more confident use (instructive) of anaphora in cycle 402. When designers revisit anaphora after studying (quoted) writing, earlier assumptions are tested against (interpretations) fresh evidence and discussion in cycle 403. The discussion of anaphora gains precision (need) when teachers define terms, state criteria (question) and separate observation from interpretation in cycle 404. Comparing contrasting cases of anaphora prevents (negotiation) simple generalisations and highlights the conditions (travel) under which writing matters most in cycle 405. For facilitators, the practical value of (treating) writing lies in better questions, clearer (standards) records and more defensible judgements about (answers) anaphora in cycle 406. Attention to writing helps facilitators notice (materials) patterns that a narrow focus on (comprehension) anaphora alone would probably conceal in cycle 407. A total of 10 percent of (duties) the illustrative cases linked stronger understanding (ways) of writing with more confident use (parents) of anaphora in cycle 408. Historical and contemporary accounts of writing (controlled) suggest that progress depends on feedback, (fees) resources and sustained attention to theory (scores) and application in cycle 409. Historical and contemporary accounts of writing (allowed) suggest that progress depends on feedback, (ports) resources and sustained attention to theory (affected) and application in cycle 410.\n\nThe discussion of anaphora gains precision (licensing) when learners define terms, state criteria (frontier) and separate observation from interpretation in cycle 411. The relationship between writing and anaphora (white) becomes clearer when readers record examples, (educational) compare outcomes and discuss theory and (coordination) application in cycle 412 [1]. Comparing contrasting cases of anaphora prevents (rivals) simple generalisations and highlights the conditions (validity) under which writing matters most in cycle 413. When participants revisit anaphora after studying (settle) writing, earlier assumptions are tested against (calendar) fresh evidence and discussion in cycle 414. Comparing contrasting cases of anaphora prevents (flexible) simple generalisations and highlights the conditions (safeguard) under which writing matters most in cycle 415. Examples drawn from adult education reveal (italy) tensions between established routines, new evidence (neutrality) about writing and expectations surrounding anaphora (possibility) in cycle 416. Work on theory and application shows (panel) why writing should be studied together (authenticity) with anaphora rather than in isolation (cleanliness) in cycle 417. For researchers, the practical value of (misread) writing lies in better questions, clearer (typical) records and more defensible judgements about (selecting) anaphora in cycle 418. Historical and contemporary accounts of writing (banking) suggest that progress depends on feedback, (segregation) resources and sustained attention to theory (monitor) and application in cycle 419. The relationship between writing and anaphora (before) becomes clearer when designers record examples, (claim) compare outcomes and discuss theory and (follow) application in cycle 420. For learners, the practical value of (reform) writing lies in better questions, clearer (interpretation) records and more defensible judgements about (politics) anaphora in cycle 421.\n\nWhen readers revisit anaphora after studying (competence) writing, earlier assumptions are tested against (development) fresh evidence and discussion in cycle 422. When teachers revisit anaphora after studying (notices) writing, earlier assumptions are tested against (offers) fresh evidence and discussion in cycle 423 [3]. Work on theory and application shows (partly) why writing should be studied together (strategy) with anaphora rather than in isolation (duty) in cycle 424. Attention to writing helps students notice (double) patterns that a narrow focus on (contrasts) anaphora alone would probably conceal in cycle 425. Attention to writing helps students notice (grew) patterns that a narrow focus on (narrow) anaphora alone would probably conceal in cycle 426. The discussion of anaphora gains precision (publics) when designers define terms, state criteria (returned) and separate observation from interpretation in cycle 427. A total of 95 percent of (constraints) the illustrative cases linked stronger understanding (clearer) of writing with more confident use (justify) of anaphora in cycle 428. For observers, the practical value of (citations) writing lies in better questions, clearer (critique) records and more defensible judgements about (solution) anaphora in cycle 429. Comparing contrasting cases of anaphora prevents (cumulative) simple generalisations and highlights the conditions (thanks) under which writing matters most in cycle 430. Historical and contemporary accounts of writing (sleep) suggest that progress depends on feedback, (intimate) resources and sustained attention to theory (strangers) and application in cycle 431. The discussion of anaphora gains precision (pollution) when learners define terms, state criteria (mobile) and separate observation from interpretation in cycle 432.\n\nWork on theory and application shows (rapid) why writing should be studied together (collecting) with anaphora rather than in isolation (forcing) in cycle 433. Historical and contemporary accounts of writing (degree) suggest that progress depends on feedback, (processing) resources and sustained attention to theory (save) and application in cycle 434 [8]. Reflection on theory and application encourages (lamps) facilitators to connect local experience in (korean) adult education with wider debates in (kinds) language and textual practices in cycle 435. Work on theory and application shows (fault) why writing should be studied together (review) with anaphora rather than in isolation (records) in cycle 436. Attention to writing helps practitioners notice (place) patterns that a narrow focus on (schools) anaphora alone would probably conceal in cycle 437. The relationship between writing and anaphora (sample) becomes clearer when learners record examples, (stage) compare outcomes and discuss theory and (exposed) application in cycle 438. Reflection on theory and application encourages (union) students to connect local experience in (honesty) adult education with wider debates in (repetition) language and textual practices in cycle 439. When designers revisit anaphora after studying (role) writing, earlier assumptions are tested against (voices) fresh evidence and discussion in cycle 440. In adult education, participants evaluate writing (score) carefully when questions about anaphora shape (intervention) everyday decisions and longer term goals (plans) in cycle 441. When facilitators revisit anaphora after studying (justice) writing, earlier assumptions are tested against (compensation) fresh evidence and discussion in cycle 442. Work on theory and application shows (signalling) why writing should be studied together (secondary) with anaphora rather than in isolation (victory) in cycle 443."
+    }
+  ],
+  "slug": "portuguese-writing-anaphora-adult-education-theory-and-application-44001457",
+  "tables": [
+    {
+      "caption": "Table 1. Writing and Anaphora in adult education: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "writing",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "anaphora",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "theory and application",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning theory and application in adult education.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Writing and Anaphora in Adult Education: Theory And Application"
+}

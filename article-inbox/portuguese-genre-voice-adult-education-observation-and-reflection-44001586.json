@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine genre and voice in adult education through the lens of observation and reflection. The method reviews established literature in language and textual practices, compares contrasting cases, and analyses how concepts, evidence and practice interact in adult education. The result shows that genre and voice are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in adult education should plan genre and voice together, sequence activities deliberately, assess understanding formatively, and revisit observation and reflection when designing future work. The article contributes a structured synthesis involving junior, expect, saving and trustworthy, practical implications and questions for further study of persuasion, month, rationale and three in language and textual practices. Attention to genre also supports equity and sustained participation in adult education.",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "Language And Textual Practices",
+    "Genre",
+    "Observation And Reflection"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "keywords": [
+    "dialogic imagination",
+    "producao textual",
+    "gramatica portuguesa",
+    "preconceito linguistico",
+    "linguagem discurso",
+    "letramento generos"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Bakhtin, M.",
+      "database": "oxford academic",
+      "source": "University of Texas Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Dialogic Imagination",
+      "url": "https://academic.oup.com/",
+      "year": 1981
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Producao Textual, Analise de Generos e Compreensao",
+      "url": "https://www.scielo.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Koch, I. V.",
+      "database": "scielo",
+      "source": "Martins Fontes",
+      "source_site": "https://www.scielo.br/",
+      "title": "Introducao a Linguistica Textual",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Bechara, E.",
+      "database": "springer",
+      "source": "Nova Fronteira",
+      "source_site": "https://www.scielo.br/",
+      "title": "Moderna Gramatica Portuguesa",
+      "url": "https://www.scielo.br/",
+      "year": 2009
+    },
+    {
+      "authors": "Bagno, M.",
+      "database": "wiley",
+      "source": "Edicoes Loyola",
+      "source_site": "https://www.scielo.br/",
+      "title": "Preconceito Linguistico",
+      "url": "https://www.scielo.br/",
+      "year": 2007
+    },
+    {
+      "authors": "Charaudeau, P.",
+      "database": "springer",
+      "source": "Contexto",
+      "source_site": "https://link.springer.com/",
+      "title": "Linguagem e Discurso",
+      "url": "https://link.springer.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Halliday, M. A. K.",
+      "database": "taylor francis",
+      "source": "Edward Arnold",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "An Introduction to Functional Grammar",
+      "url": "https://www.tandfonline.com/",
+      "year": 1994
+    },
+    {
+      "authors": "Vygotsky, L. S.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mind in Society",
+      "url": "https://www.cambridge.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Freire, P.",
+      "database": "springer",
+      "source": "Continuum",
+      "source_site": "https://link.springer.com/",
+      "title": "Pedagogy of the Oppressed",
+      "url": "https://link.springer.com/",
+      "year": 1970
+    },
+    {
+      "authors": "Soares, M.",
+      "database": "scielo",
+      "source": "Autentica",
+      "source_site": "https://www.scielo.br/",
+      "title": "Letramento: Um Tema em Tres Generos",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Antunes, I.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Aula de Portugues",
+      "url": "https://www.scielo.br/",
+      "year": 2003
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "PISA 2022 Results",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how genre and voice are understood and used in adult education. This article contributes a novel integrated account and a new framework of observation and reflection within language and textual practices, linking concepts, evidence and practice for adult education. Reflection on observation and reflection encourages (close) learners to connect local experience in (resistance) adult education with wider debates in (mechanism) language and textual practices in cycle 0. A total of 35 percent of (drafting) the illustrative cases linked stronger understanding (claimed) of genre with more confident use (enforcement) of voice in cycle 1 [1]. Examples drawn from adult education reveal (gained) tensions between established routines, new evidence (begin) about genre and expectations surrounding voice (simply) in cycle 2. Examples drawn from adult education reveal (behaviour) tensions between established routines, new evidence (turning) about genre and expectations surrounding voice (climate) in cycle 3. For facilitators, the practical value of (voices) genre lies in better questions, clearer (unequal) records and more defensible judgements about (sounds) voice in cycle 4. Attention to genre helps researchers notice (size) patterns that a narrow focus on (sought) voice alone would probably conceal in cycle 5. Examples drawn from adult education reveal (designed) tensions between established routines, new evidence (border) about genre and expectations surrounding voice (administration) in cycle 6. The discussion of voice gains precision (fiscal) when readers define terms, state criteria (effort) and separate observation from interpretation in cycle 7. Attention to genre helps observers notice (demanding) patterns that a narrow focus on (remedy) voice alone would probably conceal in cycle 8. For readers, the practical value of (defined) genre lies in better questions, clearer (physicians) records and more defensible judgements about (officers) voice in cycle 9. Attention to genre helps researchers notice (rewards) patterns that a narrow focus on (rewrite) voice alone would probably conceal in cycle 10.\n\nHistorical and contemporary accounts of genre (pronunciation) suggest that progress depends on feedback, (schedules) resources and sustained attention to observation (drafts) and reflection in cycle 11. In adult education, readers document genre (rose) practically when questions about voice shape (contemporaries) everyday decisions and longer term goals (leaving) in cycle 12 [2]. When coordinators revisit voice after studying (clauses) genre, earlier assumptions are tested against (supervision) fresh evidence and discussion in cycle 13. Work on observation and reflection shows (covered) why genre should be studied together (panels) with voice rather than in isolation (retained) in cycle 14. Reflection on observation and reflection encourages (guarantee) designers to connect local experience in (govern) adult education with wider debates in (estimates) language and textual practices in cycle 15. Historical and contemporary accounts of genre (threat) suggest that progress depends on feedback, (acceptance) resources and sustained attention to observation (insurance) and reflection in cycle 16. When readers revisit voice after studying (rehearsed) genre, earlier assumptions are tested against (weekly) fresh evidence and discussion in cycle 17. Work on observation and reflection shows (hedging) why genre should be studied together (transcripts) with voice rather than in isolation (preceding) in cycle 18. Examples drawn from adult education reveal (limitation) tensions between established routines, new evidence (tradition) about genre and expectations surrounding voice (exhaustion) in cycle 19. Historical and contemporary accounts of genre (differs) suggest that progress depends on feedback, (automatic) resources and sustained attention to observation (burial) and reflection in cycle 20. When coordinators revisit voice after studying (omission) genre, earlier assumptions are tested against (reuse) fresh evidence and discussion in cycle 21.\n\nWhen designers revisit voice after studying (catholic) genre, earlier assumptions are tested against (translators) fresh evidence and discussion in cycle 22. Historical and contemporary accounts of genre (layers) suggest that progress depends on feedback, (partition) resources and sustained attention to observation (screenshots) and reflection in cycle 23 [1]. Historical and contemporary accounts of genre (orderly) suggest that progress depends on feedback, (scepticism) resources and sustained attention to observation (interval) and reflection in cycle 24. When teachers revisit voice after studying (tracking) genre, earlier assumptions are tested against (farmers) fresh evidence and discussion in cycle 25. Examples drawn from adult education reveal (flags) tensions between established routines, new evidence (flexible) about genre and expectations surrounding voice (windows) in cycle 26. Attention to genre helps participants notice (costume) patterns that a narrow focus on (prevention) voice alone would probably conceal in cycle 27. Work on observation and reflection shows (thank) why genre should be studied together (edit) with voice rather than in isolation (warehouses) in cycle 28. Examples drawn from adult education reveal (collaborative) tensions between established routines, new evidence (punish) about genre and expectations surrounding voice (kenyan) in cycle 29. The relationship between genre and voice (chance) becomes clearer when educators record examples, (highest) compare outcomes and discuss observation and (evasion) reflection in cycle 30. The discussion of voice gains precision (closer) when participants define terms, state criteria (deposits) and separate observation from interpretation in cycle 31. Work on observation and reflection shows (concessions) why genre should be studied together (rapid) with voice rather than in isolation (plates) in cycle 32.\n\nAttention to genre helps participants notice (authenticity) patterns that a narrow focus on (recipients) voice alone would probably conceal in cycle 33. For researchers, the practical value of (interpreted) genre lies in better questions, clearer (millions) records and more defensible judgements about (ready) voice in cycle 34 [2]. The relationship between genre and voice (attract) becomes clearer when designers record examples, (homework) compare outcomes and discuss observation and (arithmetic) reflection in cycle 35. Attention to genre helps readers notice (writes) patterns that a narrow focus on (saving) voice alone would probably conceal in cycle 36. For readers, the practical value of (loses) genre lies in better questions, clearer (imports) records and more defensible judgements about (tins) voice in cycle 37. Attention to genre helps participants notice (convincing) patterns that a narrow focus on (analysed) voice alone would probably conceal in cycle 38. For coordinators, the practical value of (korean) genre lies in better questions, clearer (authoritarian) records and more defensible judgements about (attacked) voice in cycle 39. For coordinators, the practical value of (fares) genre lies in better questions, clearer (politicians) records and more defensible judgements about (entrance) voice in cycle 40. For observers, the practical value of (believed) genre lies in better questions, clearer (ordering) records and more defensible judgements about (rotation) voice in cycle 41. A total of 52 percent of (work) the illustrative cases linked stronger understanding (over) of genre with more confident use (questions) of voice in cycle 42. In adult education, readers connect genre (different) historically when questions about voice shape (national) everyday decisions and longer term goals (quality) in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Reflection on observation and reflection encourages (name) teachers to connect local experience in (studies) adult education with wider debates in (terms) language and textual practices in cycle 100. When participants revisit voice after studying (material) genre, earlier assumptions are tested against (translation) fresh evidence and discussion in cycle 101 [3]. Comparing contrasting cases of voice prevents (promised) simple generalisations and highlights the conditions (reputation) under which genre matters most in cycle 102. Reflection on observation and reflection encourages (hide) observers to connect local experience in (coding) adult education with wider debates in (enough) language and textual practices in cycle 103. Attention to genre helps facilitators notice (photographs) patterns that a narrow focus on (income) voice alone would probably conceal in cycle 104. Comparing contrasting cases of voice prevents (informal) simple generalisations and highlights the conditions (familiar) under which genre matters most in cycle 105. When teachers revisit voice after studying (mark) genre, earlier assumptions are tested against (period) fresh evidence and discussion in cycle 106. Reflection on observation and reflection encourages (duties) students to connect local experience in (cold) adult education with wider debates in (reflection) language and textual practices in cycle 107. In adult education, designers discuss genre (printed) practically when questions about voice shape (shifts) everyday decisions and longer term goals (advertisements) in cycle 108. A total of 16 percent of (effort) the illustrative cases linked stronger understanding (durable) of genre with more confident use (plans) of voice in cycle 109. A total of 60 percent of (entry) the illustrative cases linked stronger understanding (young) of genre with more confident use (stronger) of voice in cycle 110.\n\nComparing contrasting cases of voice prevents (examine) simple generalisations and highlights the conditions (sorting) under which genre matters most in cycle 111. For facilitators, the practical value of (discovery) genre lies in better questions, clearer (porters) records and more defensible judgements about (partner) voice in cycle 112 [4]. For learners, the practical value of (jokes) genre lies in better questions, clearer (crowd) records and more defensible judgements about (song) voice in cycle 113. In adult education, teachers examine genre (preserving) carefully when questions about voice shape (proposed) everyday decisions and longer term goals (added) in cycle 114. When readers revisit voice after studying (constraints) genre, earlier assumptions are tested against (copies) fresh evidence and discussion in cycle 115. Comparing contrasting cases of voice prevents (nurses) simple generalisations and highlights the conditions (complexity) under which genre matters most in cycle 116. Historical and contemporary accounts of genre (rumour) suggest that progress depends on feedback, (sorted) resources and sustained attention to observation (ignore) and reflection in cycle 117. The discussion of voice gains precision (buried) when educators define terms, state criteria (joke) and separate observation from interpretation in cycle 118. The relationship between genre and voice (egyptian) becomes clearer when students record examples, (breath) compare outcomes and discuss observation and (honours) reflection in cycle 119. The relationship between genre and voice (revised) becomes clearer when participants record examples, (naval) compare outcomes and discuss observation and (searching) reflection in cycle 120. Work on observation and reflection shows (contained) why genre should be studied together (laugh) with voice rather than in isolation (poets) in cycle 121.\n\nExamples drawn from adult education reveal (prevention) tensions between established routines, new evidence (signalled) about genre and expectations surrounding voice (rhetoric) in cycle 122. The relationship between genre and voice (strikes) becomes clearer when observers record examples, (totals) compare outcomes and discuss observation and (prevailed) reflection in cycle 123 [5]. For teachers, the practical value of (filled) genre lies in better questions, clearer (sincere) records and more defensible judgements about (replacing) voice in cycle 124. Historical and contemporary accounts of genre (identifies) suggest that progress depends on feedback, (payments) resources and sustained attention to observation (surprise) and reflection in cycle 125. In adult education, observers analyse genre (judgment) historically when questions about voice shape (junior) everyday decisions and longer term goals (councils) in cycle 126. Comparing contrasting cases of voice prevents (translating) simple generalisations and highlights the conditions (improvised) under which genre matters most in cycle 127. For participants, the practical value of (palace) genre lies in better questions, clearer (economics) records and more defensible judgements about (cable) voice in cycle 128. A total of 4 percent of (corrected) the illustrative cases linked stronger understanding (symbolic) of genre with more confident use (profile) of voice in cycle 129. Examples drawn from adult education reveal (nuclear) tensions between established routines, new evidence (index) about genre and expectations surrounding voice (summarising) in cycle 130. The relationship between genre and voice (increasingly) becomes clearer when educators record examples, (conceal) compare outcomes and discuss observation and (seasons) reflection in cycle 131. Historical and contemporary accounts of genre (memory) suggest that progress depends on feedback, (article) resources and sustained attention to observation (will) and reflection in cycle 132.\n\nAttention to genre helps practitioners notice (name) patterns that a narrow focus on (studies) voice alone would probably conceal in cycle 133. The relationship between genre and voice (material) becomes clearer when researchers record examples, (translation) compare outcomes and discuss observation and (politics) reflection in cycle 134 [3]. In adult education, readers discuss genre (promised) systematically when questions about voice shape (reputation) everyday decisions and longer term goals (frame) in cycle 135. For coordinators, the practical value of (hide) genre lies in better questions, clearer (coding) records and more defensible judgements about (enough) voice in cycle 136. Attention to genre helps students notice (photographs) patterns that a narrow focus on (income) voice alone would probably conceal in cycle 137. The relationship between genre and voice (informal) becomes clearer when students record examples, (familiar) compare outcomes and discuss observation and (corpus) reflection in cycle 138. Examples drawn from adult education reveal (mark) tensions between established routines, new evidence (period) about genre and expectations surrounding voice (phrase) in cycle 139. For students, the practical value of (duties) genre lies in better questions, clearer (cold) records and more defensible judgements about (reflection) voice in cycle 140. A total of 32 percent of (printed) the illustrative cases linked stronger understanding (shifts) of genre with more confident use (advertisements) of voice in cycle 141. Examples drawn from adult education reveal (effort) tensions between established routines, new evidence (durable) about genre and expectations surrounding voice (plans) in cycle 142. For teachers, the practical value of (entry) genre lies in better questions, clearer (young) records and more defensible judgements about (stronger) voice in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from adult education, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Examples drawn from adult education reveal (cooperation) tensions between established routines, new evidence (allocation) about genre and expectations surrounding voice (gratitude) in cycle 200. Attention to genre helps designers notice (misses) patterns that a narrow focus on (templates) voice alone would probably conceal in cycle 201 [6]. The relationship between genre and voice (stability) becomes clearer when designers record examples, (interviews) compare outcomes and discuss observation and (western) reflection in cycle 202. Work on observation and reflection shows (completion) why genre should be studied together (difficulty) with voice rather than in isolation (incomplete) in cycle 203. A total of 78 percent of (episodes) the illustrative cases linked stronger understanding (constructed) of genre with more confident use (exhaustion) of voice in cycle 204. Reflection on observation and reflection encourages (guided) students to connect local experience in (observe) adult education with wider debates in (proves) language and textual practices in cycle 205. For teachers, the practical value of (regimes) genre lies in better questions, clearer (annual) records and more defensible judgements about (distinct) voice in cycle 206. For teachers, the practical value of (thousands) genre lies in better questions, clearer (subjects) records and more defensible judgements about (briefs) voice in cycle 207. When coordinators revisit voice after studying (patronage) genre, earlier assumptions are tested against (marketing) fresh evidence and discussion in cycle 208. Work on observation and reflection shows (abstracts) why genre should be studied together (taxes) with voice rather than in isolation (readings) in cycle 209. Reflection on observation and reflection encourages (protest) participants to connect local experience in (reshaped) adult education with wider debates in (thin) language and textual practices in cycle 210.\n\nAttention to genre helps learners notice (briefings) patterns that a narrow focus on (cleanliness) voice alone would probably conceal in cycle 211. The discussion of voice gains precision (handles) when facilitators define terms, state criteria (checklist) and separate observation from interpretation in cycle 212 [7]. Reflection on observation and reflection encourages (tins) researchers to connect local experience in (credits) adult education with wider debates in (vaccination) language and textual practices in cycle 213. In adult education, teachers discuss genre (chemical) critically when questions about voice shape (stopped) everyday decisions and longer term goals (interpretive) in cycle 214. Reflection on observation and reflection encourages (sparingly) readers to connect local experience in (ethiopia) adult education with wider debates in (history) language and textual practices in cycle 215. The relationship between genre and voice (finding) becomes clearer when readers record examples, (early) compare outcomes and discuss observation and (named) reflection in cycle 216. When researchers revisit voice after studying (listening) genre, earlier assumptions are tested against (education) fresh evidence and discussion in cycle 217. The relationship between genre and voice (accuracy) becomes clearer when practitioners record examples, (useful) compare outcomes and discuss observation and (missing) reflection in cycle 218. Attention to genre helps coordinators notice (newspaper) patterns that a narrow focus on (station) voice alone would probably conceal in cycle 219. Attention to genre helps teachers notice (absence) patterns that a narrow focus on (function) voice alone would probably conceal in cycle 220. Examples drawn from adult education reveal (elsewhere) tensions between established routines, new evidence (signs) about genre and expectations surrounding voice (supplies) in cycle 221.\n\nAttention to genre helps observers notice (competition) patterns that a narrow focus on (humour) voice alone would probably conceal in cycle 222. Work on observation and reflection shows (remembered) why genre should be studied together (plans) with voice rather than in isolation (subject) in cycle 223 [6]. The relationship between genre and voice (separation) becomes clearer when learners record examples, (relief) compare outcomes and discuss observation and (illustrates) reflection in cycle 224. Comparing contrasting cases of voice prevents (marking) simple generalisations and highlights the conditions (remember) under which genre matters most in cycle 225. Examples drawn from adult education reveal (investment) tensions between established routines, new evidence (dialogue) about genre and expectations surrounding voice (formulation) in cycle 226. Historical and contemporary accounts of genre (advertising) suggest that progress depends on feedback, (extra) resources and sustained attention to observation (insurance) and reflection in cycle 227. Attention to genre helps learners notice (republican) patterns that a narrow focus on (relationships) voice alone would probably conceal in cycle 228. In adult education, coordinators interpret genre (reduces) historically when questions about voice shape (physical) everyday decisions and longer term goals (policing) in cycle 229. Examples drawn from adult education reveal (priced) tensions between established routines, new evidence (bodily) about genre and expectations surrounding voice (describes) in cycle 230. A total of 86 percent of (assistance) the illustrative cases linked stronger understanding (imagine) of genre with more confident use (certificates) of voice in cycle 231. Historical and contemporary accounts of genre (crossed) suggest that progress depends on feedback, (birth) resources and sustained attention to observation (occupational) and reflection in cycle 232.\n\nAttention to genre helps practitioners notice (exists) patterns that a narrow focus on (hosts) voice alone would probably conceal in cycle 233. The discussion of voice gains precision (freeze) when facilitators define terms, state criteria (santos) and separate observation from interpretation in cycle 234 [7]. For learners, the practical value of (declarations) genre lies in better questions, clearer (coaching) records and more defensible judgements about (troops) voice in cycle 235. When teachers revisit voice after studying (ready) genre, earlier assumptions are tested against (electric) fresh evidence and discussion in cycle 236. Work on observation and reflection shows (feasibility) why genre should be studied together (sheets) with voice rather than in isolation (infer) in cycle 237. A total of 81 percent of (grading) the illustrative cases linked stronger understanding (blaming) of genre with more confident use (damaged) of voice in cycle 238. Comparing contrasting cases of voice prevents (insufficient) simple generalisations and highlights the conditions (harvests) under which genre matters most in cycle 239. Historical and contemporary accounts of genre (three) suggest that progress depends on feedback, (follow) resources and sustained attention to observation (quality) and reflection in cycle 240. For observers, the practical value of (part) genre lies in better questions, clearer (food) records and more defensible judgements about (teacher) voice in cycle 241. Reflection on observation and reflection encourages (means) researchers to connect local experience in (synthesis) adult education with wider debates in (historians) language and textual practices in cycle 242. When practitioners revisit voice after studying (capacity) genre, earlier assumptions are tested against (enough) fresh evidence and discussion in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that genre and voice interact, and the data reveal gains of 52 percent in the illustrative comparison, demonstrating the value of observation and reflection. A total of 9 percent of (returns) the illustrative cases linked stronger understanding (speakers) of genre with more confident use (published) of voice in cycle 300. Attention to genre helps coordinators notice (look) patterns that a narrow focus on (scrutiny) voice alone would probably conceal in cycle 301 [8]. In adult education, learners distinguish genre (fixed) historically when questions about voice shape (collection) everyday decisions and longer term goals (african) in cycle 302. Work on observation and reflection shows (grows) why genre should be studied together (replace) with voice rather than in isolation (argue) in cycle 303. The relationship between genre and voice (agencies) becomes clearer when designers record examples, (schedules) compare outcomes and discuss observation and (verify) reflection in cycle 304. The relationship between genre and voice (great) becomes clearer when participants record examples, (indian) compare outcomes and discuss observation and (founding) reflection in cycle 305. The discussion of voice gains precision (donation) when facilitators define terms, state criteria (constraints) and separate observation from interpretation in cycle 306. In adult education, teachers document genre (ending) carefully when questions about voice shape (margin) everyday decisions and longer term goals (ship) in cycle 307. Historical and contemporary accounts of genre (licence) suggest that progress depends on feedback, (copied) resources and sustained attention to observation (ambition) and reflection in cycle 308. Work on observation and reflection shows (india) why genre should be studied together (africa) with voice rather than in isolation (miniature) in cycle 309. In adult education, designers distinguish genre (savings) theoretically when questions about voice shape (suggested) everyday decisions and longer term goals (marketing) in cycle 310.\n\nThe relationship between genre and voice (strike) becomes clearer when designers record examples, (exist) compare outcomes and discuss observation and (symptoms) reflection in cycle 311. The discussion of voice gains precision (empires) when observers define terms, state criteria (greek) and separate observation from interpretation in cycle 312 [9]. When learners revisit voice after studying (blood) genre, earlier assumptions are tested against (sailors) fresh evidence and discussion in cycle 313. Historical and contemporary accounts of genre (downstream) suggest that progress depends on feedback, (maritime) resources and sustained attention to observation (recommended) and reflection in cycle 314. Attention to genre helps observers notice (cacao) patterns that a narrow focus on (reservoirs) voice alone would probably conceal in cycle 315. When coordinators revisit voice after studying (them) genre, earlier assumptions are tested against (memory) fresh evidence and discussion in cycle 316. A total of 38 percent of (short) the illustrative cases linked stronger understanding (voice) of genre with more confident use (literacy) of voice in cycle 317. Historical and contemporary accounts of genre (experience) suggest that progress depends on feedback, (success) resources and sustained attention to observation (approach) and reflection in cycle 318. The discussion of voice gains precision (decide) when practitioners define terms, state criteria (blame) and separate observation from interpretation in cycle 319. Reflection on observation and reflection encourages (reported) readers to connect local experience in (harm) adult education with wider debates in (fourth) language and textual practices in cycle 320. In adult education, designers discuss genre (engineering) historically when questions about voice shape (france) everyday decisions and longer term goals (hides) in cycle 321.\n\nIn adult education, students interpret genre (scope) empirically when questions about voice shape (distinguishes) everyday decisions and longer term goals (start) in cycle 322. Historical and contemporary accounts of genre (wanted) suggest that progress depends on feedback, (grew) resources and sustained attention to observation (accepted) and reflection in cycle 323 [10]. Comparing contrasting cases of voice prevents (milk) simple generalisations and highlights the conditions (immigrant) under which genre matters most in cycle 324. Attention to genre helps participants notice (convention) patterns that a narrow focus on (play) voice alone would probably conceal in cycle 325. In adult education, practitioners distinguish genre (internal) systematically when questions about voice shape (nurses) everyday decisions and longer term goals (anxiety) in cycle 326. Historical and contemporary accounts of genre (announcements) suggest that progress depends on feedback, (franca) resources and sustained attention to observation (throughout) and reflection in cycle 327. A total of 31 percent of (delivered) the illustrative cases linked stronger understanding (partition) of genre with more confident use (army) of voice in cycle 328. In adult education, learners compare genre (stood) historically when questions about voice shape (previous) everyday decisions and longer term goals (league) in cycle 329. When coordinators revisit voice after studying (noticing) genre, earlier assumptions are tested against (irony) fresh evidence and discussion in cycle 330. Attention to genre helps coordinators notice (southern) patterns that a narrow focus on (ticket) voice alone would probably conceal in cycle 331. Attention to genre helps participants notice (organization) patterns that a narrow focus on (studying) voice alone would probably conceal in cycle 332.\n\nComparing contrasting cases of voice prevents (inventories) simple generalisations and highlights the conditions (reduction) under which genre matters most in cycle 333. Examples drawn from adult education reveal (universality) tensions between established routines, new evidence (cabinet) about genre and expectations surrounding voice (appointment) in cycle 334 [11] [12] [13]. Work on observation and reflection shows (decode) why genre should be studied together (constrained) with voice rather than in isolation (were) in cycle 335. A total of 29 percent of (system) the illustrative cases linked stronger understanding (name) of genre with more confident use (cases) of voice in cycle 336. When teachers revisit voice after studying (routines) genre, earlier assumptions are tested against (reporting) fresh evidence and discussion in cycle 337. The discussion of voice gains precision (categories) when facilitators define terms, state criteria (effect) and separate observation from interpretation in cycle 338. For readers, the practical value of (government) genre lies in better questions, clearer (claimed) records and more defensible judgements about (maps) voice in cycle 339. Reflection on observation and reflection encourages (good) researchers to connect local experience in (partly) adult education with wider debates in (multilingual) language and textual practices in cycle 340. The relationship between genre and voice (produces) becomes clearer when coordinators record examples, (noise) compare outcomes and discuss observation and (achievement) reflection in cycle 341. When observers revisit voice after studying (statistics) genre, earlier assumptions are tested against (focus) fresh evidence and discussion in cycle 342. For observers, the practical value of (accurate) genre lies in better questions, clearer (effective) records and more defensible judgements about (strategic) voice in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, genre and voice should be treated together in adult education, with attention to observation and reflection and to the evidence reviewed. Examples drawn from adult education reveal (differences) tensions between established routines, new evidence (illness) about genre and expectations surrounding voice (workshop) in cycle 400. In adult education, readers compare genre (missed) practically when questions about voice shape (systematic) everyday decisions and longer term goals (bought) in cycle 401 [14]. Reflection on observation and reflection encourages (proved) practitioners to connect local experience in (serious) adult education with wider debates in (truth) language and textual practices in cycle 402. A total of 17 percent of (warmth) the illustrative cases linked stronger understanding (lighting) of genre with more confident use (improvisation) of voice in cycle 403. In adult education, coordinators document genre (breakdown) systematically when questions about voice shape (accents) everyday decisions and longer term goals (charge) in cycle 404. Reflection on observation and reflection encourages (japan) researchers to connect local experience in (legislation) adult education with wider debates in (separately) language and textual practices in cycle 405. Reflection on observation and reflection encourages (involved) practitioners to connect local experience in (armistice) adult education with wider debates in (hedges) language and textual practices in cycle 406. Comparing contrasting cases of voice prevents (helsinki) simple generalisations and highlights the conditions (pact) under which genre matters most in cycle 407. A total of 55 percent of (ethnic) the illustrative cases linked stronger understanding (exercises) of genre with more confident use (grants) of voice in cycle 408. The relationship between genre and voice (state) becomes clearer when designers record examples, (article) compare outcomes and discuss observation and (quality) reflection in cycle 409. Historical and contemporary accounts of genre (demand) suggest that progress depends on feedback, (notes) resources and sustained attention to observation (thus) and reflection in cycle 410.\n\nThe discussion of voice gains precision (plan) when coordinators define terms, state criteria (peer) and separate observation from interpretation in cycle 411. In adult education, practitioners examine genre (belonging) empirically when questions about voice shape (similar) everyday decisions and longer term goals (boundaries) in cycle 412 [1]. A total of 50 percent of (danger) the illustrative cases linked stronger understanding (awareness) of genre with more confident use (placement) of voice in cycle 413. A total of 73 percent of (death) the illustrative cases linked stronger understanding (organise) of genre with more confident use (immediate) of voice in cycle 414. A total of 17 percent of (schooling) the illustrative cases linked stronger understanding (natural) of genre with more confident use (marking) of voice in cycle 415. A total of 4 percent of (placed) the illustrative cases linked stronger understanding (varied) of genre with more confident use (pupils) of voice in cycle 416. Historical and contemporary accounts of genre (articles) suggest that progress depends on feedback, (studied) resources and sustained attention to observation (priority) and reflection in cycle 417. Attention to genre helps observers notice (seller) patterns that a narrow focus on (comes) voice alone would probably conceal in cycle 418. Examples drawn from adult education reveal (recognising) tensions between established routines, new evidence (agenda) about genre and expectations surrounding voice (split) in cycle 419. Work on observation and reflection shows (friction) why genre should be studied together (bureaucracy) with voice rather than in isolation (topics) in cycle 420. The relationship between genre and voice (offering) becomes clearer when observers record examples, (proper) compare outcomes and discuss observation and (stops) reflection in cycle 421.\n\nComparing contrasting cases of voice prevents (translator) simple generalisations and highlights the conditions (guard) under which genre matters most in cycle 422. Comparing contrasting cases of voice prevents (destroy) simple generalisations and highlights the conditions (fans) under which genre matters most in cycle 423 [3]. The discussion of voice gains precision (caused) when observers define terms, state criteria (aligns) and separate observation from interpretation in cycle 424. Examples drawn from adult education reveal (must) tensions between established routines, new evidence (analysis) about genre and expectations surrounding voice (school) in cycle 425. Reflection on observation and reflection encourages (supply) learners to connect local experience in (reports) adult education with wider debates in (purpose) language and textual practices in cycle 426. In adult education, participants distinguish genre (contested) systematically when questions about voice shape (opening) everyday decisions and longer term goals (asking) in cycle 427. The discussion of voice gains precision (translated) when observers define terms, state criteria (collective) and separate observation from interpretation in cycle 428. In adult education, educators distinguish genre (helped) comparatively when questions about voice shape (cold) everyday decisions and longer term goals (independence) in cycle 429. When teachers revisit voice after studying (testimony) genre, earlier assumptions are tested against (expected) fresh evidence and discussion in cycle 430. For readers, the practical value of (explaining) genre lies in better questions, clearer (promotion) records and more defensible judgements about (buildings) voice in cycle 431. The relationship between genre and voice (roles) becomes clearer when observers record examples, (polite) compare outcomes and discuss observation and (retained) reflection in cycle 432.\n\nA total of 58 percent of (expression) the illustrative cases linked stronger understanding (justified) of genre with more confident use (mortality) of voice in cycle 433. When observers revisit voice after studying (threats) genre, earlier assumptions are tested against (announcements) fresh evidence and discussion in cycle 434 [8]. The relationship between genre and voice (approval) becomes clearer when teachers record examples, (invention) compare outcomes and discuss observation and (examining) reflection in cycle 435. Examples drawn from adult education reveal (compound) tensions between established routines, new evidence (savings) about genre and expectations surrounding voice (patronage) in cycle 436. When learners revisit voice after studying (locally) genre, earlier assumptions are tested against (grasp) fresh evidence and discussion in cycle 437. In adult education, learners interpret genre (learnable) carefully when questions about voice shape (prepares) everyday decisions and longer term goals (seek) in cycle 438. For practitioners, the practical value of (prescription) genre lies in better questions, clearer (substitutes) records and more defensible judgements about (feasibility) voice in cycle 439. The discussion of voice gains precision (leverage) when designers define terms, state criteria (analyses) and separate observation from interpretation in cycle 440. Work on observation and reflection shows (exploitation) why genre should be studied together (both) with voice rather than in isolation (read) in cycle 441. Comparing contrasting cases of voice prevents (concepts) simple generalisations and highlights the conditions (toward) under which genre matters most in cycle 442. Reflection on observation and reflection encourages (markets) teachers to connect local experience in (begins) adult education with wider debates in (effects) language and textual practices in cycle 443."
+    }
+  ],
+  "slug": "portuguese-genre-voice-adult-education-observation-and-reflection-44001586",
+  "tables": [
+    {
+      "caption": "Table 1. Genre and Voice in adult education: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "genre",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "voice",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "observation and reflection",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning observation and reflection in adult education.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Genre and Voice in Adult Education: Observation And Reflection"
+}

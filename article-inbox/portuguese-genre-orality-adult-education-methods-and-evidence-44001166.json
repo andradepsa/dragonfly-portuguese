@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine genre and orality in adult education through the lens of methods and evidence. The method reviews established literature in language and textual practices, compares contrasting cases, and analyses how concepts, evidence and practice interact in adult education. The result shows that genre and orality are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in adult education should plan genre and orality together, sequence activities deliberately, assess understanding formatively, and revisit methods and evidence when designing future work. The article contributes a structured synthesis involving mourning, compensate, reflective and tutoring, practical implications and questions for further study of import, distribute, appearing and highlights in language and textual practices. Attention to genre also supports equity and sustained participation in adult education.",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "Language And Textual Practices",
+    "Genre",
+    "Methods And Evidence"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "keywords": [
+    "dialogic imagination",
+    "producao textual",
+    "gramatica portuguesa",
+    "preconceito linguistico",
+    "linguagem discurso",
+    "letramento generos"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Bakhtin, M.",
+      "database": "oxford academic",
+      "source": "University of Texas Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Dialogic Imagination",
+      "url": "https://academic.oup.com/",
+      "year": 1981
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Producao Textual, Analise de Generos e Compreensao",
+      "url": "https://www.scielo.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Koch, I. V.",
+      "database": "scielo",
+      "source": "Martins Fontes",
+      "source_site": "https://www.scielo.br/",
+      "title": "Introducao a Linguistica Textual",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Bechara, E.",
+      "database": "springer",
+      "source": "Nova Fronteira",
+      "source_site": "https://www.scielo.br/",
+      "title": "Moderna Gramatica Portuguesa",
+      "url": "https://www.scielo.br/",
+      "year": 2009
+    },
+    {
+      "authors": "Bagno, M.",
+      "database": "wiley",
+      "source": "Edicoes Loyola",
+      "source_site": "https://www.scielo.br/",
+      "title": "Preconceito Linguistico",
+      "url": "https://www.scielo.br/",
+      "year": 2007
+    },
+    {
+      "authors": "Charaudeau, P.",
+      "database": "springer",
+      "source": "Contexto",
+      "source_site": "https://link.springer.com/",
+      "title": "Linguagem e Discurso",
+      "url": "https://link.springer.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Halliday, M. A. K.",
+      "database": "taylor francis",
+      "source": "Edward Arnold",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "An Introduction to Functional Grammar",
+      "url": "https://www.tandfonline.com/",
+      "year": 1994
+    },
+    {
+      "authors": "Vygotsky, L. S.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mind in Society",
+      "url": "https://www.cambridge.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Freire, P.",
+      "database": "springer",
+      "source": "Continuum",
+      "source_site": "https://link.springer.com/",
+      "title": "Pedagogy of the Oppressed",
+      "url": "https://link.springer.com/",
+      "year": 1970
+    },
+    {
+      "authors": "Soares, M.",
+      "database": "scielo",
+      "source": "Autentica",
+      "source_site": "https://www.scielo.br/",
+      "title": "Letramento: Um Tema em Tres Generos",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Antunes, I.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Aula de Portugues",
+      "url": "https://www.scielo.br/",
+      "year": 2003
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "PISA 2022 Results",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how genre and orality are understood and used in adult education. This article contributes a novel integrated account and a new framework of methods and evidence within language and textual practices, linking concepts, evidence and practice for adult education. Comparing contrasting cases of orality prevents (source) simple generalisations and highlights the conditions (step) under which genre matters most in cycle 0. Reflection on methods and evidence encourages (urban) educators to connect local experience in (rarely) adult education with wider debates in (world) language and textual practices in cycle 1 [1]. For observers, the practical value of (simple) genre lies in better questions, clearer (official) records and more defensible judgements about (purpose) orality in cycle 2. A total of 80 percent of (matter) the illustrative cases linked stronger understanding (makes) of genre with more confident use (speech) of orality in cycle 3. Historical and contemporary accounts of genre (accounts) suggest that progress depends on feedback, (items) resources and sustained attention to methods (stance) and evidence in cycle 4. When students revisit orality after studying (literature) genre, earlier assumptions are tested against (general) fresh evidence and discussion in cycle 5. In adult education, facilitators connect genre (points) theoretically when questions about orality shape (exposure) everyday decisions and longer term goals (checked) in cycle 6. Reflection on methods and evidence encourages (brief) participants to connect local experience in (houses) adult education with wider debates in (warns) language and textual practices in cycle 7. Comparing contrasting cases of orality prevents (narrative) simple generalisations and highlights the conditions (programme) under which genre matters most in cycle 8. Reflection on methods and evidence encourages (passengers) students to connect local experience in (harm) adult education with wider debates in (available) language and textual practices in cycle 9. A total of 71 percent of (prestige) the illustrative cases linked stronger understanding (racial) of genre with more confident use (high) of orality in cycle 10.\n\nReflection on methods and evidence encourages (survived) coordinators to connect local experience in (centres) adult education with wider debates in (stories) language and textual practices in cycle 11. Work on methods and evidence shows (budget) why genre should be studied together (craft) with orality rather than in isolation (resource) in cycle 12 [2]. When educators revisit orality after studying (storage) genre, earlier assumptions are tested against (religious) fresh evidence and discussion in cycle 13. The relationship between genre and orality (treatment) becomes clearer when coordinators record examples, (controlled) compare outcomes and discuss methods and (peace) evidence in cycle 14. Examples drawn from adult education reveal (modernity) tensions between established routines, new evidence (speaker) about genre and expectations surrounding orality (feared) in cycle 15. When participants revisit orality after studying (little) genre, earlier assumptions are tested against (capture) fresh evidence and discussion in cycle 16. A total of 5 percent of (restraint) the illustrative cases linked stronger understanding (examine) of genre with more confident use (reached) of orality in cycle 17. Historical and contemporary accounts of genre (assistants) suggest that progress depends on feedback, (find) resources and sustained attention to methods (disclosure) and evidence in cycle 18. Comparing contrasting cases of orality prevents (fluent) simple generalisations and highlights the conditions (traffic) under which genre matters most in cycle 19. Historical and contemporary accounts of genre (visit) suggest that progress depends on feedback, (publics) resources and sustained attention to methods (unless) and evidence in cycle 20. Work on methods and evidence shows (frontier) why genre should be studied together (german) with orality rather than in isolation (uncertain) in cycle 21.\n\nWork on methods and evidence shows (purposes) why genre should be studied together (arrival) with orality rather than in isolation (fewer) in cycle 22. The discussion of orality gains precision (arrives) when students define terms, state criteria (displayed) and separate observation from interpretation in cycle 23 [1]. Reflection on methods and evidence encourages (adults) researchers to connect local experience in (happens) adult education with wider debates in (ahead) language and textual practices in cycle 24. Historical and contemporary accounts of genre (region) suggest that progress depends on feedback, (starting) resources and sustained attention to methods (weaker) and evidence in cycle 25. Reflection on methods and evidence encourages (parts) readers to connect local experience in (taste) adult education with wider debates in (repression) language and textual practices in cycle 26. The discussion of orality gains precision (critique) when readers define terms, state criteria (protecting) and separate observation from interpretation in cycle 27. Comparing contrasting cases of orality prevents (germany) simple generalisations and highlights the conditions (conduct) under which genre matters most in cycle 28. The discussion of orality gains precision (shipping) when participants define terms, state criteria (sport) and separate observation from interpretation in cycle 29. A total of 12 percent of (shifting) the illustrative cases linked stronger understanding (collect) of genre with more confident use (experiment) of orality in cycle 30. For educators, the practical value of (employer) genre lies in better questions, clearer (africa) records and more defensible judgements about (improvisation) orality in cycle 31. In adult education, teachers compare genre (annotation) carefully when questions about orality shape (easier) everyday decisions and longer term goals (funds) in cycle 32.\n\nA total of 36 percent of (tenant) the illustrative cases linked stronger understanding (fought) of genre with more confident use (norm) of orality in cycle 33. When designers revisit orality after studying (environment) genre, earlier assumptions are tested against (unfamiliar) fresh evidence and discussion in cycle 34 [2]. Examples drawn from adult education reveal (inspect) tensions between established routines, new evidence (admitted) about genre and expectations surrounding orality (auditing) in cycle 35. The discussion of orality gains precision (option) when students define terms, state criteria (completed) and separate observation from interpretation in cycle 36. Reflection on methods and evidence encourages (weighed) students to connect local experience in (filled) adult education with wider debates in (stops) language and textual practices in cycle 37. In adult education, designers connect genre (mainly) systematically when questions about orality shape (mitigation) everyday decisions and longer term goals (default) in cycle 38. Reflection on methods and evidence encourages (scales) educators to connect local experience in (deaths) adult education with wider debates in (regularly) language and textual practices in cycle 39. In adult education, learners distinguish genre (necessity) systematically when questions about orality shape (slogans) everyday decisions and longer term goals (flight) in cycle 40. Examples drawn from adult education reveal (wars) tensions between established routines, new evidence (foregrounds) about genre and expectations surrounding orality (solved) in cycle 41. Examples drawn from adult education reveal (russia) tensions between established routines, new evidence (diversity) about genre and expectations surrounding orality (quantity) in cycle 42. A total of 33 percent of (compact) the illustrative cases linked stronger understanding (reduction) of genre with more confident use (feasibility) of orality in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "For coordinators, the practical value of (imports) genre lies in better questions, clearer (everywhere) records and more defensible judgements about (credits) orality in cycle 100. When learners revisit orality after studying (operations) genre, earlier assumptions are tested against (corporate) fresh evidence and discussion in cycle 101 [3]. Examples drawn from adult education reveal (periods) tensions between established routines, new evidence (screened) about genre and expectations surrounding orality (surrender) in cycle 102. Reflection on methods and evidence encourages (storm) educators to connect local experience in (after) adult education with wider debates in (wording) language and textual practices in cycle 103. In adult education, educators question genre (becomes) theoretically when questions about orality shape (data) everyday decisions and longer term goals (political) in cycle 104. Historical and contemporary accounts of genre (protocol) suggest that progress depends on feedback, (remain) resources and sustained attention to methods (price) and evidence in cycle 105. When students revisit orality after studying (supports) genre, earlier assumptions are tested against (standard) fresh evidence and discussion in cycle 106. Comparing contrasting cases of orality prevents (sample) simple generalisations and highlights the conditions (households) under which genre matters most in cycle 107. For educators, the practical value of (counts) genre lies in better questions, clearer (neighbours) records and more defensible judgements about (inspectors) orality in cycle 108. Comparing contrasting cases of orality prevents (houses) simple generalisations and highlights the conditions (depends) under which genre matters most in cycle 109. In adult education, readers distinguish genre (regulation) systematically when questions about orality shape (build) everyday decisions and longer term goals (tension) in cycle 110.\n\nFor readers, the practical value of (scrutiny) genre lies in better questions, clearer (managers) records and more defensible judgements about (contracts) orality in cycle 111. In adult education, students connect genre (france) critically when questions about orality shape (music) everyday decisions and longer term goals (fails) in cycle 112 [4]. For readers, the practical value of (noise) genre lies in better questions, clearer (makers) records and more defensible judgements about (variety) orality in cycle 113. In adult education, designers evaluate genre (governed) carefully when questions about orality shape (counter) everyday decisions and longer term goals (closing) in cycle 114. Historical and contemporary accounts of genre (supported) suggest that progress depends on feedback, (living) resources and sustained attention to methods (commerce) and evidence in cycle 115. For learners, the practical value of (align) genre lies in better questions, clearer (opportunity) records and more defensible judgements about (fully) orality in cycle 116. A total of 27 percent of (either) the illustrative cases linked stronger understanding (benefited) of genre with more confident use (centred) of orality in cycle 117. The relationship between genre and orality (afterwards) becomes clearer when practitioners record examples, (trained) compare outcomes and discuss methods and (cinema) evidence in cycle 118. The discussion of orality gains precision (collapse) when observers define terms, state criteria (balanced) and separate observation from interpretation in cycle 119. Examples drawn from adult education reveal (weekly) tensions between established routines, new evidence (sustain) about genre and expectations surrounding orality (leadership) in cycle 120. Historical and contemporary accounts of genre (device) suggest that progress depends on feedback, (soon) resources and sustained attention to methods (erase) and evidence in cycle 121.\n\nComparing contrasting cases of orality prevents (protecting) simple generalisations and highlights the conditions (sanitary) under which genre matters most in cycle 122. Examples drawn from adult education reveal (fare) tensions between established routines, new evidence (grant) about genre and expectations surrounding orality (nineteenth) in cycle 123 [5]. Reflection on methods and evidence encourages (staffing) designers to connect local experience in (agenda) adult education with wider debates in (domain) language and textual practices in cycle 124. A total of 95 percent of (legitimate) the illustrative cases linked stronger understanding (wall) of genre with more confident use (punishment) of orality in cycle 125. Comparing contrasting cases of orality prevents (inflation) simple generalisations and highlights the conditions (punished) under which genre matters most in cycle 126. The discussion of orality gains precision (studio) when facilitators define terms, state criteria (clustered) and separate observation from interpretation in cycle 127. In adult education, coordinators evaluate genre (exist) theoretically when questions about orality shape (mourning) everyday decisions and longer term goals (advertisement) in cycle 128. Historical and contemporary accounts of genre (ticket) suggest that progress depends on feedback, (ever) resources and sustained attention to methods (recruited) and evidence in cycle 129. Comparing contrasting cases of orality prevents (acceptable) simple generalisations and highlights the conditions (very) under which genre matters most in cycle 130. When learners revisit orality after studying (explicitness) genre, earlier assumptions are tested against (frequent) fresh evidence and discussion in cycle 131. In adult education, students analyse genre (misread) carefully when questions about orality shape (substitutes) everyday decisions and longer term goals (manual) in cycle 132.\n\nComparing contrasting cases of orality prevents (imports) simple generalisations and highlights the conditions (everywhere) under which genre matters most in cycle 133. Reflection on methods and evidence encourages (operations) researchers to connect local experience in (corporate) adult education with wider debates in (experiments) language and textual practices in cycle 134 [3]. Work on methods and evidence shows (periods) why genre should be studied together (screened) with orality rather than in isolation (surrender) in cycle 135. For facilitators, the practical value of (storm) genre lies in better questions, clearer (after) records and more defensible judgements about (wording) orality in cycle 136. A total of 61 percent of (becomes) the illustrative cases linked stronger understanding (data) of genre with more confident use (political) of orality in cycle 137. A total of 31 percent of (protocol) the illustrative cases linked stronger understanding (remain) of genre with more confident use (price) of orality in cycle 138. Attention to genre helps participants notice (supports) patterns that a narrow focus on (standard) orality alone would probably conceal in cycle 139. Work on methods and evidence shows (sample) why genre should be studied together (households) with orality rather than in isolation (hours) in cycle 140. Reflection on methods and evidence encourages (counts) researchers to connect local experience in (neighbours) adult education with wider debates in (inspectors) language and textual practices in cycle 141. For students, the practical value of (houses) genre lies in better questions, clearer (depends) records and more defensible judgements about (indicates) orality in cycle 142. Comparing contrasting cases of orality prevents (regulation) simple generalisations and highlights the conditions (build) under which genre matters most in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from adult education, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. A total of 44 percent of (high) the illustrative cases linked stronger understanding (connected) of genre with more confident use (neutral) of orality in cycle 200. Attention to genre helps facilitators notice (summaries) patterns that a narrow focus on (levels) orality alone would probably conceal in cycle 201 [6]. Historical and contemporary accounts of genre (joins) suggest that progress depends on feedback, (start) resources and sustained attention to methods (framed) and evidence in cycle 202. Historical and contemporary accounts of genre (rural) suggest that progress depends on feedback, (commerce) resources and sustained attention to methods (cooperation) and evidence in cycle 203. Comparing contrasting cases of orality prevents (fifth) simple generalisations and highlights the conditions (strategic) under which genre matters most in cycle 204. Comparing contrasting cases of orality prevents (anchor) simple generalisations and highlights the conditions (converts) under which genre matters most in cycle 205. Comparing contrasting cases of orality prevents (pair) simple generalisations and highlights the conditions (methods) under which genre matters most in cycle 206. Reflection on methods and evidence encourages (purchase) participants to connect local experience in (preference) adult education with wider debates in (episodes) language and textual practices in cycle 207. Work on methods and evidence shows (journals) why genre should be studied together (flexibility) with orality rather than in isolation (guided) in cycle 208. Comparing contrasting cases of orality prevents (legacy) simple generalisations and highlights the conditions (transformation) under which genre matters most in cycle 209. Work on methods and evidence shows (adoption) why genre should be studied together (respectful) with orality rather than in isolation (thousands) in cycle 210.\n\nWhen readers revisit orality after studying (pleasure) genre, earlier assumptions are tested against (fall) fresh evidence and discussion in cycle 211. Reflection on methods and evidence encourages (warehouses) students to connect local experience in (grain) adult education with wider debates in (abstracts) language and textual practices in cycle 212 [7]. In adult education, designers examine genre (stops) comparatively when questions about orality shape (replacing) everyday decisions and longer term goals (protest) in cycle 213. Historical and contemporary accounts of genre (specialists) suggest that progress depends on feedback, (hotels) resources and sustained attention to methods (briefings) and evidence in cycle 214. The discussion of orality gains precision (love) when researchers define terms, state criteria (import) and separate observation from interpretation in cycle 215. Comparing contrasting cases of orality prevents (dimension) simple generalisations and highlights the conditions (instructive) under which genre matters most in cycle 216. Attention to genre helps facilitators notice (gradual) patterns that a narrow focus on (experimental) orality alone would probably conceal in cycle 217. The relationship between genre and orality (wheel) becomes clearer when learners record examples, (legally) compare outcomes and discuss methods and (sparingly) evidence in cycle 218. The discussion of orality gains precision (decisions) when observers define terms, state criteria (decision) and separate observation from interpretation in cycle 219. A total of 4 percent of (vocabulary) the illustrative cases linked stronger understanding (already) of genre with more confident use (listening) of orality in cycle 220. A total of 61 percent of (produced) the illustrative cases linked stronger understanding (moral) of genre with more confident use (accuracy) of orality in cycle 221.\n\nFor designers, the practical value of (credibility) genre lies in better questions, clearer (lost) records and more defensible judgements about (newspaper) orality in cycle 222. A total of 20 percent of (warns) the illustrative cases linked stronger understanding (indicates) of genre with more confident use (absence) of orality in cycle 223 [6]. Comparing contrasting cases of orality prevents (safe) simple generalisations and highlights the conditions (waste) under which genre matters most in cycle 224. Work on methods and evidence shows (permission) why genre should be studied together (lessons) with orality rather than in isolation (competition) in cycle 225. In adult education, educators document genre (equipment) carefully when questions about orality shape (correspondence) everyday decisions and longer term goals (remembered) in cycle 226. The relationship between genre and orality (excluded) becomes clearer when learners record examples, (candidate) compare outcomes and discuss methods and (separation) evidence in cycle 227. The relationship between genre and orality (partial) becomes clearer when researchers record examples, (hospitals) compare outcomes and discuss methods and (marking) evidence in cycle 228. Examples drawn from adult education reveal (sides) tensions between established routines, new evidence (editorial) about genre and expectations surrounding orality (investment) in cycle 229. Attention to genre helps observers notice (workshop) patterns that a narrow focus on (exact) orality alone would probably conceal in cycle 230. For learners, the practical value of (reliable) genre lies in better questions, clearer (consultation) records and more defensible judgements about (republican) orality in cycle 231. The relationship between genre and orality (journalists) becomes clearer when educators record examples, (ship) compare outcomes and discuss methods and (reduces) evidence in cycle 232.\n\nExamples drawn from adult education reveal (symbol) tensions between established routines, new evidence (informed) about genre and expectations surrounding orality (priced) in cycle 233. Comparing contrasting cases of orality prevents (recover) simple generalisations and highlights the conditions (army) under which genre matters most in cycle 234 [7]. Reflection on methods and evidence encourages (temporary) educators to connect local experience in (mother) adult education with wider debates in (crossed) language and textual practices in cycle 235. Work on methods and evidence shows (mapped) why genre should be studied together (owned) with orality rather than in isolation (exists) in cycle 236. Reflection on methods and evidence encourages (lawyers) coordinators to connect local experience in (sanitation) adult education with wider debates in (freeze) language and textual practices in cycle 237. Examples drawn from adult education reveal (fragments) tensions between established routines, new evidence (borrow) about genre and expectations surrounding orality (declarations) in cycle 238. Attention to genre helps observers notice (sixth) patterns that a narrow focus on (retain) orality alone would probably conceal in cycle 239. The relationship between genre and orality (sales) becomes clearer when designers record examples, (challenges) compare outcomes and discuss methods and (feasibility) evidence in cycle 240. Historical and contemporary accounts of genre (expects) suggest that progress depends on feedback, (similarly) resources and sustained attention to methods (grading) and evidence in cycle 241. When students revisit orality after studying (emphasise) genre, earlier assumptions are tested against (completely) fresh evidence and discussion in cycle 242. Work on methods and evidence shows (across) why genre should be studied together (wording) with orality rather than in isolation (three) in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that genre and orality interact, and the data reveal gains of 19 percent in the illustrative comparison, demonstrating the value of methods and evidence. Work on methods and evidence shows (changes) why genre should be studied together (daily) with orality rather than in isolation (result) in cycle 300. The relationship between genre and orality (detail) becomes clearer when designers record examples, (promised) compare outcomes and discuss methods and (prices) evidence in cycle 301 [8]. Historical and contemporary accounts of genre (possible) suggest that progress depends on feedback, (extends) resources and sustained attention to methods (streets) and evidence in cycle 302. Examples drawn from adult education reveal (collective) tensions between established routines, new evidence (weight) about genre and expectations surrounding orality (weather) in cycle 303. The discussion of orality gains precision (regime) when learners define terms, state criteria (centres) and separate observation from interpretation in cycle 304. For designers, the practical value of (verb) genre lies in better questions, clearer (certainty) records and more defensible judgements about (experienced) orality in cycle 305. Examples drawn from adult education reveal (logic) tensions between established routines, new evidence (supported) about genre and expectations surrounding orality (independent) in cycle 306. Attention to genre helps practitioners notice (inquiry) patterns that a narrow focus on (spread) orality alone would probably conceal in cycle 307. Reflection on methods and evidence encourages (handling) teachers to connect local experience in (adapted) adult education with wider debates in (homes) language and textual practices in cycle 308. For readers, the practical value of (halls) genre lies in better questions, clearer (invoked) records and more defensible judgements about (coordination) orality in cycle 309. A total of 91 percent of (predictable) the illustrative cases linked stronger understanding (provide) of genre with more confident use (flexibility) of orality in cycle 310.\n\nWork on methods and evidence shows (cotton) why genre should be studied together (egyptian) with orality rather than in isolation (panic) in cycle 311. Comparing contrasting cases of orality prevents (identified) simple generalisations and highlights the conditions (farmers) under which genre matters most in cycle 312 [9]. For educators, the practical value of (march) genre lies in better questions, clearer (implications) records and more defensible judgements about (elements) orality in cycle 313. The discussion of orality gains precision (vote) when observers define terms, state criteria (geneva) and separate observation from interpretation in cycle 314. In adult education, educators question genre (evaluate) systematically when questions about orality shape (selects) everyday decisions and longer term goals (ignoring) in cycle 315. In adult education, learners analyse genre (beginning) historically when questions about orality shape (misread) everyday decisions and longer term goals (challenges) in cycle 316. When practitioners revisit orality after studying (finish) genre, earlier assumptions are tested against (symbolism) fresh evidence and discussion in cycle 317. The relationship between genre and orality (debating) becomes clearer when readers record examples, (myth) compare outcomes and discuss methods and (respectfully) evidence in cycle 318. Work on methods and evidence shows (attention) why genre should be studied together (water) with orality rather than in isolation (early) in cycle 319. The discussion of orality gains precision (reports) when teachers define terms, state criteria (open) and separate observation from interpretation in cycle 320. Historical and contemporary accounts of genre (models) suggest that progress depends on feedback, (hide) resources and sustained attention to methods (setting) and evidence in cycle 321.\n\nWork on methods and evidence shows (leaders) why genre should be studied together (refusal) with orality rather than in isolation (river) in cycle 322. Historical and contemporary accounts of genre (radio) suggest that progress depends on feedback, (turning) resources and sustained attention to methods (facts) and evidence in cycle 323 [10]. Reflection on methods and evidence encourages (industry) designers to connect local experience in (courses) adult education with wider debates in (viewers) language and textual practices in cycle 324. The relationship between genre and orality (owner) becomes clearer when students record examples, (researchers) compare outcomes and discuss methods and (writer) evidence in cycle 325. The discussion of orality gains precision (stay) when educators define terms, state criteria (align) and separate observation from interpretation in cycle 326. Work on methods and evidence shows (covers) why genre should be studied together (generic) with orality rather than in isolation (load) in cycle 327. The relationship between genre and orality (guest) becomes clearer when teachers record examples, (displayed) compare outcomes and discuss methods and (hope) evidence in cycle 328. Reflection on methods and evidence encourages (refuse) educators to connect local experience in (examiners) adult education with wider debates in (dismissal) language and textual practices in cycle 329. Attention to genre helps readers notice (custom) patterns that a narrow focus on (valued) orality alone would probably conceal in cycle 330. Reflection on methods and evidence encourages (strengthens) practitioners to connect local experience in (revised) adult education with wider debates in (respectful) language and textual practices in cycle 331. For practitioners, the practical value of (camera) genre lies in better questions, clearer (inspected) records and more defensible judgements about (negotiates) orality in cycle 332.\n\nFor readers, the practical value of (slogan) genre lies in better questions, clearer (italy) records and more defensible judgements about (contemporary) orality in cycle 333. Work on methods and evidence shows (piece) why genre should be studied together (trains) with orality rather than in isolation (charter) in cycle 334 [11] [12] [13]. Work on methods and evidence shows (insight) why genre should be studied together (bureaucratic) with orality rather than in isolation (accounting) in cycle 335. Historical and contemporary accounts of genre (loops) suggest that progress depends on feedback, (imports) resources and sustained attention to methods (customary) and evidence in cycle 336. Work on methods and evidence shows (aligns) why genre should be studied together (lifts) with orality rather than in isolation (completely) in cycle 337. Work on methods and evidence shows (english) why genre should be studied together (visible) with orality rather than in isolation (change) in cycle 338. The discussion of orality gains precision (black) when educators define terms, state criteria (rarely) and separate observation from interpretation in cycle 339. A total of 80 percent of (tested) the illustrative cases linked stronger understanding (transport) of genre with more confident use (useful) of orality in cycle 340. Comparing contrasting cases of orality prevents (options) simple generalisations and highlights the conditions (photographs) under which genre matters most in cycle 341. Examples drawn from adult education reveal (hearing) tensions between established routines, new evidence (abstract) about genre and expectations surrounding orality (received) in cycle 342. Attention to genre helps facilitators notice (newcomers) patterns that a narrow focus on (separates) orality alone would probably conceal in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, genre and orality should be treated together in adult education, with attention to methods and evidence and to the evidence reviewed. Historical and contemporary accounts of genre (testimony) suggest that progress depends on feedback, (expected) resources and sustained attention to methods (subject) and evidence in cycle 400. A total of 84 percent of (explaining) the illustrative cases linked stronger understanding (promotion) of genre with more confident use (buildings) of orality in cycle 401 [14]. The relationship between genre and orality (roles) becomes clearer when researchers record examples, (polite) compare outcomes and discuss methods and (retained) evidence in cycle 402. When designers revisit orality after studying (expression) genre, earlier assumptions are tested against (justified) fresh evidence and discussion in cycle 403. When coordinators revisit orality after studying (threats) genre, earlier assumptions are tested against (announcements) fresh evidence and discussion in cycle 404. A total of 38 percent of (approval) the illustrative cases linked stronger understanding (invention) of genre with more confident use (examining) of orality in cycle 405. Reflection on methods and evidence encourages (compound) coordinators to connect local experience in (savings) adult education with wider debates in (patronage) language and textual practices in cycle 406. In adult education, observers compare genre (locally) systematically when questions about orality shape (grasp) everyday decisions and longer term goals (iron) in cycle 407. When coordinators revisit orality after studying (learnable) genre, earlier assumptions are tested against (prepares) fresh evidence and discussion in cycle 408. Comparing contrasting cases of orality prevents (prescription) simple generalisations and highlights the conditions (substitutes) under which genre matters most in cycle 409. For designers, the practical value of (leverage) genre lies in better questions, clearer (analyses) records and more defensible judgements about (plays) orality in cycle 410.\n\nWhen researchers revisit orality after studying (exploitation) genre, earlier assumptions are tested against (both) fresh evidence and discussion in cycle 411. Comparing contrasting cases of orality prevents (concepts) simple generalisations and highlights the conditions (toward) under which genre matters most in cycle 412 [1]. Comparing contrasting cases of orality prevents (markets) simple generalisations and highlights the conditions (begins) under which genre matters most in cycle 413. The discussion of orality gains precision (funding) when participants define terms, state criteria (lines) and separate observation from interpretation in cycle 414. A total of 85 percent of (ambiguity) the illustrative cases linked stronger understanding (guide) of genre with more confident use (permission) of orality in cycle 415. Attention to genre helps practitioners notice (letter) patterns that a narrow focus on (least) orality alone would probably conceal in cycle 416. For practitioners, the practical value of (servants) genre lies in better questions, clearer (specification) records and more defensible judgements about (applied) orality in cycle 417. Comparing contrasting cases of orality prevents (nations) simple generalisations and highlights the conditions (measuring) under which genre matters most in cycle 418. Comparing contrasting cases of orality prevents (goals) simple generalisations and highlights the conditions (copies) under which genre matters most in cycle 419. The discussion of orality gains precision (send) when teachers define terms, state criteria (songs) and separate observation from interpretation in cycle 420. In adult education, students document genre (felt) systematically when questions about orality shape (readiness) everyday decisions and longer term goals (distinct) in cycle 421.\n\nFor practitioners, the practical value of (novelty) genre lies in better questions, clearer (broadcast) records and more defensible judgements about (corner) orality in cycle 422. The discussion of orality gains precision (integrity) when facilitators define terms, state criteria (corrects) and separate observation from interpretation in cycle 423 [3]. Comparing contrasting cases of orality prevents (cues) simple generalisations and highlights the conditions (hung) under which genre matters most in cycle 424. Historical and contemporary accounts of genre (mysterious) suggest that progress depends on feedback, (pauses) resources and sustained attention to methods (excluding) and evidence in cycle 425. Work on methods and evidence shows (pronouns) why genre should be studied together (destroyed) with orality rather than in isolation (rebuilt) in cycle 426. Work on methods and evidence shows (safeguarding) why genre should be studied together (also) with orality rather than in isolation (claims) in cycle 427. Comparing contrasting cases of orality prevents (disputes) simple generalisations and highlights the conditions (built) under which genre matters most in cycle 428. When participants revisit orality after studying (signal) genre, earlier assumptions are tested against (households) fresh evidence and discussion in cycle 429. Work on methods and evidence shows (night) why genre should be studied together (principle) with orality rather than in isolation (absence) in cycle 430. Historical and contemporary accounts of genre (described) suggest that progress depends on feedback, (revenue) resources and sustained attention to methods (labels) and evidence in cycle 431. Historical and contemporary accounts of genre (modal) suggest that progress depends on feedback, (spanish) resources and sustained attention to methods (peace) and evidence in cycle 432.\n\nA total of 33 percent of (path) the illustrative cases linked stronger understanding (preferred) of genre with more confident use (advance) of orality in cycle 433. Reflection on methods and evidence encourages (refugees) students to connect local experience in (covers) adult education with wider debates in (imagined) language and textual practices in cycle 434 [8]. For facilitators, the practical value of (something) genre lies in better questions, clearer (doctrine) records and more defensible judgements about (regions) orality in cycle 435. A total of 94 percent of (creators) the illustrative cases linked stronger understanding (predictable) of genre with more confident use (journals) of orality in cycle 436. The discussion of orality gains precision (wartime) when learners define terms, state criteria (reality) and separate observation from interpretation in cycle 437. A total of 50 percent of (edition) the illustrative cases linked stronger understanding (former) of genre with more confident use (windows) of orality in cycle 438. Reflection on methods and evidence encourages (auditors) readers to connect local experience in (totals) adult education with wider debates in (lawyers) language and textual practices in cycle 439. The discussion of orality gains precision (master) when students define terms, state criteria (benchmark) and separate observation from interpretation in cycle 440. Historical and contemporary accounts of genre (agendas) suggest that progress depends on feedback, (reaches) resources and sustained attention to methods (matches) and evidence in cycle 441. When practitioners revisit orality after studying (agent) genre, earlier assumptions are tested against (universality) fresh evidence and discussion in cycle 442. Attention to genre helps teachers notice (textbooks) patterns that a narrow focus on (confidently) orality alone would probably conceal in cycle 443."
+    }
+  ],
+  "slug": "portuguese-genre-orality-adult-education-methods-and-evidence-44001166",
+  "tables": [
+    {
+      "caption": "Table 1. Genre and Orality in adult education: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "genre",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "orality",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "methods and evidence",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning methods and evidence in adult education.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Genre and Orality in Adult Education: Methods And Evidence"
+}

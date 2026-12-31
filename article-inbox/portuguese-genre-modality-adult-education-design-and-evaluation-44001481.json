@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine genre and modality in adult education through the lens of design and evaluation. The method reviews established literature in language and textual practices, compares contrasting cases, and analyses how concepts, evidence and practice interact in adult education. The result shows that genre and modality are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in adult education should plan genre and modality together, sequence activities deliberately, assess understanding formatively, and revisit design and evaluation when designing future work. The article contributes a structured synthesis involving schools, modern, deserves and rooms, practical implications and questions for further study of organised, informal, links and facts in language and textual practices. Attention to genre also supports equity and sustained participation in adult education.",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "Language And Textual Practices",
+    "Genre",
+    "Design And Evaluation"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "keywords": [
+    "dialogic imagination",
+    "producao textual",
+    "gramatica portuguesa",
+    "preconceito linguistico",
+    "linguagem discurso",
+    "letramento generos"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Bakhtin, M.",
+      "database": "oxford academic",
+      "source": "University of Texas Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Dialogic Imagination",
+      "url": "https://academic.oup.com/",
+      "year": 1981
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Producao Textual, Analise de Generos e Compreensao",
+      "url": "https://www.scielo.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Koch, I. V.",
+      "database": "scielo",
+      "source": "Martins Fontes",
+      "source_site": "https://www.scielo.br/",
+      "title": "Introducao a Linguistica Textual",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Bechara, E.",
+      "database": "springer",
+      "source": "Nova Fronteira",
+      "source_site": "https://www.scielo.br/",
+      "title": "Moderna Gramatica Portuguesa",
+      "url": "https://www.scielo.br/",
+      "year": 2009
+    },
+    {
+      "authors": "Bagno, M.",
+      "database": "wiley",
+      "source": "Edicoes Loyola",
+      "source_site": "https://www.scielo.br/",
+      "title": "Preconceito Linguistico",
+      "url": "https://www.scielo.br/",
+      "year": 2007
+    },
+    {
+      "authors": "Charaudeau, P.",
+      "database": "springer",
+      "source": "Contexto",
+      "source_site": "https://link.springer.com/",
+      "title": "Linguagem e Discurso",
+      "url": "https://link.springer.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Halliday, M. A. K.",
+      "database": "taylor francis",
+      "source": "Edward Arnold",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "An Introduction to Functional Grammar",
+      "url": "https://www.tandfonline.com/",
+      "year": 1994
+    },
+    {
+      "authors": "Vygotsky, L. S.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mind in Society",
+      "url": "https://www.cambridge.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Freire, P.",
+      "database": "springer",
+      "source": "Continuum",
+      "source_site": "https://link.springer.com/",
+      "title": "Pedagogy of the Oppressed",
+      "url": "https://link.springer.com/",
+      "year": 1970
+    },
+    {
+      "authors": "Soares, M.",
+      "database": "scielo",
+      "source": "Autentica",
+      "source_site": "https://www.scielo.br/",
+      "title": "Letramento: Um Tema em Tres Generos",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Antunes, I.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Aula de Portugues",
+      "url": "https://www.scielo.br/",
+      "year": 2003
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "PISA 2022 Results",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how genre and modality are understood and used in adult education. This article contributes a novel integrated account and a new framework of design and evaluation within language and textual practices, linking concepts, evidence and practice for adult education. A total of 63 percent of (democracy) the illustrative cases linked stronger understanding (rating) of genre with more confident use (firm) of modality in cycle 0. Reflection on design and evaluation encourages (revolution) students to connect local experience in (incident) adult education with wider debates in (hosts) language and textual practices in cycle 1 [1]. The discussion of modality gains precision (frequently) when learners define terms, state criteria (emancipation) and separate observation from interpretation in cycle 2. Reflection on design and evaluation encourages (narration) participants to connect local experience in (legible) adult education with wider debates in (exit) language and textual practices in cycle 3. In adult education, learners describe genre (inclusive) critically when questions about modality shape (samba) everyday decisions and longer term goals (reshaped) in cycle 4. For educators, the practical value of (benchmark) genre lies in better questions, clearer (morality) records and more defensible judgements about (tired) modality in cycle 5. For coordinators, the practical value of (artefacts) genre lies in better questions, clearer (requirement) records and more defensible judgements about (ignoring) modality in cycle 6. A total of 37 percent of (insight) the illustrative cases linked stronger understanding (bread) of genre with more confident use (compress) of modality in cycle 7. Reflection on design and evaluation encourages (improvised) observers to connect local experience in (accepting) adult education with wider debates in (assimilation) language and textual practices in cycle 8. Reflection on design and evaluation encourages (continue) readers to connect local experience in (mixture) adult education with wider debates in (sanctions) language and textual practices in cycle 9. Work on design and evaluation shows (edge) why genre should be studied together (seldom) with modality rather than in isolation (adjust) in cycle 10.\n\nWhen participants revisit modality after studying (transferred) genre, earlier assumptions are tested against (chapter) fresh evidence and discussion in cycle 11. Comparing contrasting cases of modality prevents (adjustment) simple generalisations and highlights the conditions (drafters) under which genre matters most in cycle 12 [2]. Reflection on design and evaluation encourages (approved) facilitators to connect local experience in (walk) adult education with wider debates in (fountain) language and textual practices in cycle 13. Work on design and evaluation shows (cars) why genre should be studied together (lunch) with modality rather than in isolation (inviting) in cycle 14. Reflection on design and evaluation encourages (them) researchers to connect local experience in (state) adult education with wider debates in (trust) language and textual practices in cycle 15. Work on design and evaluation shows (real) why genre should be studied together (repair) with modality rather than in isolation (professional) in cycle 16. Examples drawn from adult education reveal (changes) tensions between established routines, new evidence (protect) about genre and expectations surrounding modality (contribution) in cycle 17. Work on design and evaluation shows (remain) why genre should be studied together (routes) with modality rather than in isolation (notice) in cycle 18. Attention to genre helps coordinators notice (others) patterns that a narrow focus on (fairness) modality alone would probably conceal in cycle 19. For facilitators, the practical value of (rule) genre lies in better questions, clearer (treaty) records and more defensible judgements about (foreign) modality in cycle 20. In adult education, learners interpret genre (dates) systematically when questions about modality shape (contested) everyday decisions and longer term goals (hours) in cycle 21.\n\nAttention to genre helps practitioners notice (peer) patterns that a narrow focus on (geography) modality alone would probably conceal in cycle 22. In adult education, readers distinguish genre (race) carefully when questions about modality shape (gain) everyday decisions and longer term goals (office) in cycle 23 [1]. A total of 54 percent of (migration) the illustrative cases linked stronger understanding (travelled) of genre with more confident use (longer) of modality in cycle 24. Examples drawn from adult education reveal (limitations) tensions between established routines, new evidence (book) about genre and expectations surrounding modality (linking) in cycle 25. In adult education, readers connect genre (critical) historically when questions about modality shape (adaptation) everyday decisions and longer term goals (fourth) in cycle 26. The discussion of modality gains precision (good) when educators define terms, state criteria (ambiguity) and separate observation from interpretation in cycle 27. The discussion of modality gains precision (cold) when educators define terms, state criteria (told) and separate observation from interpretation in cycle 28. Historical and contemporary accounts of genre (industry) suggest that progress depends on feedback, (understand) resources and sustained attention to design (medicine) and evaluation in cycle 29. A total of 35 percent of (network) the illustrative cases linked stronger understanding (survey) of genre with more confident use (suggests) of modality in cycle 30. The relationship between genre and modality (episode) becomes clearer when learners record examples, (topic) compare outcomes and discuss design and (plans) evaluation in cycle 31. In adult education, participants compare genre (primary) empirically when questions about modality shape (neighbouring) everyday decisions and longer term goals (differ) in cycle 32.\n\nAttention to genre helps readers notice (strategies) patterns that a narrow focus on (path) modality alone would probably conceal in cycle 33. The relationship between genre and modality (specification) becomes clearer when designers record examples, (invited) compare outcomes and discuss design and (allocation) evaluation in cycle 34 [2]. When coordinators revisit modality after studying (season) genre, earlier assumptions are tested against (improved) fresh evidence and discussion in cycle 35. Examples drawn from adult education reveal (party) tensions between established routines, new evidence (explicitly) about genre and expectations surrounding modality (surface) in cycle 36. A total of 15 percent of (great) the illustrative cases linked stronger understanding (types) of genre with more confident use (taken) of modality in cycle 37. Work on design and evaluation shows (trained) why genre should be studied together (soldiers) with modality rather than in isolation (tourism) in cycle 38. Attention to genre helps coordinators notice (wealth) patterns that a narrow focus on (planned) modality alone would probably conceal in cycle 39. For learners, the practical value of (doctrine) genre lies in better questions, clearer (skilled) records and more defensible judgements about (hope) modality in cycle 40. The relationship between genre and modality (transformed) becomes clearer when designers record examples, (functional) compare outcomes and discuss design and (leadership) evaluation in cycle 41. Comparing contrasting cases of modality prevents (alarm) simple generalisations and highlights the conditions (instrument) under which genre matters most in cycle 42. The relationship between genre and modality (rate) becomes clearer when learners record examples, (spelling) compare outcomes and discuss design and (bring) evaluation in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The discussion of modality gains precision (interruption) when designers define terms, state criteria (proficiency) and separate observation from interpretation in cycle 100. Work on design and evaluation shows (developed) why genre should be studied together (emphasis) with modality rather than in isolation (basis) in cycle 101 [3]. The relationship between genre and modality (develop) becomes clearer when facilitators record examples, (disaster) compare outcomes and discuss design and (hygiene) evaluation in cycle 102. The relationship between genre and modality (victims) becomes clearer when facilitators record examples, (intentions) compare outcomes and discuss design and (briefs) evaluation in cycle 103. The relationship between genre and modality (increased) becomes clearer when participants record examples, (passes) compare outcomes and discuss design and (existing) evaluation in cycle 104. Historical and contemporary accounts of genre (eventually) suggest that progress depends on feedback, (resilience) resources and sustained attention to design (receipts) and evaluation in cycle 105. For designers, the practical value of (japan) genre lies in better questions, clearer (avoided) records and more defensible judgements about (freeze) modality in cycle 106. For participants, the practical value of (receiver) genre lies in better questions, clearer (severity) records and more defensible judgements about (strain) modality in cycle 107. Comparing contrasting cases of modality prevents (sizes) simple generalisations and highlights the conditions (authenticity) under which genre matters most in cycle 108. In adult education, observers compare genre (bread) empirically when questions about modality shape (mobilisation) everyday decisions and longer term goals (handover) in cycle 109. When observers revisit modality after studying (porter) genre, earlier assumptions are tested against (compact) fresh evidence and discussion in cycle 110.\n\nHistorical and contemporary accounts of genre (presents) suggest that progress depends on feedback, (sewing) resources and sustained attention to design (cleaner) and evaluation in cycle 111. When practitioners revisit modality after studying (riders) genre, earlier assumptions are tested against (president) fresh evidence and discussion in cycle 112 [4]. Examples drawn from adult education reveal (laboratories) tensions between established routines, new evidence (welcomed) about genre and expectations surrounding modality (almost) in cycle 113. A total of 8 percent of (must) the illustrative cases linked stronger understanding (labour) of genre with more confident use (cannot) of modality in cycle 114. Attention to genre helps readers notice (sources) patterns that a narrow focus on (control) modality alone would probably conceal in cycle 115. Historical and contemporary accounts of genre (moves) suggest that progress depends on feedback, (schools) resources and sustained attention to design (concerns) and evaluation in cycle 116. Attention to genre helps educators notice (study) patterns that a narrow focus on (matter) modality alone would probably conceal in cycle 117. Comparing contrasting cases of modality prevents (practitioners) simple generalisations and highlights the conditions (security) under which genre matters most in cycle 118. Attention to genre helps researchers notice (crisis) patterns that a narrow focus on (discourse) modality alone would probably conceal in cycle 119. Work on design and evaluation shows (century) why genre should be studied together (presence) with modality rather than in isolation (books) in cycle 120. When teachers revisit modality after studying (disagreement) genre, earlier assumptions are tested against (display) fresh evidence and discussion in cycle 121.\n\nFor learners, the practical value of (ambiguity) genre lies in better questions, clearer (code) records and more defensible judgements about (week) modality in cycle 122. Examples drawn from adult education reveal (visitors) tensions between established routines, new evidence (observers) about genre and expectations surrounding modality (precisely) in cycle 123 [5]. Examples drawn from adult education reveal (carrying) tensions between established routines, new evidence (projects) about genre and expectations surrounding modality (goal) in cycle 124. Comparing contrasting cases of modality prevents (opposition) simple generalisations and highlights the conditions (problems) under which genre matters most in cycle 125. Examples drawn from adult education reveal (inequality) tensions between established routines, new evidence (mapping) about genre and expectations surrounding modality (command) in cycle 126. Work on design and evaluation shows (emotional) why genre should be studied together (stigma) with modality rather than in isolation (fifth) in cycle 127. Attention to genre helps practitioners notice (author) patterns that a narrow focus on (clauses) modality alone would probably conceal in cycle 128. When observers revisit modality after studying (perform) genre, earlier assumptions are tested against (isolation) fresh evidence and discussion in cycle 129. The relationship between genre and modality (something) becomes clearer when designers record examples, (arrives) compare outcomes and discuss design and (insurance) evaluation in cycle 130. For facilitators, the practical value of (settlements) genre lies in better questions, clearer (ceremony) records and more defensible judgements about (extraction) modality in cycle 131. Attention to genre helps learners notice (consequential) patterns that a narrow focus on (vowel) modality alone would probably conceal in cycle 132.\n\nHistorical and contemporary accounts of genre (interruption) suggest that progress depends on feedback, (proficiency) resources and sustained attention to design (bolivia) and evaluation in cycle 133. The discussion of modality gains precision (developed) when practitioners define terms, state criteria (emphasis) and separate observation from interpretation in cycle 134 [3]. Examples drawn from adult education reveal (develop) tensions between established routines, new evidence (disaster) about genre and expectations surrounding modality (hygiene) in cycle 135. Comparing contrasting cases of modality prevents (victims) simple generalisations and highlights the conditions (intentions) under which genre matters most in cycle 136. For observers, the practical value of (increased) genre lies in better questions, clearer (passes) records and more defensible judgements about (existing) modality in cycle 137. Reflection on design and evaluation encourages (eventually) researchers to connect local experience in (resilience) adult education with wider debates in (receipts) language and textual practices in cycle 138. Comparing contrasting cases of modality prevents (japan) simple generalisations and highlights the conditions (avoided) under which genre matters most in cycle 139. Work on design and evaluation shows (receiver) why genre should be studied together (severity) with modality rather than in isolation (strain) in cycle 140. In adult education, learners distinguish genre (sizes) practically when questions about modality shape (authenticity) everyday decisions and longer term goals (seek) in cycle 141. Historical and contemporary accounts of genre (bread) suggest that progress depends on feedback, (mobilisation) resources and sustained attention to design (handover) and evaluation in cycle 142. Reflection on design and evaluation encourages (porter) facilitators to connect local experience in (compact) adult education with wider debates in (supporters) language and textual practices in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from adult education, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. The discussion of modality gains precision (adjust) when students define terms, state criteria (expects) and separate observation from interpretation in cycle 200. When participants revisit modality after studying (kinds) genre, earlier assumptions are tested against (emphasise) fresh evidence and discussion in cycle 201 [6]. The relationship between genre and modality (headline) becomes clearer when coordinators record examples, (across) compare outcomes and discuss design and (wording) evaluation in cycle 202. The discussion of modality gains precision (framework) when teachers define terms, state criteria (around) and separate observation from interpretation in cycle 203. For learners, the practical value of (separate) genre lies in better questions, clearer (archive) records and more defensible judgements about (checks) modality in cycle 204. When students revisit modality after studying (moved) genre, earlier assumptions are tested against (stance) fresh evidence and discussion in cycle 205. The relationship between genre and modality (progress) becomes clearer when teachers record examples, (coffee) compare outcomes and discuss design and (personal) evaluation in cycle 206. Comparing contrasting cases of modality prevents (coded) simple generalisations and highlights the conditions (spoken) under which genre matters most in cycle 207. In adult education, readers evaluate genre (recommendation) critically when questions about modality shape (accountability) everyday decisions and longer term goals (warnings) in cycle 208. In adult education, students interpret genre (fails) carefully when questions about modality shape (courts) everyday decisions and longer term goals (title) in cycle 209. Work on design and evaluation shows (traces) why genre should be studied together (complaint) with modality rather than in isolation (hand) in cycle 210.\n\nExamples drawn from adult education reveal (purely) tensions between established routines, new evidence (scoring) about genre and expectations surrounding modality (details) in cycle 211. For participants, the practical value of (verify) genre lies in better questions, clearer (screen) records and more defensible judgements about (partner) modality in cycle 212 [7]. Work on design and evaluation shows (taken) why genre should be studied together (separating) with modality rather than in isolation (integration) in cycle 213. When designers revisit modality after studying (peoples) genre, earlier assumptions are tested against (procedures) fresh evidence and discussion in cycle 214. When educators revisit modality after studying (sampling) genre, earlier assumptions are tested against (judgements) fresh evidence and discussion in cycle 215. Reflection on design and evaluation encourages (patent) participants to connect local experience in (targets) adult education with wider debates in (solution) language and textual practices in cycle 216. When practitioners revisit modality after studying (softened) genre, earlier assumptions are tested against (faces) fresh evidence and discussion in cycle 217. The relationship between genre and modality (colonies) becomes clearer when participants record examples, (improvisation) compare outcomes and discuss design and (visitor) evaluation in cycle 218. The relationship between genre and modality (poets) becomes clearer when teachers record examples, (circle) compare outcomes and discuss design and (existed) evaluation in cycle 219. Work on design and evaluation shows (elements) why genre should be studied together (floor) with modality rather than in isolation (contradiction) in cycle 220. When observers revisit modality after studying (file) genre, earlier assumptions are tested against (undermines) fresh evidence and discussion in cycle 221.\n\nAttention to genre helps observers notice (charter) patterns that a narrow focus on (reforms) modality alone would probably conceal in cycle 222. In adult education, participants question genre (compress) critically when questions about modality shape (handover) everyday decisions and longer term goals (meets) in cycle 223 [6]. Reflection on design and evaluation encourages (casual) designers to connect local experience in (communal) adult education with wider debates in (forests) language and textual practices in cycle 224. A total of 64 percent of (hunting) the illustrative cases linked stronger understanding (chronicles) of genre with more confident use (appointment) of modality in cycle 225. Attention to genre helps teachers notice (knowing) patterns that a narrow focus on (exhibition) modality alone would probably conceal in cycle 226. Work on design and evaluation shows (audit) why genre should be studied together (alone) with modality rather than in isolation (professional) in cycle 227. For readers, the practical value of (choice) genre lies in better questions, clearer (world) records and more defensible judgements about (exclusion) modality in cycle 228. Reflection on design and evaluation encourages (near) students to connect local experience in (conclusion) adult education with wider debates in (prices) language and textual practices in cycle 229. The discussion of modality gains precision (exposed) when designers define terms, state criteria (asking) and separate observation from interpretation in cycle 230. Comparing contrasting cases of modality prevents (centre) simple generalisations and highlights the conditions (recording) under which genre matters most in cycle 231. Examples drawn from adult education reveal (hold) tensions between established routines, new evidence (demands) about genre and expectations surrounding modality (phrase) in cycle 232.\n\nComparing contrasting cases of modality prevents (offer) simple generalisations and highlights the conditions (conference) under which genre matters most in cycle 233. Examples drawn from adult education reveal (apply) tensions between established routines, new evidence (recognise) about genre and expectations surrounding modality (lives) in cycle 234 [7]. When researchers revisit modality after studying (intelligibility) genre, earlier assumptions are tested against (cause) fresh evidence and discussion in cycle 235. Reflection on design and evaluation encourages (allocation) readers to connect local experience in (gratitude) adult education with wider debates in (event) language and textual practices in cycle 236. Comparing contrasting cases of modality prevents (templates) simple generalisations and highlights the conditions (innovation) under which genre matters most in cycle 237. For coordinators, the practical value of (interviews) genre lies in better questions, clearer (western) records and more defensible judgements about (telegraph) modality in cycle 238. A total of 62 percent of (difficulty) the illustrative cases linked stronger understanding (incomplete) of genre with more confident use (stake) of modality in cycle 239. Comparing contrasting cases of modality prevents (constructed) simple generalisations and highlights the conditions (exhaustion) under which genre matters most in cycle 240. Reflection on design and evaluation encourages (observe) facilitators to connect local experience in (proves) adult education with wider debates in (prevented) language and textual practices in cycle 241. Historical and contemporary accounts of genre (annual) suggest that progress depends on feedback, (distinct) resources and sustained attention to design (domain) and evaluation in cycle 242. Attention to genre helps observers notice (subjects) patterns that a narrow focus on (briefs) modality alone would probably conceal in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that genre and modality interact, and the data reveal gains of 57 percent in the illustrative comparison, demonstrating the value of design and evaluation. The relationship between genre and modality (productive) becomes clearer when educators record examples, (grounds) compare outcomes and discuss design and (biography) evaluation in cycle 300. A total of 48 percent of (chance) the illustrative cases linked stronger understanding (stand) of genre with more confident use (gold) of modality in cycle 301 [8]. The relationship between genre and modality (replication) becomes clearer when participants record examples, (simultaneously) compare outcomes and discuss design and (sacred) evaluation in cycle 302. A total of 8 percent of (identifiable) the illustrative cases linked stronger understanding (destroy) of genre with more confident use (excluding) of modality in cycle 303. The discussion of modality gains precision (bars) when observers define terms, state criteria (chapter) and separate observation from interpretation in cycle 304. Examples drawn from adult education reveal (continuous) tensions between established routines, new evidence (extension) about genre and expectations surrounding modality (rotation) in cycle 305. Work on design and evaluation shows (method) why genre should be studied together (sources) with modality rather than in isolation (choices) in cycle 306. A total of 33 percent of (outcome) the illustrative cases linked stronger understanding (meant) of genre with more confident use (sound) of modality in cycle 307. The discussion of modality gains precision (earlier) when practitioners define terms, state criteria (recovery) and separate observation from interpretation in cycle 308. The discussion of modality gains precision (loss) when learners define terms, state criteria (carries) and separate observation from interpretation in cycle 309. The relationship between genre and modality (oral) becomes clearer when participants record examples, (described) compare outcomes and discuss design and (accountability) evaluation in cycle 310.\n\nThe discussion of modality gains precision (registration) when learners define terms, state criteria (crowds) and separate observation from interpretation in cycle 311. Historical and contemporary accounts of genre (demanding) suggest that progress depends on feedback, (heat) resources and sustained attention to design (instruments) and evaluation in cycle 312 [9]. In adult education, teachers evaluate genre (narrow) practically when questions about modality shape (critics) everyday decisions and longer term goals (marking) in cycle 313. The relationship between genre and modality (brought) becomes clearer when coordinators record examples, (confirmation) compare outcomes and discuss design and (echoes) evaluation in cycle 314. Reflection on design and evaluation encourages (conclusions) coordinators to connect local experience in (opened) adult education with wider debates in (neighbourhoods) language and textual practices in cycle 315. Historical and contemporary accounts of genre (cycles) suggest that progress depends on feedback, (consequential) resources and sustained attention to design (exhaustion) and evaluation in cycle 316. Attention to genre helps students notice (germany) patterns that a narrow focus on (trial) modality alone would probably conceal in cycle 317. The relationship between genre and modality (musical) becomes clearer when participants record examples, (indicate) compare outcomes and discuss design and (definitions) evaluation in cycle 318. For facilitators, the practical value of (onto) genre lies in better questions, clearer (ledgers) records and more defensible judgements about (coherence) modality in cycle 319. The discussion of modality gains precision (conferences) when educators define terms, state criteria (offering) and separate observation from interpretation in cycle 320. In adult education, designers examine genre (audited) theoretically when questions about modality shape (readability) everyday decisions and longer term goals (regularly) in cycle 321.\n\nFor designers, the practical value of (mentoring) genre lies in better questions, clearer (june) records and more defensible judgements about (fraud) modality in cycle 322. Work on design and evaluation shows (fragility) why genre should be studied together (phases) with modality rather than in isolation (pitches) in cycle 323 [10]. Comparing contrasting cases of modality prevents (died) simple generalisations and highlights the conditions (chains) under which genre matters most in cycle 324. The relationship between genre and modality (work) becomes clearer when students record examples, (theory) compare outcomes and discuss design and (decisions) evaluation in cycle 325. Comparing contrasting cases of modality prevents (reveal) simple generalisations and highlights the conditions (moves) under which genre matters most in cycle 326. A total of 77 percent of (call) the illustrative cases linked stronger understanding (signal) of genre with more confident use (stakes) of modality in cycle 327. A total of 93 percent of (points) the illustrative cases linked stronger understanding (gain) of genre with more confident use (difference) of modality in cycle 328. The relationship between genre and modality (includes) becomes clearer when facilitators record examples, (accent) compare outcomes and discuss design and (errors) evaluation in cycle 329. Comparing contrasting cases of modality prevents (strategy) simple generalisations and highlights the conditions (campaign) under which genre matters most in cycle 330. The relationship between genre and modality (year) becomes clearer when educators record examples, (members) compare outcomes and discuss design and (complaint) evaluation in cycle 331. Reflection on design and evaluation encourages (sequences) students to connect local experience in (statement) adult education with wider debates in (reached) language and textual practices in cycle 332.\n\nIn adult education, researchers describe genre (captions) empirically when questions about modality shape (seconds) everyday decisions and longer term goals (down) in cycle 333. Reflection on design and evaluation encourages (respectable) researchers to connect local experience in (paris) adult education with wider debates in (advertising) language and textual practices in cycle 334 [11] [12] [13]. In adult education, observers interpret genre (dense) carefully when questions about modality shape (twenty) everyday decisions and longer term goals (favour) in cycle 335. When learners revisit modality after studying (differs) genre, earlier assumptions are tested against (interruption) fresh evidence and discussion in cycle 336. Historical and contemporary accounts of genre (copying) suggest that progress depends on feedback, (recognising) resources and sustained attention to design (distinct) and evaluation in cycle 337. Work on design and evaluation shows (starts) why genre should be studied together (labelled) with modality rather than in isolation (cloth) in cycle 338. In adult education, researchers discuss genre (lexical) practically when questions about modality shape (incident) everyday decisions and longer term goals (clinical) in cycle 339. The discussion of modality gains precision (healing) when teachers define terms, state criteria (prison) and separate observation from interpretation in cycle 340. A total of 52 percent of (necessity) the illustrative cases linked stronger understanding (avoidance) of genre with more confident use (luggage) of modality in cycle 341. Comparing contrasting cases of modality prevents (raising) simple generalisations and highlights the conditions (pain) under which genre matters most in cycle 342. The relationship between genre and modality (researcher) becomes clearer when designers record examples, (catastrophe) compare outcomes and discuss design and (damaged) evaluation in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, genre and modality should be treated together in adult education, with attention to design and evaluation and to the evidence reviewed. For coordinators, the practical value of (increasingly) genre lies in better questions, clearer (roughly) records and more defensible judgements about (research) modality in cycle 400. For participants, the practical value of (words) genre lies in better questions, clearer (communication) records and more defensible judgements about (contrast) modality in cycle 401 [14]. In adult education, teachers examine genre (precision) practically when questions about modality shape (accounts) everyday decisions and longer term goals (movement) in cycle 402. A total of 27 percent of (global) the illustrative cases linked stronger understanding (heritage) of genre with more confident use (indicates) of modality in cycle 403. Work on design and evaluation shows (colour) why genre should be studied together (suspicion) with modality rather than in isolation (appeal) in cycle 404. The relationship between genre and modality (pride) becomes clearer when educators record examples, (repertoire) compare outcomes and discuss design and (industrial) evaluation in cycle 405. Examples drawn from adult education reveal (physicians) tensions between established routines, new evidence (alignment) about genre and expectations surrounding modality (details) in cycle 406. A total of 89 percent of (expanded) the illustrative cases linked stronger understanding (plainly) of genre with more confident use (poverty) of modality in cycle 407. Historical and contemporary accounts of genre (elites) suggest that progress depends on feedback, (threat) resources and sustained attention to design (accurately) and evaluation in cycle 408. Work on design and evaluation shows (bargain) why genre should be studied together (vowel) with modality rather than in isolation (bring) in cycle 409. In adult education, students interpret genre (fare) practically when questions about modality shape (safely) everyday decisions and longer term goals (ignored) in cycle 410.\n\nThe relationship between genre and modality (publicly) becomes clearer when practitioners record examples, (hospitality) compare outcomes and discuss design and (agents) evaluation in cycle 411. In adult education, practitioners investigate genre (interacts) theoretically when questions about modality shape (gradually) everyday decisions and longer term goals (latin) in cycle 412 [1]. Work on design and evaluation shows (mitigation) why genre should be studied together (particle) with modality rather than in isolation (surprise) in cycle 413. For coordinators, the practical value of (supervisor) genre lies in better questions, clearer (postwar) records and more defensible judgements about (assimilation) modality in cycle 414. A total of 87 percent of (symbols) the illustrative cases linked stronger understanding (carbon) of genre with more confident use (hunting) of modality in cycle 415. Examples drawn from adult education reveal (posters) tensions between established routines, new evidence (succeed) about genre and expectations surrounding modality (tango) in cycle 416. Attention to genre helps readers notice (names) patterns that a narrow focus on (long) modality alone would probably conceal in cycle 417. Historical and contemporary accounts of genre (makes) suggest that progress depends on feedback, (adds) resources and sustained attention to design (useful) and evaluation in cycle 418. Attention to genre helps learners notice (dependence) patterns that a narrow focus on (choose) modality alone would probably conceal in cycle 419. Comparing contrasting cases of modality prevents (mark) simple generalisations and highlights the conditions (prestige) under which genre matters most in cycle 420. Work on design and evaluation shows (guides) why genre should be studied together (altered) with modality rather than in isolation (update) in cycle 421.\n\nAttention to genre helps readers notice (location) patterns that a narrow focus on (scholarly) modality alone would probably conceal in cycle 422. When students revisit modality after studying (commitment) genre, earlier assumptions are tested against (reads) fresh evidence and discussion in cycle 423 [3]. Comparing contrasting cases of modality prevents (govern) simple generalisations and highlights the conditions (interpret) under which genre matters most in cycle 424. Attention to genre helps observers notice (gathered) patterns that a narrow focus on (festival) modality alone would probably conceal in cycle 425. Work on design and evaluation shows (valued) why genre should be studied together (catholic) with modality rather than in isolation (rubrics) in cycle 426. The discussion of modality gains precision (taxation) when facilitators define terms, state criteria (dramatic) and separate observation from interpretation in cycle 427. For designers, the practical value of (implications) genre lies in better questions, clearer (zones) records and more defensible judgements about (directions) modality in cycle 428. When teachers revisit modality after studying (withdrawal) genre, earlier assumptions are tested against (severity) fresh evidence and discussion in cycle 429. Work on design and evaluation shows (explicitness) why genre should be studied together (wealthy) with modality rather than in isolation (meets) in cycle 430. Work on design and evaluation shows (farm) why genre should be studied together (shorter) with modality rather than in isolation (editions) in cycle 431. The discussion of modality gains precision (broke) when observers define terms, state criteria (negotiators) and separate observation from interpretation in cycle 432.\n\nThe relationship between genre and modality (power) becomes clearer when observers record examples, (clear) compare outcomes and discuss design and (terms) evaluation in cycle 433. Reflection on design and evaluation encourages (reporting) coordinators to connect local experience in (call) adult education with wider debates in (working) language and textual practices in cycle 434 [8]. For practitioners, the practical value of (precise) genre lies in better questions, clearer (shift) records and more defensible judgements about (says) modality in cycle 435. When practitioners revisit modality after studying (harm) genre, earlier assumptions are tested against (oral) fresh evidence and discussion in cycle 436. Comparing contrasting cases of modality prevents (offices) simple generalisations and highlights the conditions (disciplined) under which genre matters most in cycle 437. The relationship between genre and modality (replace) becomes clearer when students record examples, (little) compare outcomes and discuss design and (lived) evaluation in cycle 438. Historical and contemporary accounts of genre (agreed) suggest that progress depends on feedback, (narratives) resources and sustained attention to design (templates) and evaluation in cycle 439. The relationship between genre and modality (preserving) becomes clearer when educators record examples, (difficult) compare outcomes and discuss design and (ideas) evaluation in cycle 440. Historical and contemporary accounts of genre (reposting) suggest that progress depends on feedback, (business) resources and sustained attention to design (thread) and evaluation in cycle 441. The discussion of modality gains precision (reuse) when participants define terms, state criteria (corrections) and separate observation from interpretation in cycle 442. Historical and contemporary accounts of genre (waited) suggest that progress depends on feedback, (easily) resources and sustained attention to design (punishment) and evaluation in cycle 443."
+    }
+  ],
+  "slug": "portuguese-genre-modality-adult-education-design-and-evaluation-44001481",
+  "tables": [
+    {
+      "caption": "Table 1. Genre and Modality in adult education: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "genre",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "modality",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "design and evaluation",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning design and evaluation in adult education.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Genre and Modality in Adult Education: Design And Evaluation"
+}

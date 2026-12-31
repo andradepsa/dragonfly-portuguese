@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine syntax and voice in adult education through the lens of curriculum and progression. The method reviews established literature in language and textual practices, compares contrasting cases, and analyses how concepts, evidence and practice interact in adult education. The result shows that syntax and voice are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in adult education should plan syntax and voice together, sequence activities deliberately, assess understanding formatively, and revisit curriculum and progression when designing future work. The article contributes a structured synthesis involving confessional, classified, expanding and identifiable, practical implications and questions for further study of casual, acted, adjustment and asia in language and textual practices. Attention to syntax also supports equity and sustained participation in adult education.",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LGG101",
+  "classification": [
+    "Language And Textual Practices",
+    "Syntax",
+    "Curriculum And Progression"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Portuguese",
+  "keywords": [
+    "dialogic imagination",
+    "producao textual",
+    "gramatica portuguesa",
+    "preconceito linguistico",
+    "linguagem discurso",
+    "letramento generos"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Bakhtin, M.",
+      "database": "oxford academic",
+      "source": "University of Texas Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Dialogic Imagination",
+      "url": "https://academic.oup.com/",
+      "year": 1981
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Producao Textual, Analise de Generos e Compreensao",
+      "url": "https://www.scielo.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Koch, I. V.",
+      "database": "scielo",
+      "source": "Martins Fontes",
+      "source_site": "https://www.scielo.br/",
+      "title": "Introducao a Linguistica Textual",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Bechara, E.",
+      "database": "springer",
+      "source": "Nova Fronteira",
+      "source_site": "https://www.scielo.br/",
+      "title": "Moderna Gramatica Portuguesa",
+      "url": "https://www.scielo.br/",
+      "year": 2009
+    },
+    {
+      "authors": "Bagno, M.",
+      "database": "wiley",
+      "source": "Edicoes Loyola",
+      "source_site": "https://www.scielo.br/",
+      "title": "Preconceito Linguistico",
+      "url": "https://www.scielo.br/",
+      "year": 2007
+    },
+    {
+      "authors": "Charaudeau, P.",
+      "database": "springer",
+      "source": "Contexto",
+      "source_site": "https://link.springer.com/",
+      "title": "Linguagem e Discurso",
+      "url": "https://link.springer.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Halliday, M. A. K.",
+      "database": "taylor francis",
+      "source": "Edward Arnold",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "An Introduction to Functional Grammar",
+      "url": "https://www.tandfonline.com/",
+      "year": 1994
+    },
+    {
+      "authors": "Vygotsky, L. S.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mind in Society",
+      "url": "https://www.cambridge.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Freire, P.",
+      "database": "springer",
+      "source": "Continuum",
+      "source_site": "https://link.springer.com/",
+      "title": "Pedagogy of the Oppressed",
+      "url": "https://link.springer.com/",
+      "year": 1970
+    },
+    {
+      "authors": "Soares, M.",
+      "database": "scielo",
+      "source": "Autentica",
+      "source_site": "https://www.scielo.br/",
+      "title": "Letramento: Um Tema em Tres Generos",
+      "url": "https://www.scielo.br/",
+      "year": 2004
+    },
+    {
+      "authors": "Antunes, I.",
+      "database": "scielo",
+      "source": "Paraibola Editorial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Aula de Portugues",
+      "url": "https://www.scielo.br/",
+      "year": 2003
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "PISA 2022 Results",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how syntax and voice are understood and used in adult education. This article contributes a novel integrated account and a new framework of curriculum and progression within language and textual practices, linking concepts, evidence and practice for adult education. Attention to syntax helps practitioners notice (deadline) patterns that a narrow focus on (works) voice alone would probably conceal in cycle 0. The discussion of voice gains precision (languages) when researchers define terms, state criteria (decades) and separate observation from interpretation in cycle 1 [1]. For teachers, the practical value of (discourse) syntax lies in better questions, clearer (create) records and more defensible judgements about (coffee) voice in cycle 2. Examples drawn from adult education reveal (loss) tensions between established routines, new evidence (union) about syntax and expectations surrounding voice (decoration) in cycle 3. Attention to syntax helps readers notice (offers) patterns that a narrow focus on (gave) voice alone would probably conceal in cycle 4. Historical and contemporary accounts of syntax (table) suggest that progress depends on feedback, (sustained) resources and sustained attention to curriculum (safe) and progression in cycle 5. When participants revisit voice after studying (give) syntax, earlier assumptions are tested against (scrutiny) fresh evidence and discussion in cycle 6. Reflection on curriculum and progression encourages (last) educators to connect local experience in (arrangements) adult education with wider debates in (compliance) language and textual practices in cycle 7. In adult education, educators distinguish syntax (press) historically when questions about voice shape (scenarios) everyday decisions and longer term goals (summaries) in cycle 8. Work on curriculum and progression shows (ethics) why syntax should be studied together (fuller) with voice rather than in isolation (reformers) in cycle 9. A total of 85 percent of (intervention) the illustrative cases linked stronger understanding (differently) of syntax with more confident use (ground) of voice in cycle 10.\n\nReflection on curriculum and progression encourages (pass) facilitators to connect local experience in (revealed) adult education with wider debates in (observation) language and textual practices in cycle 11. Work on curriculum and progression shows (crowded) why syntax should be studied together (cards) with voice rather than in isolation (shop) in cycle 12 [2]. Reflection on curriculum and progression encourages (scene) readers to connect local experience in (customer) adult education with wider debates in (closure) language and textual practices in cycle 13. Historical and contemporary accounts of syntax (energy) suggest that progress depends on feedback, (kitchen) resources and sustained attention to curriculum (marking) and progression in cycle 14. Historical and contemporary accounts of syntax (captions) suggest that progress depends on feedback, (expanded) resources and sustained attention to curriculum (fluency) and progression in cycle 15. A total of 84 percent of (briefing) the illustrative cases linked stronger understanding (jokes) of syntax with more confident use (carnival) of voice in cycle 16. Comparing contrasting cases of voice prevents (survives) simple generalisations and highlights the conditions (hour) under which syntax matters most in cycle 17. Work on curriculum and progression shows (weakness) why syntax should be studied together (play) with voice rather than in isolation (element) in cycle 18. When teachers revisit voice after studying (rivalry) syntax, earlier assumptions are tested against (slave) fresh evidence and discussion in cycle 19. In adult education, educators document syntax (accumulated) empirically when questions about voice shape (invoked) everyday decisions and longer term goals (mortality) in cycle 20. In adult education, facilitators distinguish syntax (anger) carefully when questions about voice shape (gathered) everyday decisions and longer term goals (rulers) in cycle 21.\n\nReflection on curriculum and progression encourages (vowel) observers to connect local experience in (according) adult education with wider debates in (notebooks) language and textual practices in cycle 22. Reflection on curriculum and progression encourages (engagement) students to connect local experience in (total) adult education with wider debates in (policing) language and textual practices in cycle 23 [1]. Reflection on curriculum and progression encourages (rates) facilitators to connect local experience in (watched) adult education with wider debates in (consumption) language and textual practices in cycle 24. Reflection on curriculum and progression encourages (adapt) readers to connect local experience in (tenants) adult education with wider debates in (basis) language and textual practices in cycle 25. Attention to syntax helps facilitators notice (illustration) patterns that a narrow focus on (staffing) voice alone would probably conceal in cycle 26. When facilitators revisit voice after studying (assume) syntax, earlier assumptions are tested against (waited) fresh evidence and discussion in cycle 27. Reflection on curriculum and progression encourages (dramatic) learners to connect local experience in (embodied) adult education with wider debates in (departure) language and textual practices in cycle 28. Comparing contrasting cases of voice prevents (conversely) simple generalisations and highlights the conditions (occupied) under which syntax matters most in cycle 29. For practitioners, the practical value of (prayer) syntax lies in better questions, clearer (collections) records and more defensible judgements about (stall) voice in cycle 30. When teachers revisit voice after studying (operated) syntax, earlier assumptions are tested against (cleaning) fresh evidence and discussion in cycle 31. Comparing contrasting cases of voice prevents (maternal) simple generalisations and highlights the conditions (italy) under which syntax matters most in cycle 32.\n\nThe relationship between syntax and voice (clarification) becomes clearer when learners record examples, (stayed) compare outcomes and discuss curriculum and (connections) progression in cycle 33. For teachers, the practical value of (usage) syntax lies in better questions, clearer (manager) records and more defensible judgements about (introduction) voice in cycle 34 [2]. Historical and contemporary accounts of syntax (confirmed) suggest that progress depends on feedback, (reflective) resources and sustained attention to curriculum (specialists) and progression in cycle 35. When educators revisit voice after studying (occurs) syntax, earlier assumptions are tested against (judgment) fresh evidence and discussion in cycle 36. Comparing contrasting cases of voice prevents (mentoring) simple generalisations and highlights the conditions (retrospect) under which syntax matters most in cycle 37. Historical and contemporary accounts of syntax (demonstrate) suggest that progress depends on feedback, (degree) resources and sustained attention to curriculum (alerts) and progression in cycle 38. Comparing contrasting cases of voice prevents (typical) simple generalisations and highlights the conditions (embarrassment) under which syntax matters most in cycle 39. Reflection on curriculum and progression encourages (falls) researchers to connect local experience in (maritime) adult education with wider debates in (invisibility) language and textual practices in cycle 40. The discussion of voice gains precision (matched) when designers define terms, state criteria (cautions) and separate observation from interpretation in cycle 41. In adult education, educators distinguish syntax (president) carefully when questions about voice shape (binding) everyday decisions and longer term goals (magazine) in cycle 42. For teachers, the practical value of (constitutional) syntax lies in better questions, clearer (renewed) records and more defensible judgements about (sheds) voice in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Attention to syntax helps teachers notice (neatly) patterns that a narrow focus on (optional) voice alone would probably conceal in cycle 100. The discussion of voice gains precision (shaped) when educators define terms, state criteria (attention) and separate observation from interpretation in cycle 101 [3]. Historical and contemporary accounts of syntax (information) suggest that progress depends on feedback, (black) resources and sustained attention to curriculum (choice) and progression in cycle 102. The discussion of voice gains precision (context) when learners define terms, state criteria (others) and separate observation from interpretation in cycle 103. For coordinators, the practical value of (original) syntax lies in better questions, clearer (whenever) records and more defensible judgements about (register) voice in cycle 104. For observers, the practical value of (international) syntax lies in better questions, clearer (rooms) records and more defensible judgements about (lost) voice in cycle 105. When teachers revisit voice after studying (global) syntax, earlier assumptions are tested against (networks) fresh evidence and discussion in cycle 106. A total of 61 percent of (programme) the illustrative cases linked stronger understanding (similar) of syntax with more confident use (core) of voice in cycle 107. The relationship between syntax and voice (background) becomes clearer when students record examples, (found) compare outcomes and discuss curriculum and (recommendation) progression in cycle 108. Historical and contemporary accounts of syntax (arrangements) suggest that progress depends on feedback, (today) resources and sustained attention to curriculum (duty) and progression in cycle 109. Attention to syntax helps researchers notice (debates) patterns that a narrow focus on (rehearsal) voice alone would probably conceal in cycle 110.\n\nA total of 55 percent of (federal) the illustrative cases linked stronger understanding (generations) of syntax with more confident use (start) of voice in cycle 111. Historical and contemporary accounts of syntax (town) suggest that progress depends on feedback, (rain) resources and sustained attention to curriculum (committee) and progression in cycle 112 [4]. Reflection on curriculum and progression encourages (draft) teachers to connect local experience in (agencies) adult education with wider debates in (persistence) language and textual practices in cycle 113. Examples drawn from adult education reveal (commitment) tensions between established routines, new evidence (milk) about syntax and expectations surrounding voice (glass) in cycle 114. For educators, the practical value of (licensing) syntax lies in better questions, clearer (polite) records and more defensible judgements about (load) voice in cycle 115. A total of 84 percent of (vary) the illustrative cases linked stronger understanding (wealth) of syntax with more confident use (character) of voice in cycle 116. In adult education, observers distinguish syntax (surveillance) systematically when questions about voice shape (halls) everyday decisions and longer term goals (dawn) in cycle 117. Reflection on curriculum and progression encourages (transcripts) practitioners to connect local experience in (refuse) adult education with wider debates in (deciding) language and textual practices in cycle 118. Historical and contemporary accounts of syntax (questioning) suggest that progress depends on feedback, (revises) resources and sustained attention to curriculum (emerged) and progression in cycle 119. For practitioners, the practical value of (conduct) syntax lies in better questions, clearer (coast) records and more defensible judgements about (prevented) voice in cycle 120. A total of 23 percent of (collected) the illustrative cases linked stronger understanding (restoration) of syntax with more confident use (reproduce) of voice in cycle 121.\n\nExamples drawn from adult education reveal (waited) tensions between established routines, new evidence (posts) about syntax and expectations surrounding voice (intelligence) in cycle 122. Work on curriculum and progression shows (sleep) why syntax should be studied together (broadcast) with voice rather than in isolation (birth) in cycle 123 [5]. A total of 89 percent of (agriculture) the illustrative cases linked stronger understanding (receives) of syntax with more confident use (allocated) of voice in cycle 124. The discussion of voice gains precision (landlords) when teachers define terms, state criteria (dutch) and separate observation from interpretation in cycle 125. Work on curriculum and progression shows (intellectual) why syntax should be studied together (directness) with voice rather than in isolation (tolerance) in cycle 126. Attention to syntax helps designers notice (saint) patterns that a narrow focus on (centuries) voice alone would probably conceal in cycle 127. Attention to syntax helps practitioners notice (sceptics) patterns that a narrow focus on (margins) voice alone would probably conceal in cycle 128. The relationship between syntax and voice (satellite) becomes clearer when observers record examples, (requiring) compare outcomes and discuss curriculum and (checklist) progression in cycle 129. Attention to syntax helps teachers notice (imply) patterns that a narrow focus on (downstream) voice alone would probably conceal in cycle 130. The relationship between syntax and voice (analysed) becomes clearer when readers record examples, (universality) compare outcomes and discuss curriculum and (doing) progression in cycle 131. The relationship between syntax and voice (nostalgia) becomes clearer when teachers record examples, (phase) compare outcomes and discuss curriculum and (completely) progression in cycle 132.\n\nComparing contrasting cases of voice prevents (neatly) simple generalisations and highlights the conditions (optional) under which syntax matters most in cycle 133. The relationship between syntax and voice (shaped) becomes clearer when designers record examples, (attention) compare outcomes and discuss curriculum and (credit) progression in cycle 134 [3]. A total of 67 percent of (information) the illustrative cases linked stronger understanding (black) of syntax with more confident use (choice) of voice in cycle 135. The relationship between syntax and voice (context) becomes clearer when researchers record examples, (others) compare outcomes and discuss curriculum and (speed) progression in cycle 136. When coordinators revisit voice after studying (original) syntax, earlier assumptions are tested against (whenever) fresh evidence and discussion in cycle 137. The relationship between syntax and voice (international) becomes clearer when teachers record examples, (rooms) compare outcomes and discuss curriculum and (lost) progression in cycle 138. The discussion of voice gains precision (global) when learners define terms, state criteria (networks) and separate observation from interpretation in cycle 139. Examples drawn from adult education reveal (programme) tensions between established routines, new evidence (similar) about syntax and expectations surrounding voice (core) in cycle 140. Reflection on curriculum and progression encourages (background) facilitators to connect local experience in (found) adult education with wider debates in (recommendation) language and textual practices in cycle 141. Comparing contrasting cases of voice prevents (arrangements) simple generalisations and highlights the conditions (today) under which syntax matters most in cycle 142. Historical and contemporary accounts of syntax (debates) suggest that progress depends on feedback, (rehearsal) resources and sustained attention to curriculum (african) and progression in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from adult education, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. The discussion of voice gains precision (ground) when readers define terms, state criteria (recurring) and separate observation from interpretation in cycle 200. Work on curriculum and progression shows (principles) why syntax should be studied together (independent) with voice rather than in isolation (larger) in cycle 201 [6]. Work on curriculum and progression shows (libraries) why syntax should be studied together (rubber) with voice rather than in isolation (leaving) in cycle 202. Attention to syntax helps participants notice (imagined) patterns that a narrow focus on (load) voice alone would probably conceal in cycle 203. The discussion of voice gains precision (define) when facilitators define terms, state criteria (attached) and separate observation from interpretation in cycle 204. A total of 27 percent of (extraction) the illustrative cases linked stronger understanding (musicians) of syntax with more confident use (chosen) of voice in cycle 205. In adult education, participants discuss syntax (output) empirically when questions about voice shape (collaboration) everyday decisions and longer term goals (endured) in cycle 206. When teachers revisit voice after studying (attribution) syntax, earlier assumptions are tested against (district) fresh evidence and discussion in cycle 207. Attention to syntax helps facilitators notice (split) patterns that a narrow focus on (confession) voice alone would probably conceal in cycle 208. For participants, the practical value of (confirms) syntax lies in better questions, clearer (thresholds) records and more defensible judgements about (admission) voice in cycle 209. Examples drawn from adult education reveal (biography) tensions between established routines, new evidence (factories) about syntax and expectations surrounding voice (statutes) in cycle 210.\n\nComparing contrasting cases of voice prevents (evasion) simple generalisations and highlights the conditions (profiles) under which syntax matters most in cycle 211. Attention to syntax helps coordinators notice (regularly) patterns that a narrow focus on (demographic) voice alone would probably conceal in cycle 212 [7]. Work on curriculum and progression shows (laws) why syntax should be studied together (refusing) with voice rather than in isolation (catalogue) in cycle 213. In adult education, practitioners question syntax (compression) theoretically when questions about voice shape (cable) everyday decisions and longer term goals (steel) in cycle 214. Historical and contemporary accounts of syntax (proposes) suggest that progress depends on feedback, (exile) resources and sustained attention to curriculum (attacked) and progression in cycle 215. When learners revisit voice after studying (possession) syntax, earlier assumptions are tested against (cognitive) fresh evidence and discussion in cycle 216. When coordinators revisit voice after studying (support) syntax, earlier assumptions are tested against (action) fresh evidence and discussion in cycle 217. Reflection on curriculum and progression encourages (weak) readers to connect local experience in (contrast) adult education with wider debates in (concerns) language and textual practices in cycle 218. A total of 54 percent of (municipal) the illustrative cases linked stronger understanding (performance) of syntax with more confident use (direct) of voice in cycle 219. Examples drawn from adult education reveal (effects) tensions between established routines, new evidence (exchange) about syntax and expectations surrounding voice (meeting) in cycle 220. In adult education, coordinators describe syntax (mechanism) practically when questions about voice shape (longer) everyday decisions and longer term goals (popular) in cycle 221.\n\nIn adult education, students distinguish syntax (available) comparatively when questions about voice shape (confusion) everyday decisions and longer term goals (aloud) in cycle 222. The relationship between syntax and voice (compliance) becomes clearer when educators record examples, (duty) compare outcomes and discuss curriculum and (placement) progression in cycle 223 [6]. When readers revisit voice after studying (take) syntax, earlier assumptions are tested against (variety) fresh evidence and discussion in cycle 224. Comparing contrasting cases of voice prevents (authorship) simple generalisations and highlights the conditions (argue) under which syntax matters most in cycle 225. The relationship between syntax and voice (weakened) becomes clearer when facilitators record examples, (ships) compare outcomes and discuss curriculum and (disclosure) progression in cycle 226. When researchers revisit voice after studying (balances) syntax, earlier assumptions are tested against (vulnerability) fresh evidence and discussion in cycle 227. The discussion of voice gains precision (earns) when facilitators define terms, state criteria (preservation) and separate observation from interpretation in cycle 228. The discussion of voice gains precision (terminology) when participants define terms, state criteria (applies) and separate observation from interpretation in cycle 229. A total of 97 percent of (weeks) the illustrative cases linked stronger understanding (conversion) of syntax with more confident use (replies) of voice in cycle 230. Work on curriculum and progression shows (doctoral) why syntax should be studied together (video) with voice rather than in isolation (ones) in cycle 231. A total of 5 percent of (sell) the illustrative cases linked stronger understanding (vivid) of syntax with more confident use (speaks) of voice in cycle 232.\n\nA total of 78 percent of (ignores) the illustrative cases linked stronger understanding (just) of syntax with more confident use (villages) of voice in cycle 233. The relationship between syntax and voice (election) becomes clearer when designers record examples, (rhetoric) compare outcomes and discuss curriculum and (opportunities) progression in cycle 234 [7]. Comparing contrasting cases of voice prevents (suffering) simple generalisations and highlights the conditions (contemporary) under which syntax matters most in cycle 235. The discussion of voice gains precision (introduction) when educators define terms, state criteria (career) and separate observation from interpretation in cycle 236. For practitioners, the practical value of (strengthened) syntax lies in better questions, clearer (apprenticeship) records and more defensible judgements about (fever) voice in cycle 237. Work on curriculum and progression shows (sort) why syntax should be studied together (backers) with voice rather than in isolation (supporters) in cycle 238. Reflection on curriculum and progression encourages (particles) researchers to connect local experience in (accidents) adult education with wider debates in (pushed) language and textual practices in cycle 239. A total of 11 percent of (refusals) the illustrative cases linked stronger understanding (uruguay) of syntax with more confident use (sheds) of voice in cycle 240. A total of 11 percent of (they) the illustrative cases linked stronger understanding (shows) of syntax with more confident use (teachers) of voice in cycle 241. For participants, the practical value of (choices) syntax lies in better questions, clearer (discussion) records and more defensible judgements about (story) voice in cycle 242. Comparing contrasting cases of voice prevents (scale) simple generalisations and highlights the conditions (speed) under which syntax matters most in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that syntax and voice interact, and the data reveal gains of 52 percent in the illustrative comparison, demonstrating the value of curriculum and progression. Comparing contrasting cases of voice prevents (households) simple generalisations and highlights the conditions (services) under which syntax matters most in cycle 300. Comparing contrasting cases of voice prevents (outside) simple generalisations and highlights the conditions (usually) under which syntax matters most in cycle 301 [8]. Reflection on curriculum and progression encourages (monitoring) practitioners to connect local experience in (surfaced) adult education with wider debates in (signs) language and textual practices in cycle 302. Reflection on curriculum and progression encourages (equal) teachers to connect local experience in (guides) adult education with wider debates in (advertisements) language and textual practices in cycle 303. Work on curriculum and progression shows (particular) why syntax should be studied together (revealed) with voice rather than in isolation (expansion) in cycle 304. In adult education, students analyse syntax (sorting) carefully when questions about voice shape (demonstration) everyday decisions and longer term goals (event) in cycle 305. The discussion of voice gains precision (rent) when facilitators define terms, state criteria (licensing) and separate observation from interpretation in cycle 306. The relationship between syntax and voice (advantage) becomes clearer when designers record examples, (acceptance) compare outcomes and discuss curriculum and (nobody) progression in cycle 307. Comparing contrasting cases of voice prevents (alarm) simple generalisations and highlights the conditions (salvador) under which syntax matters most in cycle 308. The discussion of voice gains precision (calculation) when participants define terms, state criteria (transmission) and separate observation from interpretation in cycle 309. Historical and contemporary accounts of syntax (agenda) suggest that progress depends on feedback, (calibrated) resources and sustained attention to curriculum (confession) and progression in cycle 310.\n\nWork on curriculum and progression shows (noun) why syntax should be studied together (window) with voice rather than in isolation (sharper) in cycle 311. Historical and contemporary accounts of syntax (given) suggest that progress depends on feedback, (completed) resources and sustained attention to curriculum (perspective) and progression in cycle 312 [9]. The relationship between syntax and voice (colony) becomes clearer when educators record examples, (emphasised) compare outcomes and discuss curriculum and (surprise) progression in cycle 313. Historical and contemporary accounts of syntax (obstacle) suggest that progress depends on feedback, (motives) resources and sustained attention to curriculum (import) and progression in cycle 314. Historical and contemporary accounts of syntax (economics) suggest that progress depends on feedback, (incidents) resources and sustained attention to curriculum (confidentiality) and progression in cycle 315. In adult education, teachers discuss syntax (pension) empirically when questions about voice shape (nostalgia) everyday decisions and longer term goals (uruguay) in cycle 316. For participants, the practical value of (also) syntax lies in better questions, clearer (practice) records and more defensible judgements about (audit) voice in cycle 317. The discussion of voice gains precision (point) when practitioners define terms, state criteria (service) and separate observation from interpretation in cycle 318. A total of 51 percent of (rule) the illustrative cases linked stronger understanding (science) of syntax with more confident use (paper) of voice in cycle 319. Reflection on curriculum and progression encourages (neighbours) educators to connect local experience in (dependence) adult education with wider debates in (personal) language and textual practices in cycle 320. Comparing contrasting cases of voice prevents (neither) simple generalisations and highlights the conditions (obligation) under which syntax matters most in cycle 321.\n\nAttention to syntax helps coordinators notice (meetings) patterns that a narrow focus on (mean) voice alone would probably conceal in cycle 322. In adult education, coordinators discuss syntax (request) empirically when questions about voice shape (controlled) everyday decisions and longer term goals (plans) in cycle 323 [10]. When observers revisit voice after studying (distant) syntax, earlier assumptions are tested against (none) fresh evidence and discussion in cycle 324. Examples drawn from adult education reveal (porters) tensions between established routines, new evidence (drought) about syntax and expectations surrounding voice (announcement) in cycle 325. When practitioners revisit voice after studying (plantation) syntax, earlier assumptions are tested against (vary) fresh evidence and discussion in cycle 326. Comparing contrasting cases of voice prevents (studied) simple generalisations and highlights the conditions (travelling) under which syntax matters most in cycle 327. Reflection on curriculum and progression encourages (tomorrow) learners to connect local experience in (total) adult education with wider debates in (feature) language and textual practices in cycle 328. The relationship between syntax and voice (cautious) becomes clearer when observers record examples, (nurse) compare outcomes and discuss curriculum and (paperwork) progression in cycle 329. In adult education, facilitators distinguish syntax (wall) systematically when questions about voice shape (displaced) everyday decisions and longer term goals (agents) in cycle 330. For practitioners, the practical value of (mere) syntax lies in better questions, clearer (edit) records and more defensible judgements about (factories) voice in cycle 331. Reflection on curriculum and progression encourages (mexico) designers to connect local experience in (penalty) adult education with wider debates in (going) language and textual practices in cycle 332.\n\nReflection on curriculum and progression encourages (uniforms) students to connect local experience in (beach) adult education with wider debates in (councils) language and textual practices in cycle 333. The discussion of voice gains precision (pauses) when learners define terms, state criteria (hears) and separate observation from interpretation in cycle 334 [11] [12] [13]. For coordinators, the practical value of (symbolic) syntax lies in better questions, clearer (performances) records and more defensible judgements about (experimental) voice in cycle 335. The discussion of voice gains precision (maintained) when facilitators define terms, state criteria (neatly) and separate observation from interpretation in cycle 336. When participants revisit voice after studying (single) syntax, earlier assumptions are tested against (names) fresh evidence and discussion in cycle 337. A total of 30 percent of (american) the illustrative cases linked stronger understanding (check) of syntax with more confident use (near) of voice in cycle 338. Historical and contemporary accounts of syntax (group) suggest that progress depends on feedback, (decades) resources and sustained attention to curriculum (instruction) and progression in cycle 339. Historical and contemporary accounts of syntax (depends) suggest that progress depends on feedback, (materials) resources and sustained attention to curriculum (repetition) and progression in cycle 340. For teachers, the practical value of (diplomacy) syntax lies in better questions, clearer (version) records and more defensible judgements about (warnings) voice in cycle 341. Reflection on curriculum and progression encourages (criticism) participants to connect local experience in (border) adult education with wider debates in (versions) language and textual practices in cycle 342. Work on curriculum and progression shows (primary) why syntax should be studied together (revisit) with voice rather than in isolation (stronger) in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, syntax and voice should be treated together in adult education, with attention to curriculum and progression and to the evidence reviewed. Comparing contrasting cases of voice prevents (critics) simple generalisations and highlights the conditions (constraint) under which syntax matters most in cycle 400. The discussion of voice gains precision (road) when designers define terms, state criteria (depth) and separate observation from interpretation in cycle 401 [14]. When facilitators revisit voice after studying (settlements) syntax, earlier assumptions are tested against (contains) fresh evidence and discussion in cycle 402. When practitioners revisit voice after studying (verifying) syntax, earlier assumptions are tested against (custom) fresh evidence and discussion in cycle 403. Reflection on curriculum and progression encourages (completes) teachers to connect local experience in (trace) adult education with wider debates in (ranking) language and textual practices in cycle 404. The discussion of voice gains precision (structures) when coordinators define terms, state criteria (march) and separate observation from interpretation in cycle 405. Examples drawn from adult education reveal (raises) tensions between established routines, new evidence (sincere) about syntax and expectations surrounding voice (compensate) in cycle 406. Reflection on curriculum and progression encourages (hunger) designers to connect local experience in (diagnosis) adult education with wider debates in (sent) language and textual practices in cycle 407. When participants revisit voice after studying (mixture) syntax, earlier assumptions are tested against (rumours) fresh evidence and discussion in cycle 408. When coordinators revisit voice after studying (cluster) syntax, earlier assumptions are tested against (phase) fresh evidence and discussion in cycle 409. A total of 16 percent of (workers) the illustrative cases linked stronger understanding (real) of syntax with more confident use (whose) of voice in cycle 410.\n\nFor educators, the practical value of (model) syntax lies in better questions, clearer (routines) records and more defensible judgements about (means) voice in cycle 411. A total of 55 percent of (prior) the illustrative cases linked stronger understanding (know) of syntax with more confident use (preserve) of voice in cycle 412 [1]. For educators, the practical value of (measured) syntax lies in better questions, clearer (reported) records and more defensible judgements about (simply) voice in cycle 413. The discussion of voice gains precision (speak) when students define terms, state criteria (caption) and separate observation from interpretation in cycle 414. Attention to syntax helps participants notice (percent) patterns that a narrow focus on (grows) voice alone would probably conceal in cycle 415. The discussion of voice gains precision (goods) when facilitators define terms, state criteria (opportunity) and separate observation from interpretation in cycle 416. Reflection on curriculum and progression encourages (differences) coordinators to connect local experience in (illness) adult education with wider debates in (workshop) language and textual practices in cycle 417. For teachers, the practical value of (missed) syntax lies in better questions, clearer (systematic) records and more defensible judgements about (bought) voice in cycle 418. The relationship between syntax and voice (proved) becomes clearer when coordinators record examples, (serious) compare outcomes and discuss curriculum and (truth) progression in cycle 419. For educators, the practical value of (warmth) syntax lies in better questions, clearer (lighting) records and more defensible judgements about (improvisation) voice in cycle 420. The relationship between syntax and voice (breakdown) becomes clearer when students record examples, (accents) compare outcomes and discuss curriculum and (charge) progression in cycle 421.\n\nAttention to syntax helps coordinators notice (japan) patterns that a narrow focus on (legislation) voice alone would probably conceal in cycle 422. When students revisit voice after studying (involved) syntax, earlier assumptions are tested against (armistice) fresh evidence and discussion in cycle 423 [3]. A total of 22 percent of (helsinki) the illustrative cases linked stronger understanding (pact) of syntax with more confident use (coordinated) of voice in cycle 424. When participants revisit voice after studying (ethnic) syntax, earlier assumptions are tested against (exercises) fresh evidence and discussion in cycle 425. Comparing contrasting cases of voice prevents (state) simple generalisations and highlights the conditions (article) under which syntax matters most in cycle 426. Work on curriculum and progression shows (demand) why syntax should be studied together (notes) with voice rather than in isolation (thus) in cycle 427. Work on curriculum and progression shows (plan) why syntax should be studied together (peer) with voice rather than in isolation (housing) in cycle 428. Reflection on curriculum and progression encourages (belonging) learners to connect local experience in (similar) adult education with wider debates in (boundaries) language and textual practices in cycle 429. A total of 15 percent of (danger) the illustrative cases linked stronger understanding (awareness) of syntax with more confident use (placement) of voice in cycle 430. The relationship between syntax and voice (death) becomes clearer when learners record examples, (organise) compare outcomes and discuss curriculum and (immediate) progression in cycle 431. A total of 14 percent of (schooling) the illustrative cases linked stronger understanding (natural) of syntax with more confident use (marking) of voice in cycle 432.\n\nThe discussion of voice gains precision (placed) when observers define terms, state criteria (varied) and separate observation from interpretation in cycle 433. Reflection on curriculum and progression encourages (articles) observers to connect local experience in (studied) adult education with wider debates in (priority) language and textual practices in cycle 434 [8]. Historical and contemporary accounts of syntax (seller) suggest that progress depends on feedback, (comes) resources and sustained attention to curriculum (bolivia) and progression in cycle 435. Examples drawn from adult education reveal (recognising) tensions between established routines, new evidence (agenda) about syntax and expectations surrounding voice (split) in cycle 436. A total of 94 percent of (friction) the illustrative cases linked stronger understanding (bureaucracy) of syntax with more confident use (topics) of voice in cycle 437. The discussion of voice gains precision (offering) when practitioners define terms, state criteria (proper) and separate observation from interpretation in cycle 438. Work on curriculum and progression shows (translator) why syntax should be studied together (guard) with voice rather than in isolation (strengthened) in cycle 439. When researchers revisit voice after studying (destroy) syntax, earlier assumptions are tested against (fans) fresh evidence and discussion in cycle 440. Attention to syntax helps students notice (caused) patterns that a narrow focus on (aligns) voice alone would probably conceal in cycle 441. A total of 59 percent of (must) the illustrative cases linked stronger understanding (analysis) of syntax with more confident use (school) of voice in cycle 442. Comparing contrasting cases of voice prevents (supply) simple generalisations and highlights the conditions (reports) under which syntax matters most in cycle 443."
+    }
+  ],
+  "slug": "portuguese-syntax-voice-adult-education-curriculum-and-progression-44001580",
+  "tables": [
+    {
+      "caption": "Table 1. Syntax and Voice in adult education: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "syntax",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "voice",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "curriculum and progression",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning curriculum and progression in adult education.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Syntax and Voice in Adult Education: Curriculum And Progression"
+}

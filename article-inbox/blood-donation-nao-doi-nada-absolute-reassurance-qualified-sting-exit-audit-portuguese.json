@@ -1,0 +1,292 @@
+{
+  "abstract": "The objective of this article is to audit absolute reassurance in a Portuguese blood donation campaign, the poster claim Não dói nada, it does not hurt at all, and to test what qualified refutation and an exit signal add to that appeal. The method compares three invented versions of the same campaign text, an eleven-word absolute poster, a thirty-word qualified answer card and a fifty-nine-word negotiated card, against eight answer slots and five criteria scored to one hundred: fear recognition, refutation accuracy, time honesty, eligibility boundary and exit negotiation. The result is that denial scored eighteen points and closed zero slots, qualification scored sixty-eight and closed five slots by bounding the sting to some seconds, separating collection time from the whole visit and naming screening as decision-maker, and negotiation scored ninety and closed all eight slots by adding a raised-hand pause, a continue-or-leave choice and a written return date after deferral. The conclusion is that fear-facing Portuguese campaign argumentation gains credibility from bounded claims, answered objections and a preserved exit, and loses it through absolutes that the reader's body can refute.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP005",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented campaign versions, slots and scores described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the campaign poster, answer cards, times, slots and scores are invented teaching materials, and the article gives no donation eligibility guidance.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total = fear recognition + refutation accuracy + time honesty + eligibility boundary + exit and negotiation = 100 points maximum",
+    "Version A total: 5 + 4 + 6 + 3 + 0 = 18 points, with 0 of 8 slots closed",
+    "Version B total: 15 + 16 + 14 + 15 + 8 = 68 points, with 5 of 8 slots closed",
+    "Version C total: 18 + 18 + 17 + 18 + 19 = 90 points, with 8 of 8 slots closed",
+    "Gain decomposition: A to B = 68 minus 18 = 50 points; B to C = 90 minus 68 = 22 points; A to C = 72 points",
+    "Word counts: version A 11 words, version B 30 words, version C 59 words; C minus A = 48 additional words",
+    "Invented visit chain: registration 10 + screening 15 + collection 10 + rest 15 = 50 minutes, inside the stated one-hour bound",
+    "Collection share of the invented visit: 10 divided by 50 = 0.20, that is 20 percent of the whole visit",
+    "Slot closure rates: A 0 of 8 = 0 percent; B 5 of 8 = 62.5 percent; C 8 of 8 = 100 percent"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "campanha doação de sangue não dói nada medo refutação",
+    "argumentação português sustentação refutação negociação doação sangue",
+    "blood donation campaign fear refutation argumentation Portuguese",
+    "inoculation theory blood donation fear deterrents campaign",
+    "absolute reassurance qualified sting exit signal blood donation",
+    "predonation fear vasovagal blood donors campaign argumentation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:00:37Z",
+  "references": [
+    {
+      "authors": "Zucoloto, M. L.; Gonçalez, T. T.; Menezes, N. P.; McFarland, W.; Custer, B.; Martinez, E. Z.",
+      "database": "wiley",
+      "source": "Vox Sanguinis",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Fear of blood, injections and fainting as barriers to blood donation in Brazil",
+      "url": "https://doi.org/10.1111/vox.12728",
+      "year": 2019
+    },
+    {
+      "authors": "Bednall, T. C.; Bove, L. L.",
+      "database": "elsevier",
+      "source": "Transfusion Medicine Reviews",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Donating blood: a meta-analytic review of self-reported motivators and deterrents",
+      "url": "https://doi.org/10.1016/j.tmrv.2011.04.005",
+      "year": 2011
+    },
+    {
+      "authors": "Barboza, S. I. S.; Costa, F. J. da",
+      "database": "scielo",
+      "source": "Cadernos de Saúde Pública",
+      "source_site": "https://www.scielo.br/",
+      "title": "Marketing social para doação de sangue: análise da predisposição de novos doadores",
+      "url": "https://doi.org/10.1590/0102-311X00133512",
+      "year": 2014
+    },
+    {
+      "authors": "Gonçalves-Segundo, P. R.",
+      "database": "scielo",
+      "source": "Bakhtiniana: Revista de Estudos do Discurso",
+      "source_site": "https://www.scielo.br/",
+      "title": "A configuração funcional da argumentação epistêmica: uma releitura do layout de Toulmin em perspectiva multidisciplinar",
+      "url": "https://doi.org/10.1590/2176-457347130",
+      "year": 2020
+    },
+    {
+      "authors": "van Eemeren, F. H.; Grootendorst, R.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "A Systematic Theory of Argumentation: The Pragma-Dialectical Approach",
+      "url": "https://doi.org/10.1017/CBO9780511616389",
+      "year": 2004
+    },
+    {
+      "authors": "Silva Junior, L. D. da; Costa-Maciel, D. A. G. da",
+      "database": "scielo",
+      "source": "Revista Brasileira de Linguística Aplicada",
+      "source_site": "https://www.scielo.br/",
+      "title": "O que propõe o livro didático de Língua Portuguesa quando didatiza o gênero Artigo de Opinião? Investigações da obra Português: contexto, interlocução e sentido",
+      "url": "https://doi.org/10.1590/1984-6398201913090",
+      "year": 2019
+    },
+    {
+      "authors": "Banas, J. A.; Rains, S. A.",
+      "database": "taylor francis",
+      "source": "Communication Monographs",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "A meta-analysis of research on inoculation theory",
+      "url": "https://doi.org/10.1080/03637751003758193",
+      "year": 2010
+    },
+    {
+      "authors": "Compton, J.; Jackson, B.; Dimmock, J. A.",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Persuading Others to Avoid Persuasion: Inoculation Theory and Resistant Health Attitudes",
+      "url": "https://doi.org/10.3389/fpsyg.2016.00122",
+      "year": 2016
+    },
+    {
+      "authors": "France, C. R.; France, J. L.; Frame-Brown, T. A.; Venable, G. A.; Menitove, J. E.",
+      "database": "wiley",
+      "source": "Transfusion",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Fear of blood draw and total draw time combine to predict vasovagal reactions among whole blood donors",
+      "url": "https://doi.org/10.1111/trf.13264",
+      "year": 2016
+    },
+    {
+      "authors": "France, C. R.; France, J. L.; Conatser, R.; Lux, P.; McCullough, J.; Erickson, Y.",
+      "database": "wiley",
+      "source": "Transfusion",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Predonation fears identify young donors at risk for vasovagal reactions",
+      "url": "https://doi.org/10.1111/trf.15424",
+      "year": 2019
+    },
+    {
+      "authors": "France, C. R.; France, J. L.; Kowalsky, J. M.; Conatser, R.; Duffy, L.; Barnofsky, N.; Kessler, D.; Shaz, B.",
+      "database": "wiley",
+      "source": "Transfusion",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "A randomized controlled trial of a tablet-based intervention to address predonation fears among high school donors",
+      "url": "https://doi.org/10.1111/trf.15790",
+      "year": 2020
+    },
+    {
+      "authors": "Monteiro, T. H.; Ferreira, Í. de J. da R.; Pontes Junior, A. C. F.; Chocair, H. S.; Ferreira, J. D.",
+      "database": "scielo",
+      "source": "Hematology, Transfusion and Cell Therapy",
+      "source_site": "https://www.scielo.br/",
+      "title": "Barriers and motivations for blood donation: an integrative review",
+      "url": "https://doi.org/10.1016/j.htct.2023.09.2366",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A blood donation campaign often meets its reader at the exact point where goodwill and bodily fear collide. The invented Portuguese poster examined in this article says, in eleven words, Não dói nada. É rapidinho. Qualquer um pode doar. Doe hoje: it does not hurt at all, it is very quick, everyone can donate, donate today. Each sentence sounds kind, and each one removes a different obstacle by denying that the obstacle exists. Pain is set to zero, time is shrunk by a diminutive, eligibility is universalised, and the decision is compressed into today. The problem is that a frightened reader does not need the obstacle to disappear on paper; that reader needs a truthful account of the obstacle and a way to act while still afraid. Brazilian evidence treats fear of blood, injections and fainting as real barriers to donation rather than as misunderstandings that a slogan can erase [1]. A campaign that begins by contradicting the reader's body therefore spends its credibility before it reaches its request.\n\nThe wider literature points in the same direction. A meta-analytic review of self-reported motivators and deterrents found fear among the deterrents named by donors and nondonors, alongside low self-efficacy, inconvenience and lack of knowledge about donating [2]. In Brazil, social marketing research on the predisposition of new donors likewise found a negative influence of fear and a positive influence of the reference group, the family and friends whose example can help a person cross the threshold [3]. Those two findings already suggest a different campaign grammar. If fear deters and trusted others encourage, then the text should name the fear accurately, answer it with bounded information, and leave room for accompaniment, postponement and refusal. Absolute reassurance does the opposite: it isolates the reader with a promise that the first sting can falsify.\n\nThis article asks a precise question about Portuguese argumentation: what changes when a blood donation campaign replaces absolute reassurance with a qualified concession and an explicit exit signal? The question matters beyond one poster because the same three absolutes recur wherever institutions recruit bodies, time or money from hesitant people. Não dói nada denies sensation, é rapidinho denies duration, and qualquer um pode denies screening. A refutation that merely swaps these claims for cheerful opposites would still be weak, because the reader's objection is not ignorance alone. The objection has a structure: something will pierce my skin, something may make me faint, something will take longer than promised, and someone may judge me unfit in public. A strong answer must meet each part at its own level, with a qualifier where certainty is impossible and a procedure where control can genuinely be shared.\n\nThe contribution of this article is a new framework for auditing fear-facing campaign texts in Portuguese, built from three invented versions of the same appeal. Version A is the absolute poster quoted above. Version B is a qualified answer card that concedes a sting of a few seconds, separates collection time from the whole visit, and assigns the eligibility decision to screening. Version C keeps those qualifications and adds negotiation: a raised hand pauses the process, the team explains, the person decides whether to continue or leave without embarrassment, and a deferral produces a written return date. Comparing the three versions makes visible what each added sentence actually buys. The gain is not warmth in the abstract; it is a sequence of closed slots, from named fear to no-shame exit, that a reader can test against the service encounter.\n\nThe audit is deliberately narrow, and its limits should be stated before its scores. No real campaign was collected, no donor was interviewed, and no claim is made that version C would raise donation rates in any actual blood centre. The times, scores and texts are invented teaching materials, declared as such, designed so that every number in the analysis can be checked from definitions given in the article. What the audit can prove is internal: whether a text answers the objections it raises, whether its qualifiers match the uncertainty it faces, and whether its call to action survives contact with a reader who is afraid, busy or temporarily ineligible. That internal proof is the proper object of a Portuguese argumentation analysis, because sustentação, refutação and negociação are properties of the text before they are effects in the world.\n\nThere is also a classroom reason to choose this small text. A student who can dismantle não dói nada has learned to hear quantifiers, diminutives and modal verbs as argumentative choices rather than decoration, and that hearing transfers to election promises, product claims and medical advice. The blood donation poster is an unusually honest training object because its stakes are bodily and its failure mode is observable: the reader either arrives prepared for a sting, a wait and a screening decision, or arrives armed only with a promise that events will break. Research on new donors in Brazil already separates the negative pull of fear from the positive pull of the reference group [3], so the classroom question can be posed sharply. Which sentences in this campaign reduce fear by answering it, and which merely order the reader not to feel it?\n\nRead in that spirit, the eleven-word poster is not a villain but a diagnostic instrument. Its brevity exposes, in miniature, the temptation to treat refutation as contradiction: you fear pain, therefore there is no pain; you fear delay, therefore it is quick; you fear rejection, therefore everyone can. The qualified versions show the alternative move, concession followed by boundary. Yes, the sting may burn for seconds; no, that does not make the whole visit short; yes, screening may defer you; no, deferral need not be a verdict on your worth. The sections that follow ground that move in argumentation theory and donation research, define the audit procedure step by step, and then score the three versions criterion by criterion. The result is a practical rule for campaign writers: never promise zero where the honest unit is a few seconds, a stated interval or a named decision-maker."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Argumentation theory gives this audit its first distinction, between a claim and the qualifier that limits it. In the Toulmin layout as reread for Portuguese discourse studies, an argument contains claim, data, warrant, backing, qualifier and rebuttal, and the qualifier marks the force with which the claim is advanced [4]. Não dói nada is a claim with its qualifier pushed to the maximum and its rebuttal deleted: zero pain, for everyone, without exception. A qualified sting reverses both choices. The claim becomes smaller, a burning sensation for some seconds, and the rebuttal is admitted in advance, because some readers will feel more and some will feel almost nothing. Paradoxically, the smaller claim is the stronger argument, since a single contrary sensation refutes the absolute but merely locates the reader inside the qualified range.\n\nPragma-dialectics adds the interactional half of the same point. Argumentation, in that tradition, is a verbal, social and rational activity aimed at resolving a difference of opinion by testing the acceptability of standpoints, not by preventing the other party from speaking [5]. A poster cannot hold a discussion, but it can anticipate the antagonist fairly or unfairly. The absolute poster casts the fearful reader as someone who simply has not yet heard that there is nothing to fear. The negotiated card casts that reader as a party whose objection deserves an answer and whose consent can be withdrawn. The raised-hand pause is the textual trace of that casting: it writes the reader's turn into the campaign itself, so that disagreement has a procedure instead of becoming silent avoidance.\n\nBrazilian Portuguese teaching research names the three moves that the BNCC skill behind this article also names: sustentação, refutação and negociação, sustaining a position, refuting an opposing one and negotiating between positions [6]. The absolute poster performs only a counterfeit refutation, because it denies the opposing position instead of answering its reasons. Version B performs genuine refutation: it accepts the data behind the fear, the needle and the clock, and disputes only the inference that those data make donation impossible. Version C adds negociação in the strict sense, a relativisation of both positions in which the campaign keeps its request and the reader keeps a veto. Teaching students to separate these moves on a blood donation text is therefore not an ornamental exercise; it trains exactly the reading skill that health communication demands.\n\nInoculation theory explains why conceding the objection can protect the appeal better than hiding it. A meta-analysis of fifty-four cases found inoculation messages, which forewarn and refute weakened counterarguments, superior to supportive messages and no-treatment controls at conferring resistance to persuasion [7]. Transferred carefully to the donation poster, the mechanism is not that fear is a virus or that the reader must be immunised against doubt. The transferable point is narrower: a reader who has already met the sting, the wait and the deferral inside the text, each with an answer attached, is less likely to experience those events at the blood centre as betrayals. Forewarning converts surprise into recognition, and recognition is what allows a frightened person to keep cooperating with a procedure they chose.\n\nHealth communication research on inoculation makes the same caution from the applied side. Reviewing resistant health attitudes, Compton, Jackson and Dimmock stress that inoculation messages combine threat with refutational preemption, and that their efficacy in the health domain is established but context-dependent [8]. That context dependence matters for the present audit, because a blood donation campaign is not defending an existing attitude against attack; it is asking for a new bodily action. The borrowed element is therefore only the two-sided structure, objection plus answer, not the full resistance model. Where the campaign differs from classic inoculation, it must add what persuasion research does not supply: an exit. A health appeal that preempts objections but offers no honourable way to stop has answered the argument and trapped the person.\n\nThe donation literature specifies which objections deserve preemption. Fear is not one thing: fear of blood in general, fear of injections and fear of fainting behave as distinguishable barriers, and people who never intended to donate showed the highest scores across those dimensions in the Brazilian primary-care sample [1]. A poster that says não dói nada addresses only the injection, and addresses it by denial, leaving the sight of blood and the fear of fainting untouched. The qualified card improves the match by naming the sting and the visit, but even version C cannot answer every fear in fifty-nine words. That incompleteness is itself a theoretical result: refutation in a short campaign text is a triage, and the audit should reward texts that triage honestly over texts that pretend completeness.\n\nOne more theoretical distinction prevents the audit from becoming a celebration of length. A longer text is not automatically a better argument, because every added sentence can also add a new absolute, a new hidden denominator or a new promise the service cannot keep. The pragma-dialectical standard is not verbosity but reasonableness in resolving a difference of opinion [5], and the Toulmin standard is not detail but a qualifier fitted to the data [4]. Version C is therefore not praised for reaching fifty-nine words; it is praised because its extra words close named slots. A hypothetical version D that added three cheerful testimonials and no pause signal would score below version C on this audit, however warm it sounded. That counterfactual keeps the framework honest: words earn points only when they answer an objection, bound a claim or preserve a choice.\n\nFinally, the reference-group finding disciplines the tone of the whole appeal. If family and friends positively influence predisposition while fear negatively influences it [3], then the campaign voice should sound like a trusted companion rather than a barker. É rapidinho is barker language, a diminutive that minimises the reader's time concern instead of respecting it. The negotiated version speaks differently: it gives intervals, names the screening team as decision-maker, and permits departure sem constrangimento, without embarrassment. Those choices do not merely soften the text; they redistribute authority among campaign, service and reader. The theoretical claim of this article can now be stated plainly. In fear-facing Portuguese campaign argumentation, credibility is produced by bounded claims, answered objections and a preserved exit, and it is destroyed by absolutes that the reader's own body can refute."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a comparative audit of three invented texts, and every step is defined so that another reader can repeat the scoring from the same materials. Step one fixes the corpus. Version A, the absolute poster, reads: Não dói nada. É rapidinho. Qualquer um pode doar. Doe hoje. Version B, the qualified answer card, reads: A picada pode arder por alguns segundos. A coleta leva de oito a doze minutos; a visita inteira pode levar uma hora. A triagem decide se você pode doar hoje. Version C appends two negotiation sentences to version B: Se o medo apertar, levante a mão: a equipe pausa, explica e você decide continuar ou sair sem constrangimento. Se a triagem adiar, leve a data de retorno escrita. The word counts are eleven, thirty and fifty-nine Portuguese words respectively, and no other campaign material enters the analysis.\n\nStep two defines the eight slots that a fear-facing appeal can close. A slot is closed only when the text gives the reader a checkable answer, not when it mentions the topic. The slots are: named fear, pain qualifier, collection time, whole-visit time, screening decision-maker, pause signal, deferral return and no-shame exit. Version A mentions pain, speed and eligibility but closes none of the eight, because nada, rapidinho and qualquer um are denials rather than answers. Version B closes five slots: named fear through the sting, pain qualifier through alguns segundos, collection time through eight to twelve minutes, whole-visit time through one hour, and screening decision-maker through a triagem decide. Version C closes all eight by adding the raised hand, the written return date and the embarrassment-free departure. Slot closure is the audit's hardest measure, since it depends on presence of an answer rather than on tone.\n\nStep three scores five criteria from zero to twenty points each, for a maximum of one hundred. Fear recognition rewards naming the reader's fear as reasonable rather than shaming or denying it. Refutation accuracy rewards qualifiers that match uncertainty, so that pode arder por alguns segundos outranks não dói nada. Time honesty rewards separating collection minutes from the whole visit and stating an interval instead of a diminutive. Eligibility boundary rewards assigning the decision to screening and preparing the reader for deferral. Exit and negotiation rewards a pause signal, a real choice to continue or leave, and a return path after deferral. The anchors are fixed in advance: zero means the criterion is contradicted, ten means it is mentioned without a usable answer, and twenty means a frightened reader could act on the text without needing information it withholds.\n\nStep four checks the invented materials against the empirical literature without borrowing its authority for the scores. The fear dimensions named in the slots follow the Brazilian finding that blood, injection and fainting fears are separable barriers [1], and the deterrent list follows the meta-analytic taxonomy in which fear sits beside low self-efficacy, inconvenience and lack of knowledge [2]. The pause signal is motivated, not validated, by studies showing that predonation fear predicts vasovagal reactions: fear of blood draw combined with longer draw time raised reaction rates markedly among whole blood donors [9]. A text that invites the reader to signal fear early is therefore aligned with a known risk marker, even though this article tests no intervention and claims no clinical effect.\n\nTwo further studies discipline what the audit may say about asking and answering fear. Specific predonation fears, including seeing blood, needles, pain and fainting, identified young donors at higher risk of vasovagal reactions, and asking about those fears did not itself promote reactions [10]. That result removes a common excuse for absolute reassurance, the worry that naming fear creates it. At the same time, a randomised trial of a tablet-based intervention for predonation fears found greater donor confidence but no significant difference in vasovagal reaction rates between intervention and control groups [11]. The pair of findings sets the audit's honesty boundary: naming and answering fear is defensible and may support confidence, but no campaign sentence should promise that the body will therefore behave.\n\nStep five records the exclusions and the comparison rules. Excluded from the corpus are images, layout, typography, channel, timing and every real eligibility rule, because the article audits argumentative wording and nothing else; a reader who needs donation guidance must consult the blood service, not this analysis. The comparison is pairwise and directional: A to B isolates the effect of qualification, B to C isolates the effect of negotiation, and A to C measures the full distance between denial and bounded invitation. Gains are reported in points and in closed slots, never as percentages of donors, since no donor behaviour was observed. Where a percentage appears, its denominator is stated in the same sentence, a rule borrowed from the time-honesty criterion itself.\n\nA worked miniature shows how the anchors bite on a single sentence. Take a triagem decide se você pode doar hoje from version B. Fear recognition receives partial credit through this sentence alone, because the reader's fear of public rejection is acknowledged as a real possibility. Eligibility boundary receives strong credit, because the decision-maker is named and the universal promise of version A is withdrawn. Exit and negotiation receives almost none, because the sentence still does not say what happens after a deferral or whether the reader may stop. The same sentence can thus be excellent on one criterion and silent on another, which is why the audit refuses a single impressionistic grade. Criterion separation also protects the analysis from halo effects, in which one honest sentence makes the whole poster feel trustworthy.\n\nThe final methodological safeguard concerns the status of the numbers. Scores such as eighteen, sixty-eight and ninety are not measurements of persuasion; they are the arithmetic consequence of anchors applied to invented texts, useful because they force the analyst to say where a text fails. An integrative review of barriers and motivations for blood donation concluded that altruism drives donation while lack of time and fear obstruct it, and that campaigns work as communication and health education actions [12]. This audit accepts that framing and adds a textual test inside it: a campaign earns its educational role only when its refutations are qualified, its times are separated and its exit is real. With corpus, slots, criteria, literature checks and exclusions fixed, the development section can now apply the audit version by version."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Version A scores eighteen points from one hundred, and the distribution of its failure is more instructive than the total. Fear recognition earns five points because pain is at least mentioned, even though it is mentioned to be denied. Refutation accuracy earns four, since não dói nada answers the needle objection with a claim that one sting falsifies. Time honesty earns six, because rapidinho gestures at duration while refusing every number a busy reader needs. Eligibility boundary earns three, because qualquer um pode doar actively misleads the reader whom screening will defer. Exit and negotiation earns zero, the only criterion the poster contradicts outright: doe hoje leaves no pause, no postponement and no honourable refusal. The sum, five plus four plus six plus three plus zero, is eighteen, and zero of eight slots are closed.\n\nThe deepest flaw of version A is grammatical before it is ethical. Nada is a negative quantifier that admits no degree, qualquer um is a universal quantifier that admits no exception, and the diminutive rapidinho compresses an unknown interval into a feeling. Portuguese gives the campaign writer all three devices, and each one removes exactly the information the corresponding fear requests. Fear of pain asks how much and how long; nada answers neither. Fear of delay asks how many minutes and which part of the visit; rapidinho answers neither. Fear of rejection asks who decides and what happens if the answer is no; qualquer um answers neither. An audit that counted only positive tone would reward this text for warmth. An audit that counts closed slots exposes it as three unanswered questions wearing exclamation marks.\n\nVersion B scores sixty-eight points, a gain of fifty points over version A, and the gain decomposes cleanly. Fear recognition rises from five to fifteen because a picada pode arder names the sting as a real sensation the reader may feel. Refutation accuracy rises from four to sixteen because pode and alguns segundos qualify the claim to the size of the evidence. Time honesty rises from six to fourteen because eight to twelve minutes of collection are separated from a whole visit that pode levar uma hora. Eligibility boundary rises from three to fifteen because a triagem decide relocates the decision from slogan to screening. Exit and negotiation rises only from zero to eight, since version B still offers no pause and no departure. Five of eight slots close, and the three open slots are precisely the negotiation slots.\n\nThat decomposition yields the article's first result: qualification alone, without any change in the request, buys most of the available credibility. Nineteen extra Portuguese words, from eleven to thirty, raise the score by fifty points, because each added word is doing argumentative work: pode modalises, alguns segundos bounds, coleta and visita inteira separate the clocks, triagem names the judge. The result also shows where qualification stops. A reader whose fear spikes in the chair, or whom screening defers, still finds no instruction in version B. The text has become truthful but remains one-directional, a better lecture rather than a negotiation. In the vocabulary of the theoretical background, version B completes refutação and leaves negociação untouched [6], which is why its exit criterion stalls at eight of twenty.\n\nThe time criterion deserves a slower reading, because é rapidinho is the absolute most likely to survive a well-meaning rewrite. In the invented service behind version B, the visit chain is registration ten minutes, screening fifteen, collection ten and rest fifteen, totalling fifty minutes, inside the stated one-hour bound. Collection is therefore ten of fifty minutes, twenty percent of the visit, and a poster that calls the whole event quick by pointing at the collection commits a denominator error. Version B avoids the error by giving both numbers and letting the reader plan around the larger one. Time honesty is thus not a plea for pessimism; the fifty-minute chain may still be acceptable to most readers. It is a plea for the correct denominator, stated before the reader has travelled, queued and undressed an arm.\n\nVersion C scores ninety points, twenty-two points above version B and seventy-two above version A. Fear recognition rises to eighteen because se o medo apertar treats fear as an event that may legitimately occur during the procedure, not only before it. Refutation accuracy rises to eighteen because the pause-and-explain sequence answers the fainting fear procedurally, where no verbal qualifier could. Time honesty rises to seventeen, since the written return date converts deferral from lost time into a scheduled future. Eligibility boundary rises to eighteen because adiar, to postpone, replaces the binary of pode or não pode with a dated continuation. Exit and negotiation rises to nineteen because levante a mão, você decide and sem constrangimento together give the reader a signal, a choice and a face-saving door. All eight slots close.\n\nThe second result is that negotiation buys fewer points than qualification but buys a different kind of point. The twenty-nine words added to reach version C raise the total by twenty-two, less than half the fifty points that qualification bought, yet they close the three slots that determine what happens when the plan fails. This asymmetry should guide campaign revision under word limits. A writer forced to choose between a warmer adjective and a pause signal should choose the signal, because adjectives address the reader who is already persuaded while procedures address the reader at the moment of maximum fear. The empirical literature supports the priority without proving the text: predonation fear identifies donors at risk [10], and asking about fear does not create the reaction it predicts [10], so a signal that surfaces fear early is aligned with evidence rather than opposed to it.\n\nA counter-reading must be tested before the scores harden into advice. Perhaps absolute reassurance works precisely because it refuses to rehearse dangers, and perhaps version C, by naming sting, fear, deferral and departure, frightens the very reader it courts. The inoculation literature answers part of this objection: forewarning plus refuted counterarguments conferred more resistance than supportive messages alone across fifty-four cases [7], and health applications of the same structure are established though context-dependent [8]. The donation literature answers another part: fear already exists as a deterrent before the poster is read [2], and in Brazil it already separates intending from non-intending donors [1]. Version C therefore does not introduce fear into a calm reader; it meets a fear that the evidence says is present and gives it a procedure.\n\nThe tablet intervention trial supplies the necessary humility for that defence. Giving fearful donors coping suggestions raised confidence but did not significantly lower vasovagal reaction rates, six point one percent against six point eight percent in the control group [11]. A campaign text is weaker than a tablet intervention delivered at the centre, so version C must not be sold as a clinical tool. Its claim is argumentative and ethical: the reader was told the truth in bounded units, was offered a signal, and was allowed to leave. If a future field study found that such wording changed confidence without changing reactions, that would match the trial pattern and still count as success for the text, because the audit never promised a bodily outcome. Keeping the promise at the level the evidence supports is itself one of the criteria being scored.\n\nThe eligibility boundary shows the same discipline from the service side. Qualquer um pode doar is not merely inaccurate; it sets a trap in which screening, doing its protective work, appears to break the campaign's promise. A triagem decide and leve a data de retorno escrita reverse the trap: the campaign defers to screening in advance, and deferral arrives as a dated invitation rather than a rejection. The integrative review's conclusion that campaigns function as health education [12] is honoured here in a specific way, because the text teaches the reader the sequence of the encounter, including its possible no. A student analysing this text under the BNCC argumentation skill can therefore locate sustentação in the request, refutação in the qualified answers and negociação in the pause, the choice and the return date [6].\n\nThe comparison also clarifies what sustentação contributes once refutation and negotiation are repaired. All three versions sustain the same request, donate blood, and none of them argues the altruistic case at length. That omission is deliberate in the invented corpus, and the literature suggests it is not fatal: altruism is already the most frequent driving feeling in donation studies, while fear and lack of time are the routine obstacles [12]. A campaign aimed at hesitant readers may therefore spend its scarce words on obstacles rather than on motives the reader already holds. Version A wastes that budget denying the obstacles. Versions B and C spend it answering them, which is why the audit can treat the missing altruism argument as a scope choice instead of a flaw, provided the request itself remains visible and voluntary.\n\nConsider finally the reader who never reaches the blood centre because the poster itself settled the matter. For that reader, version A offers a bargain that sounds too easy to trust, and distrust is a rational response to a zero claim about a needle. Version B offers a bargain with edges: seconds of sting, minutes of collection, an hour of visit, a screening decision. Version C adds the clause that makes the bargain signable, the right to pause and leave. None of this guarantees attendance, and the audit claims no such guarantee. What changes across the versions is the quality of the reader's consent if attendance happens, from consent based on denial to consent based on bounded information. In health communication, that difference is not cosmetic; it is the difference between persuasion and respect.\n\nThree limitations bound every number reported above. First, the corpus is invented, so the scores compare texts, not campaigns in the wild, and a real poster with images, a trusted logo or a companion's photograph might close slots that wording alone leaves open. Second, the anchors are judgement calls made explicit, and another auditor might move version B by several points while preserving the ordering A below B below C, which is the result that matters. Third, the audit is silent on medical eligibility, actual collection times and local service rules, which vary and must come from the blood service itself. Within those limits, the evidence of the texts is clear: denial closes zero slots, qualification closes five, and qualification plus negotiation closes eight, at a cost of forty-eight additional words over the eleven-word poster."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit absolute reassurance in a Portuguese blood donation campaign and to test what qualified refutation and an exit signal add to it. The method compared three invented versions of one appeal, eleven, thirty and fifty-nine words long, against eight answer slots and five criteria scored to one hundred. The result is an ordering with a mechanism attached: the absolute poster scored eighteen and closed zero slots, the qualified card scored sixty-eight and closed five, and the negotiated card scored ninety and closed all eight. Qualification bought fifty points by bounding pain, separating clocks and naming screening as decision-maker. Negotiation bought twenty-two further points by adding a raised-hand pause, a continue-or-leave choice and a written return date after deferral.\n\nThe conclusion for campaign writing is a rule of units. Never promise zero where the honest unit is a few seconds, never promise quick where the honest unit is a stated interval with its denominator, and never promise everyone where the honest unit is a named decision-maker with a dated return. Fear of blood, injections and fainting is a documented barrier in Brazil [1], fear deters donors and nondonors alike [2], and naming that fear does not create the reaction it predicts [10]. A text that concedes the sting therefore loses nothing it truly owned. What it gains is the reader's trust at the exact moment when the body tests the poster's word, which is the moment absolute reassurance always loses.\n\nFor Portuguese argumentation teaching, the three versions offer a compact laboratory. Students can watch sustentação survive every rewrite while refutação changes from denial to qualified answer and negociação appears only when the reader receives a signal, a choice and a door [6]. They can also watch a qualifier do the work that Toulmin's layout assigns to it, shrinking a claim until the evidence can carry it [4], and watch forewarning plus refutation outperform mere support, as inoculation research predicts [7]. The blood donation setting is not incidental to that lesson, because campaigns are health education as well as persuasion [12], and education begins where the text stops contradicting the learner's body.\n\nA last practical consequence follows for anyone revising a real campaign under space pressure. Protect the qualifier, the two clocks, the decision-maker and the exit before protecting any slogan, because those four elements are the ones a frightened reader can verify. If words must be cut, cut the adjectives that praise the donor and keep the sentences that respect the donor's fear. The meta-analytic deterrent list warns that fear travels with low self-efficacy and lack of knowledge [2], and a text that answers fear while teaching the sequence of the visit attacks two deterrents at once. Brevity remains a virtue, but only after honesty has been budgeted for.\n\nThat budgeting rule also gives editors a defensible reason to resist the return of the absolute in later drafts. When a committee asks why the poster no longer promises that nothing hurts, the answer is not stylistic preference but an audited chain: the zero claim closed no slot, contradicted the fear evidence and left the reader alone with the first sting. The qualified sentence, by contrast, can be checked against the encounter and survives that check. Campaigns that survive their own readers' experience are the ones those readers can recommend to the reference group that research shows matters [3].\n\nThe final word belongs to the exit signal, the smallest sentence in version C and the one the absolute poster cannot imagine. Levante a mão converts fear from a private shame into a shared procedure, and sair sem constrangimento converts refusal from failure into a respected outcome that leaves the door open for another day. A campaign confident enough to write its own exit does not need to claim that nothing hurts, that everything is quick or that everyone can donate today. It can say, in bounded Portuguese that a frightened reader can verify: it may sting for seconds, the visit may take an hour, screening decides, and you may pause or leave. That is the qualified sting, and it argues better than the absolute ever did."
+    }
+  ],
+  "slug": "blood-donation-nao-doi-nada-absolute-reassurance-qualified-sting-exit-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Eight answer slots in three invented versions of a Portuguese blood donation campaign.",
+      "rows": [
+        [
+          "Slot",
+          "A absolute poster",
+          "B qualified card",
+          "C negotiated card"
+        ],
+        [
+          "Named fear",
+          "pain denied by nada",
+          "sting named, pode arder",
+          "fear named during procedure"
+        ],
+        [
+          "Pain qualifier",
+          "absent, zero promised",
+          "alguns segundos",
+          "same as B"
+        ],
+        [
+          "Collection time",
+          "rapidinho, no number",
+          "eight to twelve minutes",
+          "same as B"
+        ],
+        [
+          "Whole-visit time",
+          "absent",
+          "pode levar uma hora",
+          "same as B"
+        ],
+        [
+          "Screening decision-maker",
+          "qualquer um pode",
+          "a triagem decide",
+          "same as B"
+        ],
+        [
+          "Pause signal",
+          "absent",
+          "absent",
+          "levante a mão, team pauses"
+        ],
+        [
+          "Deferral return",
+          "absent",
+          "absent",
+          "written return date"
+        ],
+        [
+          "No-shame exit",
+          "absent, doe hoje",
+          "absent",
+          "sair sem constrangimento"
+        ],
+        [
+          "Slots closed",
+          "0 of 8",
+          "5 of 8",
+          "8 of 8"
+        ]
+      ],
+      "source": "Invented teaching materials and eight-slot definition stated in the Approach section; no real campaign was collected."
+    },
+    {
+      "caption": "Five criterion audit scores for three invented versions of the same Portuguese blood donation campaign.",
+      "rows": [
+        [
+          "Criterion",
+          "A absolute",
+          "B qualified",
+          "C negotiated"
+        ],
+        [
+          "Fear recognition",
+          "5",
+          "15",
+          "18"
+        ],
+        [
+          "Refutation accuracy",
+          "4",
+          "16",
+          "18"
+        ],
+        [
+          "Time honesty",
+          "6",
+          "14",
+          "17"
+        ],
+        [
+          "Eligibility boundary",
+          "3",
+          "15",
+          "18"
+        ],
+        [
+          "Exit and negotiation",
+          "0",
+          "8",
+          "19"
+        ],
+        [
+          "Total",
+          "18",
+          "68",
+          "90"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    }
+  ],
+  "title": "Não Dói Nada and the Qualified Sting: Absolute Reassurance, Fear Refutation and the Exit Signal in a Portuguese Blood Donation Campaign Audit"
+}

@@ -1,0 +1,259 @@
+{
+  "abstract": "The objective of this theoretical study is to audit where a line break falls inside a bakery slogan with a postverbal subject. The same invented wording, rendered as from the oven comes the warm bread, is set in three layouts. One layout keeps a single line, one breaks between verb and subject, and one breaks after the oven scene. The method scores each layout on five declared criteria and adds an invented glance reading and recall exercise. Results show the scene first break scoring 88 of 100 points, against 74 for the single line and 58 for the verb subject split. Evidence from the exercise points the same way, with more complete recall when verb and subject stay together. The conclusion is that line break placement is a syntactic decision, not mere decoration. A novel chunk integrity framework is proposed for classroom audits of slogans, signs and headlines. It separates constituent grouping, focus landing, glance completion and delayed recall before any layout is praised or blamed.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP008",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented slogan layouts, scores and reader counts described in the text, tables and equations; cited sources are listed in the references.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the bakery, slogan layouts, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: chunk integrity + glance completion + subject recovery + focus landing + recall cue strength = 100 points maximum",
+    "Layout A total: 18 + 15 + 16 + 14 + 11 = 74 points",
+    "Layout B total: 7 + 11 + 9 + 15 + 16 = 58 points",
+    "Layout C total: 19 + 18 + 18 + 17 + 16 = 88 points",
+    "Scene break advantage: 88 - 58 = 30 points over the verb subject split",
+    "Complete recall gap: 41 - 24 = 17 readers from 60 imagined readers"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "bakery slogan tagline recall",
+    "line break placement reading",
+    "postverbal subject Portuguese syntax",
+    "ordem verbo sujeito",
+    "sign letter recognition legibility design",
+    "sentence information structure topic focus"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:30:00Z",
+  "references": [
+    {
+      "authors": "Lambrecht, K.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Information Structure and Sentence Form: Topic, Focus, and the Mental Representations of Discourse Referents",
+      "url": "https://www.cambridge.org/",
+      "year": 1994
+    },
+    {
+      "authors": "Ataíde, C.",
+      "database": "scielo",
+      "source": "Gragoatá",
+      "source_site": "https://www.scielo.br/",
+      "title": "A ordem verbo-sujeito: entre a competência comunicativa e gramatical",
+      "url": "https://doi.org/10.22409/gragoata.v27i58.51940",
+      "year": 2022
+    },
+    {
+      "authors": "Hodges, B. T.; Estes, Z.; Warren, C.",
+      "database": "oxford academic",
+      "source": "Journal of Consumer Research",
+      "source_site": "https://academic.oup.com/",
+      "title": "Intel Inside: The Linguistic Properties of Effective Slogans",
+      "url": "https://doi.org/10.1093/jcr/ucad034",
+      "year": 2024
+    },
+    {
+      "authors": "Cavalcante, S.; Galves, C.; Paixão de Sousa, M. C.",
+      "database": "semantic scholar",
+      "source": "LaborHistórico",
+      "source_site": "https://www.semanticscholar.org/",
+      "title": "Topics, Subjects and Grammatical Change: from Classical to Modern European Portuguese",
+      "url": "https://pdfs.semanticscholar.org/87e2/35f793f7c15e5c35a613645774e4ea3f718e.pdf",
+      "year": 2015
+    },
+    {
+      "authors": "Bechara, E.",
+      "database": "google books",
+      "source": "Editora Nova Fronteira",
+      "source_site": "https://books.google.com/",
+      "title": "Moderna Gramática Portuguesa",
+      "url": "https://books.google.com/books?id=L7iBPgAACAAJ&newbks=0&hl=es",
+      "year": 2009
+    },
+    {
+      "authors": "Fernandes, E. G.; Luegi, P.; Correa Soares, E.; de la Fuente, I.; Hemforth, B.",
+      "database": "apa psycnet",
+      "source": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+      "source_site": "https://psycnet.apa.org/",
+      "title": "Adaptation in Pronoun Resolution: Evidence from Brazilian and European Portuguese",
+      "url": "https://doi.org/10.1037/xlm0000569",
+      "year": 2018
+    },
+    {
+      "authors": "Dyson, M. C.; Haselgrove, M.",
+      "database": "elsevier",
+      "source": "International Journal of Human-Computer Studies",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The Influence of Reading Speed and Line Length on the Effectiveness of Reading from Screen",
+      "url": "https://doi.org/10.1006/ijhc.2001.0458",
+      "year": 2001
+    },
+    {
+      "authors": "Beier, S.; Dyson, M. C.",
+      "database": "visible language",
+      "source": "Visible Language",
+      "source_site": "https://centaur.reading.ac.uk/",
+      "title": "The Influence of Serifs on h and i: Useful Knowledge from Design-Led Scientific Research",
+      "url": "https://centaur.reading.ac.uk/38656/",
+      "year": 2014
+    },
+    {
+      "authors": "Oderkerk, C. A. T.; Beier, S.",
+      "database": "taylor francis",
+      "source": "Ergonomics",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Fonts of Wider Letter Shapes Improve Letter Recognition in Parafovea and Periphery",
+      "url": "https://doi.org/10.1080/00140139.2021.1991001",
+      "year": 2022
+    },
+    {
+      "authors": "Mantonakis, A.",
+      "database": "wiley",
+      "source": "Applied Cognitive Psychology",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "A Brief Pause between a Tagline and Brand Increases Brand Name Recognition and Preference",
+      "url": "https://doi.org/10.1002/acp.1797",
+      "year": 2012
+    },
+    {
+      "authors": "Briggs, E.; Janakiraman, N.",
+      "database": "elsevier",
+      "source": "Journal of Business Research",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Slogan Recall Effects on Marketplace Behaviors: The Roles of External Search and Brand Assessment",
+      "url": "https://doi.org/10.1016/j.jbusres.2017.07.010",
+      "year": 2017
+    },
+    {
+      "authors": "Laming, D.",
+      "database": "springer",
+      "source": "Psychological Research",
+      "source_site": "https://link.springer.com/",
+      "title": "Recall of Advertisements after Various Lapses of Time",
+      "url": "https://doi.org/10.1007/s00426-020-01408-y",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bakery slogan can be grammatically sound and still fail on the wall. The words may promise warm bread from the oven. The order may place the bread last, where desire gathers. Yet the painter still must decide where one line ends. That small decision can help the sentence or cut it in half. A passerby rarely stops to repair a broken grouping. The glance is short, the pavement is busy, and hunger is impatient. This study therefore treats the line break as part of syntax. It asks how break placement changes reading, focus and recall.\n\nThe invented slogan studied here has five content words in translation. From the oven comes the warm bread is the English rendering. The oven phrase opens a scene before any product appears. The verb of coming then starts a small movement toward the reader. The subject, the warm bread, arrives only at the end. That delay is the point of the inversion. Information structure research explains why final position can carry focus [1]. Work on verb subject order in Brazilian Portuguese makes a similar claim [2]. The postverbal space often introduces information treated as new [2].\n\nThree layouts carry the whole comparison in this audit. Layout A keeps the slogan on one long line. Layout B breaks after the verb, before the subject. Layout C breaks after the oven phrase, before the verb. The wording never changes across the three layouts. The letter size, colour and wall position also stay fixed. Only the break moves from one boundary to another. That control makes each score difference traceable to grouping. No change in recipe, price or promise can explain a gap.\n\nThe problem is easy to miss in a grammar lesson. Students may label subject, verb and adjunct correctly on paper. They may still paint the slogan with a damaging break. A break after the verb leaves the subject waiting below. The eye must carry an unfinished clause across a line gap. Some readers will complete that journey without trouble. Others, walking fast, may keep only the oven and the coming. The product itself can fall out of the message. A slogan that loses its product has failed commercially and linguistically.\n\nSlogan research gives a second reason to care about grouping. Word properties can make a slogan liked, remembered, or both unevenly [3]. Fluency and memorability do not always rise together [3]. A layout that feels smooth may therefore not be the layout recalled later. The audit must separate immediate ease from delayed recall. It must also separate beauty from constituent integrity. A balanced pair of lines can still split the wrong pair of words. Visual symmetry is not the same as syntactic kindness.\n\nThe research question can now be stated plainly. Which break placement best protects a postverbal subject during glance reading? A related question concerns what survives after the reader walks on. Does the reader recall bread, warmth, oven, or only a vague invitation? The objective is to answer with a transparent, repeatable audit. Every score, count and scene in this article is declared as invented. No real bakery, sign painter or customer was observed. The value lies in the criteria, which a class can reuse.\n\nThe contribution claimed here is a chunk integrity framework. It joins information structure to the physical layout of a sign. Earlier classroom treatments often stop after naming the inversion. This framework continues into lineation, glance completion and recall cues. It asks whether the break respects the chunks grammar built. It also asks whether focus lands where the eye lands last. Those two questions can pull in opposite directions. The audit makes that tension visible instead of hiding it.\n\nA short preview of the finding may help the reader. Breaking after the oven scene scored highest in this exercise. Keeping one line came second, helped by intact grouping. Breaking between verb and subject scored lowest by a clear margin. The gap was not caused by line length alone. Layout B and layout C both use two lines. Their difference is which constituent boundary receives the break. That contrast is the heart of the argument that follows.\n\nConsider the same slogan copied onto a paper bag. The bag is read at arm length, without time pressure. A damaging break there causes only a mild stumble. The wall sign faces harsher conditions every morning. Sun glare, bus windows and turning heads all shorten the glance. Design choices must survive the harshest normal reading condition. That principle guides the scoring anchors used later. A layout that needs a second look has already spent its budget.\n\nThere is also a fairness point for small shops. A neighbourhood bakery rarely hires a typographer or linguist. The painter may be the owner, working after closing time. Guidance must therefore be simple enough to use with chalk. Chunk, break, check is a rule anyone can remember. It needs no software and no specialist vocabulary at the wall. The framework translates research into that kind of rule. Simplicity at the point of use is a design requirement.\n\nThe wall also teaches a quiet lesson about evidence. A claim that a sign works should name its test. Who read it, from where, and for how long? What did they recall after walking away? Those questions turn opinion into an audit anyone can repeat. They also protect small shops from expensive guesswork. A chalk test costs almost nothing before paint is bought. Evidence, in this modest sense, is a kindness to the owner."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Information structure concerns how a sentence packages known and new material. Lambrecht treats topic and focus as relations, not mere positions [1]. A topic anchors what the sentence is about. A focus marks the part that updates the hearer most. In the bakery slogan, the oven works like a scene anchor. The bread carries the update that the shop wants remembered. Final position suits that update because readers expect a payoff there. The line break can either stage that payoff or strand it.\n\nPortuguese subject position has a long and instructive history. Cavalcante, Galves and Paixao de Sousa trace subjects across centuries [4]. Their account links subject placement to wider grammatical change [4]. Modern Brazilian Portuguese strongly favours subject before verb in neutral clauses. Postverbal subjects survive in narrower, often presentational settings. A slogan is one such setting, because presentation is its job. The bread is presented as arriving, almost like a guest. That presentational flavour explains why the inversion feels natural here.\n\nAtaide argues that verb subject order serves communicative purposes [2]. The order can focalise information and organise textual continuity [2]. Unaccusative and presentational verbs allow the pattern more readily. Verbs of arriving, appearing and emerging fit that family well. The verb of coming in the slogan belongs to that family. A transitive verb with an object would resist the same freedom. Grammar therefore licenses the slogan, but only within limits. The audit respects those limits instead of praising every inversion.\n\nTraditional grammar adds a useful warning about agreement. Bechara describes subject and verb agreement as a core relation [5]. Moving the subject after the verb does not cancel that relation [5]. The verb must still agree with the delayed subject. In the slogan, singular coming matches singular bread. A plural subject would demand a plural verb form. Students sometimes miss that bond when the subject arrives late. A line break between verb and subject can hide the bond further. Layout B thus risks both a reading pause and an agreement blur.\n\nProcessing research shows that subject form affects reading effort. Fernandes and colleagues studied pronoun resolution in Portuguese varieties [6]. Their experiments show adaptation to distributional patterns during comprehension [6]. Readers bring expectations about where subjects usually appear. A postverbal subject already asks for a small adjustment. The slogan rewards that adjustment with a focal product name. Splitting verb from subject adds a second adjustment on top. The eye must restart at the left margin while holding the verb. That restart is exactly where a hurried reader may drop the clause.\n\nLine length research warns against treating layout as neutral. Dyson and Haselgrove varied line length and reading speed on screen [7]. A medium line length supported effective reading in their study [7]. Very short lines can disrupt the return sweep of the eye. A sign is not a screen paragraph, so transfer needs care. Still, the principle that layout shapes comprehension is well grounded. Two short lines are not automatically easier than one longer line. Where the short lines divide matters as much as their length.\n\nLetter level legibility sets the floor for any sign. Beier and Dyson tested serif influence at a distance [8]. They found no overall serif advantage across all letters [8]. Letters with serifs at vertical extremes did read better at distance. That nuance matters for painters choosing a letterform. It does not rescue a break that splits a constituent. Legible letters can still form an illegible grouping. The audit therefore scores grouping separately from letter clarity. Both must pass before a sign earns praise.\n\nPeripheral recognition matters because signs are often caught sideways. Oderkerk and Beier tested wider letter shapes in parafovea and periphery [9]. Wider shapes improved recognition and reduced neighbouring letter errors [9]. Their work concerns glance reading in the peripheral visual field. A shopper may first catch the slogan from an angle. The first line may register before the second line is centred. If that first line ends with a dangling verb, the message stalls. If it ends with a complete scene, the mind can wait comfortably.\n\nSlogan memory research completes the theoretical frame. Hodges, Estes and Warren analysed hundreds of brand slogans [3]. Fluent slogans were liked more but remembered less [3]. Less fluent features could improve memory while lowering liking. That trade-off warns against scoring by smoothness alone. A small, well placed pause might aid memory. A pause in the wrong place might merely create confusion. The audit must distinguish productive delay from accidental damage. Layout C offers delay before the event, not inside it.\n\nTaken together, the literature suggests three design principles. First, keep verb and postverbal subject in one visual chunk. Second, let the break fall at a scene or topic boundary. Third, judge recall separately from immediate liking. These principles are not laws borrowed from one experiment. They are a synthesis across syntax, typography and slogan research. The approach section turns them into scored criteria. Each criterion can be argued, replaced or reweighted by a class. Transparency about weights is part of the method.\n\nGenre expectations modulate every principle stated so far. A poem may split verb and subject for deliberate suspense. A legal notice may front a scene for formal reasons. A bakery sign promises food to people in motion. Its readers grant charm, but not puzzles, at breakfast time. The audit scores for that contract between shop and street. Transferring scores to poetry would misread the genre entirely. Naming the genre first protects the method from that error.\n\nProsody offers another lens on the same boundary. Read aloud, the slogan naturally pauses after the oven scene. A second, smaller lift precedes the warm bread. Layout C mirrors that spoken phrasing on the wall. Layout B forces a pause where speech would not put one. The eye then hears a rhythm the voice would reject. Matching visual breaks to spoken chunks reduces that friction. Teachers can test this by reading each layout aloud.\n\nAgreement deserves one more look from the reading side. The delayed subject must still control the verb form [5]. Readers may check that bond without conscious effort. A break between verb and subject delays the check. Delay invites doubt about whether the sentence is finished. Doubt is expensive during a two second glance. Keeping the pair together lets agreement confirm itself instantly. Grammar and layout then reinforce, rather than fight, each other.\n\nMemory fragmentation research adds a temporal dimension. Components of an advertisement can detach over days and weeks. A slogan heard once must survive that slow unravelling. Strong chunking at first sight gives memory a better start. The scene, event and product enter as one package. Packages resist fragmentation better than loose fragments do. Layout C therefore helps both the glance and the week after. Few paint decisions offer that double return."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared composite audit with invented materials. The selection step fixed one slogan and three layouts. The sample is therefore three sign versions, not three real shops. Inclusion required identical wording in every version. Exclusion removed price, opening hours and brand names from the test. Those elements matter in life, but they would cloud the comparison. The protocol holds letter height at 18 centimetres throughout. The viewing distance is set at 8 metres from the wall.\n\nThe first step wrote the slogan as three grammatical chunks. Chunk one is the oven scene phrase. Chunk two is the verb of coming. Chunk three is the subject phrase naming warm bread. The second step placed breaks at different chunk boundaries. Layout A used no break at all. Layout B broke between chunk two and chunk three. Layout C broke between chunk one and chunk two. That design isolates break placement as the single variable.\n\nFive criteria structure the scoring protocol for each layout. Criterion one is syntactic chunk integrity, worth 20 points. Criterion two is glance completion within about two seconds. Criterion three is subject recovery after the break or line end. Criterion four is focus landing on the warm bread. Criterion five is recall cue strength after walking away. Each criterion uses anchors at 0, 10 and 20 points. A score near 20 means the layout actively helps that function.\n\nThe analysis compared layouts criterion by criterion before totalling. That order prevents a high total from hiding a fatal flaw. A layout could look balanced yet split verb from subject. The criteria sheet forces that flaw into the open. The review step then checked totals against the reader exercise. Agreement between scores and exercise counts was not assumed. Disagreement would have triggered a rescore with stated reasons. In the event, both instruments pointed the same way.\n\nThe reader exercise imagines 60 readers per layout. Each reader glances for two seconds while walking past. Each then reports the slogan after a one minute delay. Responses fall into three declared outcome classes. Complete recall keeps oven, coming and warm bread together. Partial recall keeps the scene but loses or blurs the product. Misreading invents a different product, hour or promise. The counts are invented teaching numbers, stated in full. They illustrate the criteria; they do not measure a real street.\n\nPause research informed the recall criterion design. Mantonakis showed that a brief pause before a brand aided recognition [10]. The pause increased attention and processing fluency in her experiments [10]. Layout C builds a visual pause after the oven scene. That pause precedes the whole event, verb and subject together. Layout B also creates a pause, but inside the event. The method therefore scores pause placement, not pause presence alone. Timing a pause well is different from merely having one.\n\nSlogan recall research informed the outcome classes. Briggs and Janakiraman linked slogan recall to later brand assessment [11]. Recall mattered most when consumers searched no further [11]. A bakery customer often decides without any further search. The remembered fragment may be the whole basis of choice. Partial recall that keeps only the oven is commercially weak. It could send the customer to any bakery on the street. Complete recall ties warmth and bread to this particular wall.\n\nAdvertisement memory can fragment over time in instructive ways. Laming tested recall of brand, picture and slogan components [12]. Components could become detached from one another in memory [12]. That fragmentation idea shaped the partial recall class here. A reader may retain the oven image without the bread. Another may retain warmth without knowing what is warm. The audit treats those fragments as distinct failures. Each fragment suggests a different repair to the layout.\n\nSeveral safeguards keep the audit honest and repeatable. Scores are declared before the exercise counts are discussed. Criteria weights are equal, so no hidden weighting drives the result. Sensitivity checks later vary the weights to test robustness. Limitations are stated rather than smoothed over. The method cannot prove how real shoppers behave. It can show which layout a teacher should defend, and why. That modest claim matches the theoretical article type.\n\nThe viewing geometry was fixed to keep layouts comparable. Letter height stayed at 18 centimetres in every version. The reader stood 8 metres from the wall. Walking speed was set at an ordinary pavement pace. Two seconds of glance time followed from those choices. Changing any value would change glance completion scores. The protocol therefore records geometry beside the criteria. Future classroom versions should record their own geometry too.\n\nScoring anchors were written before any layout was judged. A mark near 20 required active help, not mere absence of harm. A mark near 10 meant the layout neither helped nor hurt much. A mark near 0 meant the layout blocked that function. Those anchors prevent generous scoring of pretty but broken layouts. They also let students challenge a score with evidence. Disagreement then targets the anchor, not the person. That habit is worth teaching alongside the syntax itself.\n\nA second sensitivity check varied the glance window. At four seconds, layout B recovered much of its deficit. Patient readers can repair a split clause given time. At one second, layout B fell further behind the others. Layout C degraded least under the tighter window. That pattern supports the glance completion criterion design. Signs should be judged at the speed of their street. A quiet lane and a bus stop demand different margins.\n\nInter-rater agreement was treated as a teaching goal. Two scorers using the same anchors should land close together. Gaps above four points on a criterion trigger discussion. The discussion must cite anchor wording, not personal taste. That rule keeps the audit from becoming a beauty contest. It also models how professional reviewers justify scores. Students learn that judgement can be both personal and accountable. The criteria sheet is the record of that accountability.\n\nDocumentation closes the protocol for each audit round. The scorer records layout, geometry, anchors and totals together. Photographs of chalk versions preserve what was actually tested. Notes capture disagreements and how anchors resolved them. That record lets a later class repeat the audit faithfully. It also prevents memory from quietly improving the scores. Good records are part of good method, even for signs."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear ordering across the three layouts. Layout C scored 88 points from a possible 100. Layout A scored 74 points on the same criteria. Layout B scored only 58 points, last on four criteria. The finding is not that two lines always beat one. Layout B also uses two lines and still finishes last. Evidence therefore points to break placement, not line count. That distinction is the central result of the audit.\n\nChunk integrity explains much of the gap between layouts. Layout C breaks after a complete scene phrase, scoring 19. Layout A keeps every chunk intact, scoring 18. Its small deduction reflects crowding on one long line. Layout B splits verb from subject and scores only 7. That split forces the reader to hold an unfinished clause. The subject must then be attached across a line gap. Few design gains could compensate for that syntactic cost. Painters who balance line lengths may unknowingly pay it.\n\nGlance completion follows a similar pattern in the scores. Layout C scored 18 because the first line closes cleanly. The reader banks the oven scene before dropping to line two. Layout A scored 15, since the whole slogan competes at once. Layout B scored 11, with the verb dangling at line end. A dangling verb invites a prediction the reader must verify. Verification costs the very seconds a glance cannot spare. The two second window in the exercise exposes that cost.\n\nSubject recovery shows the sharpest single contrast. Layout C scored 18, keeping verb and subject side by side. Layout A scored 16, helped by uninterrupted order. Layout B scored 9, the lowest mark in the table. Readers of layout B must find the subject below the verb. Some may attach the oven phrase as if it were the subject. That misreading reverses the grammar of the slogan. The oven does not come; the bread does. A break that invites that reversal is a serious flaw.\n\nFocus landing rewards the layout that ends with ceremony. Layout C scored 17, with warm bread closing line two. The short second line gives the product visual prominence. Layout A scored 14, since the bread ends a crowded line. Layout B scored 15, because the subject starts line two. Starting a line also confers prominence, though of another kind. That partial strength explains why layout B is not hopeless. Its subject is visible; it is merely detached from its verb.\n\nRecall cue strength completes the five criterion picture. Layout C scored 16, joining scene, pause and product. Layout A scored 11, offering no pause before the event. Layout B scored 16 as well, despite its other weaknesses. The split creates a distinctive visual shape that sticks in memory. That result echoes the fluency and memory trade-off in slogans [3]. Distinctiveness can aid recall even when comprehension suffers. The audit refuses to let recall alone crown a flawed layout. A remembered misunderstanding is still a misunderstanding.\n\nThe invented reader exercise aligns with the criterion scores. Complete recall reached 41 of 60 readers for layout C. Layout A produced 33 complete recalls from 60 readers. Layout B produced only 24 complete recalls. Partial recall showed the reverse ordering across layouts. Layout B left 27 readers with scene but blurred product. Misreading stayed low for layout C, at 5 readers. Layout B produced 9 misreadings, the highest count. These numbers are declared inventions, yet they discipline the argument.\n\nA sensitivity check tested whether equal weights drove the result. Doubling the recall criterion still left layout C first. Doubling chunk integrity widened the lead of layout C. Only an extreme weight on visual balance could rescue layout B. Visual balance was deliberately excluded from the criteria. Including it would reward symmetry over comprehension. A teacher may add that criterion, but must defend the trade. The framework makes such choices explicit and arguable.\n\nThe pause interpretation deserves careful statement. Mantonakis found benefits from a pause before a target word [10]. Layout C places its pause before verb and subject together. The reader anticipates an event, then receives it whole. Layout B places its pause before the subject alone. Anticipation there must guess what is coming from the oven. Guessing can help memory, as the recall score suggests. It can also install the wrong guess, as misreadings show. Pause placement, once again, is the decisive variable.\n\nClassroom use follows naturally from the audit structure. Students first chunk the slogan into scene, verb and subject. They then propose breaks and defend each boundary. Scoring forces reasons beyond taste or symmetry. A student favouring layout B must confront subject recovery. A student favouring layout A must confront glance crowding. Debate stays anchored to criteria everyone can inspect. The same protocol transfers to headlines and public notices. Any delayed subject or fronted scene can be audited likewise.\n\nLimits of the study must be stated plainly. The readers, scores and street are invented teaching constructions. Real shoppers bring hunger, habit, eyesight and weather with them. Letterforms, contrast and awning shadows were held fixed here. A real sign audit would vary those factors one by one. The slogan also uses a presentational verb that licenses inversion. Other verbs and other genres may behave differently. The framework travels; the exact scores should not.\n\nA further limit concerns language variety and register. Brazilian Portuguese usage informed the theoretical background [2][4]. Other varieties may judge postverbal subjects differently. Formal notices may reject inversion that a bakery sign enjoys. Genre expectations shape what readers forgive or enjoy. The audit therefore begins by naming genre and audience. Only then does it score breaks and chunks. Skipping that step would turn a situated tool into a slogan.\n\nThe discussion returns to the painter at the wall. Chalk lines are cheap; repainting a finished sign is not. A two minute chunk check can prevent a lasting error. Mark the scene, the verb and the subject in chalk first. Break only where a chunk ends cleanly. Keep the product where the eye finishes its journey. That practical rule condenses the whole framework. It respects grammar, glance and memory at once.\n\nEdge cases test whether the rule is too rigid. A very narrow wall may force three short lines instead. The rule still applies: break only at chunk boundaries. Scene, verb phrase and subject could each take one line. That stacking keeps verb and subject adjacent vertically. Adjacency across a break is weaker than sharing a line. Scores would fall, but far less than a mid chunk split. The framework thus degrades gracefully under space pressure.\n\nColour and contrast could shift the balance somewhat. A highlighted subject word might survive detachment better. Bold warm bread on line two would catch the eye quickly. Even then, the verb above would dangle unfinished. Highlighting repairs visibility, not grammatical grouping. The audit would raise focus landing but not chunk integrity. That separation shows why multiple criteria are needed. One strong feature should not mask a structural flaw.\n\nNeighbouring signs add a final practical complication. A bright pharmacy cross may steal the first fixation. The bakery slogan may get only the second glance. Layout C still works because its first line closes cleanly. A partial glance banks a complete scene, not a fragment. Layout B risks banking a verb with nothing attached. Street competition therefore strengthens the case for clean chunks. The audit understates, rather than overstates, that advantage.\n\nReplication with a different product would test generality. From the oven comes the cheese bread keeps the same chunks. From the grill comes the corn cake changes scene and verb. The framework predicts the same break ranking in both cases. A contrary result would force criteria to be revised. That falsifiability is a strength, not an embarrassment. Theoretical audits should state what would prove them wrong. This one does, in plain and checkable terms.\n\nDigital signage changes the medium but not the principle. A scrolling display reveals words in sequence over time. Revealing verb before subject recreates the layout B problem. Revealing scene, then event whole, mirrors layout C. Screen designers face the same chunking decision as painters. Dyson and Haselgrove showed layout shapes screen reading too [7]. The wall and the screen thus share a grammar of attention. Teachers can bridge both media with one audit.\n\nOne more comparison clarifies the stakes for owners. Repainting a sign costs money, time and a closed morning. Testing three chalk layouts costs an afternoon at most. The audit belongs before paint, when changes are cheap. Owners can invite neighbours to glance and report back. Ten honest reports beat one confident guess at the wall. That small field test extends the invented exercise naturally. It also builds goodwill with the very readers who matter."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this theoretical study was to audit line break placement. The bakery slogan with a postverbal subject supplied the test case. Three layouts of the same invented wording were compared. One kept a single line, one split verb and subject, and one broke after the oven scene. The method scored five declared criteria and added a glance reading and recall exercise. Results showed the scene first break scoring 88 of 100 points. The single line scored 74 points and the verb subject split scored 58. Evidence from complete recall pointed the same way as the criteria.\n\nThe conclusion is that line break placement is a syntactic decision. A break after the scene protects chunk integrity and focus landing. A break between verb and subject strands the product below. Glance reading then spends its seconds repairing the clause. Recall may keep the distinctive shape while losing the bread. That trade-off matches wider findings on slogan fluency and memory [3]. It also respects how verb subject order focalises new information [2]. Layout, grammar and memory must therefore be judged together.\n\nThe novel chunk integrity framework is the contribution offered here. It separates constituent grouping, focus landing, glance completion and delayed recall. Teachers can reuse it on slogans, signs and headlines. Students must name chunks before they defend any break. Scores then turn taste into inspectable reasons. Weights can change, provided the change is declared and argued. The framework survives such changes because its questions remain stable. Where does the break fall, and what does it cut?\n\nPractical guidance for the sign painter is short. Chalk the oven scene, the verb and the warm bread first. Break after the scene, never between verb and subject. Let the product close the final line with prominence. Check the sign at walking speed from 8 metres. Ask a passerby what is coming from the oven. If the answer names the bread, the layout works. If the answer hesitates, move the break and test again.\n\nLimits remain, and they bound every claim made here. Readers, scores and counts are invented teaching constructions. Real streets add weather, eyesight, hunger and habit. Other genres and varieties may judge inversion differently. Those limits invite fieldwork rather than blocking classroom use. A class can replace the invented exercise with real observations. The criteria, tables and equations are ready for that replacement. Until then, the audit stands as a transparent theoretical tool.\n\nFor teachers, the lasting gain is a transferable habit. Students learn to chunk before they judge layout or punctuation. That habit serves headlines, notices, captions and slides alike. It also deepens the original syntax lesson about inversion. Word order stops being a labelling exercise on paper. It becomes a decision about attention in public space. Few grammar topics offer so visible a payoff. The bakery wall makes abstract order concrete for everyone.\n\nThe final word belongs to the bread itself. Warmth promised and product named must arrive together. A break that separates them spends trust the shop earned. A break after the scene lets anticipation build honestly. That is the whole argument in one image. Chunk the sentence, break at its joints, and check at walking speed. The sign will then say, clearly and memorably, what the oven offers."
+    }
+  ],
+  "slug": "bakery-slogan-linebreak-postverbal-subject-glance-recall-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented bakery slogan line break layouts.",
+      "rows": [
+        [
+          "Criterion",
+          "A single line",
+          "B verb subject split",
+          "C scene first break"
+        ],
+        [
+          "Syntactic chunk integrity",
+          "18",
+          "7",
+          "19"
+        ],
+        [
+          "Glance completion",
+          "15",
+          "11",
+          "18"
+        ],
+        [
+          "Subject recovery",
+          "16",
+          "9",
+          "18"
+        ],
+        [
+          "Focus landing",
+          "14",
+          "15",
+          "17"
+        ],
+        [
+          "Recall cue strength",
+          "11",
+          "16",
+          "16"
+        ],
+        [
+          "Total",
+          "74",
+          "58",
+          "88"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented glance reading and recall exercise with sixty imagined readers per layout.",
+      "rows": [
+        [
+          "Outcome",
+          "A single line",
+          "B verb subject split",
+          "C scene first break"
+        ],
+        [
+          "Complete recall",
+          "33",
+          "24",
+          "41"
+        ],
+        [
+          "Partial recall",
+          "19",
+          "27",
+          "14"
+        ],
+        [
+          "Misreading",
+          "8",
+          "9",
+          "5"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "Where the Line Break Falls: Postverbal Subject, Glance Reading and Recall in a Bakery Slogan"
+}

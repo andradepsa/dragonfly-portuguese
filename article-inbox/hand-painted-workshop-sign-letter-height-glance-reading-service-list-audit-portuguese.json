@@ -1,0 +1,281 @@
+{
+  "abstract": "The objective of this article is to audit a hand-painted sign for a corner auto repair workshop in Portuguese, placa pintada à mão na oficina mecânica da esquina, as a reading problem measured in metres and seconds rather than as a question of charm alone. The method compares three invented versions of the same sign on the same invented corner. Version A is a crowded, faded board with fifteen words and small service lettering. Version B keeps the hand-painted craft but raises the name and service letters, cuts the glance text to seven words and restores contrast. Version C adds a perpendicular blade sign for the second street and a pavement board for stopped readers. A declared legibility rule converts letter height into reading distance, and a declared glance rule converts word count into reading time at thirty kilometres per hour. The result is a steep gradient, from thirty-eight points for version A to seventy-four for version B and eighty-six for version C. The largest single gain comes from enlarging and shortening the service line, not from abandoning hand painting. The conclusion is that vernacular lettering and legibility are allies when hierarchy, contrast and approach direction are designed together, and that a sign should separate what a moving reader must catch from what a stopped reader can study.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP001",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented sign versions, distances and scores described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the workshop, corner, sign versions, letter heights, contrast ratios and scores are invented teaching materials.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total = name legibility + service legibility + contrast and upkeep + glance economy + approach coverage = 100 points maximum",
+    "Legibility rule: reading distance in metres = letter height in millimetres x 0.10",
+    "Version A service line: 60 x 0.10 = 6.0 metres, below the 10 metre street width",
+    "Version B service line: 110 x 0.10 = 11.0 metres, above the 10 metre street width",
+    "Version B name line: 240 x 0.10 = 24.0 metres, above the 20 metre driver decision point",
+    "Driver window: (45 - 20) / 8.3 = 25 / 8.3 = 3.0 seconds at 30 kilometres per hour",
+    "Glance rule: reading time = 0.5 + 0.35 x glance words; version A: 0.5 + 0.35 x 15 = 5.75 seconds; version B: 0.5 + 0.35 x 7 = 2.95 seconds",
+    "Version A total: 11 + 6 + 7 + 5 + 9 = 38 points; version B total: 18 + 16 + 16 + 15 + 9 = 74 points; version C total: 19 + 18 + 16 + 14 + 19 = 86 points",
+    "Sensitivity check: version B service line at factor 0.08: 110 x 0.08 = 8.8 metres (fails); at factor 0.12: 110 x 0.12 = 13.2 metres (passes)"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "hand-painted workshop sign Portuguese",
+    "placa pintada à mão oficina mecânica",
+    "linguistic landscape sign legibility",
+    "letter height reading distance audit",
+    "glance time driver sign reading",
+    "vernacular lettering Brazil sign painter"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:42:11Z",
+  "references": [
+    {
+      "authors": "Finizola, F.",
+      "database": "minha biblioteca",
+      "source": "Blucher",
+      "source_site": "https://minhabiblioteca.com.br/",
+      "title": "Tipografia vernacular urbana: uma análise dos letreiramentos populares",
+      "url": "https://minhabiblioteca.com.br/catalogo/livro/79891/tipografia-vernacular-urbana/",
+      "year": 2010
+    },
+    {
+      "authors": "Landry, R.; Bourhis, R. Y.",
+      "database": "sage",
+      "source": "Journal of Language and Social Psychology",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Linguistic landscape and ethnolinguistic vitality: An empirical study",
+      "url": "https://doi.org/10.1177/0261927X970161002",
+      "year": 1997
+    },
+    {
+      "authors": "Gorter, D.",
+      "database": "taylor francis",
+      "source": "International Journal of Multilingualism",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Introduction: The study of the linguistic landscape as a new approach to multilingualism",
+      "url": "https://doi.org/10.1080/14790710608668382",
+      "year": 2006
+    },
+    {
+      "authors": "Miller, C. R.",
+      "database": "taylor francis",
+      "source": "Quarterly Journal of Speech",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Genre as social action",
+      "url": "https://doi.org/10.1080/00335638409383686",
+      "year": 1984
+    },
+    {
+      "authors": "Ben-Rafael, E.; Shohamy, E.; Amara, M. H.; Trumper-Hecht, N.",
+      "database": "taylor francis",
+      "source": "International Journal of Multilingualism",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Linguistic landscape as symbolic construction of the public space: The case of Israel",
+      "url": "https://doi.org/10.1080/14790710608668383",
+      "year": 2006
+    },
+    {
+      "authors": "Backhaus, P.",
+      "database": "taylor francis",
+      "source": "International Journal of Multilingualism",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Multilingualism in Tokyo: A look into the linguistic landscape",
+      "url": "https://doi.org/10.1080/14790710608668385",
+      "year": 2006
+    },
+    {
+      "authors": "Stroud, C.; Mpendukana, S.",
+      "database": "wiley",
+      "source": "Journal of Sociolinguistics",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Towards a material ethnography of linguistic landscape: Multilingualism, mobility and space in a South African township",
+      "url": "https://doi.org/10.1111/j.1467-9841.2009.00410.x",
+      "year": 2009
+    },
+    {
+      "authors": "Spolsky, B.",
+      "database": "routledge",
+      "source": "Linguistic Landscape: Expanding the Scenery",
+      "source_site": "https://www.routledge.com/",
+      "title": "Prolegomena to a sociolinguistic theory of public signage",
+      "url": "https://doi.org/10.4324/9780203930960",
+      "year": 2009
+    },
+    {
+      "authors": "Wei, L.; Hua, Z.",
+      "database": "taylor francis",
+      "source": "Social Semiotics",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Making sense of handwritten signs in public spaces",
+      "url": "https://doi.org/10.1080/10350330.2020.1810549",
+      "year": 2021
+    },
+    {
+      "authors": "Kress, G.; van Leeuwen, T.",
+      "database": "routledge",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Reading Images: The Grammar of Visual Design",
+      "url": "https://doi.org/10.4324/9781003099857",
+      "year": 2021
+    },
+    {
+      "authors": "Scollon, R.; Wong Scollon, S.",
+      "database": "routledge",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Discourses in Place: Language in the Material World",
+      "url": "https://www.routledge.com/Discourses-in-Place-Language-in-the-Material-World/Scollon-WongScollon/p/book/9780415290494",
+      "year": 2003
+    },
+    {
+      "authors": "Legge, G. E.; Bigelow, C. A.",
+      "database": "pmc",
+      "source": "Journal of Vision",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Does print size matter for reading? A review of findings from vision science and typography",
+      "url": "https://doi.org/10.1167/11.5.8",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is a hand-painted sign on the corner auto repair workshop, in Portuguese placa pintada à mão na oficina mecânica da esquina. The scene is familiar in Brazilian neighbourhoods. A board over the roller door carries the name of the workshop in large painted letters. Below the name, a smaller line lists the services: engine, brakes, suspension, injection, oil change, alignment. A telephone number runs along the bottom edge, sometimes with the words aberto sabado, open on Saturday, squeezed into a corner. The paint may be fresh and glossy, or faded by sun and rain until the red letters sit only slightly darker than the cream board behind them.\n\nThis article asks a narrow question about that familiar board. At what distance, and in how many seconds, can each line actually be read by the people the sign is meant to serve? A driver approaching the corner at thirty kilometres per hour must decide whether to slow down, turn, or drive on. A pedestrian on the opposite pavement, ten metres away in the invented street used here, must decide whether this workshop does the job the car needs. A person already standing on the workshop pavement can read everything at leisure, including the telephone number, and can also simply walk in and ask. These are three different reading situations, and a single painted board is asked to serve all three at once.\n\nThe objective is to separate those situations with transparent arithmetic. Letter height is converted into a reading distance by a declared rule. Word count is converted into glance time by a declared rule. Contrast is treated as an assumed ratio that must be stated rather than implied by a photograph. Approach direction is treated as a coverage problem, because a corner workshop has two streets and a flat board on one facade speaks mainly to one of them. Each of these moves is simple, and that is the point. A sign painter, a workshop owner and a Portuguese teacher can all check the numbers with a tape measure and a stopwatch.\n\nThe contribution claimed here is a small audit framework for vernacular commercial signs. It does not ask whether hand painting is beautiful, authentic or worth preserving, although those questions matter and the literature on Brazilian popular lettering treats them seriously [1]. It asks whether the words on the board survive the distance and the speed at which they are meant to be read. Linguistic landscape research has long treated shop signs as part of the written surface of a territory, carrying both information and symbolic value [2][3]. This article adds a stopwatch and a tape measure to that insight, and shows that the informational function can fail line by line while the symbolic function still looks intact from the pavement below.\n\nThree invented versions of one sign carry the argument. Version A is the crowded original: fifteen glance words, service letters sixty millimetres high, faded paint. Version B is the same hand-painted board repainted with hierarchy: seven glance words, service letters one hundred and ten millimetres high, dark letters on a light ground. Version C keeps version B and adds two supports, a perpendicular blade sign readable along the second street and a pavement board carrying the full service list for stopped readers. Nothing in the workshop changes. The services, the corner, the street width and the traffic speed stay constant. Only the lettering and its placement change, so every difference in the scores can be traced to a reading decision.\n\nThe stakes are modest but real. A driver who cannot read the service line in time does not stop, and the workshop loses a customer it never knew it had. A pedestrian who must cross the street to discover whether brakes are repaired there pays a small tax in time and risk for information the board already contains but does not deliver at distance. An owner who pays a sign painter for a full list of nine services may receive a board that communicates only two of them beyond the pavement. None of this requires bad faith or bad craft. It requires only that letter size, word count and reading distance were never put in the same calculation.\n\nPortuguese teaching has a direct interest in this calculation. Skill EM13LP01 in the Brazilian national curriculum asks students to relate a text, in production and in reading, to its conditions of production and its socio-historical context of circulation. A hand-painted workshop sign is an almost perfect classroom object for that skill. Its production conditions include the painter's hand, the price of paint, the size of the board and the owner's wish to list every service. Its circulation conditions include sun, rain, traffic speed, street width and the two directions from which customers arrive. Reading the sign well means reading those conditions together, which is exactly what the audit below attempts to do in numbers [4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Linguistic landscape research begins with a definition. Landry and Bourhis described the linguistic landscape of a territory as the language of public road signs, advertising billboards, street names, place names, commercial shop signs and public signs on government buildings, and they showed that this displayed language serves both an informational and a symbolic function [2]. A workshop sign informs a driver that brakes are repaired here, and at the same time it symbolises a kind of business: local, manual, established, perhaps family run. The audit in this article concerns the informational function, but it never treats the symbolic function as decoration, because the hand-painted surface is itself part of what customers read.\n\nGorter framed the study of the linguistic landscape as a new approach to multilingualism, drawing attention to how displayed language in public space can be counted, mapped and compared across places [3]. Ben-Rafael and colleagues argued that the linguistic landscape is a symbolic construction of public space, shaped by the actors who produce signs and by the audiences they imagine [5]. Backhaus, studying Tokyo, showed how the distribution of languages across sign types reveals who a sign is for and what kind of reader it presupposes [6]. Each of these studies counts or classifies signs. The present article borrows their respect for the sign as data, then asks a further question that counting alone does not answer: from how far away, and in how much time, does the counted sign become readable?\n\nMateriality is the bridge between counting and reading. Stroud and Mpendukana proposed a material ethnography of linguistic landscape, insisting that signs are physical objects made of particular materials, produced under particular economic conditions, weathering in particular ways [7]. A hand-painted board is a clear case. Its letters were formed by a brush, its paint film thins under ultraviolet light, its surface collects dust and exhaust soot, and repainting it costs money that a small workshop may postpone for years. Fading is therefore not an accident that happens to the text. It is part of the text's life in circulation, and any honest audit must price it in as lost contrast.\n\nSpolsky's prolegomena to a sociolinguistic theory of public signage sets out conditions that sign writers must satisfy, including writing in a language and form the presumed reader can use, while also making symbolic choices about identity [8]. The workshop sign satisfies the language condition easily, since Portuguese service words are shared local vocabulary. The harder condition is formal. A presumed reader who is driving past at thirty kilometres per hour cannot use sixty-millimetre letters from across the street, however familiar the words are. Spolsky's framework thus predicts a failure mode that pure vocabulary analysis would miss: the right words, in the right language, at the wrong size for the reader's situation.\n\nHandwritten and hand-painted signs carry meanings that printed signs do not. Wei and Hua, in an ethnography of handwritten signs in public spaces in London, showed that handwriting indexes spontaneity, informality and the identity of the writer, and that readers interpret those indexical meanings alongside the literal message [9]. Brazilian research on popular lettering makes a parallel point from inside the craft tradition. Finizola's study of urban vernacular typography documents how popular sign painters in Brazil develop letterforms, colour habits and compositional routines that are learned, transmitted and recognised locally [1]. The hand-painted workshop board therefore signals a person and a trade history. Replacing it with a printed vinyl banner might raise legibility while lowering that signal, which is why version B in this audit repaints by hand rather than printing.\n\nVisual composition theory explains where the eye goes first. Kress and van Leeuwen describe how size, colour contrast, placement and framing create salience, the quality that makes one element stand out from others and attract attention before the rest [10]. On a workshop board, the largest and darkest line wins the first glance. If that line is the workshop name, the driver learns whose shop it is but not whether it repairs brakes. If the service line is small and pale, salience and information pull in opposite directions. Good hierarchy is the alignment of the two: the most decision-relevant words should be among the most salient, not merely present somewhere on the board.\n\nGeosemiotics adds place and orientation. Scollon and Wong Scollon argue that the meaning of a public text depends on where it is emplaced, what surrounds it, and how readers move through that space [11]. A flat board parallel to one facade is emplaced for readers facing that facade. Drivers travelling along the cross street see it at an oblique angle, foreshortened, for a shorter time. A perpendicular blade sign changes the emplacement and therefore changes who can read the sign and for how long. The corner, which looks like an advantage because two streets meet there, is only an advantage if the lettering addresses both approaches.\n\nVision science supplies the size constraint. Legge and Bigelow reviewed findings from vision science and typography and showed that reading speed depends on angular print size, the size letters subtend at the eye, which shrinks as distance grows [12]. A letter that is generous on the pavement becomes marginal across the street and invisible from a moving car, without the letter itself changing at all. This is why the audit converts millimetres into metres. The conversion rule used here is deliberately conservative and fully declared in the Approach section, so that readers who prefer a different rule can recompute every verdict.\n\nGenre theory ties the pieces together. Miller defined genre as typified rhetorical action, a conventional response to a recurring situation [4]. The workshop sign is a genre in exactly this sense. Workshops repeatedly need to announce identity, services and contact details to passing strangers, and the painted board with name, service line and telephone number is the typified response. Auditing the genre therefore means asking whether the typified form still performs its action under current conditions of traffic, street width and paint wear. When it does not, the remedy is usually not a new genre but a better calibrated instance of the old one, which is what versions B and C attempt."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of invented teaching materials. No real workshop was measured, no driver was observed and no sign painter was interviewed. The corner, the board, the letter heights, the contrast ratios and the traffic speed are assumptions stated in advance, chosen to be ordinary rather than extreme. The value of the exercise is the audit procedure, which any reader can repeat on a real street with a tape measure, a notebook and the two declared rules below. Declaring the invented status of the materials matters for honesty, and it also protects real workshops from being scored by numbers they never agreed to [7][4].\n\nThe invented corner has two streets meeting at a right angle. The workshop facade faces the main street, and the opposite pavement is ten metres from the board. Drivers approach along the main street at thirty kilometres per hour, which is eight point three metres per second. The board first becomes visible forty-five metres before the corner, and a driver who wants to stop or turn must decide by twenty metres before the corner. The reading window for a driver is therefore twenty-five metres of travel, which at eight point three metres per second lasts three seconds. A pedestrian across the street reads from a fixed distance of ten metres with no time limit. A stopped reader on the workshop pavement reads from four metres or less.\n\nVersion A is the crowded original board, three point six metres wide and nought point nine metres high. Its name line reads OFICINA MECÂNICA DO ZÉ in letters one hundred and eighty millimetres high. Its service line lists nine words, MOTOR, FREIO, SUSPENSÃO, INJEÇÃO, ELÉTRICA, TROCA, DE, ÓLEO and ALINHAMENTO, in letters sixty millimetres high. The words ABERTO SÁBADO and a telephone number appear in letters seventy millimetres high. Counting the name, the service list and the Saturday notice gives fifteen glance words, excluding the telephone digits. The paint is faded red on cream, with an assumed luminance contrast ratio of two point one to one.\n\nVersion B repaints the same board by hand with hierarchy. The name line reads OFICINA MECÂNICA in letters two hundred and forty millimetres high, dropping the owner's name from the glance layer. The service line lists three words, MOTOR, FREIO and INJEÇÃO, in letters one hundred and ten millimetres high. The Saturday notice and telephone number use letters ninety millimetres high. The glance text totals seven words. The paint is dark blue on white with a yellow band, with an assumed contrast ratio of seven point eight to one. The full service list is not deleted from the business; it moves to the pavement board in version C and to conversation at the counter in both versions.\n\nVersion C keeps version B and adds two supports. A perpendicular blade sign projects from the facade toward the cross street, carrying the single word OFICINA in letters two hundred millimetres high, readable along both approaches. A pavement A-board at the workshop entrance carries the full nine-word service list, opening hours and telephone number in letters fifty millimetres high, intended for stopped readers at two metres. The blade sign addresses approach coverage. The pavement board addresses completeness without taxing the glance layer. Each support has one job, which keeps the audit honest about what each addition buys.\n\nTwo declared rules convert these assumptions into verdicts. The legibility rule states that reading distance in metres equals letter height in millimetres multiplied by nought point one zero. Sixty-millimetre letters are therefore readable to six metres, one hundred and ten millimetre letters to eleven metres, and two hundred and forty millimetre letters to twenty-four metres. The rule is a conservative teaching approximation informed by the angular size findings reviewed by Legge and Bigelow [12], not a safety standard, and a sensitivity check with stricter and looser factors appears in the discussion. The glance rule states that reading time in seconds equals nought point five seconds of orientation plus nought point three five seconds per glance word. Fifteen words therefore need five point seven five seconds, and seven words need two point nine five seconds.\n\nScoring uses five criteria worth twenty points each. Name legibility at the driver decision point asks whether the name line is readable at twenty metres. Service legibility across the street asks whether the service line is readable at ten metres. Contrast and material upkeep reward assumed contrast and a repainting plan implicit in the version design. Glance economy rewards fitting the driver window of three seconds with margin. Approach coverage rewards readability from both streets of the corner. Anchors are stated before scoring: a line readable beyond its required distance with margin earns most of the points, a line readable only after passing the decision point earns few, and no criterion can be rescued by charm, because charm is scored nowhere and preserved everywhere by keeping the hand-painted craft in all three versions [9][1].\n\nThree limitations are declared now rather than discovered later. First, the legibility rule treats all letterforms as equal, although painted display letters vary in width, spacing and ornament, and Finizola's documentation shows how much craft variation exists inside the vernacular tradition [1]. Second, the glance rule treats all words as equal, although familiar service words such as FREIO are recognised faster than rare ones, and drivers who know the neighbourhood need fewer words than strangers [8]. Third, contrast ratios are assumed, not measured, and real fading is uneven across a board. These limitations affect the exact scores. They do not affect the direction of the comparisons, because the same rules are applied to all three versions and the sensitivity check tests the rule that matters most.\n\nThe audit protocol can be repeated as a classroom procedure in five steps. First, select one real sign and photograph it from the decision points its readers actually use. Second, record the sample data that matter: letter heights, glance word count, street width and approach directions, with the photograph as source evidence. Third, apply the legibility and glance rules exactly as declared here, without adjusting the factors to rescue a favourite sign. Fourth, compare the verdicts line by line rather than judging the board as a whole. Fifth, review the scores against the inclusion rule that hand-painted craft is preserved in every proposed correction. This procedure keeps the analysis reproducible, because another class following the same protocol on the same sign should reach the same pass and fail verdicts within a small margin."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a distance result. In version A, the name line at one hundred and eighty millimetres is readable to eighteen metres under the declared rule. The driver decision point sits at twenty metres before the corner, so the name becomes readable two metres after the decision should already have been made. That is a near miss, and near misses are easy to forgive in conversation. The service line is not a near miss. At sixty millimetres it is readable to six metres, which fails the pedestrian across the ten-metre street and fails the driver by a wide margin. The board contains nine services and delivers them, at decision distance, to nobody. Only the stopped reader on the pavement receives the full list, and that reader could have asked at the counter.\n\nVersion B changes the geometry of the same board. The name at two hundred and forty millimetres is readable to twenty-four metres, four metres before the decision point. The service line at one hundred and ten millimetres is readable to eleven metres, which passes the pedestrian across the street with one metre to spare and gives the driver the three main services inside the reading window. The telephone number at ninety millimetres is readable to nine metres, which still fails across the street. That failure is acceptable, and naming it as acceptable is part of the audit. A telephone number is stopped-reader information. Demanding that it compete with the service line for glance space would shrink both, so version B lets the number serve the pavement and lets the services serve the street.\n\nThe second result is a time result. Version A asks the driver to read fifteen glance words, which under the declared glance rule needs five point seven five seconds. The driver window is three seconds. The board therefore demands almost twice the attention the street allows, and a driver who tries to finish the list is a driver not watching the corner. Version B asks for seven words and two point nine five seconds, which fits the window with almost no margin. The margin matters. A slower reader, a wet windscreen, a bus in the adjacent lane or a child crossing at the corner all consume attention that the arithmetic assumed was free. Fitting exactly is not the same as fitting safely, and the scoring reflects that by withholding full glance points from version B.\n\nVersion C does not shorten the main board further. Instead it changes when reading can start. The blade sign carries one word, OFICINA, in two hundred millimetre letters readable to twenty metres along the cross street as well as the main street. A driver on the cross street, who in versions A and B saw only the foreshortened edge of the facade board, now receives the identity cue at decision distance and can plan a turn. The pavement A-board then carries the full nine-word service list at fifty millimetres, readable to five metres, which is generous for a stopped reader at two metres. Completeness returns, but it returns in the layer where completeness costs nothing. The glance layer stays at seven words because the pavement layer absorbed the other eight.\n\nScores make the gradient explicit. Version A earns eleven points for name legibility, six for service legibility, seven for contrast and upkeep, five for glance economy and nine for approach coverage, totalling thirty-eight of one hundred. Version B earns eighteen, sixteen, sixteen, fifteen and nine, totalling seventy-four. Version C earns nineteen, eighteen, sixteen, fourteen and nineteen, totalling eighty-six. Two features of these numbers deserve attention. First, version B gains thirty-six points over version A without any new structure, only repainting with hierarchy, which suggests that many vernacular signs are one repainting away from working. Second, version C loses one glance point relative to version B, because the repeated blade word is an extra token in the total system, while gaining ten coverage points. The audit thus refuses to pretend that additions are free even when they are worth buying.\n\nContrast is the quiet variable in the gradient. Version A's assumed ratio of two point one to one means that even where its letters are large enough, they separate weakly from the board, especially in glare or rain. Stroud and Mpendukana's material account predicts exactly this decay, because paint, sun and soot are part of the sign's circulation [7]. Versions B and C assume seven point eight to one, which is not a luxury finish but a maintenance decision: dark letters, light ground, repainted before the ratio collapses. Wei and Hua show that readers value the hand in handwritten signs [9], and Finizola shows that Brazilian popular lettering has its own colour intelligence [1]. Neither finding requires faded paint. Fresh hand painting keeps the index of the painter and restores the contrast, so authenticity and legibility stop competing as soon as repainting is treated as part of the genre rather than as its betrayal.\n\nSalience explains why owners resist the version B edit. Dropping six service words from the board feels like dropping six services from the business, and dropping the owner's name from the name line feels like erasing identity. Kress and van Leeuwen's account of salience clarifies the trade [10]. On version A, everything is present and almost nothing is salient at distance, so the board performs completeness for the owner standing under it while performing very little for the driver it was painted to attract. On version B, three services are salient across the street and six more wait on the pavement board. The owner has not lost services. The owner has sequenced them by reader speed, which is what Spolsky's presumed reader condition demands once speed is admitted as part of who the reader is [8].\n\nThe sensitivity check tests how much of this depends on the legibility factor. If the factor is stricter, nought point zero eight metres per millimetre, version B's service line reads to eight point eight metres and fails across the street, its name reads to nineteen point two metres and fails at the decision point, and version C's blade reads to sixteen metres. If the factor is looser, nought point one two, version A's name reads to twenty-one point six metres and passes, while its service line reads to seven point two metres and still fails across the street. The robust conclusion is the service line verdict: sixty-millimetre service letters fail under every tested factor, and one hundred and ten millimetre letters pass under the declared and looser factors. The fragile conclusion is the name verdict, which flips with the factor. An honest audit reports both, because a workshop owner deciding where to spend paint money needs to know which improvement is guaranteed and which is marginal.\n\nApproach coverage is the result most likely to surprise. A corner feels like double exposure, and owners often pay corner rents for that reason. But a flat board on one facade is a single-street text. Drivers on the cross street receive it at an oblique angle, compressed by perspective, often blocked by parked cars or the building line itself. Scollon and Wong Scollon's geosemiotics predicts this from emplacement alone [11]. In the scores, versions A and B both earn nine coverage points despite B's far better lettering, because repainting cannot fix orientation. Only the perpendicular blade in version C addresses the second street, and it earns its ten extra points with a single word. For corner businesses, orientation is not a refinement. It is half the audience.\n\nThere is also a lesson about what not to enlarge. The telephone number, the Saturday notice and the full service list all matter, and all three are harmed by being forced into the glance layer. Ben-Rafael and colleagues describe the linguistic landscape as a symbolic construction shaped by imagined audiences [5], and Backhaus shows that sign types presuppose reader types [6]. The workshop board presupposes three readers at three speeds. Designing for the fastest reader first, then giving slower readers their own layer, respects all three. Designing one layer for everybody, as version A does, serves the slowest reader who needed help least, because that reader was already standing at the door.\n\nFor Portuguese teaching, the audit converts an everyday board into measurable reading conditions. Students can pace the street width, estimate letter heights from a photograph with a known reference, count glance words and apply the two rules. They can then argue, with numbers, whether a real sign near the school serves its presumed readers, and propose a repainting that keeps the painter's hand while fixing hierarchy. That activity joins genre, circulation and materiality in one object, which is the heart of skill EM13LP01 and of Miller's definition of genre as action in a recurring situation [4]. It also teaches a transferable suspicion: a text can be grammatically perfect, culturally rich and still unreadable where it matters.\n\nLimitations remain. Real letterforms differ in legibility at equal height, and ornamental painted letters may read slower than plain ones, which the single factor ignores [1][12]. Real drivers differ in familiarity, vision and attention, and real streets add glare, rain, parked vehicles and competing signs that this invented corner excludes [2][11]. Real owners face sign regulations, landlord rules and pavement obstruction rules that may forbid blade signs or A-boards in some municipalities. The audit therefore offers a procedure and a gradient, not a universal prescription. Where a blade sign is forbidden, the coverage points must be earned another way, perhaps by a second painted board on the side wall. Where repainting is unaffordable this year, even enlarging only the service line buys the most robust gain identified here."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A hand-painted sign on a corner workshop can be charming, traditional and almost unreadable at the distance where its customers decide. In the invented audit reported here, the crowded original scored thirty-eight points of one hundred. Its service line, the information a stranger most needs, was readable only to six metres, failing the pedestrian across the street and the driver approaching the corner. Its fifteen glance words demanded five point seven five seconds from a driver who had three. None of these failures required bad craft. They required only that letter size, word count, contrast and orientation were never calculated together.\n\nRepainting the same board by hand, with a larger name, three large service words, seven glance words and restored contrast, raised the score to seventy-four. Adding a perpendicular blade sign for the second street and a pavement board for the full service list raised it to eighty-six. The gradient carries the article's main claim. Vernacular lettering does not need to be replaced by print to become legible. It needs hierarchy that matches reader speed, contrast that survives weather, and emplacement that addresses both streets of the corner. The painter's hand, which readers value as a sign of a person and a trade [9][1], survives every improvement proposed here.\n\nThe practical rule that emerges is separation by speed. Moving readers get identity and the three most decision-relevant services, in letters sized for the decision distance. Stopped readers get the full list, hours and telephone number, in letters sized for the pavement. Owners keep every service they offer. Drivers keep their eyes on the corner. Pedestrians learn from across the street whether the workshop does their job. Each layer does one job, and the board stops asking a single line of small paint to do three jobs badly.\n\nFor the study of Portuguese, the corner sign remains an exemplary text. Its conditions of production include a painter, a board, a budget and an owner's pride. Its conditions of circulation include sun, soot, traffic and two streets. Reading it well means holding those conditions together, as skill EM13LP01 requires and as linguistic landscape research has argued since Landry and Bourhis named the field [2][3]. The tape measure and the stopwatch do not replace that reading. They complete it, by showing exactly where a beloved vernacular form stops communicating and how little it takes, in paint and planning, to start again.\n\nA final word concerns fairness to the people who paint and pay for these boards. The audit scores versions, not persons, and its lowest score belongs to a set of decisions that were reasonable under older traffic, fresher paint and a quieter street. Signs age inside a changing circulation context, and a board that once worked can drift into illegibility without anyone making a new mistake [7][11]. That is why the remedy proposed here is maintenance and recalibration rather than blame. Repaint with hierarchy, separate readers by speed, address both streets, and the vernacular sign keeps doing the cultural work that made it worth painting in the first place, while also doing the informational work its owner paid for. A corner workshop deserves both, and so does every driver who slows down in time because the word FREIO was large enough to read."
+    }
+  ],
+  "slug": "hand-painted-workshop-sign-letter-height-glance-reading-service-list-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Letter heights, reading distances under the declared rule and pass verdicts for three invented versions of a hand-painted workshop sign.",
+      "rows": [
+        [
+          "Sign line",
+          "A height and distance",
+          "B height and distance",
+          "C height and distance",
+          "Required distance"
+        ],
+        [
+          "Name line",
+          "180 mm, 18.0 m, fail",
+          "240 mm, 24.0 m, pass",
+          "240 mm, 24.0 m, pass",
+          "20 m driver decision point"
+        ],
+        [
+          "Service line",
+          "60 mm, 6.0 m, fail",
+          "110 mm, 11.0 m, pass",
+          "110 mm, 11.0 m, pass",
+          "10 m across the street"
+        ],
+        [
+          "Telephone and Saturday notice",
+          "70 mm, 7.0 m, fail",
+          "90 mm, 9.0 m, fail",
+          "90 mm, 9.0 m, fail",
+          "10 m across the street"
+        ],
+        [
+          "Blade sign, second street",
+          "none",
+          "none",
+          "200 mm, 20.0 m, pass",
+          "20 m driver decision point"
+        ],
+        [
+          "Pavement board full list",
+          "none",
+          "none",
+          "50 mm, 5.0 m, pass",
+          "2 m stopped reader"
+        ],
+        [
+          "Glance words and time",
+          "15 words, 5.75 s, fail",
+          "7 words, 2.95 s, pass",
+          "7 words, 2.95 s, pass",
+          "3.0 s driver window"
+        ]
+      ],
+      "source": "Invented teaching materials and declared legibility rule stated in the Approach section; no real workshop was measured."
+    },
+    {
+      "caption": "Five criterion audit scores for three invented versions of the same hand-painted corner workshop sign.",
+      "rows": [
+        [
+          "Criterion",
+          "A crowded original",
+          "B repainted hierarchy",
+          "C blade and pavement board"
+        ],
+        [
+          "Name legibility at decision point",
+          "11",
+          "18",
+          "19"
+        ],
+        [
+          "Service legibility across street",
+          "6",
+          "16",
+          "18"
+        ],
+        [
+          "Contrast and material upkeep",
+          "7",
+          "16",
+          "16"
+        ],
+        [
+          "Glance economy",
+          "5",
+          "15",
+          "14"
+        ],
+        [
+          "Approach coverage, both streets",
+          "9",
+          "9",
+          "19"
+        ],
+        [
+          "Total",
+          "38",
+          "74",
+          "86"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    }
+  ],
+  "title": "Readable Before the Corner: Letter Height, Glance Time and the Hand-Painted Workshop Sign in Portuguese"
+}

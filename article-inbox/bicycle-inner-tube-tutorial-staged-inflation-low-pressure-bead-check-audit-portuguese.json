@@ -1,0 +1,270 @@
+{
+  "abstract": "The objective of this article is to audit how a bicycle inner tube tutorial in Portuguese uses cohesion and staged checkpoints at the inflation step. The method compares three invented tutorial versions for the same imagined repair at a kitchen table. Version A tells the reader to inflate the tyre fully and then check that it looks right. Version B adds a low pressure pause and a bead line inspection on both sides of the rim. Version C adds an explicit correction branch, a sidewall pressure range and a final spin test. Five criteria score each version from zero to one hundred points, and an invented exercise follows sixty imagined readers per version. The results show a steep rise across the three texts, from twenty two points to fifty seven and then to eighty eight. The largest single gain comes from moving the inspection before full pressure, while the correction branch supplies most of the remaining gain. The conclusion is that a procedural text earns coherence when each risky step carries an observable checkpoint and a named way back.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP002",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented tutorial versions, scores, costs and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the kitchen scene, tutorial versions, scores, costs and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: sequence cohesion + checkpoint observability + correction branching + reference clarity + risk timing = 100 points maximum",
+    "Version A total: 5 + 3 + 2 + 8 + 4 = 22 points",
+    "Version B total: 13 + 15 + 6 + 12 + 11 = 57 points",
+    "Version C total: 18 + 18 + 17 + 17 + 18 = 88 points",
+    "Checkpoint share of midpoint target: 12 / 50 = 0.24, about 24 percent",
+    "Expected delay A: (24 x 12 + 15 x 20) / 60 = 9.8 minutes per reader",
+    "Expected delay B: (16 x 12 + 6 x 20) / 60 = 5.2 minutes per reader",
+    "Expected delay C: (7 x 12 + 2 x 20) / 60 = 2.1 minutes per reader"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "procedural text cohesion",
+    "bicycle inner tube tutorial",
+    "staged inflation checkpoint",
+    "written directions comprehension",
+    "text comprehension and readability",
+    "instructional text revision"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:18:45Z",
+  "references": [
+    {
+      "authors": "Dixon, P.",
+      "database": "elsevier",
+      "source": "Journal of Memory and Language",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The processing of organizational and component step information in written directions",
+      "url": "https://doi.org/10.1016/0749-596X(87)90060-X",
+      "year": 1987
+    },
+    {
+      "authors": "Guthrie, J. T.; Bennett, S.; Weber, S.",
+      "database": "springer",
+      "source": "Educational Psychology Review",
+      "source_site": "https://link.springer.com/",
+      "title": "Processing procedural documents: A cognitive model for following written directions",
+      "url": "https://doi.org/10.1007/BF01320078",
+      "year": 1991
+    },
+    {
+      "authors": "Halliday, M. A. K.; Hasan, R.",
+      "database": "longman",
+      "source": "Longman",
+      "source_site": "https://www.routledge.com/",
+      "title": "Cohesion in English",
+      "url": "https://books.google.com/books/about/Cohesion_in_English.html?hl=hu&id=719QAAAAMAAJ",
+      "year": 1976
+    },
+    {
+      "authors": "Kintsch, W.; van Dijk, T. A.",
+      "database": "apa psycnet",
+      "source": "Psychological Review",
+      "source_site": "https://psycnet.apa.org/",
+      "title": "Toward a model of text comprehension and production",
+      "url": "https://doi.org/10.1037/0033-295X.85.5.363",
+      "year": 1978
+    },
+    {
+      "authors": "Koch, I. G. V.",
+      "database": "martins fontes",
+      "source": "Martins Fontes",
+      "source_site": "https://periodicos.ufes.br/",
+      "title": "Introdução à linguística textual: trajetória e grandes temas",
+      "url": "https://periodicos.ufes.br/percursos/article/download/37213/24402",
+      "year": 2004
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "database": "parabola editorial",
+      "source": "Parábola Editorial",
+      "source_site": "https://periodicos.unemat.br/",
+      "title": "Produção textual, análise de gêneros e compreensão",
+      "url": "https://periodicos.unemat.br/index.php/recs/article/download/8200/6265",
+      "year": 2008
+    },
+    {
+      "authors": "Graesser, A. C.; McNamara, D. S.; Louwerse, M. M.; Cai, Z.",
+      "database": "springer",
+      "source": "Behavior Research Methods, Instruments, & Computers",
+      "source_site": "https://link.springer.com/",
+      "title": "Coh-Metrix: Analysis of text on cohesion and language",
+      "url": "https://doi.org/10.3758/BF03195564",
+      "year": 2004
+    },
+    {
+      "authors": "Crossley, S. A.; Kyle, K.; Dascalu, M.",
+      "database": "springer",
+      "source": "Behavior Research Methods",
+      "source_site": "https://link.springer.com/",
+      "title": "The tool for the automatic analysis of cohesion 2.0: Integrating semantic similarity and text overlap",
+      "url": "https://doi.org/10.3758/s13428-018-1142-4",
+      "year": 2019
+    },
+    {
+      "authors": "Britton, B. K.; Gülgöz, S.",
+      "database": "apa psycnet",
+      "source": "Journal of Educational Psychology",
+      "source_site": "https://psycnet.apa.org/",
+      "title": "Using Kintsch's computational model to improve instructional text: Effects of repairing inference calls on recall and cognitive structures",
+      "url": "https://doi.org/10.1037/0022-0663.83.3.329",
+      "year": 1991
+    },
+    {
+      "authors": "Zwaan, R. A.; Magliano, J. P.; Graesser, A. C.",
+      "database": "apa psycnet",
+      "source": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+      "source_site": "https://psycnet.apa.org/",
+      "title": "Dimensions of situation model construction in narrative comprehension",
+      "url": "https://doi.org/10.1037/0278-7393.21.2.386",
+      "year": 1995
+    },
+    {
+      "authors": "Mayer, R. E.; Moreno, R.",
+      "database": "taylor francis",
+      "source": "Educational Psychologist",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Nine ways to reduce cognitive load in multimedia learning",
+      "url": "https://doi.org/10.1207/S15326985EP3801_6",
+      "year": 2003
+    },
+    {
+      "authors": "Laughery, K. R.; Wogalter, M. S.",
+      "database": "elsevier",
+      "source": "Safety Science",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A three-stage model summarizes product warning and environmental sign research",
+      "url": "https://doi.org/10.1016/j.ssci.2011.02.012",
+      "year": 2014
+    },
+    {
+      "authors": "Crossley, S. A.; Skalicky, S.; Dascalu, M.",
+      "database": "wiley",
+      "source": "Journal of Research in Reading",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Moving beyond classic readability formulas: New methods and new models",
+      "url": "https://doi.org/10.1111/1467-9817.12283",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A flat tyre turns a short ride into a repair task with dirty hands. The reader holds a pump in one hand and a phone in the other. The tutorial on the screen must therefore do more than list actions. It must keep the tube, the bead, the rim and the valve distinct in every sentence. When those objects blur together, the hands hesitate at exactly the wrong moment. Written directions fail in this quiet way long before any tool breaks. Research on written directions shows that organisational information shapes how readers build a plan [1]. A plan built early lets each later step attach to a known purpose. Without that frame, every imperative arrives as an isolated command. The inflation step is where this weakness becomes expensive. Air pressure turns a small seating error into a loud failure. A tube pinched under the bead can burst during the final pumping. A bead seated unevenly can lift away from the rim under load. Both errors are visible earlier, while the tyre is still soft. The text either sends the reader to look at that early moment or it does not. That single editorial choice is the subject of this audit.\n\nProcedural documents ask the reader to read, act, check and continue in a loop [2]. The loop breaks when a check has no observable object. Phrases such as check that it looks right name no line, side or limit. The reader then substitutes hope for inspection and keeps pumping. Hope is a poor instrument at forty pounds per square inch. By contrast, a named bead line gives the eye a task with edges. The moulded line above the rim should sit at an even distance all around. A dip in that line marks a section still trapped inside the rim well. A bulge marks a section climbing out too early. Both signs appear at low pressure, when correction costs almost nothing. The reader can release air, push the tyre with both thumbs and try again. At full pressure the same correction requires a complete restart. Worse, the trapped tube may already carry a cut from the bead edge. Sequence is therefore not decoration in a tutorial. Sequence decides whether an error is cheap information or damaged rubber. Cohesion devices carry that sequence from one sentence to the next.\n\nThe catalogue theme behind this article is a step by step tutorial for changing a bicycle inner tube. The audit narrows that theme to one decision point inside the procedure. Three invented versions of the inflation passage are compared word by word. Each version addresses the same imagined reader, wheel and pump. Only the wording of the checkpoint changes between versions. That restraint keeps the comparison honest and easy to verify. Version A gives one command to inflate fully, followed by a vague final look. Version B inserts a pause at low pressure and names the bead line on both sides. Version C keeps that pause and adds what to do when the line dips or bulges. It also anchors the final pressure to the range printed on the sidewall. A short spin test closes the passage and confirms the result. The three versions thus form a ladder of textual support. Each rung adds either an earlier check, a correction branch or a numeric anchor. Scoring that ladder shows which addition carries the most weight. The answer matters beyond bicycles, because many home repairs share the same shape. Any procedure with an irreversible step needs its inspection placed before the point of no return.\n\nTwo questions organise the analysis that follows. First, how much of the gain comes from timing alone, that is, from inspecting at low pressure instead of at the end? Second, how much comes from the correction branch that tells the reader how to recover? These questions separate cohesion from mere length. A longer text is not automatically a clearer text. Extra words help only when they bind an action to a visible state. The audit therefore scores five criteria rather than counting words. Sequence cohesion rewards steps that announce their purpose before their detail. Checkpoint observability rewards checks that name a line, a side and a limit. Correction branching rewards a stated way back after a failed check. Reference clarity rewards pronouns and repeated nouns that never swap objects. Risk timing rewards warnings placed before the dangerous action, not after it. Each criterion carries twenty points, for a maximum of one hundred. The scoring anchors are stated in the Approach section before any results appear. A reader who disagrees with a score can locate the exact anchor in dispute. That disputability is deliberate, because an audit should expose its own joints.\n\nThe stakes of the comparison are modest but real. A burst tube costs the price of a second tube and half an hour. A bead that leaves the rim on a descent can cost far more. Tutorials written for beginners carry a duty of timing. They must place the cheap check before the expensive commitment. This duty is linguistic before it is mechanical. The writer chooses the order of clauses, the placement of warnings and the objects named in checks. Those choices decide what the reader sees while correction is still possible. The present article treats those choices as auditable evidence. It does not test real readers, real tyres or real pumps. Every text, score and reader count here is invented teaching material. The invention is declared openly so that no number masquerades as field data. What the exercise offers is a reusable lens for reading procedural texts. Teachers can apply the same five criteria to a recipe, a furniture manual or a first aid card. The novel contribution of this article is a checkpoint timing framework for auditing procedural texts. In each case the question stays constant. Does the text show the reader what right looks like before wrong becomes permanent?"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cohesion names the ties that let one sentence lean on another without falling [3]. Reference, substitution, ellipsis, conjunction and lexical repetition form the classic inventory of those ties. In a tutorial, reference does the heaviest work. The pronoun it must point to one object and no other. When a passage mentions the tube, the bead and the rim in one breath, it becomes ambiguous. The reader then guesses which object the next verb governs. Guessing with greasy hands usually means stopping to reread. Rereading breaks the action loop and cools the reader's confidence. Lexical repetition, often treated as a stylistic fault, protects the procedure here. Repeating the noun bead line costs two words and buys a stable target. Conjunctions carry the temporal logic of the repair. Words such as before, while, then and only after mark the order of commitment. A missing only can move an inspection to the wrong side of full pressure. The audit therefore treats small connective words as load bearing parts. They are the hinges on which the whole checkpoint swings.\n\nText comprehension research adds a second layer beneath those surface ties [4]. Readers build a situation model of the wheel as they read. The model holds the rim as a circle, the bead as its edge and the valve as a landmark. Each new sentence updates that model or conflicts with it. A checkpoint sentence succeeds when it tells the reader which part of the model to inspect. It fails when it asks for a global judgement with no location. Check that it looks right forces a search across the whole model. Check the bead line on both sides directs attention to two named arcs. The second instruction also implies a comparison between the arcs. Evenness is a relation, and relations need two visible terms. The situation model supplies those terms if the text names them. This is why observability scores so heavily in the present audit. A check that cannot be pictured cannot be performed. A check that can be pictured can also be taught, repeated and corrected. Procedural coherence lives in that picturable detail.\n\nBrazilian text linguistics frames the same problem through genre and textual progression [5]. A tutorial belongs to the injunctive family of genres, built from commands and conditions. Its thematic progression should move from preparation to action to verification. When verification appears only at the end, progression stalls at the riskiest point. The reader advances through commands without feedback about the state of the work. Feedback delayed is feedback denied for the steps already taken. A staged checkpoint restores progression by inserting verification inside the action chain. The text then alternates between doing and confirming, like a careful pair of hands. Each confirmation also renews the topic for the next command. The bead line, once inspected, becomes the given information for the correction branch. New information then arrives as the remedy for a named defect. This given to new movement is the engine of readable progression. Without it, remedies float free of the problems they solve. The reader meets instructions for fixing a dip before knowing what a dip looks like. Order of mention becomes order of understanding.\n\nGenre analysis also insists that comprehension is an activity, not a delivery [6]. The reader infers, anticipates and repairs meaning while acting. A good tutorial anticipates the inferences a beginner will actually make. Beginners infer that more air means more progress. They infer that a firm tyre is a finished tyre. They infer that a strange hop will settle once the wheel turns. Each inference is reasonable and each one is wrong at the seating step. The text must therefore block the inference before pressure makes it costly. A low pressure pause interrupts the more air equals progress script. It replaces that script with a look, compare and correct routine. The correction branch then legitimises going backwards. Deflating becomes part of the method rather than an admission of failure. That permission matters for persistence. Readers abandon procedures when every setback feels like personal incompetence. A text that names the setback in advance normalises it. Normalised setbacks get fixed, while shameful ones get hidden under more pumping.\n\nComputational cohesion research offers tools for measuring some of these ties [7]. Indices of connective use, lexical overlap and semantic similarity describe surface texture. Such indices would rate the three invented versions as broadly similar. All three use imperatives, sequence markers and repeated repair nouns. The decisive difference hides below the reach of overlap counts. It lies in the placement of one inspection relative to one irreversible action. Automated tools for cohesion analysis have grown more sensitive to semantic relations [8]. Even so, a tool cannot know that full pressure is the point of no return. That knowledge belongs to the domain, not to the text surface. The audit therefore pairs linguistic criteria with mechanical knowledge. Cohesion scores the ties, while risk timing scores their placement against the physics. This pairing is the methodological heart of the article. A purely linguistic audit would miss the burst tube. A purely mechanical audit would miss the ambiguous pronoun. The tutorial fails at the seam between language and matter. Auditing that seam requires both vocabularies at once.\n\nInstructional text revision studies show that repairing inference gaps improves recall and understanding [9]. The classic repair makes implicit referents explicit and repeats linking words. Version C applies exactly that repair at the checkpoint. It repeats bead line instead of trusting a pronoun. It states the comparison standard, an even distance from the rim edge. It names both sides, because one side can hide the defect. It also states the remedy in the same breath as the defect. Dip and bulge each receive their own correction verb. This pairing of sign and remedy closes the inference gap completely. The reader never has to invent a response under pressure. Situation model research explains why that closure helps [10]. Continuity of space, causality and intention keeps the model stable during reading. A defect with no remedy breaks causal continuity. The reader holds a problem with no next event attached. Attention then wanders to the pump, the clock or the phone. The procedure loses its grip at the precise moment of difficulty. A named remedy restores the causal chain and keeps hands moving [10].\n\nCognitive load theory adds a warning against solving every gap with more text [11]. Working memory during a repair is already crowded. The reader tracks tools, wheel position, valve type and the next three steps. Long explanations compete with that tracking and can overload it. The staged checkpoint respects this limit by staying short. It adds one pause, one inspection and one branch. Each addition replaces a guess rather than piling on new theory. Signalling devices, such as the word stop, mark the pause as important [11]. Segmenting the inflation into two stages reduces the size of each decision. The reader decides about seating first and about pressure second. Two small decisions replace one large irreversible decision. Warning research reaches a parallel conclusion from the safety side [12]. Effective warnings attract attention, build knowledge and enable compliant action. A warning placed after full inflation fails the third stage completely. Knowledge arrives when compliant action is no longer available. Placement is therefore a safety property, not a stylistic preference. Readability research likewise warns against surface formulas alone [13]. Short sentences did not save version A, because its check named nothing observable. Difficulty here is referential and temporal, not syllabic."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented materials, following a fixed protocol for passage selection and comparison [1][2]. No real tutorial, reader, bicycle or repair record was used. The scene, texts, scores and reader counts were constructed for teaching. Every number can be checked against the anchors stated in this section. That checkability is the point of the exercise. The imagined scene is fixed across all three versions. A beginner replaces the rear tube of a city bicycle at a kitchen table. The tyre sidewall prints a pressure range of forty to sixty five pounds per square inch. The pump has a gauge, and the wheel rests against a chair leg. The reader has already fitted the tube and worked the second bead onto the rim. Only the inflation passage differs between versions. Holding the scene constant isolates wording as the single variable. Any score difference must therefore come from the text itself. This design mirrors the logic of a controlled comparison without claiming experimental status. It is an audit of texts, not a trial of people.\n\nVersion A reads as follows in its invented form. Inflate the tyre fully with the pump. Check that it looks right and feels firm. Put the wheel back and ride slowly at first. The passage contains three commands and one vague check. The pronoun it could point to the tyre, the wheel or the whole repair. Firmness is judged by thumb pressure, which beginners calibrate poorly. No bead line, side or pressure number appears anywhere. Version B inserts a pause before full inflation. Pump in a little air, then stop. Check the bead line on both sides of the rim. The line should sit at an even distance from the rim edge all the way around. Then inflate the tyre fully and refit the wheel. The check now names an object, two sides and a comparison standard. Still, version B offers no remedy when the line dips or bulges. It also leaves the final pressure to the reader's thumb. Version C completes the ladder with a branch and anchors, applying the inference repair logic of instructional revision [9]. Pump to about twelve pounds per square inch, then stop. Check the bead line on both sides and confirm that the valve stands straight. If the line dips or bulges anywhere, release the air and push that section into place with both thumbs. Only then inflate to the range printed on the sidewall. Spin the wheel once and watch for a hop before refitting it.\n\nFive criteria score each version, with twenty points available per criterion. Sequence cohesion awards full points when purpose precedes detail at each stage. A bare command chain with no purpose markers scores below eight. Checkpoint observability awards full points for a named line, both sides and a standard. A global look or a thumb test scores below six. Correction branching awards full points when each named defect carries its own remedy. Silence about failure scores below four, however friendly the tone. Reference clarity awards full points when every pronoun has one possible antecedent. Repeated nouns at decision points earn credit rather than penalty. Risk timing awards full points when inspection precedes the irreversible step. A check placed after full pressure scores below six by definition. The anchors are deliberately strict, because the audit compares texts against a safety ideal. Scores are judgements against those anchors, not measurements of readers, and the analysis treats the three passages as the complete sample of data. A second auditor using the same anchors should land within a few points. Larger disagreements would signal a vague anchor, which the audit would then need to repair. Publishing the anchors invites exactly that test.\n\nAn invented reader exercise complements the textual scores. Sixty imagined readers follow each version in the same kitchen scene. Each reader ends in one of three states. The first state is completion without restart, meaning the wheel goes back on the bicycle. The second state is one restart, meaning the tyre is deflated and reseated once. The third state is abandonment or a call for help. Counts in each state sum to sixty for every version. A restart is costed at twelve minutes of repeated work. Abandonment is costed at twenty minutes of equivalent delay. These costs are teaching assumptions, stated so the arithmetic stays visible. Expected delay per reader follows from the counts and costs. The exercise does not predict real behaviour in any population. It translates textual quality into time, which readers and teachers can feel. A version that saves minutes on paper earns attention in a classroom. The translation also exposes sensitivity to assumptions. Halving the restart cost would shrink every gap but preserve the ranking. The ranking, not the minute count, carries the argument.\n\nPressure numbers receive the same explicit treatment. The sidewall range of forty to sixty five gives a midpoint near fifty. The checkpoint at twelve pounds sits near one quarter of that midpoint. At twelve pounds the bead line is visible and the tyre still yields to thumbs. Correction at that pressure needs no tools and no force. The same correction at fifty pounds would fight the full load of the tyre. The ratio between checkpoint and target is therefore a design parameter. Too low, and the bead line hides inside the rim well. Too high, and the tube pinches before the eye can judge evenness. Twelve pounds threads that needle for the imagined city tyre. Other tyres would need other checkpoint values, scaled to their ranges. The audit claims the principle, not the universal number. Writers should state a checkpoint as a fraction of the target range. A fraction travels across tyre types better than a bare figure. This is one place where a number in the text beats an adjective. A little air means different amounts to different beginners. Twelve pounds, or one quarter of the target, means the same to everyone.\n\nThree limits bound the method from the start. First, invented readers cannot confirm that real beginners behave as counted. The exercise illustrates a mechanism, and illustration is not evidence. Second, the scoring anchors embed the author's judgement about safety. A racing mechanic might weight speed above restart cost. Third, the audit examines one passage, not a whole tutorial. Earlier steps, such as finding the cause of the puncture, carry their own checkpoints. A full tutorial audit would repeat this method at every irreversible step. Those limits are stated here so the discussion can stay inside them. Within them, the comparison remains instructive. Wording differences that look small on the page produce large score gaps. The gaps concentrate in observability, branching and risk timing. That concentration is itself a finding about where tutorials fail [9]. They rarely fail by missing a step entirely. They fail by placing the check after the commitment. The Approach therefore sets up a precise expectation for the results. Timing should dominate, branching should follow, and reference clarity should matter least among the three versions."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results form a steep staircase across the three versions. Version A totals twenty two points from a possible one hundred. Version B reaches fifty seven points on the same scale. Version C reaches eighty eight points, close to the ceiling. The first gain, thirty five points, comes from timing and observability alone. Moving the inspection to low pressure and naming the bead line transforms the passage. The second gain, thirty one points, comes from the correction branch and numeric anchors. Neither gain required new tools, new steps or new mechanical knowledge. Both came from rearranging and specifying words already available to the writer. This is the central result of the audit. Tutorial quality at the inflation step is mostly an editorial variable. The writer who moves one sentence earlier changes the fate of the tube. That leverage should encourage teachers of procedural writing. Small textual moves, correctly placed, carry outsized practical weight. The staircase also shows diminishing returns near the top. Version C still loses twelve points, mostly on sequence cohesion and reference clarity. Perfection would need purpose statements before each stage. Those statements would lengthen the passage and raise cognitive load. The audit thus ends in a trade off, not a triumph.\n\nCriterion by criterion, the pattern sharpens. Sequence cohesion rises from five to thirteen to eighteen points. Version A chains commands without purpose, so each step floats alone. Version B gains a purpose for the pause, namely inspecting the line. Version C adds the conditional structure that binds defect to remedy. Checkpoint observability shows the widest spread, from three to fifteen to eighteen. The vague final look in version A earns almost nothing. Naming the line, both sides and the evenness standard earns most of the credit in version B. Adding the straight valve as a second observable earns the rest. Correction branching starts near zero, at two points for version A. Version B improves only to six, because it names a defect without a remedy. Version C jumps to seventeen once dip and bulge each receive a correction verb. Reference clarity improves modestly, from eight to twelve to seventeen. The ambiguous pronoun in version A explains its low score. Repeated nouns in version C remove the ambiguity at the decision point. Risk timing mirrors observability, rising from four to eleven to eighteen. Inspection after full pressure is nearly worthless as protection. Inspection at one quarter pressure protects almost completely.\n\nThe invented reader exercise tells the same story in minutes. With version A, twenty one of sixty imagined readers finish without restart. Twenty four restart once, and fifteen abandon the repair or call for help. Expected delay per reader reaches nine point eight minutes under the stated costs. Version B lifts clean completions to thirty eight readers. Sixteen restart once and six abandon, for an expected delay of five point two minutes. Version C completes cleanly for fifty one readers. Seven restart once and only two abandon, giving an expected delay near two point one minutes. The ranking matches the textual scores exactly. That match is expected, because both were built from the same mechanism. Its value lies in translation rather than confirmation. Minutes make the cost of a vague check tangible for a classroom. A teacher can ask whether thirty five points of observability are worth four minutes. Students can debate the costing assumptions with the arithmetic in view [9]. The exercise also reveals where version B still leaks readers. Its sixteen restarts come from defects seen but not remedied. Readers notice the dip, lack a branch, and improvise badly. Seeing a problem without a remedy can be worse than not seeing it. Confidence collapses at the moment of discovery.\n\nThat last observation deserves a paragraph of its own. Version B readers who spot an uneven line face three bad options. They can pump on and hope, deflate without guidance, or abandon the repair. Hope risks a burst tube at full pressure. Unguided deflation often reseats the same defect in the same place. Abandonment wastes the work already done. The correction branch in version C removes this trilemma. It converts discovery into a routine with a known next action. Psychologically, the branch also reframes the defect as expected. The text predicted the dip before the reader met it. A predicted problem feels like part of the method. An unpredicted problem feels like personal failure. Persistence research in procedural learning would recognise this distinction. The audit cannot cite its invented readers as evidence for that claim. It can, however, show how wording sets the emotional terms of failure. Tutorials teach attitudes toward error whether they intend to or not. A branch that says if this happens, do that teaches calm recovery. Silence teaches that errors are exceptions best hidden by pumping harder. The second lesson is dangerous far beyond bicycle repair.\n\nReference clarity, the quietest criterion, still separates the versions. Version A asks the reader to check that it looks right. The pronoun gathers tyre, wheel and repair into one blur. A beginner cannot tell which object should look right, or compared with what. Version B names the bead line and the rim edge, fixing the comparison. Version C repeats those nouns inside the correction branch. Repetition there is functional, because hands and eyes are busy. The reader glances at the screen mid correction and needs instant orientation. A pronoun would force a search back through earlier sentences. The repeated noun lands immediately. Style guides that ban repetition were written for essays, not repairs. In procedural genres, repetition is a safety device. This point generalises to recipes, assembly manuals and medical instructions. At decision points, name the object again. Elegance can resume in the explanatory passages between decisions. The audit scores reference clarity below the other criteria in spread. Its absolute level still matters, because ambiguity compounds under stress. A reader with a half seated bead and a hissing valve reads poorly. The text must survive that degraded reading condition.\n\nRisk timing connects the audit to warning design. Version A places its only check after the dangerous commitment. That placement violates the basic sequence of attention, knowledge and compliant action [12]. The reader gains knowledge when compliance is no longer possible. Version B moves knowledge before commitment but withholds the compliant action. Version C completes the sequence with remedy and numeric limit. The sidewall range functions as a boundary warning in numeric form. It tells the reader where pumping must stop, in units the gauge displays. Thumb firmness, by contrast, has no shared scale between writer and reader. One person's firm is another person's burst tube. Numeric anchors align the writer's intention with the reader's instrument. The spin test then closes the loop with a final observable. A hop once per revolution reveals uneven seating that static inspection missed. Dynamic checking catches what static checking cannot. Good tutorials layer both kinds of check at different pressures. The layering costs three short sentences. Few investments in procedural writing return so much per word [11].\n\nTransfer to other procedures follows the same template. A recipe that says bake until done repeats version A's error. A recipe that names colour, internal temperature and a rescue for pale crust repeats version C. Furniture instructions that say tighten fully before checking alignment invite the same restart. Staged tightening with a diagonal check mirrors staged inflation exactly. First aid cards face the highest stakes version of the problem. A checkpoint before an irreversible action can decide outcomes there. The five criteria travel without modification across these genres. Sequence cohesion, observability, branching, reference clarity and risk timing apply everywhere. Only the checkpoint values and defect names change. Teachers can therefore use one audit sheet for many text types. Students learn to hunt for the point of no return in any procedure. That hunt is a transferable reading skill. It also improves their own writing, because writers who find the point learn to guard it. The bicycle tutorial is thus a training ground, not the destination. Its modesty is an advantage, since errors there cost tubes rather than health. Practising the audit on cheap failures prepares judgement for expensive ones.\n\nSeveral objections should be answered before the conclusion. A sceptic may argue that experienced mechanics need none of this scaffolding. That is true and irrelevant, because tutorials address beginners by definition. Experts write for themselves in shorthand and read their own shorthand fluently. The audit judges texts against their declared audience. Another sceptic may argue that video tutorials make text checkpoints obsolete. Video shows the bead line beautifully, yet viewers still pause at the wrong moment. A spoken checkpoint at low pressure remains necessary inside the video script. The medium changes, but the timing logic survives. A third objection concerns length and attention. Version C is longer than version A by roughly forty words. Those words buy thirty one points and several minutes per reader. Brevity that causes restarts is false economy. The honest comparison counts total reader time, not text length alone [13]. Finally, the invented nature of the data limits every claim. Real reader trials could shrink or widen the gaps. They are unlikely to reverse the ranking, because the mechanism is structural. Inspection before commitment dominates inspection after it in any plausible trial. The audit offers that structural claim with declared limits."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The practical upshot concerns the writer who must apply these findings tomorrow morning. The revision pass is short enough to fit on an index card. Find the irreversible step in the procedure and mark it in the margin. Move the inspection sentence to just before that mark. Rewrite the inspection so it names an object, a side and a standard. Add the branch that tells the reader how to recover from each defect. Replace thumb judgements with numbers from the reader's own instrument. Repeat the object's name wherever a pronoun could wander. Then read the passage aloud with imaginary dirty hands. Any sentence that forces a search backwards needs another noun. Any warning that arrives after commitment needs to move earlier. This pass takes minutes and protects every later reader [2]. Repairing inference gaps in instructional text has improved understanding in controlled studies [9]. The present audit simply aims that repair at the riskiest sentence. Writers who learn the pass will start drafting checkpoints unprompted. The habit, once formed, guards procedures far beyond the bicycle. That habit is the real deliverable of this article, and it can be practised on the next tutorial any reader opens this week.\n\nRestated in one chain, the audit runs as follows. A bicycle inner tube tutorial succeeds or fails at the inflation checkpoint. Version A, with a vague check after full pressure, scores twenty two points. Version B, with a low pressure pause and a named bead line, scores fifty seven. Version C, adding a correction branch, a sidewall range and a spin test, scores eighty eight. Timing and observability supply the first and largest gain. The correction branch supplies most of the second gain. Reference clarity and sequence cohesion support both gains quietly. Invented reader counts translate those scores into minutes of delay. The translation is illustrative, and the limits of invention stand as declared. What survives those limits is a structural principle for procedural writing. Place the observable check before the irreversible step. Name the defect and its remedy in the same breath. Anchor limits in numbers the reader's instrument can display. Repeat the object's name at the decision point. These four moves cost a few dozen words in any tutorial.\n\nFor teaching, the audit offers a compact classroom instrument. Students score a tutorial against the five criteria and defend each anchor. Disagreements locate vague wording in either the tutorial or the rubric. Both discoveries improve the next draft. The exercise fits the injunctive genre work of secondary language education. It joins cohesion, coherence and thematic progression to a task with visible stakes. Students see that connective words and repeated nouns do practical work. They also learn that a text can be grammatical and still be dangerous. That lesson outlasts the bicycle example. It applies to every instruction they will read or write as adults. Writers of public guidance carry the same duty at larger scale. A checkpoint placed early protects thousands of readers at once. A checkpoint placed late abandons them at the moment of commitment. The difference is one sentence moved across one boundary. Few editorial decisions matter more, and few are cheaper to make."
+    }
+  ],
+  "slug": "bicycle-inner-tube-tutorial-staged-inflation-low-pressure-bead-check-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented bicycle inner tube tutorial inflation passages.",
+      "rows": [
+        [
+          "Criterion",
+          "A inflate then look",
+          "B low pressure pause",
+          "C pause branch and range"
+        ],
+        [
+          "Sequence cohesion",
+          "5",
+          "13",
+          "18"
+        ],
+        [
+          "Checkpoint observability",
+          "3",
+          "15",
+          "18"
+        ],
+        [
+          "Correction branching",
+          "2",
+          "6",
+          "17"
+        ],
+        [
+          "Reference clarity",
+          "8",
+          "12",
+          "17"
+        ],
+        [
+          "Risk timing",
+          "4",
+          "11",
+          "18"
+        ],
+        [
+          "Total",
+          "22",
+          "57",
+          "88"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per tutorial version.",
+      "rows": [
+        [
+          "Outcome",
+          "A inflate then look",
+          "B low pressure pause",
+          "C pause branch and range"
+        ],
+        [
+          "Complete without restart",
+          "21",
+          "38",
+          "51"
+        ],
+        [
+          "Restart once",
+          "24",
+          "16",
+          "7"
+        ],
+        [
+          "Abandon or ask for help",
+          "15",
+          "6",
+          "2"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "Stop at Low Pressure: Staged Inflation and the Bead Line Checkpoint in a Bicycle Inner Tube Tutorial"
+}

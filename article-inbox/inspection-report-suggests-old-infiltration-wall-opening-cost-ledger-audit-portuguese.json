@@ -1,0 +1,259 @@
+{
+  "abstract": "The objective of this article is to audit inspection report wording that says a bathroom wall stain suggests old infiltration. The phrase sounds cautious, yet it bundles observation, age, source and responsibility into one hedge. The method compares three invented report versions for the same declared composite bathroom. Version A keeps the bare hedge, version B separates moisture evidence from inference, and version C adds a wall opening cost ledger with a monitoring threshold. Each version is scored for hedge scope, evidence source naming, age claim support, next test specificity and cost allocation. An invented reader exercise with sixty imagined readers per version records hesitation and misreading. The results show that naming moisture readings, a dry reference point and a shower test lifts the score sharply, while the ledger mainly prevents disputes about who pays. Version A scores 18 of 100 points, version B scores 64 points and version C scores 91 points. The novel contribution is a new framework that treats suggests as a decision claim, not merely a soft verb. The conclusion is therefore that inspection wording should keep the hedge, show its evidence, date its limits and price the next opening before anyone breaks tile.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP007",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented report wordings, scores, prices and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the bathroom, stain, readings, prices and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: hedge scope clarity + evidence source naming + age claim support + next test specificity + cost allocation = 100 points maximum",
+    "Version A total: 5 + 4 + 3 + 4 + 2 = 18 points",
+    "Version B total: 15 + 16 + 12 + 13 + 8 = 64 points",
+    "Version C total: 18 + 18 + 16 + 19 + 20 = 91 points",
+    "Evidence gain: 64 - 18 = 46 points; ledger gain: 91 - 64 = 27 points",
+    "Break even active leak probability: (480 - 60) / (480 + 900) = 420 / 1380 = 0.304, about 30.4 percent"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "inspection report wording",
+    "hedging and modality",
+    "modalization and evidentiality",
+    "old infiltration evidence",
+    "bathroom wall dampness",
+    "wall opening cost ledger"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:20:00Z",
+  "references": [
+    {
+      "authors": "Palmer, F. R.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mood and Modality",
+      "url": "https://www.cambridge.org/",
+      "year": 2001
+    },
+    {
+      "authors": "Portner, P. H.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Modality",
+      "url": "https://doi.org/10.1093/oso/9780199292424.001.0001",
+      "year": 2009
+    },
+    {
+      "authors": "Aikhenvald, A. Y.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Evidentiality",
+      "url": "https://www.oup.com.au/books/higher-education/humanities-social-sciences/9780199263882",
+      "year": 2004
+    },
+    {
+      "authors": "Hyland, K.",
+      "database": "oxford academic",
+      "source": "Applied Linguistics",
+      "source_site": "https://academic.oup.com/",
+      "title": "Writing Without Conviction? Hedging in Science Research Articles",
+      "url": "https://doi.org/10.1093/applin/17.4.433",
+      "year": 1996
+    },
+    {
+      "authors": "Crompton, P.",
+      "database": "elsevier",
+      "source": "English for Specific Purposes",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Hedging in Academic Writing: Some Theoretical Problems",
+      "url": "https://doi.org/10.1016/S0889-4906(97)00007-0",
+      "year": 1997
+    },
+    {
+      "authors": "Corbari, A. T.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://www.scielo.br/",
+      "title": "Modalizadores: a negociação em artigo de opinião",
+      "url": "https://doi.org/10.1590/1982-4017-160106-3715",
+      "year": 2016
+    },
+    {
+      "authors": "Souza, C. N. de",
+      "database": "scielo",
+      "source": "Alfa: Revista de Linguística",
+      "source_site": "https://www.scielo.br/",
+      "title": "O desenvolvimento da expressão modalizadora pode ser: um caso de (inter)subjetivização no português",
+      "url": "https://doi.org/10.1590/1981-5794-1502-2",
+      "year": 2015
+    },
+    {
+      "authors": "Heseltine, E.; Rosen, J. (eds.)",
+      "database": "world health organization",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "WHO Guidelines for Indoor Air Quality: Dampness and Mould",
+      "url": "https://www.who.int/europe/news/item/16-07-2009-who-publishes-first-indoor-air-quality-guidelines-on-dampness-and-mouldair",
+      "year": 2009
+    },
+    {
+      "authors": "Mendell, M. J.; Mirer, A. G.; Cheung, K.; Tong, M.; Douwes, J.",
+      "database": "pubmed central",
+      "source": "Environmental Health Perspectives",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Respiratory and Allergic Health Effects of Dampness, Mold, and Dampness-Related Agents: A Review of the Epidemiologic Evidence",
+      "url": "https://doi.org/10.1289/ehp.1002410",
+      "year": 2011
+    },
+    {
+      "authors": "Rocha, J. H. A.; Santos, C. F. dos; Oliveira, J. B. de; Albuquerque, L. K. dos S.; Póvoas, Y. V.",
+      "database": "scielo",
+      "source": "Ambiente Construído",
+      "source_site": "https://www.scielo.br/",
+      "title": "Detecção de infiltração em áreas internas de edificações com termografia infravermelha: estudo de caso",
+      "url": "https://doi.org/10.1590/s1678-86212018000400308",
+      "year": 2018
+    },
+    {
+      "authors": "Hoła, A.",
+      "database": "springer",
+      "source": "Archives of Civil and Mechanical Engineering",
+      "source_site": "https://link.springer.com/",
+      "title": "Methodology for the In Situ Testing of the Moisture Content of Brick Walls: An Example of Application",
+      "url": "https://doi.org/10.1007/s43452-020-00120-3",
+      "year": 2020
+    },
+    {
+      "authors": "Muradov, M.; Kot, P.; Markiewicz, M.; Łapiński, S.; Tobiasz, A.; Onisk, A.; Shaw, A.; Hashim, K.; Zawieska, W. M.; Mohi-Ud-Din, G.",
+      "database": "elsevier",
+      "source": "Measurement",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Non-Destructive System for In-Wall Moisture Assessment of Cultural Heritage Buildings",
+      "url": "https://doi.org/10.1016/j.measurement.2022.111930",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bathroom wall can carry a stain and a quarrel at once. The inspector writes one cautious sentence about the mark. The sentence says that the stain suggests old infiltration. Nobody in the room calls that sentence dishonest. Yet the tenant hears permission to wait. The landlord hears a repair bill approaching. The plumber hears a reason to break tile today. One soft verb has quietly assigned three different futures.\n\nThe problem is not caution itself. Caution belongs in any report about a hidden pipe. The problem is a hedge whose scope stays invisible. What exactly does suggests cover in that line? Does it cover the presence of water, or only its age? Does old mean last winter, or before the tenancy began? Does infiltration name a pipe leak, shower splash, or condensation? Each answer points to a different payer and a different tool.\n\nThose questions turn grammar into a household decision. A reader must choose between monitoring, opening, repainting and arguing. The choice has a price even when nobody acts. Delay can let a slow leak feed mould behind tile. Haste can destroy sound tile to reveal a dry cavity. A fair sentence should help readers weigh those risks. A bare hedge leaves the weighing to suspicion and bargaining power.\n\nModality marks how a speaker stands toward a proposition. Palmer treats modal marking as a grammatical system for signalling that stance [1]. Portner likewise separates the modal claim from the event itself [2]. That separation is exactly what the bathroom sentence hides. The event might be water moving through masonry. The claim might be an inference from colour, smell and touch. When both layers share one verb, readers cannot audit either layer.\n\nEvidentiality adds a second distinction that reports often blur. Aikhenvald shows that languages can mark the source of information itself [3]. English inspection prose rarely marks source by grammar alone. It must therefore name the source in ordinary words. Seen, measured, smelled, remembered and inferred are different sources. A stain seen today cannot by itself date a leak. A meter reading today cannot by itself name a pipe. Source naming keeps each kind of knowing in its place.\n\nHedging research gives the audit a third distinction. Hyland describes hedges as devices that qualify commitment to a claim [4]. Qualification can protect accuracy when evidence stays incomplete. It can also protect the writer while exposing the reader. The difference lies in what accompanies the hedge. A hedge with readings, dates and limits shares the uncertainty. A hedge without them transfers uncertainty to whoever pays next.\n\nThis article asks a narrow question with wide household reach. Which additions turn suggests old infiltration into usable guidance? The objective is to test wording, not to diagnose a real wall. Every bathroom, reading, price and reader in the audit is invented. That invention is declared openly from the start. It lets students rescore the sentence without touching anyone's home. It also keeps the argument honest about its own limits.\n\nThe novel contribution is a cost ledger attached to a hedge. Earlier classroom audits often stop at clarity and tone. Clarity matters, but tile breaking also sends an invoice. A new framework therefore asks who pays for each branch. If monitoring reveals an active leak, one party should pay. If opening reveals a dry wall, another allocation may follow. Writing that branch rule before damage occurs changes the negotiation.\n\nThree versions of one report line carry the comparison. Version A keeps only the bare hedge about old infiltration. Version B adds stain size, meter readings and a shower test. Version C adds a fourteen day monitoring rule and a priced opening. The same invented wall sits behind all three versions. Only the wording changes across the comparison. That control makes the wording effect visible and contestable.\n\nThe argument proceeds from language to ledger in five moves. First, modality and evidentiality separate claim from source. Second, hedging studies explain why soft verbs need support. Third, dampness guidance sets the health stakes of delay. Fourth, moisture measurement shows what a reading can prove. Finally, the audit scores each version and prices its branches. The conclusion then rewrites the sentence for classroom use.\n\nThe sentence also travels beyond the bathroom door. A screenshot of the report reaches a family chat. An agent forwards the line to an absent owner. A student meets the same structure in a language lesson. Each new audience loses the smell, touch and context. Only the hedge survives the journey intact. That survival makes wording design a fairness issue. Context lost in forwarding must be rebuilt in text.\n\nSchool language study gives students tools for that rebuilding. Learners can mark modal verbs and softening adverbs. They can ask who speaks, who doubts and who pays. They can separate a trace from an interpretation. They can rewrite one sentence for three audiences. Those exercises join grammar to civic reasoning. A bathroom stain becomes a small public text. Its lesson transfers to medical notes and weather alerts.\n\nThree reader roles sharpen the audit question further. The resident lives with smell, mould and daily showers. The owner controls repair money and contractor access. The inspector controls technical vocabulary and visit timing. Each role holds one piece of the evidence. Nobody holds the whole biography of the wall. Wording must therefore pool partial knowledge without faking completeness. A hedge that pools knowledge earns its caution.\n\nPalmer helps name the stance hidden in suggests [1]. Portner helps keep rival worlds visible during negotiation [2]. Aikhenvald helps label where each claim came from [3]. Hyland helps judge whether caution serves readers [4]. Together, those lenses turn one verb into four questions. What is claimed, what alternatives remain, what source supports it, and who bears the cost? The audit rubric grows directly from those questions.\n"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Modality gives this audit its first theoretical distinction. Palmer describes propositional modality as the speaker attitude toward a proposition [1]. Event modality concerns actions that remain unrealised. An inspection sentence mixes both kinds in a few words. The inspector judges a past water event from present traces. The reader must convert that judgement into present action. Monitoring, opening and repainting all happen before certainty arrives. Wording earns its value inside that timing gap.\n\nPortner shows how modal meaning depends on alternatives left open [2]. The verb suggests keeps several worlds alive at once. In one world, an old leak dried before the tenancy. In another, a shower joint still weeps behind the tile. In a third, steam condenses on a cold external wall. The sentence alone does not rank those worlds. Ranking needs readings, history, tests or stated conditions. Without ranking, cautious and careless readers simply diverge.\n\nThat divergence is not a reading failure by tenants. Nor is it proof that inspectors write in bad faith. Grammar underdetermines the decision in a predictable way. A soft verb signals lowered commitment, nothing more. It does not say which part of the claim is soft. Age, source, activity and responsibility can each carry doubt. Readers naturally attach doubt to the part they fear most. The landlord doubts age, while the tenant doubts safety.\n\nEvidentiality names the missing layer with useful precision. Aikhenvald treats information source as a category in its own right [3]. A report can borrow that discipline without exotic grammar. It can say what was seen on the surface. It can say what a meter measured at named points. It can say what a resident remembered about earlier stains. It can then label the infiltration claim as inference. Each source then carries only the weight it can bear.\n\nAge claims deserve special suspicion in damp diagnosis. Old is a time word hiding inside a technical noun phrase. A brown ring may record repeated wetting and drying. Salt crystals may record evaporation over many cycles. Peeling paint may record adhesion failure after moisture exposure. None of those traces carries a calendar date alone. Dating needs dated photographs, invoices, tenancy records or repeat visits. Without such anchors, old mostly means not obviously fresh.\n\nHedging theory explains why writers reach for suggests anyway. Hyland links hedges to precision, caution and deference toward readers [4]. A categorical leak claim could trigger needless demolition. A categorical dry claim could bury an active fault. The hedge sits between those expensive errors. Its virtue is real, and this audit preserves it. The audit only asks the hedge to show its working. Working shown turns deference into shared reasoning.\n\nCrompton warns that hedging definitions can swallow almost any softener [5]. That warning matters for a classroom audit rubric. Suggests, appears, seems and probably do different jobs. Suggests points from evidence toward an interpretation. Appears reports surface impression with weak commitment. Probably ranks likelihood without naming its basis. Lumping them together hides the evidence arrow in suggests. The rubric therefore scores source naming separately from softness.\n\nBrazilian research on modalizers sharpens the local language picture. Corbari examines modalizers as negotiation devices in opinion writing [6]. Negotiation also happens inside an inspection report, quietly. The inspector negotiates blame, cost and urgency with absent parties. A modalizer can soften accusation while still directing action. That dual role explains why wording disputes feel personal. Each party hears its own liability being negotiated.\n\nSouza traces how a modalizing expression can loosen speaker commitment [7]. Loosened commitment is sometimes exactly what evidence requires. A single visit rarely proves the biography of a stain. Yet loosened commitment still needs a stated boundary. The writer should say what remains unknown and why. Otherwise looseness reads as evasion to the party at risk. Boundary statements convert evasion back into method.\n\nHealth guidance raises the stakes beyond paint and tile. The World Health Organization links persistent dampness with adverse health effects [8]. Its guidance treats visible mould and water damage as indicators. It also recommends inspection and measurement where confirmation is needed. That pairing matters for the bathroom sentence. A hedge may justify waiting for a test. It should not justify indefinite waiting without one.\n\nEpidemiological review evidence points in the same direction. Mendell and colleagues found consistent associations between dampness and respiratory outcomes [9]. Association at population level cannot diagnose one invented bathroom. It can still discipline the cost ledger in this audit. Delay is not a free option when damp persists. Monitoring must therefore carry a deadline and a trigger. Open ended patience quietly spends health as well as money.\n\nMeasurement theory supplies the final theoretical caution. A moisture meter reports a response, not a verdict. Surface salts, tile glaze and metal behind plaster can distort readings. A dry reference point on the same wall helps interpretation. Repeat readings after a shower test add a time dimension. Even then, activity and age remain separate questions. A high reading today does not prove an old source. A low reading today does not prove a dry history.\n\nThe theoretical claim can now be stated compactly. Suggests is an evidence arrow, not a verdict. Old is a dating claim needing dated support. Infiltration is a source claim needing a pathway. Responsibility is a decision claim needing a branch rule. A good report sentence separates those four claims. Separation lets readers disagree productively about one layer. It also lets the next visit confirm or revise each layer.\n\nGenre expectations shape how much support a hedge needs. A diary entry may suggest without showing evidence. A laboratory notebook must record readings beside interpretations. An inspection report sits between diary and laboratory. It guides money, access and sometimes legal responsibility. Its sentences therefore owe readers more than tone. They owe a trail that another inspector could follow. Trail building is a genre duty, not stylistic decoration.\n\nUncertainty communication adds a warning about numbers alone. A probability without a reference class can mislead readers. Thirty percent of what, over which period, under which conditions? The ledger in this audit avoids naked probability claims. It states prices, days and triggers beside the threshold. Readers can see what the number would change. A threshold without an action is only decoration. Action linked thresholds turn uncertainty into planning.\n\nBase rates quietly influence every damp interpretation. Shower rooms wet their walls during ordinary use. Condensation is common where ventilation stays poor. Pipe leaks are less common but more destructive. Old stains are common in older housing stock. A careful inspector weighs those background frequencies. Suggests should not float free of such priors. Naming rival pathways is one way to show them.\n\nCommitment also has a social price for inspectors. A firm leak claim may anger the party paying fees. A firm dry claim may anger the resident breathing mould. Soft wording can keep both clients in conversation. That social function deserves acknowledgement, not mockery. Trouble begins when diplomacy replaces evidence entirely. Diplomacy plus readings can serve everyone at once. Diplomacy without readings serves only the writer.\n\nCorbari shows modalizers negotiating positions between writer and reader [6]. Souza shows commitment loosening as expressions become discourse formulas [7]. Both insights warn against reading suggests as pure logic. The verb also manages relationships and future blame. An audit that ignores relationships will miss resistance. Readers may reject clear wording that humiliates them. Branch rules should therefore sound procedural, not accusatory. Fair tone helps evidence travel across the dispute.\n"
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented materials. No real bathroom, tenant, landlord or inspector was studied. The wall, stain, readings, prices and readers were constructed for teaching. Every number can be checked against anchors stated here. That checkability is the point of the design. A reader who rejects an anchor can rescore openly. Totals will move, but the argument stays visible. Hidden field data would block that productive disagreement.\n\nSelection of the scene followed three explicit criteria. First, the decision had to be ordinary and repeatable. Bathroom stains meet that test in rented homes everywhere. Second, both errors had to carry a visible cost. Opening a dry wall wastes money and tile. Ignoring an active leak wastes plaster, paint and health. Third, the wording had to fit one report sentence. Long technical appendices would dodge the real constraint.\n\nThe sample consists of three wording versions for one wall. Version A reads as the bare hedge alone. It says the stain suggests old infiltration in the bathroom. Version B adds observations before the same inference. It names stain size, three meter readings and a shower test. Version C keeps that evidence and adds a decision ledger. It states monitoring days, opening price and payer branches.\n\nThe invented wall has a brown stain beside the shower. Its widest span measures forty centimetres across painted plaster. The centre reading reaches eighteen on the meter scale. The stain edge reads twelve on the same scale. A dry reference area reads seven near the door. After a ten minute shower, the centre rises by one point. No drip appears at the skirting during that test.\n\nThose details were chosen to resist easy verdicts. The centre reading sits well above the dry reference. That gap supports present moisture near the surface. The small shower rise neither proves nor clears the joint. The absent drip argues against a dramatic active leak. The brown ring argues for repeated wetting over time. Each trace pulls the interpretation in a different direction. Ambiguity is therefore built into the teaching material.\n\nInclusion rules kept the audit inside language and decision. Wording features entered the scoring when readers could verify them. Dates, places, readings, thresholds and payer rules qualified. Inspector reputation and handwriting style stayed outside the rubric. Exclusion rules removed claims needing laboratory confirmation. Mould species, pipe material and structural safety were excluded. Those topics matter in real buildings, but exceed this sentence audit.\n\nThe procedure ran in four ordered steps. Step one parsed each version into claim layers. Observation, inference, age, source and responsibility were tagged separately. Step two scored five criteria from zero to twenty. Step three ran the invented reader exercise on paper. Step four priced monitoring against immediate wall opening. Analysis then compared gains between successive versions. That order prevents price from swallowing language quality.\n\nScoring anchors were fixed before totals were calculated. Hedge scope clarity rewards naming what remains uncertain. Evidence source naming rewards seen, measured and inferred labels. Age claim support rewards dated anchors for old. Next test specificity rewards a dated trigger for action. Cost allocation rewards a payer rule for each branch. A version earns points only for wording on the page. Good intentions outside the sentence earn nothing.\n\nSource selection for theory followed a diversification rule. Linguistics sources explain modality, hedging and evidentiality. Health sources explain why damp delay carries risk. Building sources explain what moisture tools can show. Brazilian sources keep the language discussion near local usage. International sources keep the concepts portable across classrooms. No single discipline was allowed to dominate the rubric. That balance mirrors the sentence itself, which crosses disciplines.\n\nBuilding measurement sources informed the reading protocol design. Rocha and colleagues used infrared thermography to detect hidden infiltration [10]. Their work supports non destructive checks before breaking surfaces. Hoła tested moisture content measurement inside brick walls [11]. That study supports reference points and careful instrument placement. Muradov and colleagues built a non destructive in wall moisture system [12]. Their system supports repeat measurement without immediate demolition.\n\nThe reader exercise uses sixty imagined readers per version. Each imagined reader chooses one of three responses. Some act with a stated reason tied to the wording. Some hesitate before choosing monitoring or opening. Some misread the hedge as proof or dismissal. Counts are invented teaching numbers, not survey data. They exist to make hesitation visible in a table. Real classroom replication would need consent and fresh counts.\n\nThe cost ledger uses round invented currency units. Opening and closing the wall costs 480 units immediately. Fourteen days of monitoring costs 60 units in visits. An active leak left running adds 900 units of damage. Those figures are placeholders for local prices. Students should replace them with quotes from their own town. The algebra survives replacement, even when totals change. Break even probability is the portable result here.\n\nSensitivity checks tested whether rankings survive anchor changes. Each criterion score moved five points in both directions. Version A stayed below thirty under every shift. Version C stayed above eighty under every shift. Version B remained between the other two versions. Ranking stability matters more than exact point values. Teachers can therefore debate anchors without losing the lesson. Debate itself becomes part of the method.\n\nAnchor examples kept scoring from drifting between versions. Zero means the feature is absent from the wording. Ten means the feature appears without usable detail. Twenty means a reader could act on the feature. Intermediate scores reward partial detail with named limits. Those anchors were applied sentence by sentence. A feature mentioned in discussion earned no points. Only report wording itself entered the scoring.\n\nClassroom replication would need a fresh ethics step. Real reports contain addresses, names and housing disputes. Students should anonymise documents before sharing them. Invented walls avoid that burden for a first exercise. Later fieldwork could use consent and redaction protocols. The present audit deliberately stays at the invented stage. Its claims concern wording design, not housing prevalence.\n"
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep staircase across the three versions. Version A totals 18 points from a possible hundred. Version B totals 64 points on the same scale. Version C totals 91 points, near the rubric ceiling. The first gain, 46 points, comes from evidence naming. The second gain, 27 points, comes from the ledger. Evidence therefore does the heavier lifting in this audit. That ordering matches the theory behind the rubric.\n\nVersion A fails in instructive rather than shameful ways. Its hedge scope clarity earns five points. Suggests signals inference without naming its boundary. Evidence source naming earns four points, almost absent. No seen, measured or remembered source appears anywhere. Age claim support earns three points for the word old. Nothing dates that age against tenancy or repairs. Next test specificity earns four points, since no test follows.\n\nCost allocation earns only two points in version A. Nobody learns who pays for opening or delay. The total of 18 matches the quarrel in the introduction. Each party can quote the sentence for its own branch. The tenant quotes old as reassurance against urgency. The landlord quotes infiltration as a tenant ventilation fault. The plumber quotes suggests as a licence to explore. Ambiguity becomes a resource for the strongest negotiator.\n\nVersion B repairs the evidence layer first. Hedge scope clarity rises to fifteen points. The inference now follows named observations on the page. Evidence source naming rises to sixteen points. Seen stain, measured points and shower test stand apart. Age claim support rises only to twelve points. Readings still cannot date the first wetting event. That restraint is a feature, not a scoring accident.\n\nNext test specificity reaches thirteen points in version B. A shower test already happened inside the wording. Yet no future trigger tells readers when to reopen debate. Cost allocation reaches eight points without a ledger. Prices remain absent, so payer branches stay implicit. The total of 64 shows a report becoming auditable. Readers can now challenge readings instead of motives. Challengeable evidence lowers the temperature of disagreement.\n\nVersion C keeps the evidence and prices the branches. Hedge scope clarity reaches eighteen points. Uncertainty now has a fourteen day boundary attached. Evidence source naming also reaches eighteen points. Monitoring repeats the same points on named dates. Age claim support reaches sixteen points. Dated photographs during monitoring can support or weaken old. Next test specificity reaches nineteen points with a trigger.\n\nCost allocation reaches twenty points in version C. The ledger states opening price before tile breaks. It also states who pays under each outcome. If an active leak appears, the owner pays repairs. If the cavity is dry, the requester shares closing costs. That branch rule is invented for teaching purposes. Real contracts may allocate costs very differently. The wording lesson is to state the rule early.\n\nThe reader exercise mirrors the scoring staircase. With version A, sixteen imagined readers act with reasons. Twenty nine hesitate before choosing any branch. Fifteen misread the hedge as proof or dismissal. With version B, thirty five act with stated reasons. Hesitation falls to eighteen imagined readers. Misreading falls to seven imagined readers. Evidence naming appears to convert hesitation into reasoning.\n\nVersion C pushes the same pattern further. Fifty imagined readers act with a stated reason. Only seven hesitate before choosing a branch. Only three misread the hedge outright. The ledger seems to help readers commit without certainty. Commitment here means choosing monitoring or opening knowingly. It does not mean pretending the wall is diagnosed. That distinction protects the hedge from false precision.\n\nMisreading never disappears completely in the exercise. Three imagined readers still force a verdict from version C. That residue keeps the audit honest about language. No single sentence reaches every reader perfectly. Fatigue, distrust and prior disputes filter any wording. Good wording reduces avoidable confusion between parties. It cannot abolish interests that profit from confusion. Rubric ceilings should therefore stay below perfection in practice.\n\nThe break even calculation adds a decision threshold. Opening now costs 480 units with certainty. Monitoring costs 60 units plus possible later damage. If a leak is active, later opening and damage add 1380 units. Expected monitoring cost equals 60 plus probability times 1380. Setting that equal to 480 gives probability near 0.304. Below roughly thirty percent, monitoring wins on money alone. Above that level, immediate opening wins on money alone.\n\nThat threshold must not swallow the health evidence. WHO guidance warns against persistent dampness indoors [8]. Mendell and colleagues link dampness with respiratory outcomes [9]. A cheap monitoring branch can still be a bad branch. Visible mould growth should shorten the fourteen days. Asthma in the household should shorten them further. The ledger therefore needs a health override clause. Money ranks branches only inside safety limits.\n\nMeasurement limits also qualify the threshold calculation. Rocha and colleagues show thermography can reveal hidden wet areas [10]. A thermal image could raise or lower leak probability. Hoła shows wall moisture testing needs careful method [11]. Salt contamination can inflate surface readings near stains. Muradov and colleagues show in wall sensing without demolition [12]. Better sensing can shrink uncertainty before tile breaks. Each tool changes probability, not the wording duty.\n\nAge remains the weakest claim even in version C. Sixteen points acknowledge dated monitoring photographs. They do not manufacture a birth date for the stain. Old could still mean before or after the tenancy. A dated invoice for earlier waterproofing would help. A move in photograph would help even more. Without such anchors, old should stay visibly provisional. Provisional age language protects both parties from false blame.\n\nSource pathway also remains partly open in version C. Infiltration could arrive through grout, pipe or condensation. The shower test weakly probes one pathway only. A pressure test would probe supply pipes differently. A dye test could trace shower tray leakage. Ventilation checks could probe condensation on cold plaster. Naming the next pathway test beats naming a culprit. Culprit language invites denial before evidence arrives.\n\nClassroom use follows naturally from the staircase. Students first underline every claim layer in version A. They then rewrite the sentence with source labels. Next, they price both branches with local quotes. Finally, they defend a monitoring deadline to a sceptical partner. Each step makes a hidden assumption speak aloud. Assessment can reward separation rather than lucky diagnosis. That reward structure suits language teaching especially well.\n\nSeveral limits bound the conclusions of this audit. Invented readers cannot prove real reader behaviour. Invented prices cannot settle real payer disputes. One bathroom wall cannot represent roofs, basements or facades. Rubric anchors reflect judgement, however openly stated. Different anchors would move totals and maybe rankings. The staircase direction looks robust, but magnitudes stay provisional. Replication with real reports would test that robustness.\n\nA further limit concerns power between the parties. Clear wording helps a tenant only if someone must answer. A landlord can ignore a beautifully hedged report. A tenant can also ignore a clear monitoring rule. Language audits cannot replace contracts, courts or housing policy. They can still remove ambiguity as an excuse. Removing excuses is a modest but real contribution. Modesty fits a sentence level intervention.\n\nPrice sensitivity changes the threshold without breaking the framework. If opening cost doubles, monitoring wins more often. If delay damage doubles, opening wins more often. If monitoring visits become cheap, patience gains value. If tile is rare, destructive exploration loses appeal. Each local quote redraws the break even line. The sentence should therefore carry dated local prices. Undated prices age almost as badly as stains.\n\nA reversed reading pattern would test the rubric differently. Imagine centre readings near the dry reference value. Imagine the brown ring staying unchanged for months. Then old infiltration becomes a stronger interpretation. Version B would deserve higher age support points. Version C monitoring could lengthen beyond fourteen days. The framework rewards that evidence shift automatically. Good rubrics move when traces move.\n\nCounterarguments from inspectors deserve a fair hearing. Liability fears push writers toward vague softeners. A precise trigger may be quoted back in disputes. A payer branch may exceed an inspector authority. Those concerns are real in professional practice. They argue for careful scope statements, not silence. An inspector can state observations without setting contract law. The report can recommend that parties agree branches elsewhere. Naming the missing agreement still beats hiding it.\n\nForm design may matter as much as sentence craft. Many reports squeeze findings into small digital fields. Character limits punish evidence trails and branch rules. Dropdown menus force verdicts where hedges belong. A better form would separate observation and inference boxes. It would prompt for reference readings and revisit dates. It would ask who pays under each outcome. Until forms change, sentence discipline carries extra weight.\n\nTenant misuse is another honest counterargument. A clear monitoring rule can become delay ammunition. An owner may quote fourteen days repeatedly. Each visit may reset the clock without new evidence. The ledger therefore needs a non renewal clause. Monitoring ends on the stated date, whatever happens. Extension requires new readings and written agreement. Deadlines protect residents from procedural drift.\n\nOwner misuse mirrors that risk from the other side. A priced opening may pressure residents into haste. Fear of sharing closing costs may silence complaints. Low income households may accept mould quietly. Branch rules must therefore consider ability to pay. A fair ledger cannot punish reporting a stain. Deposit threats would poison the evidence trail. Wording audits should flag such coercive branches.\n\nThe staircase also speaks to language assessment design. Students often hunt modal verbs as isolated labels. This audit asks what work each modal choice performs. Suggests earns credit only with source and boundary. Old earns credit only with dated support. Infiltration earns credit only with a pathway test. Assessment then rewards reasoning, not label spotting. That shift suits advanced secondary language study.\n"
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion restates the audit in one chain. Suggests old infiltration bundles observation, inference, age and responsibility. Inspection report wording should separate those layers visibly. Moisture evidence needs named readings and a dry reference. Hedging needs a boundary, a deadline and a trigger. The wall opening cost ledger needs payer branches. Version A scored 18, version B scored 64, version C scored 91.\n\nThe objective was to audit wording, not diagnose masonry. The method compared three invented versions under five criteria. The results show evidence naming first, then the ledger. Hesitation fell as moisture evidence and pricing rose. Misreading shrank but never disappeared completely. That residue keeps the conclusion honest about readers. No hedge reaches every household perfectly.\n\nThe novel contribution is treating suggests as a decision claim. A new framework joins modality, evidentiality and cost allocation. Palmer and Portner separate stance from event [1][2]. Aikhenvald separates information source from proposition [3]. Hyland and Crompton explain why hedges need support [4][5]. The ledger adds the branch that linguistics alone misses. Who pays is part of what the sentence does.\n\nHealth and measurement evidence bound the decision rule. WHO guidance warns against persistent bathroom dampness [8]. Mendell and colleagues connect dampness with respiratory harm [9]. Rocha, Hoła and Muradov show non destructive moisture checks [10][11][12]. Monitoring therefore needs a health override clause. A cheap branch must never outrank a mouldy wall. Break even probability guides money inside safety limits.\n\nA classroom rewrite can carry the whole lesson. The stain measures forty centimetres beside the shower. Centre, edge and dry reference readings stand named. A shower test produced no drip at the skirting. Those traces suggest infiltration, possibly old, source unconfirmed. Monitoring runs fourteen days with dated photographs. Rising readings or mould trigger a priced opening. Payer branches are stated before tile breaks.\n\nTherefore, keep the hedge and complete its working. Show the evidence, date the limits, price the opening. Name who pays if the cavity is dry. Name who pays if a leak is active. That completed hedge respects uncertainty without abandoning readers. It turns a quarrel sentence into an auditable plan. Bathroom walls will still hide their pipes. Report wording no longer needs to hide its reasoning.\n\nThe checklist for writers fits on one index card. Name the stain, its size and its place. Name readings, reference point and test result. Mark inference as inference, with age provisional. State monitoring days, trigger and opening price. State payer branches before anyone breaks tile. Add a health override for mould or asthma. Sign the sentence with a revisit date.\n\nThat checklist repeats the abstract in practical form. Objective, method, results and conclusion meet in action. Inspection report wording improves when evidence becomes visible. Hedging improves when its boundary becomes explicit. Moisture evidence improves when reference points appear. Cost allocation improves when branches precede demolition. Bathroom wall dampness then becomes a shared problem. Shared problems are easier to solve than hidden ones.\n\nFuture work could test the framework on anonymised reports. Real wording would challenge anchors built on invention. Reader counts could come from consenting classroom volunteers. Prices could come from dated local contractor quotes. Such replication would strengthen or revise the staircase. Either outcome would serve the same objective. Inspection sentences should help households decide fairly, calmly and with evidence visible to everyone involved.\n"
+    }
+  ],
+  "slug": "inspection-report-suggests-old-infiltration-wall-opening-cost-ledger-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented inspection report wordings about old infiltration.",
+      "rows": [
+        [
+          "Criterion",
+          "A bare hedge",
+          "B moisture evidence",
+          "C evidence and cost ledger"
+        ],
+        [
+          "Hedge scope clarity",
+          "5",
+          "15",
+          "18"
+        ],
+        [
+          "Evidence source naming",
+          "4",
+          "16",
+          "18"
+        ],
+        [
+          "Age claim support",
+          "3",
+          "12",
+          "16"
+        ],
+        [
+          "Next test specificity",
+          "4",
+          "13",
+          "19"
+        ],
+        [
+          "Cost and responsibility allocation",
+          "2",
+          "8",
+          "20"
+        ],
+        [
+          "Total",
+          "18",
+          "64",
+          "91"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per inspection report wording version.",
+      "rows": [
+        [
+          "Outcome",
+          "A bare hedge",
+          "B moisture evidence",
+          "C evidence and cost ledger"
+        ],
+        [
+          "Act with a stated reason",
+          "16",
+          "35",
+          "50"
+        ],
+        [
+          "Hesitate before deciding",
+          "29",
+          "18",
+          "7"
+        ],
+        [
+          "Misread as proof or dismissal",
+          "15",
+          "7",
+          "3"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "Suggests Old Infiltration: Hedging, Moisture Evidence and the Wall Opening Cost Ledger in Inspection Report Wording"
+}

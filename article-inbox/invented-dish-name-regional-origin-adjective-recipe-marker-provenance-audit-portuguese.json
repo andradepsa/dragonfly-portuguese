@@ -1,0 +1,307 @@
+{
+  "abstract": "The objective of this article is to audit invented dish names that carry a regional origin adjective on a popular restaurant menu. A word such as mineiro, baiano or gaucho promises more than flavour. It hints at a recipe, a place, a memory and sometimes a protected origin. The method codes twelve invented dish names for promised recipe markers, present markers and missing markers. It then compares three invented menu wordings for one simple chicken plate. Version A keeps the regional adjective alone. Version B adds a short ingredient and cooking line. Version C adds that line plus an honest provenance note. Each wording receives scores for origin clarity, marker match, provenance honesty, ingredient transparency and decision usefulness. The results show that the adjective alone scores 18 of 100 points, while the marker line raises the score to 61 points. The provenance note raises the final wording to 90 points and reduces invented reader misreading. The conclusion is that a regional adjective should travel with visible recipe markers and a plain provenance note. Therefore this novel contribution offers a new framework for reading expressive menu language without banning playful invented dish names.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP006",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed are the invented dish names, marker counts, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the menus, dish names, plates, scores and reader counts are declared composite teaching inventions, and no real restaurant, cook, diner or region was studied.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Promised markers: 12 dish names x 3 markers = 36 markers",
+    "Present marker share: 17 / 36 = 0.472, about 47.2 percent",
+    "Missing markers: 36 - 17 = 19 markers",
+    "Marker line gain: 61 - 18 = 43 points",
+    "Provenance note gain: 90 - 61 = 29 points",
+    "Total wording gain: 90 - 18 = 72 points"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "invented dish names",
+    "regional origin adjective",
+    "recipe markers",
+    "menu provenance",
+    "descriptive food names",
+    "regional food labels"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:37:03Z",
+  "references": [
+    {
+      "authors": "Wansink, B., van Ittersum, K., and Painter, J. E.",
+      "database": "elsevier",
+      "doi": "10.1016/j.foodqual.2004.06.005",
+      "source": "Food Quality and Preference",
+      "source_site": "https://www.sciencedirect.com/science/article/abs/pii/S0950329304000941",
+      "title": "How descriptive food names bias sensory perceptions in restaurants",
+      "url": "https://doi.org/10.1016/j.foodqual.2004.06.005",
+      "year": 2005
+    },
+    {
+      "authors": "Jurafsky, D., Chahuneau, V., Routledge, B. R., and Smith, N. A.",
+      "database": "semantic scholar",
+      "doi": "10.22148/16.007",
+      "source": "Journal of Cultural Analytics",
+      "source_site": "https://pdfs.semanticscholar.org/d17f/31ce2ffd426e26ef80705557eeda1a453834.pdf",
+      "title": "Linguistic markers of status in food culture: Bourdieu's distinction in a menu corpus",
+      "url": "https://doi.org/10.22148/16.007",
+      "year": 2016
+    },
+    {
+      "authors": "Kim, S., and Magnini, V. P.",
+      "database": "elsevier",
+      "doi": "10.1016/j.ijhm.2020.102533",
+      "source": "International Journal of Hospitality Management",
+      "source_site": "https://www.sciencedirect.com/science/article/abs/pii/S0278431920300852",
+      "title": "The impacts of descriptive food names on consumer impressions",
+      "url": "https://doi.org/10.1016/j.ijhm.2020.102533",
+      "year": 2020
+    },
+    {
+      "authors": "Turnwald, B. P., Boles, D. Z., and Crum, A. J.",
+      "database": "pubmed central",
+      "doi": "10.1001/jamainternmed.2017.1637",
+      "source": "JAMA Internal Medicine",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5818791/",
+      "title": "Association between indulgent descriptions and vegetable consumption: Twisted carrots and dynamite beets",
+      "url": "https://doi.org/10.1001/jamainternmed.2017.1637",
+      "year": 2017
+    },
+    {
+      "authors": "Turnwald, B. P., Jurafsky, D., Conner, A., and Crum, A. J.",
+      "database": "apa psycnet",
+      "doi": "10.1037/hea0000501",
+      "source": "Health Psychology",
+      "source_site": "https://psycnet.apa.org:443/doi/10.1037/hea0000501",
+      "title": "Reading between the menu lines: Are restaurants' descriptions of healthy foods unappealing?",
+      "url": "https://doi.org/10.1037/hea0000501",
+      "year": 2017
+    },
+    {
+      "authors": "Murta, I. B. D., Souza, M. M. P. de, and Carrieri, A. de P.",
+      "database": "scielo",
+      "doi": "10.1590/s1678-69712010000100003",
+      "source": "RAM. Revista de Administração Mackenzie",
+      "source_site": "https://www.scielo.br/j/ram/a/PkRSzTq95jrqCnnwL3H6tBb/abstract/?lang=en",
+      "title": "Práticas discursivas na construção de uma gastronomia polifônica",
+      "url": "https://doi.org/10.1590/s1678-69712010000100003",
+      "year": 2010
+    },
+    {
+      "authors": "Choi, S., Liu, S. Q., and Mattila, A. S.",
+      "database": "sage journals",
+      "doi": "10.1177/1938965517730314",
+      "source": "Cornell Hospitality Quarterly",
+      "source_site": "https://research.cuhk.edu.hk/en/publications/consumer-response-to-authentic-language-versus-english-language-m-2/",
+      "title": "Consumer response to authentic-language versus English-language menu labeling in ethnic dining",
+      "url": "https://doi.org/10.1177/1938965517730314",
+      "year": 2018
+    },
+    {
+      "authors": "van Ittersum, K., Meulenberg, M. T. G., van Trijp, H. C. M., and Candel, M. J. J. M.",
+      "database": "wiley",
+      "doi": "10.1111/j.1477-9552.2007.00080.x",
+      "source": "Journal of Agricultural Economics",
+      "source_site": "https://research.wur.nl/en/publications/consumers-appreciation-of-regional-certification-labels-a-pan-eur",
+      "title": "Consumers' appreciation of regional certification labels: A pan-European study",
+      "url": "https://doi.org/10.1111/j.1477-9552.2007.00080.x",
+      "year": 2007
+    },
+    {
+      "authors": "Ho, K. F. X., Liu, F., and Tarabashkina, L.",
+      "database": "emerald publishing",
+      "doi": "10.1108/APJML-11-2022-0926",
+      "source": "Asia Pacific Journal of Marketing and Logistics",
+      "source_site": "https://research-repository.uwa.edu.au/en/publications/a-closer-look-at-geographical-indicators-how-food-labels-influenc/",
+      "title": "A closer look at geographical indicators: How food labels influence product values, authenticity and willingness to pay premium prices",
+      "url": "https://doi.org/10.1108/APJML-11-2022-0926",
+      "year": 2024
+    },
+    {
+      "authors": "Marcoz, E. M., Melewar, T. C., and Dennis, C.",
+      "database": "wiley",
+      "doi": "10.1002/jtr.2000",
+      "source": "International Journal of Tourism Research",
+      "source_site": "https://repository.mdx.ac.uk/id/eprint/20798/",
+      "title": "The value of region of origin, producer and protected designation of origin label for visitors and locals: The case of Fontina cheese in Italy",
+      "url": "https://doi.org/10.1002/jtr.2000",
+      "year": 2016
+    },
+    {
+      "authors": "Sanjuán-López, A. I., and Resano-Ezcaray, H.",
+      "database": "wiley",
+      "doi": "10.1111/1477-9552.12376",
+      "source": "Journal of Agricultural Economics",
+      "source_site": "https://onlinelibrary.wiley.com/doi/full/10.1111/1477-9552.12376",
+      "title": "Labels for a local food speciality product: The case of saffron",
+      "url": "https://doi.org/10.1111/1477-9552.12376",
+      "year": 2020
+    },
+    {
+      "authors": "Yu, Z., Kang, Y., Liu, P., Ou, H., Zhang, W., and He, X.",
+      "database": "europe pmc",
+      "doi": "10.3390/foods13162559",
+      "source": "Foods",
+      "source_site": "https://europepmc.org/articles/PMC11354147",
+      "title": "The influence of food names with different levels of concreteness on evaluations of food deliciousness and healthiness",
+      "url": "https://doi.org/10.3390/foods13162559",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A popular restaurant menu speaks before the kitchen does. Rice, beans, chicken, fish and soup arrive first as words. An invented dish name can make a humble plate sound festive, familiar or far away. A regional origin adjective does especially dense work. Mineiro points toward Minas Gerais cooking in the imagination of many Brazilian diners. Baiano evokes Bahia, coconut, pepper, palm oil and coastal memory for other readers. Gaucho suggests southern grilling, meat, fire and open country associations. None of those hints is a recipe. Each hint nevertheless creates an expectation before the plate reaches the table. Descriptive food names can bias sensory judgement in restaurant settings [1]. Menu language also carries status, price and provenance signals across large menu corpora [2]. Sensory and nostalgic names can warm impressions of the service still to come [3]. The regional adjective joins those effects and adds a geography claim. That extra claim deserves its own audit.\n\nThe problem is not that cooks borrow regional words. Brazilian cooking has always travelled, mixed and changed address. Families move, ingredients substitute, and neighbourhood restaurants adapt dishes to local budgets. A problem begins when the name promises markers that the plate does not show. Another problem begins when diners read a playful adjective as certified origin. A third problem appears when students treat the adjective as decoration only. Expressive choice then hides a small argument about place and belonging. The research question is direct. What does a regional origin adjective promise, and what must the menu show beside it? A second question follows from the first. How can a menu keep delight while refusing a false provenance claim? Those questions matter for Portuguese reading, consumer choice and respect for regional food cultures. They also matter when a simple plate carries a grand invented name.\n\nThis article treats the regional adjective as a claim with evidence duties. The claim may be weak, strong, playful or misleading. Its strength depends on nearby words, listed ingredients, cooking method and provenance notes. A bare adjective asks the diner to fill every gap from memory. A marker line narrows the promise to checkable features on the plate. A provenance note separates inspiration, house version and protected origin. That separation protects both diner and cook. The diner knows what to expect and what not to assume. The cook keeps freedom to adapt without pretending to certify a tradition. The novel contribution is a provenance audit for invented dish names. It extends descriptive name research toward regional adjectives in Portuguese menu language. It also gives teachers a concrete rewriting routine for expressive choices.\n\nThree distinctions organise the whole argument. First, a regional adjective is not automatically a geographical indication. Legal protection, collective reputation and menu poetry are different things. Second, a recipe marker is not a purity test. Okra, coconut, dried meat or greens can signal a reference without freezing a living cuisine. Third, absence of a marker is not always deception. Cost, season, allergy and local taste may justify substitution. Deception grows when substitution stays silent under a loud origin claim. Honesty therefore lives in the relation between name, line and plate. The audit scores that relation rather than policing regional identity. It asks whether the menu shows enough evidence for its own adjective.\n\nThe scene is deliberately ordinary. A popular restaurant sells lunch to workers, students, drivers and neighbours. Prices matter, queues move fast, and nobody reads a footnote for pleasure. Menu words must work at a glance. That constraint makes the regional adjective powerful and risky. One word can summon a whole imagined kitchen. One missing line can leave the diner guessing about pepper, pork, coconut or portion. The audit therefore values short repairs. It does not ask for essays beside every dish. It asks for a marker line, a provenance note and truthful limits. Small words can carry the evidence that the adjective alone cannot carry.\n\nA chalkboard makes the issue visible in miniature. The cook writes three invented names in coloured chalk before noon. Each name carries a region, a protein and a promise of abundance. Regular customers may know the kitchen and forgive every shortcut. A first time visitor has only the board, the price and the smell. That visitor reads the adjective as evidence because nothing else is offered. Menu language therefore distributes trust unevenly between insiders and strangers. Insiders bring memory of previous plates to the reading. Strangers bring stereotypes, hunger and a limited lunch budget. A fair menu should not require insider knowledge for basic clarity. Marker lines narrow that gap without flattening local character.\n\nPortuguese grammar intensifies the effect through compact classification. The regional adjective follows the noun and sounds like a settled type. It does not say inspired, adapted, remembered or certified. Those missing verbs hide the exact relation between plate and place. Readers supply a verb from their own experience. One reader supplies born, another supplies seasoned, another supplies guaranteed. Expressive analysis should recover those hidden verbs. Once recovered, each verb can be tested against ingredients and method. The audit is thus a reading exercise before it is a scoring exercise. It slows down one adjective long enough to inspect its claim.\n\nThe stakes are modest in money and large in meaning. A lunch plate may cost less than a bus pass for the week. Its name still teaches diners how regions should be imagined. Repeated names can turn Bahia into pepper, Minas into rusticity and the south into meat. Those reductions travel far beyond one restaurant counter. They shape school jokes, tourist expectations and migrant self recognition. Careful menu language interrupts that reduction at a daily site. It shows a region as practice, variation and present day cooking. That is why one adjective deserves a full audit."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Descriptive names work because expectation seasons perception. Diners who ate evocatively named foods rated them as more appealing and tasty in a cafeteria experiment [1]. The same study tradition warns against inflating expectations beyond the food. Indulgent descriptions increased vegetable selection without changing preparation in a dining hall study [4]. Words alone moved choice while the vegetable stayed materially similar. Menu descriptions of healthy items used fewer appealing themes than standard items [5]. Regional words belonged to the appealing vocabulary that healthy sections often lacked. A regional adjective can therefore lend appetite, tradition and texture in one stroke. It can also borrow authority that the kitchen never earned. Theory must separate appetite appeal from provenance evidence.\n\nMenu corpus research shows that provenance words signal status as well. Expensive restaurants mention farms, origins and specific sources more often in large menu data [2]. Cheaper menus rely more on vague praise and reassurance. A popular restaurant sits between those poles. Its regional adjective may promise authenticity without naming a farm, cook or town. That promise can feel warm rather than luxurious. It can also imitate provenance language while supplying no source at all. The audit asks what kind of provenance the adjective actually performs. Is it memory, style, ingredient reference, birthplace or certification? Each answer needs different evidence beside the name.\n\nBrazilian gastronomy writing adds a discursive layer. Murta, Souza and Carrieri studied menus, documents and interviews in a Minas Gerais district [6]. They found polyphony across gastronomic activities, with typical and exotic offers side by side. Menus projected district identity to visitors while everyday practices kept changing culinary meanings [6]. That finding matters for a single adjective on a lunch menu. Identity is performed through many voices, not owned by one word. A dish name joins owners, cooks, customers, tourists and memories in one short phrase. The audit should hear those voices without surrendering judgement. Polyphony explains mixture; it does not excuse a silent mismatch.\n\nAuthentic language labels show another tension. Choi, Liu and Mattila found different menu responses according to need for cognitive closure [7]. Diners who disliked ambiguity reacted worse to authentic language labels. Diners comfortable with ambiguity responded more favourably to those labels [7]. A regional adjective in Portuguese can create a smaller version of that split. One diner hears home, recognition and appetite. Another hears uncertainty about ingredients, heat, pork or price. A marker line reduces ambiguity without deleting the evocative word. It lets recognition and information share the same menu space.\n\nRegional certification research clarifies the strongest end of the claim. Van Ittersum and colleagues studied appreciation of regional certification labels across Europe [8]. Consumers read such labels through quality warranty and economic support dimensions. Protected names promised an authentic product rather than a loose style. A menu adjective rarely carries that legal machinery. Diners may still import the warranty feeling into an ordinary lunch choice. The audit therefore marks certification language as a separate category. Words such as protected, certified or original demand documents, not adjectives. Inspiration and house version demand only honest wording.\n\nGeographical origin labels can raise perceived value through authenticity. Ho, Liu and Tarabashkina found stronger effects for region of origin cues than country cues [9]. Authenticity mediated relations between origin labels, value perceptions and premium willingness. That mechanism helps explain why one regional word can lift a simple plate. It also raises the ethical stakes of borrowing the word. If authenticity carries value, false authenticity extracts value. Marcoz, Melewar and Dennis found origin generally valued above protected designation for Fontina cheese [10]. Distance changed the importance of certification for visitors and locals [10]. Nearby diners may judge markers from lived knowledge. Distant diners may need the menu line even more.\n\nLocal labels also interact with roots and knowledge. Sanjuan-Lopez and Resano-Ezcaray examined local, organic and protected labels for saffron [11]. Protected origin carried the highest willingness to pay in their choice experiment. Local origin also attracted a premium, especially among rooted and knowledgeable consumers [11]. A regional dish adjective can activate similar roots at lunch. It may speak to migrants missing home food. It may speak to neighbours who know exactly which marker should appear. The same word can comfort one reader and challenge another. Audit criteria must respect both readings.\n\nConcreteness research supports the marker line repair. Yu and colleagues found high concreteness food names rated as more delicious [12]. Low concreteness names were rated as healthier in their experiments [12]. A regional adjective alone is evocative but weakly concrete. It names a place style without naming what will arrive. Ingredient and cooking words add concrete mental imagery. Okra, coconut rice, charcoal grill and bean soup can be pictured. Provenance notes add a different concreteness about claim limits. Together they turn atmosphere into checkable expectation.\n\nExpressive language theory completes the frame. Adjective choice and ordering shape meaning beyond denotation in Portuguese texts. A postposed regional adjective classifies the dish while colouring it. Frango mineiro sounds like a type, a promise and a compliment at once. The noun names the food; the adjective recruits a territory. That recruitment can honour a tradition or flatten it into seasoning. Flattening happens when one pepper, one colour or one cliché stands for a whole region. The audit counters flattening by asking for plural markers. Recipe, method, accompaniment and provenance each carry part of the claim.\n\nExpectation also shapes disappointment after the first bite. A name that promises a region sets a comparison standard. The plate is judged against remembered home cooking or travel meals. Descriptive name research shows favourable comments can rise with evocative labels [1]. The reverse risk appears when the plate contradicts the label. Diners may forgive a plain name for a plain plate. They may resent a regional name for a generic plate. Resentment targets the borrowing, not only the seasoning. That moral colouring distinguishes provenance claims from sensory praise. Succulent can fail as taste; mineiro can fail as belonging.\n\nStatus language adds another layer to the regional word. Jurafsky and colleagues linked menu vocabulary with restaurant price classes [2]. Provenance detail often marked expensive menus in their corpus. Popular restaurants may borrow that detail in compressed form. One adjective can imitate a farm story without naming any farm. The imitation may raise perceived care at almost no cost. Kim and Magnini showed descriptive names can shape warmth and competence impressions [3]. Regional names may borrow competence from an imagined tradition. Audit criteria ask whether competence is demonstrated or merely suggested. Demonstration needs markers, method or an accountable cook voice.\n\nAppraisal language helps name the evaluation inside the adjective. Regional words praise through belonging rather than through explicit quality terms. They say this plate comes from somewhere that knows food. That praise can honour grandmothers, migrants, markets and regional techniques. It can also turn living people into a flavour backdrop. The difference lies in specificity and credit. Specific markers credit practices instead of consuming an identity. A provenance note credits inspiration while admitting present authorship. Together they move appraisal from vague aura toward accountable respect. Theory therefore supports repair, not removal, of regional adjectives."
+    },
+    {
+      "title": "Approach",
+      "text": "The method uses declared composite materials invented for this audit. No real restaurant, cook, diner, menu or town was studied. Twelve invented dish names form the first sample. Four names use mineiro, four use baiano and four use gaucho. Each name promises three recipe markers in the invented menu scenario. Markers may concern ingredient, accompaniment, cooking method or serving form. The coding step records promised markers, present markers and missing markers. Selection criteria require a simple plate and a regional adjective. Exclusion criteria remove protected product names and festive special dishes. The sample therefore matches the catalogue theme of invented names for simple dishes.\n\nThe twelve invented names are Mineiro chicken with okra, Mineiro beans with sausage, Mineiro corn cake and Mineiro pork with greens. The baiano set contains Baiano fish stew, Baiano shrimp rice, Baiano bean fritter plate and Baiano chicken with coconut. The gaucho set contains Gaucho grilled beef, Gaucho rice with dried meat, Gaucho bean soup and Gaucho sausage plate. Each invented plate description was fixed before scoring began. Three names show all three promised markers on the plate. Five names show some markers and miss others. Four names show none of the promised markers. Those counts are teaching data, not field observations.\n\nThe second step compares three wordings for one invented chicken plate. Version A reads Mineiro Chicken with no further line. Version B adds chicken, okra, cornmeal, greens and rice in a short line. Version C keeps that line and adds a provenance note. The note calls the dish a house version inspired by Minas Gerais cooking. It also states that no protected origin is claimed. Price, portion and cooking time stay identical across versions. Only the words beside the adjective change. That control isolates language as the audited variable.\n\nFive criteria score each wording from zero to twenty points. Origin claim clarity asks what kind of regional claim is being made. Recipe marker match asks whether promised markers appear in the line. Provenance honesty asks whether inspiration and certification stay separate. Ingredient transparency asks whether major components can be seen quickly. Decision usefulness asks whether a hurried diner can choose or ask well. The protocol defines anchors before scores are assigned. Zero means absent or misleading information. Ten means partial information with important gaps. Twenty means clear, checkable and proportionate information. The analysis compares totals and criterion patterns, not totals alone.\n\nAn invented reader exercise checks interpretation under the three wordings. Sixty imagined readers see each version in the teaching scenario. Each reader either acts with a stated reason, hesitates or misreads the claim. Misreading means treating the adjective as certified origin or guaranteed recipe. Hesitation means needing a question before choosing. Acting with a stated reason means naming a marker, limit or preference. These counts are composite inventions declared in advance. They illustrate the audit logic and estimate no population. No survey, classroom test or sales record stands behind them.\n\nComparison rules guard against purity policing. A substitution can score well when the menu declares it plainly. A traditional marker can score poorly when provenance language overclaims. The source hierarchy also matters during interpretation. Menu name experiments explain expectation effects [1][4]. Regional label studies explain warranty and authenticity effects [8][9]. Concreteness research explains why marker lines help imagery [12]. The audit combines those sources into one practical rubric. It does not turn any single study into a menu law.\n\nMarker selection follows four inclusion rules in the protocol. A marker must be visible, tasteable or checkable before payment. It must distinguish the named reference from a generic plate. It must be stated in ordinary words a hurried diner understands. It must not require specialist regional knowledge to verify. Okra in the sauce passes those rules for the invented chicken. A vague claim of grandmother seasoning fails the visibility rule. Charcoal grilling passes when method is stated beside the beef. Coconut in rice passes when the ingredient line names it. Rules keep the audit practical for chalkboards and printed menus.\n\nScoring anchors were written before totals were calculated. Origin clarity earns low points for an adjective standing alone. It earns middle points when markers imply a style. It earns high points when claim type is named directly. Provenance honesty earns low points when certification remains ambiguous. It earns high points when inspiration and protection are separated. Ingredient transparency rewards major components, allergens and strong flavours. Decision usefulness rewards information that changes a choice or question. Anchors reduce the temptation to reward pretty wording alone. They also let another reader repeat the audit on new names.\n\nSensitivity checks test whether conclusions depend on one criterion. Removing decision usefulness still leaves version C ahead of version B. Removing provenance honesty narrows but does not erase the gap. Doubling marker match rewards version B more than version C. Even then, the bare adjective remains far behind both repairs. The ordering is therefore robust inside the teaching model. Exact point values remain judgement calls under declared anchors. Readers should trust the direction more than the decimal precision. That caution matches the composite status of every number here.\n\nReliability in this composite audit means transparent judgement. Another reader can inspect the same names, markers and anchors. Disagreement can then locate the exact criterion in dispute. One reader may value marker match above provenance honesty. Another may reverse that priority for a migrant neighbourhood. The rubric makes the disagreement discussable rather than hidden. Scores should therefore start conversations, not end them. Menus remain social texts read by situated people."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The twelve name coding shows a wide evidence gap. Twelve names promise thirty six recipe markers in total. Only seventeen markers appear in the invented plate descriptions. Nineteen promised markers are missing from the plate. Three names keep the full marker set. Five names keep part of the set. Four names keep none of the promised markers. The results show that a regional adjective often travels without its evidence. That finding is the centre of the audit. The adjective sounds complete while the plate description remains incomplete. Diners must supply the missing recipe from memory, hope or stereotype.\n\nMarker absence has different meanings across the invented set. Mineiro corn cake without cornmeal breaks its own noun promise. Baiano shrimp rice without shrimp or coconut breaks two expectations at once. Gaucho grilled beef cooked in sauce without grill marks weakens method evidence. Some absences concern expensive ingredients and honest budget limits. Other absences concern cheap accompaniments that the menu could name easily. The audit therefore separates material substitution from silent omission. A declared substitution can remain respectable and appetising. A silent omission under a regional banner creates the provenance debt.\n\nVersion A scores only 18 of 100 points. Origin clarity receives 4 points because mineiro could mean style, birthplace or certification. Marker match receives 3 points because no marker line appears. Provenance honesty receives 5 points because nothing false is stated, yet nothing limits the claim. Ingredient transparency receives 2 points because chicken is the only visible component. Decision usefulness receives 4 points because the diner must ask basic questions. The bare adjective is short, musical and memorable. It is also the least checkable wording in the exercise. Brevity alone cannot carry a regional promise.\n\nVersion B rises to 61 of 100 points. The marker line names chicken, okra, cornmeal, greens and rice. Origin clarity improves because the adjective now points to visible features. Marker match improves because promised elements can be checked. Ingredient transparency improves for diners avoiding pork, pepper or heavy sauces. Provenance honesty remains limited because certification ambiguity survives. A diner may still read mineiro as guaranteed origin. Decision usefulness rises because questions become specific rather than basic. The gain from version A to version B is 43 points. Concrete words do most of that work, consistent with concreteness findings [12].\n\nVersion C reaches 90 of 100 points. It keeps the marker line and adds the house version provenance note. Origin clarity rises because inspiration is named as inspiration. Provenance honesty rises because protected origin is explicitly not claimed. Marker match stays high because the same ingredients remain visible. Ingredient transparency stays high because no component disappears. Decision usefulness rises because the diner can accept adaptation knowingly. The gain from version B to version C is 29 points. Those points come from claim limits, not from extra ingredients. Honest limits therefore add value rather than weakening appetite language.\n\nThe invented reader exercise follows the same pattern. With version A, 17 imagined readers act with a stated reason. Another 25 hesitate before deciding, and 18 misread the claim. With version B, 36 act with a stated reason and 16 hesitate. Only 8 still misread the adjective as certified origin. With version C, 49 act with a stated reason and 8 hesitate. Only 3 misread the provenance claim. The results show fewer questions and fewer false warranties as evidence appears. These invented counts cannot prove real diner behaviour. They make the rubric consequences visible for teaching and menu revision.\n\nA price thought experiment sharpens the fairness issue. Suppose the bare adjective supports a premium of three currency units. The plate contains none of the promised markers. The diner pays for geography that never arrives. Suppose instead that markers appear and provenance stays honest. A premium may then pay for ingredients, labour and care. Regional label research shows authenticity can support premium willingness [9][11]. That support becomes extraction when authenticity is only verbal. Menu honesty therefore protects price legitimacy as well as taste expectation. The audit gives cooks a way to earn the premium openly.\n\nRegional respect also improves under version C. The note honours Minas Gerais cooking as inspiration without freezing it. It admits that the present kitchen cooks its own house version. That admission leaves room for migration, substitution and invention. Murta and colleagues showed gastronomic identity as polyphonic practice rather than a single voice [6]. A house version note joins that polyphony honestly. It says who is speaking now and which tradition is being referenced. Silence, by contrast, lets the adjective impersonate the whole region. Respect needs attribution, not merely appetite.\n\nThe audit also helps diners with different knowledge levels. A migrant diner may recognise markers and judge substitutions quickly. A visitor may need the line to imagine heat, texture and accompaniment. Choi and colleagues showed ambiguity tolerance changes responses to authentic labels [7]. Marker lines serve the ambiguity averse reader without punishing the recognising reader. The recognising reader still sees the beloved adjective first. The cautious reader receives ingredients before committing money. Good menu language can welcome both readers at once. It does not force a choice between poetry and information.\n\nTeachers can turn the rubric into a Portuguese lesson. Students collect invented names from a composite menu prepared in class. They underline the regional adjective and circle every marker word. They then classify the claim as style, inspiration, house version or certification. Next they rewrite the weakest name with a marker line. Finally they add a provenance note in one short sentence. The exercise joins expressive choice, argument and consumer reading. It also teaches that adjectives can make claims needing evidence. That lesson transfers to headlines, advertisements and product labels.\n\nSeveral limits bound the conclusions. The sample is invented, small and deliberately simple. Real menus contain photographs, prices, waiter explanations and local reputations. Real regional cuisines exceed any three marker checklist. Marker selection itself can reproduce stereotypes if handled carelessly. The rubric must therefore invite cook knowledge and regional voices. It should ask which markers matter here, for this dish, today. It should never declare one recipe the eternal regional truth. The audit judges menu evidence, not cultural belonging.\n\nA stronger field version would collect real menus with permission. It would interview cooks about substitutions, costs and intended references. It would ask diners what each adjective made them expect. It would compare expectation before eating with judgement after eating. Descriptive name experiments already show expectation can colour judgement [1][3]. Regional label studies show origin can colour value and trust [8][10]. The present composite audit prepares categories for that fieldwork. It does not replace the voices of cooks and diners. Its numbers are a teaching model with declared inventions.\n\nWorked rewrites show how little space honesty needs. Baiano fish stew becomes fish stew with coconut, pepper and coriander. A short note adds house version, cooked here, no protected origin claimed. Gaucho grilled beef becomes charcoal grilled beef with farofa and greens. Its note admits a neighbourhood adaptation for lunch service. Mineiro pork with greens becomes pork, greens, beans and cornmeal. The note names inspiration without promising a farm or town. Each rewrite keeps the regional adjective in first position. Each adds evidence in the second line. Menu design can preserve hierarchy while repairing the claim.\n\nAllergen and avoidance information strengthens the same repair. Coconut, shrimp, pork and pepper matter beyond regional symbolism. A marker line reveals components that some diners must avoid. It also reveals heat and richness before money changes hands. Choi and colleagues showed ambiguity can sour menu response [7]. Ingredient clarity reduces ambiguity at the exact decision point. The regional adjective may attract attention from across the room. The marker line should answer the questions attention creates. Attraction without answers becomes a queue of avoidable questions.\n\nCooks may fear that provenance notes weaken desire. The invented exercise suggests the opposite under declared assumptions. Readers acted more often when limits were stated plainly. Trust can support appetite when the plate sounds cared for. Regional certification research links warranty feelings with willingness to pay [8]. A house version note offers a humbler warranty of honesty. It promises that the kitchen knows what it borrowed. It also promises that adaptation was chosen, not concealed. That promise suits popular restaurants built on repeat neighbourhood trust.\n\nStudents often discover stereotypes during the marker exercise. They may assign pepper to every baiano plate without reflection. They may assign meat abundance to every gaucho plate. They may assign rustic simplicity to every mineiro plate. Discussion should challenge those shortcuts with regional diversity. Murta and colleagues found typical and exotic voices coexisting in gastronomy [6]. A single adjective cannot contain that plurality. Marker choices should therefore be justified dish by dish. The lesson joins language analysis with cultural humility.\n\nDigital menus make the repair even easier to test. A short marker line can appear under the invented name. A provenance clause can sit beside price and portion. Photographs can show accompaniments that words might miss. Search filters can flag pork, shrimp, coconut and pepper. None of that technology removes the language duty. A photograph of a generic plate cannot certify regional origin. Digital abundance can even multiply the adjective across platforms. Each repetition repeats the claim and its evidence debt. The audit therefore applies to boards, paper, screens and delivery apps."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The regional origin adjective is a small word with a large promise. It can summon recipe, memory, territory and warranty in one glance. The audit shows that the adjective alone leaves that promise under evidenced. Twelve invented names promised thirty six markers and showed only seventeen. The bare wording scored 18 points in the rewrite exercise. A marker line raised the score to 61 points. A provenance note raised the final wording to 90 points. Evidence and limits, not louder adjectives, produced the improvement.\n\nThe conclusion is therefore practical rather than purist. Keep the invented dish name when it delights and invites. Add visible recipe markers beside the regional adjective. State whether the plate is inspiration, house version or protected origin. Declare substitutions that change the expected plate. Those four moves protect diner choice, cook freedom and regional respect. They also turn expressive language into a fair miniature argument. The novel contribution is that provenance audit for menu adjectives. This new framework helps readers ask what a name claims and shows.\n\nA menu can remain playful without borrowing false geography. Mineiro, baiano and gaucho can still sing above simple plates. Their music becomes trustworthy when ingredients and limits stand nearby. The diner then chooses with appetite and information together. The cook adapts openly instead of hiding behind a territory. The region is referenced as living culture, not used as seasoning. That is the standard this audit recommends for invented dish names.\n\nFuture menu writers can apply the audit in under one minute. Read the adjective aloud and name its hidden verb. Circle the markers that a diner can actually check. Add one line for ingredients or method where evidence is thin. Add one clause separating inspiration from protected origin [9]. Then keep the name only if the plate can honour it. That routine preserves pleasure, price fairness and regional credit. It gives expressive Portuguese a standard worthy of its appetite.\n\nThe final standard is simple enough for a chalkboard. Name the region only as strongly as the plate allows. Show the markers that make the reference recognisable. Admit adaptation where the kitchen has changed the dish. Refuse certification language unless documents support it [8]. Those habits protect the diner who pays, the cook who adapts and the region that is referenced. They also give students a transferable way to read expressive claims. An adjective is never only decoration when it carries a place. It is a promise that should arrive with evidence on the menu.\n\nThat promise can still be generous, funny and proud. Invented names need not become timid ingredient lists. They need a second line that earns the first line. With markers visible and provenance honest, delight and truth can share the board. The regional adjective then invites curiosity instead of extracting trust. It honours living cooking rather than freezing a stereotype. It lets a simple plate speak with a clear regional accent."
+    }
+  ],
+  "slug": "invented-dish-name-regional-origin-adjective-recipe-marker-provenance-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Declared composite coding of twelve invented regional dish names and promised recipe markers.",
+      "rows": [
+        [
+          "Marker outcome",
+          "Dish names",
+          "Share of 12",
+          "Interpretation"
+        ],
+        [
+          "All three markers present",
+          "3",
+          "25.0%",
+          "Adjective fully evidenced"
+        ],
+        [
+          "Some markers present",
+          "5",
+          "41.7%",
+          "Partial provenance debt"
+        ],
+        [
+          "No markers present",
+          "4",
+          "33.3%",
+          "Adjective without evidence"
+        ],
+        [
+          "Promised markers present",
+          "17 of 36",
+          "47.2%",
+          "Less than half shown"
+        ]
+      ],
+      "source": "Declared composite teaching construction invented for this article; no real menu, restaurant, cook or diner was studied."
+    },
+    {
+      "caption": "Five criterion audit scores for three invented wordings of one regional chicken plate.",
+      "rows": [
+        [
+          "Criterion",
+          "A adjective alone",
+          "B marker line",
+          "C marker and provenance"
+        ],
+        [
+          "Origin claim clarity",
+          "4",
+          "13",
+          "19"
+        ],
+        [
+          "Recipe marker match",
+          "3",
+          "16",
+          "18"
+        ],
+        [
+          "Provenance honesty",
+          "5",
+          "8",
+          "19"
+        ],
+        [
+          "Ingredient transparency",
+          "2",
+          "14",
+          "17"
+        ],
+        [
+          "Decision usefulness",
+          "4",
+          "10",
+          "17"
+        ],
+        [
+          "Total",
+          "18",
+          "61",
+          "90"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per menu wording version.",
+      "rows": [
+        [
+          "Outcome",
+          "A adjective alone",
+          "B marker line",
+          "C marker and provenance"
+        ],
+        [
+          "Act with a stated reason",
+          "17",
+          "36",
+          "49"
+        ],
+        [
+          "Hesitate before deciding",
+          "25",
+          "16",
+          "8"
+        ],
+        [
+          "Misread as certified origin",
+          "18",
+          "8",
+          "3"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented composite counts declared in this article; not survey, classroom, sales or field data."
+    }
+  ],
+  "title": "Mineiro on the Menu: Regional Origin Adjectives, Recipe Markers and Provenance in Invented Dish Names"
+}

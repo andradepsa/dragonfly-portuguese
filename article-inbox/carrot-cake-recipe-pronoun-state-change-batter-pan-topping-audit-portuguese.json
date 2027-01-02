@@ -1,0 +1,334 @@
+{
+  "abstract": "The objective of this article is to audit how Portuguese pronouns track state changes in an invented carrot cake recipe. The method compares three invented versions through ten answer slots, five scoring criteria and twenty pronoun, clitic or zero tokens. The audit examines antecedent uniqueness, state-change labelling, verb affordance fit, container-content separation and recovery testability. The result shows that the bare pronoun chain scores 20 points, the partly named version scores 47 points and the state-labelled version scores 91 points. Competing candidates affect 66.7 percent of tokens in the first version and no tokens in the third version. The conclusion is that naming mixture, batter and cake at each transformation improves pronoun recovery without banning clear pronouns. Cooling and covering require explicit objects because cake, pan and topping share feminine gender and compete as antecedents. For classroom revision, the invented case separates harmless pronoun economy from ambiguity that transfers risk to the reader.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP002",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented recipe versions, token counts, slots and scores described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the recipe versions, token counts, scores and kitchen class are invented teaching materials, and the article gives no cooking, allergen or food-safety advice for any real kitchen.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total = antecedent uniqueness + state-change labelling + verb affordance fit + container-content separation + recovery testability = 100 points maximum",
+    "Version A total: 5 + 3 + 6 + 4 + 2 = 20 points, with 1 of 10 slots closed",
+    "Version B total: 11 + 8 + 12 + 10 + 6 = 47 points, with 4 of 10 slots closed",
+    "Version C total: 19 + 18 + 18 + 19 + 17 = 91 points, with 10 of 10 slots closed",
+    "Gain decomposition: A to B = 47 minus 20 = 27 points; B to C = 91 minus 47 = 44 points; A to C = 71 points",
+    "Competing-token shares: A 6/9 = 66.7 percent; B 3/7 = 42.9 percent; C 0/4 = 0 percent; all versions 9/20 = 45.0 percent",
+    "Word counts: version A 28 words, version B 37 words, version C 73 words; C minus A = 45 additional words",
+    "Points per added word: A to B 27 points / 9 words = 3.0; B to C 44 points / 36 words = 1.22 approximately",
+    "Slot closure rates: A 1/10 = 10 percent, B 4/10 = 40 percent, C 10/10 = 100 percent"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "receita bolo de cenoura pronomes coesão coerência progressão temática português",
+    "carrot cake recipe pronoun state change batter pan topping audit Portuguese",
+    "coesão referencial anáfora clítico ela massa forma cobertura receita",
+    "BNCC EM13LP02 coesão coerência progressão temática receita pronomes",
+    "antecedent competition feminine nouns Portuguese recipe cohesion framework",
+    "null object clitic accessibility container content separation procedural text"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:55:39Z",
+  "references": [
+    {
+      "authors": "Simões, A.; Leitão, M.",
+      "database": "crossref",
+      "source": "Letrônica",
+      "source_site": "https://doi.org/",
+      "title": "A influência da coesão e da coerência no processamento correferencial de pronomes e nomes repetidos em português brasileiro",
+      "url": "https://doi.org/10.15448/1984-4301.2014.1.16713",
+      "year": 2014
+    },
+    {
+      "authors": "Müller, A.",
+      "database": "crossref",
+      "source": "Linha D'Água",
+      "source_site": "https://doi.org/",
+      "title": "Pronomes e anáfora - o estado da arte",
+      "url": "https://doi.org/10.11606/issn.2236-4242.v0i16p17-37",
+      "year": 2003
+    },
+    {
+      "authors": "Ariel, M.",
+      "database": "taylor francis",
+      "source": "Discourse Processes",
+      "source_site": "https://doi.org/",
+      "title": "Accessibility Marking: Discourse Functions, Discourse Profiles, and Processing Cues",
+      "url": "https://doi.org/10.1207/s15326950dp3702_2",
+      "year": 2004
+    },
+    {
+      "authors": "Walker, M.",
+      "database": "oxford academic",
+      "source": "Centering Theory In Discourse",
+      "source_site": "https://doi.org/",
+      "title": "Centering, Anaphora Resolution, and Discourse Structure",
+      "url": "https://doi.org/10.1093/oso/9780198236870.003.0019",
+      "year": 1997
+    },
+    {
+      "authors": "Arnold, J.",
+      "database": "taylor francis",
+      "source": "Discourse Processes",
+      "source_site": "https://doi.org/",
+      "title": "The Effect of Thematic Roles on Pronoun Use and Frequency of Reference Continuation",
+      "url": "https://doi.org/10.1207/s15326950dp3102_02",
+      "year": 2001
+    },
+    {
+      "authors": "Kaiser, E.; Cherqaoui, B.",
+      "database": "crossref",
+      "source": "Empirical Perspectives on Anaphora Resolution",
+      "source_site": "https://doi.org/",
+      "title": "Effects of coherence on anaphor resolution, and vice versa: Evidence from French personal pronouns and anaphoric demonstratives",
+      "url": "https://doi.org/10.1515/9783110464108-004",
+      "year": 2016
+    },
+    {
+      "authors": "Gonçalves, A.; Colaço, M.",
+      "database": "crossref",
+      "source": "Revista da Associação Portuguesa de Linguística",
+      "source_site": "https://doi.org/",
+      "title": "A coesão referencial em textos traduzidos do inglês para o português: a questão dos sujeitos nulos",
+      "url": "https://doi.org/10.26334/2183-9077/rapln5ano2019a10",
+      "year": 2019
+    },
+    {
+      "authors": "Costa, L.",
+      "database": "crossref",
+      "source": "Revista do Centro de Estudos da Linguagem da Fundação Universidade Federal de Rondônia",
+      "source_site": "https://doi.org/",
+      "title": "Pronomes pessoais: contínuo referencial no português brasileiro",
+      "url": "https://doi.org/10.47209/2594-4916.v.8.n.1.p.188-204",
+      "year": 2021
+    },
+    {
+      "authors": "da Silva Carvalho, D.",
+      "database": "oxford academic",
+      "source": "Gender and Noun Classification",
+      "source_site": "https://doi.org/",
+      "title": "On gender agreement in Brazilian Portuguese",
+      "url": "https://doi.org/10.1093/oso/9780198828105.003.0007",
+      "year": 2018
+    },
+    {
+      "authors": "Lazzarini Cyrino, S.",
+      "database": "crossref",
+      "source": "Revista Letras",
+      "source_site": "https://doi.org/",
+      "title": "On the existence of null complement anaphora in Brazilian Portuguese",
+      "url": "https://doi.org/10.5380/rel.v63i0.18562",
+      "year": 2004
+    },
+    {
+      "authors": "Maximiâno Lins, M.; Marques Toneli, P.; Bertucci Barbosa, J.",
+      "database": "crossref",
+      "source": "Revista InterteXto",
+      "source_site": "https://doi.org/",
+      "title": "A coesão referencial lexical por anáfora em produções textuais dissertativo-argumentativas estilo ENEM",
+      "url": "https://doi.org/10.18554/it.v17i00.8432",
+      "year": 2024
+    },
+    {
+      "authors": "Arnold, J.",
+      "database": "crossref",
+      "source": "Theoretical Linguistics",
+      "source_site": "https://doi.org/",
+      "title": "What should a theory of pronoun interpretation look like? Commentary on Kehler & Rohde (2013): A probabilistic reconciliation of coherence-driven and centering-driven theories of pronoun interpretation",
+      "url": "https://doi.org/10.1515/tl-2013-0003",
+      "year": 2013
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A carrot cake recipe can look too simple to fail as a text. The invented case examined here begins with carrots, eggs and oil in a blender. Flour is added next, and the mixture is poured into a pan. Forty minutes later, something is left to cool and then covered with topping. The cooking actions are familiar, but the Portuguese pronouns carrying them are not equally clear.\n\nThe problem is the small feminine pronoun attached to several verbs. In version A, the cook is told to stir it, pour it, bake it, cool it and cover it. Each verb changes what the pronoun can sensibly mean. The carrots become a blended mixture, the mixture becomes batter, and the batter becomes a cake. A pronoun that survives every transformation may hide the transformation itself.\n\nThis article treats that hiding as a cohesion problem, not as a grammar mistake. Portuguese allows pronouns, clitics and omitted objects in many ordinary instructions. The question is whether the reader can recover one antecedent without guessing. Research on Brazilian Portuguese shows that pronouns and repeated names are processed differently in coreference [1]. A repeated name is therefore not always redundant decoration.\n\nPronouns are also not empty placeholders waiting for the nearest noun. Work on pronouns and anaphora shows that form, position and discourse status all guide interpretation [2]. In a recipe, however, the nearest feminine noun may be flour, batter, pan or topping. The correct object is often supplied by cooking knowledge rather than by the sentence. That division of labour is exactly what this audit measures.\n\nAccessibility offers a useful first distinction for the case. A highly accessible referent can be carried by a reduced form, while a less accessible one needs fuller marking [3]. The batter is highly accessible just after it is named and mixed. It becomes less accessible after the pan, the oven and the topping enter the scene. Version A keeps the reduced form long after accessibility has fallen.\n\nThe invented recipe has three versions written for the same fictional kitchen class. Version A is a bare pronoun chain of twenty-eight Portuguese words. Version B names the mixture and the batter once, but still leaves cooling and covering implicit. Version C renames the food at each state change and separates cake from pan. No real cook, student, recipe book or kitchen was examined.\n\nThe new framework proposed here is a state-change pronoun audit. Its contribution is to ask what the food is called after each irreversible operation. Blending ends the separate life of the carrots as pieces. Adding flour creates batter with a new texture and a new risk of lumps. Baking creates a cake whose centre, crust and temperature behave differently from batter.\n\nThis angle differs from a general warning against ambiguous pronouns. Some pronouns in the recipe are harmless because the verb allows only one object. Nobody pours a pan into batter or covers topping with cake in the intended reading. Other pronouns are costly because two readings lead to different actions. Cooling the cake in the pan and cooling it on a rack are not the same instruction.\n\nFairness also matters in a teaching text. An experienced baker repairs a weak pronoun from memory and may never notice the gap. A beginner, a child reading aloud, or a cook using a screen reader has less spare attention. The text should not reward prior expertise by punishing literal reading. Clear antecedents are a form of access, not a loss of elegance.\n\nThe audit therefore compares textual completeness, not cooking talent or taste. It does not claim that version C makes a better cake in every kitchen. It claims that version C answers more questions before hands become dirty. Those questions concern antecedents, state labels, containers, tests, timing, allergens and recovery. A recipe that answers them in advance prevents avoidable mid-action rereading.\n\nThe invented class also explains why the audit uses a beginner as its imagined reader. A beginner reads while measuring, washing carrots and watching a hot oven. Attention is divided between text, tools, ingredients and time. Under that load, a pronoun with two candidates is not a small stylistic matter. It becomes another task competing with safe handling of blades and heat. The framework therefore treats recoverability as part of procedural kindness.\n\nPortuguese recipe language often trusts shared kitchen knowledge. Grandmothers, neighbours and video presenters can point, taste and correct in real time. A written school text has no pointing hand and no shared bowl. It must replace gesture with naming at the moments where gesture would have helped. Version C performs that replacement only at state changes and separations. It does not describe every spoon, bowl or movement.\n\nThe case is deliberately ordinary because ordinary texts hide their assumptions best. Nobody argues about a carrot cake pronoun in daily life. The cook either succeeds from experience or quietly repairs the text. That quiet repair is invisible to editors and teachers. An audit makes the repair visible and countable. Once counted, the class can decide whether the inference was intended teaching or accidental burden.\n\nThe objective is to test whether naming state changes improves pronoun recovery. The method compares three invented versions through ten answer slots and five criteria. The result will show a large gain from version A to version C. The conclusion will separate harmless pronoun economy from pronoun use that transfers risk to the reader. That separation is the practical contribution for Portuguese teaching materials."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Centering approaches describe how discourse keeps one entity in focus across utterances. A pronoun usually signals that the current centre has not changed [4]. In version A, the pronoun chain falsely suggests one stable centre from blender to topping. The food, however, changes state, container and grammatical gender possibilities along the way. The centre is continuous as matter but discontinuous as an instruction object.\n\nThematic roles add a second constraint on pronoun interpretation. Whether an entity is agent, patient, instrument or location affects later reference [5]. The pan begins as a destination, becomes a container in the oven, and ends as an object to remove. The batter begins as a patient of stirring and pouring, then becomes the thing baked. A single pronoun cannot mark those role changes by itself.\n\nCoherence relations also shape which antecedent a reader selects. Anaphor resolution depends on why one clause follows another, not only on noun distance [6]. In a recipe, sequence is causal as well as temporal. Flour is added so that batter forms, and batter is poured so that baking can begin. When the causal product receives no name, the pronoun points backward to ingredients instead of forward to the product.\n\nPortuguese makes the problem sharper through null subjects and omitted objects. Referential cohesion in Portuguese often depends on deciding when a null form is recoverable [7]. Imperatives already omit the cook as subject, which is normal and usually clear. Omitting the object as well removes the second anchor in the clause. Version B does this when it says to cool and cover without naming what cools.\n\nPersonal pronouns in Brazilian Portuguese form a referential continuum rather than isolated choices [8]. Full names, demonstratives, pronouns, clitics and zero forms carry different degrees of explicitness. A recipe writer can move along that continuum as the scene changes. The audit rewards movement when a new competitor enters or a state changes. It does not reward repeating every noun in every clause.\n\nGender agreement narrows candidates but rarely settles the recipe case. Brazilian Portuguese gender agreement links pronouns and modifiers to noun classes [9]. Carrot, flour, mixture, batter, pan and topping are all feminine nouns in the invented text. The pronoun ela and the clitic a therefore match several possible antecedents. Agreement confirms a set of candidates instead of selecting one member.\n\nNull complement anaphora shows that absence can still carry reference in Brazilian Portuguese [10]. That possibility is a resource, not a guarantee of clarity. A zero object works when the verb and the immediate scene leave one plausible patient. It fails when cooling could apply to cake, pan or topping with different consequences. The audit scores recoverability in context, not grammaticality in isolation.\n\nLexical referential cohesion is often taught through anaphora in school argumentative writing [11]. The recipe case extends the same lesson to procedural writing. A repeated or renamed noun can mark thematic progression rather than poor style. Mixture, batter and cake form a progression of states in version C. Each new name tells the reader that the previous instruction has changed the object.\n\nA theory of pronoun interpretation must combine coherence, salience and form [12]. No single rule such as nearest noun explains the recipe readings. Readers use verb meaning, world knowledge, gender, recency and expected sequence together. The audit makes those cues visible instead of treating successful guessing as textual clarity. When several cues must rescue a pronoun, the text receives less credit.\n\nCohesion and coherence are related but not identical in this framework. Cohesion concerns the visible ties between expressions in the text [1]. Coherence concerns whether the resulting sequence makes sense as cooking. Version A is coherent for an expert who supplies the missing states. Its cohesion is weaker because the visible ties point to several feminine nouns. The distinction prevents expert repair from being mistaken for textual completeness.\n\nAnaphora research also warns against treating every pronoun as backward-looking only [2]. Some expressions prepare the reader for a product that has not yet been named. The phrase até formar a massa, meaning until the batter forms, does exactly that. It gives the next pronoun or noun a prepared landing place. Version C uses such result phrases at the two main transformations.\n\nAccessibility explains why the same pronoun can be clear in one line and weak later [3]. Immediately after batter is named, a pronoun for batter is economical. After the pan is greased, filled and placed in the oven, batter is no longer the only salient feminine noun. After topping is introduced, covering it becomes genuinely ambiguous. Distance in a recipe is measured in operations, not only in words.\n\nThe container and content distinction deserves separate theoretical status. A pan can be greased, filled, heated, removed and washed. A cake can be tested, cooled, unmoulded, covered and sliced. Verbs select different objects even when both objects share gender and location. Version A collapses container and content into one pronoun chain. Version C keeps the pan and the cake apart at removal and covering.\n\nAllergen traceability is a further reason to rename states honestly. Eggs and wheat disappear visually once the batter is smooth. Their presence still matters to a reader who cannot eat them. A pronoun chain that moves from ingredients to it can hide that continuity. Naming batter and cake does not list allergens by itself, but it creates places where a warning can attach. The audit therefore includes traceability as one answer slot.\n\nProcedural genre expectations strengthen the argument. A recipe promises a sequence that can be followed in order. Each step should leave the reader knowing what object enters the next step. When the object changes state, the promise requires a new name or a clear result phrase. Without that bridge, sequence remains but identity becomes guesswork. The audit slots simply formalise the genre promise.\n\nThematic progression in a recipe is material progression. Ingredients become mixture, mixture becomes batter, and batter becomes cake. Each stage has different verbs, tools and failure modes. Cohesive ties should mark that progression rather than flatten it. A pronoun chain that never changes form suggests that nothing important has changed. In cooking, the opposite is true at every irreversible step.\n\nDemonstratives offer a middle option between pronoun and full renaming. A phrase such as essa massa can point back while still naming the state. The audit does not require the longest possible noun phrase. It requires enough marking to remove competition at the decision point. That distinction keeps the framework compatible with fluent Portuguese style. Explicitness is a dial, not a switch between elegance and clarity.\n\nReading aloud adds another reason to name states. A student reading the recipe to a partner cannot show the bowl through intonation alone. The partner hears pronouns while looking at several feminine objects. Naming mixture, batter and cake gives the listener landmarks. Those landmarks also help the pair check progress together. Cohesion thus supports collaboration, not only silent comprehension.\n\nTogether, these sources support a modest theoretical claim. Pronoun clarity in procedural Portuguese depends on state, role, competition and recovery. The new framework turns that claim into ten slots and five scored criteria. It is a theoretical audit of invented materials, not an experiment with readers. Its value lies in showing exactly where a familiar recipe asks for inference. That visibility is useful before any classroom or editorial testing begins."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of invented teaching materials. The sample consists of three invented Portuguese versions of one carrot cake recipe. The selection criteria were fixed before scoring. Each version had to use carrots, eggs, oil, flour, a pan, forty baking minutes and topping. Each version also had to address the same fictional beginner cook. No real recipe, cook, student or kitchen supplied data.\n\nVersion A is the bare pronoun chain. Its Portuguese text reads: Bata as cenouras com os ovos e o óleo. Junte a farinha e mexa-a. Despeje-a na forma. Asse-a por quarenta minutos. Deixe-a esfriar e cubra-a com a cobertura. The version has twenty-eight words and five clitic pronouns. Every clitic is feminine singular, while several feminine antecedents remain available.\n\nVersion B names the mixture and the batter once. The partly named wording is: Bata as cenouras com os ovos e o óleo. Junte a farinha à mistura e mexa bem. Despeje a massa na forma untada. Asse por quarenta minutos. Deixe esfriar um pouco e cubra com a cobertura morna. The version has thirty-seven words and two omitted objects. Cooling and covering still lack an explicit patient.\n\nVersion C renames the food at each state change. It says to blend until the carrot mixture forms and to stir until the batter forms. It then pours the batter into the greased pan and bakes the cake in the pan. It tests the centre of the cake, removes the pan, and lets the cake become warm. Finally, it unmoulds the cake and covers the cake with warm topping.\n\nThe first step of the protocol was to list every referring expression. The analysis counted pronouns, clitics and omitted objects in each version. Version A contributed nine such tokens under the declared counting rule. Version B contributed seven tokens, and version C contributed four tokens. The total sample for this count was twenty referring tokens. Named nouns were recorded separately and were not counted as pronoun tokens.\n\nThe second step was to list candidate antecedents for each token. A candidate had to match gender and number where the form showed them. A candidate also had to fit the verb and the cooking stage. Tokens with at least two plausible candidates were marked as competing. This rule follows the warning that coherence and form jointly guide resolution [6]. It also avoids crediting a pronoun for expert guesswork.\n\nThe third step was to apply ten answer slots to every version. The slots ask about mixing antecedent, state rename, pouring container, baking object and doneness test. They also ask about cooling object, unmoulding time, topping target, allergen trace and recovery. A slot was closed only when the text answered without outside cooking knowledge. Partial hints were recorded in the table but did not close a slot.\n\nThe fourth step was scoring under five criteria worth twenty points each. The criteria are antecedent uniqueness, state-change labelling, verb affordance fit, container-content separation and recovery testability. The criteria were chosen before the versions were scored. They reflect accessibility, thematic role and gender competition in the literature [3][5][9]. Scores judge textual completeness inside the framework, not culinary quality.\n\nThe comparison used the same denominator for every percentage. Competing-token shares use the token count of the same version. Slot closure rates use ten slots for every version. Gain decomposition subtracts the earlier total from the later total. Points per added word divide score gain by the word-count difference. These rules prevent a longer version from winning through hidden denominator changes.\n\nSource selection favoured work on Portuguese reference and pronoun interpretation. The review included Brazilian Portuguese cohesion, null forms and gender agreement [1][7][9]. It also included general work on accessibility, centering and coherence [3][4][6]. No source was treated as evidence about real cooks reading this recipe. The sources support the audit categories, while the scores remain author judgements.\n\nThree safeguards limited the scoring. First, a pronoun received credit when the verb allowed only one plausible object. Second, repetition received no credit unless it renamed a state or removed competition. Third, version C could lose points for length if added words answered no slot. These safeguards answer the concern that explicitness can become clutter [8][12]. They also keep the audit from rewarding noun repetition mechanically.\n\nRecovery testability required an observable check or a repair path. A skewer test, a stated warming time and an unmoulding order counted as checks. A vague instruction to cool a little did not count as a test. The recovery slot also asked what to do if topping ran or the centre stayed wet. Version C answers the first part through timing and order, but only partly through repair. That limit is reflected in its score below one hundred.\n\nThe counting rule treated each clitic attached to a verb as one token. It treated each omitted object after a transitive imperative as one token. It did not count the omitted cook, because imperative subject omission is constant across versions. It also did not count named nouns, articles or possessives. This rule keeps the denominator focused on reduced reference. Another researcher could choose a wider rule, but the comparison would need recounting.\n\nCandidate listing used the text available up to each token. Later nouns were not allowed to rescue an earlier pronoun. That rule matters because a reader acts in sequence and cannot use the ending to pour the batter. Retrospective clarity after finishing the recipe is not procedural clarity. The audit therefore judges each token at its moment of use. This is stricter than judging the whole text after calm rereading.\n\nSlot closure required an answer in words, not only a plausible inference. A greased pan closed the container part of the pouring slot. A named batter closed the content part of the same slot. Both parts had to be present for full closure. The table records partial answers so that version B receives visible credit. Scoring then reflects the same partial progress in points.\n\nThe data are therefore the invented texts, token counts, slot judgements and scores. The analysis compares versions inside one declared framework. It does not estimate reading time, error rates or cake quality. It also does not generalise to all Portuguese recipes or all pronoun chains. The method is deliberately narrow so that each judgement can be inspected. Readers can dispute a slot without rejecting the whole framework."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is clear inside the declared framework. Version A scores twenty points and closes one of ten slots. Version B scores forty-seven points and closes four slots. Version C scores ninety-one points and closes all ten slots. The finding shows that naming the batter helps, but naming later states helps more. The largest gain comes after the pan and topping enter the scene.\n\nThe token count explains part of that result. Version A has nine pronoun, clitic or zero tokens, and six have competing candidates. Its competing share is therefore 66.7 percent. Version B has seven tokens, and three compete, giving 42.9 percent. Version C has four tokens, and none competes under the declared rule. The evidence shows fewer reduced forms and better placement of those that remain.\n\nThe first competing token appears at stirring. Version A says to add the flour and stir it, using the feminine clitic. The flour is the nearest feminine noun, but the intended object is the whole mixture. Stirring only the flour is physically odd, yet a literal reader must repair the instruction. Version B removes the clitic and names the mixture as the destination. That single change closes the mixing slot more honestly.\n\nBlending creates the first state-change problem. Carrots as pieces cease to exist once the blender has done its work. Version A never names the resulting carrot mixture. The reader must carry carrots forward as if they were still separate ingredients. Version C uses a result phrase to name the mixture at the moment it forms. This finding supports the framework claim that transformations need new labels.\n\nAdding flour creates the second state change. Batter has different behaviour from blended carrot mixture. It can trap lumps, coat a spoon and rise in the oven. Version B names the batter only at pouring, after the mixing decision has passed. Version C names batter as the result of stirring. The earlier name helps the reader judge texture before the pan is filled.\n\nPouring separates content from container for the first time. Version A says to pour it into the pan, which most readers understand. The pronoun is nevertheless doing quiet work after flour and mixture compete. Version B and version C both name the batter and the greased pan. This is one slot where ordinary recipe convention and textual clarity agree. The audit gives credit without pretending the bare version is incomprehensible.\n\nBaking changes the object again. Batter in a pan becomes a cake with a centre that can remain wet. Version A says to bake it for forty minutes, leaving batter, pan and cake merged. Version B omits the object entirely after naming batter at pouring. Version C says to bake the cake in the pan. That wording separates the food being transformed from the container holding it.\n\nThe doneness test shows why the separation matters. A skewer tests the centre of the cake, not the pan and not the topping. Version A and version B give time without a test. A beginner cannot tell whether forty minutes is a promise or an estimate. Version C adds the skewer test and names the centre. The result demonstrates that pronoun clarity and procedural testability rise together.\n\nCooling is the most consequential ambiguity in the invented case. Version A says to let it cool, and version B says to let cool a little. The cake, the pan and the topping can all cool, with different timing. Unmoulding too early can break the cake, while waiting too long can stick it. Version C removes the pan from the oven and lets the cake become warm for fifteen minutes. The named object and stated time close the slot.\n\nCovering creates a final competition between cake and topping. Version A says to cover it with the topping, so the pronoun should be the cake. Yet the cake has never been named, and the topping is the nearest feminine noun in the clause. Version B omits the object and names only the warm topping. Version C says to cover the cake with the topping. Repetition is justified here because it removes the last competitor.\n\nAllergen traceability improves only partly across the versions. Version A hides eggs and wheat inside a pronoun chain after blending. Version B names mixture and batter, creating places for a warning. Version C names mixture, batter and cake, but still does not list allergens. The audit closes the trace slot because the states are traceable, not because a warning appears. A real teaching recipe should add the warning explicitly.\n\nRecovery remains the weakest part of version C. It gives a skewer test, a warming time and an unmoulding order. It does not say what to do if the centre is wet or the topping runs. Its recovery score is therefore seventeen rather than twenty. This limit matters because a framework should expose its own best version. The finding shows that explicit antecedents do not exhaust procedural clarity.\n\nThe score decomposition shows where the gains arise. Version A to B gains twenty-seven points from naming mixture and batter. Version B to C gains forty-four points from later state names and tests. The total gain is seventy-one points. Later naming contributes more than early naming in this case. That pattern follows accessibility loss as pan, oven and topping accumulate [3].\n\nWord economy does not overturn the result. Version A has twenty-eight words, version B has thirty-seven, and version C has seventy-three. The move from A to B gains 3.0 points per added word. The move from B to C gains about 1.22 points per added word. Version C is longer, but its added words answer named slots. Length alone is therefore a poor proxy for clutter in this audit.\n\nA critic could argue that experienced cooks need none of this naming. That argument is true for many experienced cooks and beside the point. The audit measures what the text supplies, not what memory supplies. Pronoun interpretation research expects readers to use coherence and world knowledge [12]. A teaching text should decide which inferences are intended and which are accidental. Version C makes that decision visible.\n\nA second critic could argue that repetition sounds childish or bureaucratic. Version C repeats cake several times, and the style is plain rather than elegant. The framework does not deny that cost. It asks whether elegance is being bought with hidden inference. In a poem, ambiguity may be a value, but in a recipe it can break a cake. Genre decides how much pronoun economy the reader should fund.\n\nThe gender pattern is central to the Portuguese case. If the main nouns had different genders, agreement would narrow the candidates. Here carrot, flour, mixture, batter, pan and topping share feminine gender [9]. The clitic therefore cannot do the selecting work a writer may expect. Writers who rely on agreement alone will overestimate clarity in such noun clusters. Checking candidate sets is more reliable than checking pronoun form alone.\n\nNull objects deserve the same candidate check as overt pronouns. Version B sounds smoother than version A because it drops two objects. Smoothness, however, hides the cooling and covering patients. Portuguese null forms can carry reference, but recoverability must be tested [7][10]. The audit shows that deleting a pronoun is not the same as resolving it. Silence can be ambiguity with better manners.\n\nThe classroom implication is practical and small. Students can underline every pronoun, clitic and omitted object in a recipe. They can list feminine candidates for each token and mark state changes. They can then rewrite only the tokens with competing candidates. That exercise teaches cohesion as decision-making rather than as pronoun avoidance [1][11]. It also respects the fact that some pronouns are perfectly clear.\n\nThe blender step also shows why ingredient order matters for reference. Carrots are named first and remain salient while eggs and oil join them. After blending, the most salient name is still carrots, although pieces no longer exist. A pronoun after that point inherits the wrong physical image. Naming the carrot mixture resets salience to the new substance. The reset is small in words and large in guidance.\n\nFlour introduces a different risk from the blended ingredients. Dry flour can sit on top of wet mixture or form lumps if stirred carelessly. The instruction to stir it could even suggest stirring the flour alone. Naming the mixture as destination prevents that literal misreading. Version B already improves this step, which is why its score rises. The framework credits partial repair where it actually occurs.\n\nThe pan is not a passive background object. It must be greased before pouring, heated during baking and handled after removal. Each role makes the pan a stronger competitor for later pronouns. Version A never distinguishes heating the pan from baking the cake. Version C assigns baking to the cake and removal to the pan. Role naming therefore follows the object through its changing functions.\n\nTopping temperature adds a timing relation that pronouns hide. Warm topping spreads differently from cold topping or boiling topping. Version B names warm topping but omits the cake receiving it. Version C names both topping and cake in the covering clause. The reader can then judge whether the cake is warm enough and the topping fluid enough. Two named objects support a relation that one pronoun cannot show.\n\nThe audit also reveals a teaching sequence hidden inside the recipe. First, students identify ingredients and their grammatical gender. Next, they mark transformations and list candidate antecedents. Then they rewrite only the competing tokens. Finally, they compare word count against slots closed. That sequence turns revision into evidence-based choice. It avoids the empty advice to avoid pronouns in general.\n\nThere is a limit to what candidate counting can prove. A token with two candidates may still be read correctly by every student in a class. A token with one candidate may still fail because of vocabulary or distraction. The audit is a textual risk screen, not a prediction of individual behaviour. Its scores should guide revision and later testing. They should not be quoted as measured error rates.\n\nThe editorial implication is equally small. Recipe editors can ask what the food is called after each irreversible step. They can check container and content at removal, cooling and covering. They can require a test where time alone cannot guarantee doneness. These checks add words only where competition or risk appears. The evidence demonstrates a targeted revision rule, not a demand for maximal repetition."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit pronoun state change in an invented Portuguese carrot cake recipe. The method compared three versions through ten slots, five criteria and twenty referring tokens. The result shows a progression from twenty points to forty-seven and then ninety-one. Slot closure rises from one to four and then ten. The conclusion is that naming state changes improves recoverability in this framework.\n\nThe main contribution is the state-change question itself. Writers should ask what the food has become after blending, mixing and baking. A pronoun that crosses those boundaries may preserve matter while hiding identity. Mixture, batter and cake are not synonyms for decoration. They are successive instruction objects with different tests and risks. Naming them lets cohesion track thematic progression honestly [1].\n\nThe audit also separates harmless economy from costly ambiguity. Pouring batter into a pan is usually recoverable even with a pronoun. Cooling and covering are costlier because cake, pan and topping compete. Accessibility falls as operations accumulate, even when word distance stays short [3]. Revision should therefore target late competing tokens first. Early clear pronouns can remain.\n\nPortuguese gender agreement cannot rescue a cluster of feminine nouns. Carrot, flour, mixture, batter, pan and topping all match the same clitic [9]. Null objects need the same candidate check as overt pronouns [7]. Deleting a pronoun may improve rhythm while hiding the patient. The writer must test recoverability, not merely count explicit forms. That test is the heart of the framework.\n\nVersion C is better inside the audit, but it is not complete as a real recipe. It still lacks an allergen warning and a repair path for a wet centre. It also says nothing about oven temperature or pan size. Those omissions were outside the pronoun question, yet they matter in a kitchen. A high audit score must not be read as cooking advice. The invented case remains a teaching model.\n\nFuture work could test the framework with real readers under ethical approval. Such a study would measure antecedent choices, rereading and action errors. It could compare pronoun chains in recipes with other feminine noun clusters. It could also test whether state naming helps screen-reader users during cooking. Those questions need evidence beyond this theoretical audit [12]. The present article supplies categories for that later work.\n\nFor teaching, the exercise is ready to use without new materials. Students list candidates, mark transformations and rewrite only competing tokens. They learn that repeated names can mark progression rather than weak style [11]. They also learn that coherence supplied by expertise is not the same as cohesion in the text. That distinction transfers to notices, instructions and argumentative writing. It is a small lesson with wide use.\n\nThe framework can travel to other procedural texts with the same caution. Instructions for assembling furniture, preparing medicine or cleaning equipment also change object states. Each domain would need its own slots, risks and candidate rules. The transferable part is the question, not the carrot cake scores. Asking what the thing has become is useful wherever action transforms materials. Answering in the text is what turns sequence into guidance.\n\nA final caution concerns respect for ordinary language. Pronouns, clitics and omitted objects are strengths of Portuguese, not defects. They create rhythm, economy and trust between writer and reader. The audit asks only that trust be earned at risky points. Where recovery is easy, reduced forms should stay. Where state, container and content compete, naming is the honest form of economy.\n\nThe final rule is simple to state and easy to check. When an operation changes what a thing is, give the new state a name. When a container and its content part company, name both. When a pronoun has two plausible feminine antecedents, replace or rename one. Pronouns remain welcome where they are recoverable. Clarity begins where guessing is no longer required."
+    }
+  ],
+  "slug": "carrot-cake-recipe-pronoun-state-change-batter-pan-topping-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Ten answer slots in three invented versions of a Portuguese carrot cake recipe under the state-change pronoun audit.",
+      "rows": [
+        [
+          "Slot",
+          "A bare pronoun chain",
+          "B partly named",
+          "C state-labelled"
+        ],
+        [
+          "Mixing antecedent",
+          "clitic after flour",
+          "mixture named",
+          "mixture named"
+        ],
+        [
+          "State rename after blending",
+          "absent",
+          "mixture only",
+          "carrot mixture named"
+        ],
+        [
+          "Pouring container and content",
+          "pronoun into pan",
+          "batter and greased pan",
+          "batter and greased pan"
+        ],
+        [
+          "Baking object",
+          "pronoun merged",
+          "object omitted",
+          "cake in the pan"
+        ],
+        [
+          "Doneness test target",
+          "time only",
+          "time only",
+          "centre of cake with skewer"
+        ],
+        [
+          "Cooling object and place",
+          "pronoun cools",
+          "object omitted",
+          "cake warms fifteen minutes"
+        ],
+        [
+          "Unmoulding timing",
+          "unstated",
+          "unstated",
+          "after warming, before topping"
+        ],
+        [
+          "Topping target",
+          "pronoun covered",
+          "object omitted",
+          "cake covered with topping"
+        ],
+        [
+          "Allergen trace through states",
+          "hidden in pronoun",
+          "mixture and batter named",
+          "mixture, batter and cake named"
+        ],
+        [
+          "Recovery check or repair",
+          "none",
+          "vague cooling only",
+          "skewer test and stated order"
+        ]
+      ],
+      "source": "Invented teaching materials and ten-slot definition stated in the Approach section; no real recipe, cook, student or kitchen was examined."
+    },
+    {
+      "caption": "Invented pronoun, clitic and zero tokens in the three recipe versions, with competing-candidate shares and stated denominators.",
+      "rows": [
+        [
+          "Version",
+          "Referring tokens",
+          "Competing tokens",
+          "Competing share"
+        ],
+        [
+          "A bare pronoun chain",
+          "9",
+          "6",
+          "66.7 percent"
+        ],
+        [
+          "B partly named",
+          "7",
+          "3",
+          "42.9 percent"
+        ],
+        [
+          "C state-labelled",
+          "4",
+          "0",
+          "0 percent"
+        ],
+        [
+          "All versions",
+          "20",
+          "9",
+          "45.0 percent"
+        ]
+      ],
+      "source": "Author token count of the invented Portuguese texts quoted or described in the Approach section; no reader behaviour was measured."
+    },
+    {
+      "caption": "Criterion scores out of twenty for the three invented Portuguese carrot cake recipe versions under the declared theoretical framework.",
+      "rows": [
+        [
+          "Criterion",
+          "A bare pronoun chain",
+          "B partly named",
+          "C state-labelled"
+        ],
+        [
+          "Antecedent uniqueness",
+          "5",
+          "11",
+          "19"
+        ],
+        [
+          "State-change labelling",
+          "3",
+          "8",
+          "18"
+        ],
+        [
+          "Verb affordance fit",
+          "6",
+          "12",
+          "18"
+        ],
+        [
+          "Container-content separation",
+          "4",
+          "10",
+          "19"
+        ],
+        [
+          "Recovery testability",
+          "2",
+          "6",
+          "17"
+        ],
+        [
+          "Total",
+          "20",
+          "47",
+          "91"
+        ]
+      ],
+      "source": "Author scoring inside the declared theoretical framework; scores judge textual completeness, not any real recipe or cake."
+    }
+  ],
+  "title": "When She Is No Longer the Carrot: Pronoun State Change, Batter, Pan and Topping in a Portuguese Carrot Cake Recipe"
+}

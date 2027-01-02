@@ -1,0 +1,259 @@
+{
+  "abstract": "The objective of this article is to audit how a blood donation campaign answers fear about a 450 millilitre bag. The method compares three invented wordings in a declared composite scenario for a first-time reader who fears fainting. Version A offers bare reassurance, version B adds a volume denominator, and version C adds concession, a raised-hand stop signal, warning signs, and questions before commitment. Five criteria score fear naming, denominator clarity, refutation fairness, negotiation, and next step usability. The results show version A at 15 points, version B at 42 points, and version C at 86 points of 100. An invented reader exercise also shows fewer guarantee misreadings when proportion and pause rights appear together. The contribution is a denominator-and-stop-signal framework for Portuguese campaign argumentation. The conclusion is therefore that writers should concede fear, state the bag volume against an illustrated total range, name the stop signal, and invite screening questions before asking for commitment.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP005",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented campaign wordings, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the donation centre scene, campaign wordings, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: fear naming accuracy + volume denominator clarity + refutation fairness + negotiation and stop signal + next step usability = 100 points maximum",
+    "Version A total: 5 + 2 + 3 + 1 + 4 = 15 points",
+    "Version B total: 9 + 16 + 6 + 3 + 8 = 42 points",
+    "Version C total: 17 + 18 + 16 + 18 + 17 = 86 points",
+    "Illustrated bag share at lower total: 450 / 4500 = 0.100, or 10.0 percent",
+    "Illustrated bag share at higher total: 450 / 5500 = 0.082, or about 8.2 percent"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "blood donation campaign",
+    "donor fear",
+    "argumentation and refutation",
+    "volume denominator",
+    "stop signal",
+    "self-efficacy"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:09:00Z",
+  "references": [
+    {
+      "authors": "Monteiro, T. H.; Ferreira, Í. J. R.; Pontes Junior, A. C. F.; Chocair, H. S.; Ferreira, J. D.",
+      "database": "scielo",
+      "source": "Hematology, Transfusion and Cell Therapy",
+      "source_site": "https://www.scielo.br/",
+      "title": "Barriers and motivations for blood donation: an integrative review",
+      "url": "https://doi.org/10.1016/j.htct.2023.09.2366",
+      "year": 2024
+    },
+    {
+      "authors": "Zucoloto, M. L.; Gonçalez, T.; Menezes, N. P.; McFarland, W.; Custer, B.; Martinez, E. Z.",
+      "database": "wiley",
+      "source": "Vox Sanguinis",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Fear of blood, injections and fainting as barriers to blood donation in Brazil",
+      "url": "https://doi.org/10.1111/vox.12728",
+      "year": 2019
+    },
+    {
+      "authors": "Pereira, J. R.; Sousa, C. V.; Matos, E. B.; Rezende, L. B. O.; Bueno, N. X.; Dias, A. M.",
+      "database": "scielo",
+      "source": "Ciência & Saúde Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "To donate or not donate, that is the question: an analysis of the critical factors of blood donation",
+      "url": "https://doi.org/10.1590/1413-81232015218.24062015",
+      "year": 2016
+    },
+    {
+      "authors": "Perelman, C.; Olbrechts-Tyteca, L.",
+      "database": "university of notre dame press",
+      "source": "University of Notre Dame Press",
+      "source_site": "https://undpress.nd.edu/",
+      "title": "The New Rhetoric: A Treatise on Argumentation",
+      "url": "https://undpress.nd.edu/9780268004460/the-new-rhetoric/",
+      "year": 1969
+    },
+    {
+      "authors": "Toulmin, S. E.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Uses of Argument",
+      "url": "https://www.cambridge.org/",
+      "year": 2003
+    },
+    {
+      "authors": "van Eemeren, F. H.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Argumentation Theory: A Pragma-Dialectical Perspective",
+      "url": "https://doi.org/10.1007/978-3-319-95381-6",
+      "year": 2018
+    },
+    {
+      "authors": "Batista, L. E. M.",
+      "database": "raido",
+      "source": "Raído",
+      "source_site": "https://ojs.ufgd.edu.br/",
+      "title": "Ensino da argumentação em uma perspectiva textual: aspectos do texto transversais aos gêneros",
+      "url": "https://ojs.ufgd.edu.br/index.php/Raido/article/download/1839/1474/7563",
+      "year": 2013
+    },
+    {
+      "authors": "Witte, K.",
+      "database": "taylor francis",
+      "source": "Communication Monographs",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Putting the fear back into fear appeals: The extended parallel process model",
+      "url": "https://doi.org/10.1080/03637759209376276",
+      "year": 1992
+    },
+    {
+      "authors": "Bandura, A.",
+      "database": "apa psycnet",
+      "source": "Psychological Review",
+      "source_site": "https://psycnet.apa.org/",
+      "title": "Self-efficacy: Toward a unifying theory of behavioral change",
+      "url": "https://doi.org/10.1037/0033-295X.84.2.191",
+      "year": 1977
+    },
+    {
+      "authors": "Gigerenzer, G.; Hoffrage, U.",
+      "database": "apa psycnet",
+      "source": "Psychological Review",
+      "source_site": "https://psycnet.apa.org/",
+      "title": "How to improve Bayesian reasoning without instruction: Frequency formats",
+      "url": "https://doi.org/10.1037/0033-295X.102.4.684",
+      "year": 1995
+    },
+    {
+      "authors": "Wu, Y.; Qi, H.; Di Angelantonio, E.; Kaptoge, S.; Wood, A. M.; Kim, L. G.",
+      "database": "wiley",
+      "source": "Transfusion",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Risk factors for vasovagal reactions in blood donors: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1111/trf.18078",
+      "year": 2025
+    },
+    {
+      "authors": "France, C. R.; France, J. L.; Wissel, M. E.; Ditto, B.; Dickert, T.; Himawan, L. K.",
+      "database": "wiley",
+      "source": "Transfusion",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Donor anxiety, needle pain, and syncopal reactions combine to determine retention: A path analysis of two-year donor return data",
+      "url": "https://doi.org/10.1111/trf.12069",
+      "year": 2013
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A blood donation campaign often answers fear with a smile and a slogan. The slogan may praise generosity, courage, solidarity, or the stranger who needs help. Those values matter, yet they do not answer the frightened reader's actual question. The question is narrower, more bodily, and much harder to dismiss with praise. How much of me is 450 millilitres, and can I stop if I feel faint? That single question joins a volume, a body, a needle, and a right to pause. A campaign that ignores it argues beside the fear instead of against it.\n\nFear is not a decorative obstacle around an otherwise simple invitation to donate. Reviews of donation barriers repeatedly place fear beside lack of time and weak information [1]. Brazilian evidence separates fear of blood, fear of injections, and fear of fainting [2]. Those three fears sound similar in a poster, but they demand different replies. Fear of seeing blood asks about sight lines, bags, tubes, and where eyes can rest. Fear of the needle asks about pain, timing, warning, and who controls the moment. Fear of fainting asks about volume, posture, warning signs, recovery, and permission to stop.\n\nThe catalogue variant behind this article is a blood donation campaign answering common donor fears. The audit angle chosen here is new in one precise respect. It tests whether the campaign gives the 450 millilitre bag a visible denominator. It also tests whether the reader receives a stop signal before the needle appears. A denominator without a stop signal can sound like a lecture delivered to a trapped person. A stop signal without a denominator can sound kind while leaving the volume mysterious. The argument needs both numbers and agency, in that order and without exaggeration.\n\nEarlier Brazilian interview research found that campaigns often leave requirements and fears insufficiently clarified [3]. That finding matters because incomplete information does not stay neutral for long. A reader fills the blank with a private image, usually larger and darker than the bag. One person imagines a litre leaving the arm in a rush. Another imagines weakness lasting for weeks after one ordinary donation. A third imagines fainting in public while staff insist that everything is fine. Vague reassurance cannot refute images it never names in plain language.\n\nThe problem, therefore, is not simply whether a campaign is warm or cold. Warmth can still evade, and clinical language can still respect the reader. The real problem is argumentative fit between fear, evidence, concession, and next action. A fair answer first states the feared claim in words the reader recognises. It then separates what is known, what varies, and what nobody should promise. It offers a concrete action for the moment when anxiety rises in the chair. Finally, it leaves a dignified exit for a reader who decides not to donate today.\n\nThis article asks three linked questions about that argumentative fit. First, does a bare reassurance fail mainly because it hides the volume denominator? Second, does adding the denominator repair the argument, or only improve its arithmetic? Third, what changes when the wording also concedes discomfort and names a stop signal? The questions are deliberately small enough to audit sentence by sentence. They also expose a larger issue in Portuguese-language health campaign writing. Persuasion becomes ethical only when the reader can inspect the claim and refuse it.\n\nThe contribution of this article is a novel denominator-and-stop-signal audit for fear answers. The framework treats a number as an argumentative move, not as decoration. It also treats permission to pause as part of evidence about control. That pairing is the advance claimed here, and it is intentionally modest. No poster can remove fear, guarantee comfort, or replace individual screening by staff. A better poster can still stop arguing against a fear the reader never stated. It can answer the volume question before asking for generosity in return.\n\nThree invented campaign wordings carry the comparison through the whole article. Version A says only that the reader should not worry about a little blood. Version B states 450 millilitres against an illustrated total blood volume range. Version C adds concession, a raised-hand stop signal, warning signs, and a next step. The scene, scores, and reader counts are invented teaching materials in a declared composite scenario. They are not field data, survey results, clinical guidance, or a real campaign archive. That declaration protects the audit from pretending to measure actual donor behaviour.\n\nA poster is a small genre with an unusually unequal speaking arrangement. The institution speaks first, in large type, before the reader can reply. The reader replies silently by walking past, entering, hesitating, or asking a question. That silent reply is still part of the argumentative exchange. Good wording anticipates it instead of treating silence as agreement. It leaves room for the reader's objection inside the institution's own text. Anticipation is therefore not decoration added after the persuasive message. It is the mechanism by which a one-way poster becomes a fair exchange.\n\nThe stakes are practical as well as rhetorical for a donation service. A reader persuaded by shame may enter once and never return. A reader misled by guarantee language may distrust staff after one dizzy episode. A reader answered fairly may still decline today and return later. Declining today is not always a campaign failure worth preventing at any cost. Preserving trust can matter more than extracting one reluctant donation. Argument quality thus protects both the reader and the service's future credibility. That longer horizon belongs in any audit of fear answers."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Argumentation begins where a speaker must earn adherence rather than merely announce truth. Perelman and Olbrechts-Tyteca place audience adherence at the centre of rhetorical argument [4]. A frightened potential donor is not an abstract audience for noble values alone. That reader already may accept that blood saves lives and still refuse the chair. The disputed premise is personal and immediate, not civic and distant. Campaign writing therefore fails when it keeps proving a premise nobody denied. It must move from shared generosity toward the contested bodily claim.\n\nToulmin's layout helps expose exactly where such a campaign argument breaks [5]. The claim might be that donating is manageable for an eligible reader today. The data include the bag volume, screening, posture, staff observation, and recovery arrangements. The warrant says those facts make the volume proportionate and the process controllable. Backing must support that warrant with evidence about fear, reactions, and safeguards. A qualifier must admit variation by body, history, anxiety, sleep, food, and health. A rebuttal must state when the claim should stop and screening should decide.\n\nMost weak fear answers hide the warrant while repeating the claim more loudly. They say that donation is quick, safe, simple, or almost painless. Each adjective asks for trust without showing the reader how to test it. Toulmin's rebuttal slot is especially useful for a stop signal [5]. The signal turns an exception from a private embarrassment into a planned move. Raising a hand then belongs inside the procedure, not outside polite behaviour. That placement changes the meaning of fear from failure to usable information.\n\nPragma-dialectics adds a fairness test for how opposing standpoints are treated [6]. A reasonable discussion does not silence a standpoint by calling it irrational. It reconstructs the standpoint, answers its strongest form, and accepts relevant criticism. Applied to a poster, the frightened reader becomes an imagined critical discussant. The poster must not invent a foolish opponent who fears a harmless droplet. It should answer the reader who fears fainting, losing control, or being hurried. Fair reconstruction is therefore a wording discipline before it is a moral slogan.\n\nPortuguese-language argumentation teaching likewise distinguishes support, refutation, and negotiation as different moves [7]. Support builds reasons for a position the writer wants the reader to accept. Refutation answers an opposing reason and shows why it should not prevail. Negotiation recognises a valid part of the opposition and adjusts the proposal. A blood campaign needs all three moves, but not in equal doses. Support can explain why a screened donation is proportionate for many eligible adults. Refutation can correct the image of the body being emptied by one bag. Negotiation can concede pain, dizziness, and the right to pause or withdraw.\n\nThe order of those moves matters as much as their presence on the page. Negotiation should come early when fear is the reader's first objection. A concession placed after three heroic slogans arrives too late to build trust. Refutation should follow the concession, once the fear has been named fairly. Support should then connect the corrected volume image to a practical next step. Reversing that order makes evidence sound like pressure from an impatient institution. Sequence is thus part of argument quality, not a layout afterthought.\n\nFear appeals research warns that threat without efficacy can produce avoidance [8]. Witte's extended parallel process model separates perceived threat from perceived efficacy. A reader may believe fainting is possible and still act when control feels real. The same reader may avoid the message when no usable response is offered. Blood donation reverses the usual fear appeal in an interesting way. The campaign is not mainly threatening disease to force a protective act. It is answering a feared act that the reader is being invited to perform. Efficacy therefore means coping inside the act, not escaping an external danger.\n\nSelf-efficacy theory sharpens that point about coping inside a feared act [9]. Bandura distinguishes believing an action works from believing one can perform it. A reader may accept that donation helps patients and doubt personal capacity. The doubt may concern sitting still, seeing the bag, or speaking up early. Campaign wording can raise efficacy by rehearsing small performable actions in advance. Look away, breathe slowly, tense leg muscles if staff advise it, and raise a hand. Each verb gives the body a job smaller than the abstract command to relax. Specific actions also let the reader imagine success without denying discomfort.\n\nNumbers need the same care as verbs in a fear answer. Gigerenzer and Hoffrage showed that frequency formats can make statistical reasoning easier [10]. Their work concerned Bayesian problems, not blood bags on a campaign poster. The transferable lesson is narrower and still valuable for wording design. A numerator alone invites the reader to invent the missing reference class. Four hundred fifty millilitres sounds large beside a coffee cup. It sounds different beside an illustrated total volume of several litres. A denominator does not settle safety, but it disciplines the size image.\n\nThat discipline must not become a trick with a flattering denominator. Choosing the largest imaginable body would make every bag look trivial. Choosing the smallest eligible body without context could frighten without informing. Honest wording shows a range, labels it as illustration, and defers to screening. It also avoids converting a population range into a personal measurement. No poster knows a reader's blood volume, haemoglobin, blood pressure, or history. The denominator is an argument about proportion, never a diagnosis in disguise. Its qualifier is part of the number's meaning, not legal small print.\n\nRefutation also has limits that campaign writers should state before critics do. Correcting the emptied-body image does not refute fear of needles. Showing a proportion does not promise that nobody will feel dizzy. Naming a stop signal does not prove that every centre uses identical routines. Each answer repairs one premise and leaves neighbouring fears still standing. A mature campaign maps those boundaries instead of claiming total reassurance. Boundary marking is a strength in argumentation because it prevents overclaiming. Overclaiming is often what makes a frightened reader distrust the next sentence.\n\nThe theoretical expectation is therefore comparative rather than miraculous. Bare reassurance should score poorly because it neither refutes nor negotiates. A denominator should improve proportion clarity while leaving agency underdeveloped. Denominator plus concession and stop signal should score highest on argumentative fit. That expectation follows from audience adherence, warrant inspection, and discussion fairness [4][5][6]. It also follows from efficacy research on threat, coping, and perceived control [8][9]. The audit now turns those expectations into explicit criteria and invented materials.\n\nGenre expectations also shape which argumentative moves readers find credible. A poster cannot carry a full clinical leaflet or a counselling session. It can carry a concession, a proportion, a signal, and an invitation. Those four moves fit the time a passer-by actually gives a wall. Longer explanation belongs on a card, page, or screening conversation nearby. The poster should point toward that explanation rather than impersonate it. Layering information by genre prevents both evasion and overload. Each layer must keep the same qualifier, however, or trust leaks between them."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit of three invented campaign wordings. The method compares the same composite scene under three levels of argumentative completeness. A first-time reader stands before a poster outside a neighbourhood donation centre. The reader wants to help, fears fainting, and wonders about the bag volume. No real person, centre, poster, interview, or donation record is represented. The composite scenario is declared here and repeated in the declarations. Invention is a controlled teaching device, not a substitute for field evidence.\n\nVersion A uses bare reassurance without a number or an exit. Its invented wording reads as follows in English translation for analysis. Do not worry, it is only a little blood, and heroes save lives. The sentence praises the reader while shrinking the feared object by adjective. It gives no volume, no proportion, no warning sign, and no pause procedure. It also implies that worry is a defect in an otherwise heroic identity. That implication can shame the very reader the campaign hopes to recruit.\n\nVersion B adds the bag volume and an illustrated denominator range. Its invented wording states that one bag holds about 450 millilitres. It compares that amount with an illustrated total of 4,500 to 5,500 millilitres. The comparison yields roughly one tenth at the lower illustrated total. It yields a smaller share at the higher illustrated total. Version B still says nothing about pain, dizziness, staff response, or stopping. Arithmetic improves, while the reader's control inside the chair remains unspecified.\n\nVersion C keeps the denominator and adds negotiation before persuasion. Its invented wording begins by conceding that fainting fear is understandable. It states the bag volume against the same illustrated total range. It then gives a raised-hand signal for pausing and calling staff attention. It names dizziness, nausea, sweating, and feeling hot as reasons to signal early. It ends by inviting screening questions before any commitment to donate. The reader may leave after questions, and that exit is stated without penalty.\n\nFive criteria structure the scoring protocol for the three versions. Fear naming accuracy asks whether the wording states the actual feared outcome. Volume denominator clarity asks whether numerator, denominator, and qualifier appear together. Refutation fairness asks whether the opposing image is answered without ridicule. Negotiation and stop signal asks whether concession and pause agency are explicit. Next step usability asks whether the reader knows what to do next. Each criterion receives zero to twenty points under the stated anchors.\n\nThe anchors prevent the scores from becoming private taste dressed as measurement. Zero means the move is absent or actively misleading for the frightened reader. Ten means the move is present but vague, late, or missing a qualifier. Twenty means the move is early, specific, bounded, and usable without specialist knowledge. Intermediate scores mark partial presence, weak sequence, or an unsupported promise. The same anchors apply to every version and every criterion. Totals therefore compare wording completeness, not clinical safety or donation rates.\n\nSelection of evidence followed the exact theme rather than general persuasion lore. Inclusion required blood donation fear, argumentation structure, efficacy, or number format relevance. Exclusion removed studies about unrelated health behaviours and generic advertising effects. Sources were read for what they could legitimately support in this audit. Brazilian barrier studies ground the fear categories and campaign information gap [1][2][3]. Argumentation sources ground support, refutation, negotiation, warrant, and fairness [4][5][6][7]. Efficacy and frequency sources ground coping actions and denominator presentation [8][9][10].\n\nClinical boundary sources were included to stop the poster from overpromising. A systematic review links smaller estimated blood volume with higher vasovagal reaction risk [11]. That association warns against treating one denominator as reassuring for every body. Donor anxiety and needle pain also shape satisfaction, intention, and return behaviour [12]. Those findings justify naming anxiety early instead of calling it irrational. They do not turn this theoretical audit into medical advice for an individual. Screening staff, local rules, and personal history remain the deciding authorities.\n\nAn invented reader exercise checks interpretation rather than real-world behaviour. Ninety imagined readers are assigned to each wording version in the exercise. Each imagined reader is classified by the response the wording makes available. Acting with a stated reason means the reader can explain volume and pause rights. Hesitating means the reader remains unsure about proportion, control, or next step. Misreading means the reader treats reassurance as a guarantee or dismisses the fear. Counts are teaching illustrations chosen to expose wording consequences clearly.\n\nAnalysis proceeds in four steps for each version and criterion. First, the exact invented wording is inspected for named fears and missing moves. Second, each score is justified by an anchor rather than by overall impression. Third, arithmetic for the denominator range is checked independently of persuasion. Fourth, the reader exercise is compared with the criterion pattern for consistency. A version should not win on totals while failing the stop signal criterion. That guardrail keeps agency from being traded away for numerical elegance.\n\nSeveral limitations belong inside the method rather than after the conclusion. Invented scores cannot estimate how many real readers would donate. Imagined readers cannot reveal cultural, religious, economic, or transport barriers. Translation into English may flatten Portuguese modal verbs and forms of address. Local centres may use different bag volumes, routines, signals, and eligibility rules. The audit therefore evaluates argumentative completeness under declared assumptions only. Field testing with real readers would be required before operational campaign use.\n\nTypography and layout were held constant in imagination across the three versions. Only wording moves changed, so score differences track argument rather than design. Colour, photography, logo placement, and headline size were not scored. That restriction is deliberate for a Portuguese-language argumentation audit. A beautiful layout cannot rescue a missing denominator or pause right. Conversely, plain layout should not punish a fair and usable fear answer. Design testing would be a separate study with separate criteria and readers."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep separation between reassurance, arithmetic, and negotiated control. Version A scores 15 of 100 points across the five criteria. Version B scores 42 points after adding the volume denominator. Version C scores 86 points after adding concession and a stop signal. The largest single gain comes from agency, not from the number alone. That pattern supports the theoretical expectation stated before scoring began. It also warns campaign writers against treating quantification as complete persuasion.\n\nVersion A fails first on fear naming accuracy, with only 5 points. It says do not worry, but never says what the worry is about. A reader fearing fainting must translate a generic command into personal terms. Translation under anxiety usually expands rather than shrinks the feared scene. The heroic identity offered in exchange can intensify that expansion. If heroes save lives, then hesitation starts to look like cowardice. Shame is a poor refutation because it attacks the discussant, not the premise.\n\nDenominator clarity is nearly absent in Version A, scoring 2 points. The phrase a little blood hides both numerator and reference class. Little compared with what remains the reader's unanswered question. A coffee cup, a water bottle, and a body suggest different proportions. The poster chooses none of them, so imagination chooses under stress. Gigerenzer and Hoffrage's frequency lesson predicts exactly this reference class problem [10]. A missing denominator is not neutral brevity in a fear answer. It is an invitation for the largest available image to govern.\n\nVersion B repairs the size image and earns 16 points for denominator clarity. The arithmetic is simple enough to state without a calculator on the poster. Four hundred fifty divided by 4,500 equals 10.0 percent. Four hundred fifty divided by 5,000 equals 9.0 percent. Four hundred fifty divided by 5,500 equals about 8.2 percent. Those percentages describe illustrated totals, not a measured reader. The qualifier matters because smaller estimated volume is associated with reaction risk [11].\n\nThat qualifier keeps Version B honest, but it also exposes a tension. A range can inform one reader and alarm another reader at the lower end. The lower illustrated total makes the share look largest, near one tenth. Hiding that end would flatter the campaign and weaken trust. Showing it without a coping action may leave the smaller reader unsupported. This is where negotiation must enter before the number hardens into threat. Witte's model predicts avoidance when threat rises without efficacy [8]. Version B raises precision while leaving efficacy almost untouched.\n\nRefutation fairness improves only modestly from Version A to Version B. Version A scores 3 points because it dismisses worry by adjective. Version B scores 6 points because proportion answers the emptied-body image. Neither version concedes that dizziness or fainting can actually happen. Neither version distinguishes needle fear from sight-of-blood fear. Brazilian evidence shows those fears are separable barriers for potential donors [2]. A single proportion cannot refute three different feared mechanisms at once. Fair refutation must match the mechanism named by the reader.\n\nVersion C earns 16 points for refutation fairness by narrowing its claim. It corrects the emptied-body image without promising a symptom-free donation. It concedes fainting fear before presenting the denominator range. It names early warning signs as reasons to signal, not as failures. That sequence follows negotiation before refutation in Portuguese argumentation teaching [7]. The reader is not asked to surrender the fear before receiving evidence. Evidence arrives after recognition, which makes adherence more plausible [4].\n\nNegotiation and stop signal produce the clearest contrast among versions. Version A scores 1 point because no pause right is mentioned. Version B scores 3 points because information alone implies some choice. Version C scores 18 points because the raised hand is explicit. The signal is small, visible, rehearsable, and available before symptoms escalate. It converts private panic into a public move staff can answer. Bandura's self-efficacy account explains why rehearsable actions matter here [9]. Control becomes a behaviour, not a personality trait demanded by slogan.\n\nThe stop signal also changes the warrant hidden inside the campaign claim. Without it, the warrant says trust us because the proportion is modest. With it, the warrant says judge the proportion and interrupt the process. Toulmin's rebuttal slot becomes a physical gesture in the donation chair [5]. That gesture answers the unless condition before the reader must invent it. Unless I feel faint is no longer a reason to avoid entering. It becomes a planned branch inside a procedure the reader can inspect. Argument quality rises because the exception has an address.\n\nNext step usability follows the same pattern across the three versions. Version A scores 4 points because heroism is not an instruction. Version B scores 8 points because proportion helps judgement without guiding arrival. Version C scores 17 points because questions precede commitment in the wording. The reader can approach screening, ask about volume, and still leave. That low-cost first step separates information gathering from bodily surrender. Pereira and colleagues found incomplete campaign information discourages future donation actions [3]. A question-first invitation directly repairs that information gap at the threshold.\n\nThe invented reader exercise mirrors the criterion pattern without proving behaviour. Acting with a stated reason rises from 21 readers in Version A. It reaches 44 readers in Version B and 68 readers in Version C. Hesitation falls from 43 readers to 32 and then 16. Misreading as guarantee falls from 26 readers to 14 and then 6. These counts are invented, so their value is diagnostic rather than predictive. They show which misunderstanding each wording leaves available to a reader.\n\nMisreading deserves special attention because reassurance can create false certainty. Version A invites two opposite errors at the same time. Some readers may hear a guarantee that nothing uncomfortable will happen. Others may hear dismissal and conclude that staff will ignore symptoms. Both errors damage trust, although they point in opposite directions. Version C reduces misreading by bounding the claim and naming symptoms. It says, in effect, proportion is modest and reactions still deserve response. That conjunction is the ethical centre of the whole audit.\n\nAnxiety research supports treating that conjunction as more than politeness. France and colleagues found donor anxiety shaped intention through pain and reactions [12]. A poster cannot remove anxiety, but it can avoid amplifying it. Calling fear irrational adds social threat to bodily threat. Naming warning signs gives anxiety a task and a timetable. Raising a hand early becomes competence rather than interruption. Retention may benefit when first experience confirms that signals are honoured. This audit cannot prove retention, yet wording should not sabotage it.\n\nSeveral counterarguments test whether Version C is genuinely better or merely longer. Length alone could explain higher scores under a completeness rubric. A longer poster can also overwhelm a reader standing in a queue. The audit answers by scoring usable moves, not word count by itself. Version C remains short enough for a panel, card, or campaign page section. Its sentences each perform one job: concede, quantify, signal, or invite. Brevity is preserved by deleting heroic filler rather than safety qualifiers.\n\nAnother counterargument says denominators medicalise a civic act and frighten readers. That risk is real when numbers arrive without concession or agency. Version B shows the risk in its middling total of 42 points. The answer is not to hide the bag volume from adults. Adults already see the bag, hear rumours, and imagine a proportion. A bounded denominator replaces rumour with inspectable arithmetic. Negotiation then prevents arithmetic from sounding like a command to endure. Numbers become respectful when refusal remains visible beside them.\n\nA third counterargument concerns local variation in volumes and routines. Some services may collect different volumes or use different pause procedures. That variation strengthens rather than weakens the audit framework. Each centre should insert its verified volume, signal, and screening invitation. Copying Version C without local checking would repeat the overclaiming error. The transferable contribution is the move sequence, not the exact sentences. Concede, quantify with qualifier, name the signal, and invite questions first. Local staff must own the clinical details inside that sequence.\n\nPortuguese wording choices would need separate testing before real campaign use. Modal verbs can soften a promise or accidentally weaken a right. Forms of address can welcome one reader and patronise another. The English translations here preserve argumentative moves, not pragmatic nuance. Batista's textual perspective warns that argumentation lives inside genre expectations [7]. A poster, a social media card, and a screening-room leaflet differ. Each genre allows different length, sequence, typography, and reader posture. The audit should therefore be rerun inside the actual genre before printing.\n\nEquity also limits how far a denominator can carry the argument. Readers differ in body size, health history, needle fear, and prior fainting. A range that reassures a large repeat donor may not reassure a smaller novice. Wu and colleagues link smaller estimated volume and new donor status with risk [11]. Campaign wording must not turn the average body into the normal reader. It should invite individual screening without demanding disclosure on the poster. Privacy is part of negotiation when the feared topic is bodily vulnerability.\n\nThe evidence pattern therefore supports a bounded conclusion about wording design. Denominator clarity is necessary for answering the volume fear fairly. It is not sufficient for answering fainting fear or control fear. Stop signal clarity is necessary for converting concession into agency. It is not sufficient without proportion, because mystery volume remains. The two moves repair different premises in the same argument. Their combination explains Version C's 86 points better than length alone. Argumentative fit, not enthusiasm, is the measured quality in this audit."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit how a blood donation campaign answers donor fear. The method compared three invented wordings in one declared composite scenario. Version A offered bare reassurance and scored 15 of 100 points. Version B added a volume denominator and scored 42 points. Version C added concession, a stop signal, and questions before commitment. It scored 86 points across fear naming, denominator clarity, refutation fairness, negotiation, and usability. The results show that arithmetic helps most when agency arrives with it.\n\nThe contribution is a denominator-and-stop-signal framework for fear answers in Portuguese campaign writing. It extends support, refutation, and negotiation into a checkable poster sequence [7]. Concede the feared outcome before correcting the size image. State 450 millilitres against an illustrated total range with a qualifier. Name warning signs and a raised-hand signal for pausing early. Invite screening questions before asking for commitment to donate. Leave refusal visible, dignified, and free from heroic shame.\n\nTherefore, campaign writers should retire reassurance that hides the denominator. A little blood is not an answer to a bodily question. Heroes save lives is not a refutation of fainting fear. Proportion without pause rights can still sound like pressure. Pause rights without proportion can still leave volume mysterious. The stronger argument joins number, concession, signal, and next step. Each move answers a premise the frightened reader actually holds.\n\nLimits remain clear and should travel with any use of this framework. Scores and reader counts are invented teaching materials, not field measurements. Local volumes, routines, eligibility rules, and Portuguese phrasing require verification. Individual screening must decide what a poster can only invite. Future work should test real readers, real genres, and staff responses to signals. Until then, the advance claimed here is argumentative rather than clinical. A campaign argues best when the reader can inspect, pause, question, and refuse.\n\nThe audit also gives teachers a concrete way to discuss argumentative moves. Students can underline support, refutation, and negotiation in each invented wording. They can ask where the warrant hides and where the qualifier belongs. They can rewrite bare reassurance until the feared premise is answered fairly. That classroom use fits the catalogue skill behind this article. Analysing positioning, support, refutation, and negotiation becomes visible on one poster. The exercise needs no real donor, no personal disclosure, and no clinical claim. It teaches critical reading through a text type students may actually meet.\n\nFor campaign teams, the practical checklist is short enough to pin above a desk. Name the fear before praising the donor. Give the numerator and denominator together, with an honest qualifier. Concede symptoms instead of promising their absence. Rehearse the stop signal as a normal, honoured move. Invite questions before commitment and protect the exit. Check every number and routine with the local service before printing. Those seven checks turn ethical intention into inspectable wording decisions.\n\nNone of those checks requires frightening readers into generosity. Fear is already present in the reader the campaign hopes to reach. The ethical choice is whether wording recognises, answers, and negotiates that fear. Recognition without evidence becomes sympathy without guidance. Evidence without agency becomes instruction without consent. Agency without proportion becomes kindness without information. The three together form a fairer invitation than any slogan alone. That fairness is the standard this article asks future campaigns to meet."
+    }
+  ],
+  "slug": "blood-donation-campaign-450ml-bag-volume-denominator-stop-signal-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented blood donation campaign fear answer wordings.",
+      "rows": [
+        [
+          "Criterion",
+          "A bare reassurance",
+          "B denominator only",
+          "C denominator and stop signal"
+        ],
+        [
+          "Fear naming accuracy",
+          "5",
+          "9",
+          "17"
+        ],
+        [
+          "Volume denominator clarity",
+          "2",
+          "16",
+          "18"
+        ],
+        [
+          "Refutation fairness",
+          "3",
+          "6",
+          "16"
+        ],
+        [
+          "Negotiation and stop signal",
+          "1",
+          "3",
+          "18"
+        ],
+        [
+          "Next step usability",
+          "4",
+          "8",
+          "17"
+        ],
+        [
+          "Total",
+          "15",
+          "42",
+          "86"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with ninety imagined readers per campaign wording version.",
+      "rows": [
+        [
+          "Outcome",
+          "A bare reassurance",
+          "B denominator only",
+          "C denominator and stop signal"
+        ],
+        [
+          "Act with a stated reason",
+          "21",
+          "44",
+          "68"
+        ],
+        [
+          "Hesitate before deciding",
+          "43",
+          "32",
+          "16"
+        ],
+        [
+          "Misread as guarantee or dismissal",
+          "26",
+          "14",
+          "6"
+        ],
+        [
+          "Total imagined readers",
+          "90",
+          "90",
+          "90"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom, clinical or field data."
+    }
+  ],
+  "title": "How Much of Me Is 450 Millilitres? Volume Denominators, Stop Signals and Fear Answers in a Blood Donation Campaign"
+}

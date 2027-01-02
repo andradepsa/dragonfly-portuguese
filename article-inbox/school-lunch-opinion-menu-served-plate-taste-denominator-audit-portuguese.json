@@ -1,0 +1,261 @@
+{
+  "abstract": "The objective of this article is to audit how an opinion article about school lunch quality can confuse a planned menu, a served plate and the students who actually tasted the food. The method compares three invented versions of the same complaint in a declared composite school: a taste verdict alone, a version separating menu from served plate, and a version adding a taste denominator, leftover weighing and a negotiated pilot. Each version is scored on claim scope, evidence denominator, menu and plate distinction, fairness of refutation and negotiation. The results give 18, 58 and 90 points out of 100, while the invented reader exercise shows more reasoned action and less misreading as the denominator becomes explicit. In the composite lunch, 45 students leaving most of the main dish are 75 percent of 60 loud comments, 30 percent of 150 tasters and 18.8 percent of 240 enrolled students. The contribution is a new framework for checking that slide, and the conclusion is that a strong opinion article does not weaken its complaint by counting carefully; it makes the complaint answerable, fair to kitchen staff and able to negotiate a testable improvement.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP005",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented lunch counts, article versions, scores, costs and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the school, lunch, article versions, scores, costs and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: claim scope + evidence denominator + menu and plate distinction + fairness of refutation + negotiation and actionability = 100 points maximum",
+    "Version A total: 4 + 3 + 2 + 5 + 4 = 18 points",
+    "Version B total: 12 + 9 + 16 + 10 + 11 = 58 points",
+    "Version C total: 18 + 19 + 18 + 17 + 18 = 90 points",
+    "Leaving most of the dish among tasters: 45 / 150 = 0.300, or 30.0 percent",
+    "Leaving most of the dish among enrolled students: 45 / 240 = 0.1875, or 18.8 percent",
+    "Leftover rate: 18.9 / 75.6 = 0.25, or 25 percent of served weight",
+    "Pilot seasoning cost per day: 180 x 0.08 = 14.40 currency units"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "school lunch opinion article",
+    "taste denominator",
+    "menu and served plate",
+    "argumentation and refutation",
+    "school meal acceptability",
+    "negotiated pilot"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:12:39Z",
+  "references": [
+    {
+      "authors": "Silva Junior, L. D. da",
+      "database": "scielo",
+      "source": "Revista Brasileira de Linguística Aplicada",
+      "source_site": "https://www.scielo.br/",
+      "title": "O que propõe o livro didático de Língua Portuguesa quando didatiza o gênero Artigo de Opinião? Investigações da obra Português: contexto, interlocução e sentido",
+      "url": "https://doi.org/10.1590/1984-6398201913090",
+      "year": 2019
+    },
+    {
+      "authors": "Santana, S. A.; Batista, S. A.; Maynard, D. da C.; Ginani, V. C.; Zandonadi, R. P.; Botelho, R. B. A.",
+      "database": "pubmed central",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Acceptability of School Menus: A Systematic Review of Assessment Methods",
+      "url": "https://doi.org/10.3390/ijerph20032242",
+      "year": 2023
+    },
+    {
+      "authors": "Toulmin, S. E.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Uses of Argument",
+      "url": "https://doi.org/10.1017/CBO9780511840005",
+      "year": 2003
+    },
+    {
+      "authors": "Pinheiro, L. R.; Guimarães, S. R. K.",
+      "database": "scielo",
+      "source": "Educar em Revista",
+      "source_site": "https://www.scielo.br/",
+      "title": "Desenvolvimento de habilidades metatextuais e sua expressão na produção de textos de opinião",
+      "url": "https://doi.org/10.1590/0104-4060.48310",
+      "year": 2016
+    },
+    {
+      "authors": "Abreu, A. R. de; Nóbrega, A. N. A.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://www.scielo.br/",
+      "title": "Avaliação e argumentação: uma análise da produção textual no ensino médio",
+      "url": "https://doi.org/10.1590/1982-4017-150205-1315",
+      "year": 2015
+    },
+    {
+      "authors": "Gonçalves-Segundo, P. R.",
+      "database": "scielo",
+      "source": "Bakhtiniana: Revista de Estudos do Discurso",
+      "source_site": "https://www.scielo.br/",
+      "title": "A configuração funcional da argumentação epistêmica: uma releitura do layout de Toulmin em perspectiva multidisciplinar",
+      "url": "https://doi.org/10.1590/2176-457347130",
+      "year": 2020
+    },
+    {
+      "authors": "Walton, D.; Reed, C.; Macagno, F.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Argumentation Schemes",
+      "url": "https://www.cambridge.org/",
+      "year": 2008
+    },
+    {
+      "authors": "van Eemeren, F. H.; Grootendorst, R.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "A Systematic Theory of Argumentation: The Pragma-Dialectical Approach",
+      "url": "https://www.cambridge.org/",
+      "year": 2004
+    },
+    {
+      "authors": "Cupertino, A.; Ginani, V.; Cupertino, A. P.; Botelho, R. B. A.",
+      "database": "pubmed central",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "School Feeding Programs: What Happens Globally?",
+      "url": "https://doi.org/10.3390/ijerph19042265",
+      "year": 2022
+    },
+    {
+      "authors": "Fundo Nacional de Desenvolvimento da Educação",
+      "database": "gov.br",
+      "source": "FNDE",
+      "source_site": "https://www.gov.br/fnde/",
+      "title": "Resolução CD/FNDE nº 06, de 8 de maio de 2020",
+      "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/pnae",
+      "year": 2020
+    },
+    {
+      "authors": "Henriques, P.; Alvarenga, C. R. T. de; Menezes, M. M. S.; Ferreira, D. M.; Burlandy, L.; Soares, B. D.",
+      "database": "pubmed",
+      "source": "Nutrients",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Adequate Food and Nutrition in School: Acceptability and Consumption by Students of a Brazilian Municipality",
+      "url": "https://doi.org/10.3390/nu17030528",
+      "year": 2025
+    },
+    {
+      "authors": "Martins, M. L.; Rodrigues, S. S. P.; Cunha, L. M.; Rocha, A.",
+      "database": "cambridge university press",
+      "source": "Public Health Nutrition",
+      "source_site": "https://www.cambridge.org/",
+      "title": "School lunch nutritional adequacy: what is served, consumed and wasted",
+      "url": "https://doi.org/10.1017/S1368980020004607",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A school lunch can be criticised in one loud sentence. The sentence says that the food is cold, tasteless and rejected by everyone. It may express a real frustration at the table. It may also hide three different objects inside one verdict. The first object is the menu written before the week began. The second object is the plate actually served at noon. The third object is the group of students who tasted that plate. An opinion article becomes weak when it slides between these objects without telling the reader.\n\nThis article audits that slide. The scene is invented and composite, and every count, score, price and reader response below is declared teaching material. No real school, cook, student or lunch was observed. The value of the scene is not evidence about a place. Its value is that the arithmetic can be checked and the argumentative moves can be named. A reader can therefore see exactly where a complaint gains force and where it merely gains volume.\n\nThe opinion article is a school genre with a public purpose. Research on how textbooks present the genre places it in the order of arguing, where sustaining, refuting and negotiating positions are central capacities [1]. That placement matters here. A lunch complaint is not only a report of taste. It asks a school community to change something that costs money, time and work. It must persuade people who may not have eaten the same plate. It must also answer people who planned, bought, cooked and served the meal.\n\nTaste evidence has its own methods and limits. A systematic review of school menu acceptability found numerical scales, questionnaires and leftover estimates among the common assessment methods [2]. The review also shows why one method alone can mislead. A hedonic score records liking, a questionnaire records reported behaviour, and leftover weighing records what remained. None of these measures, by itself, proves that a menu was badly designed. None proves that a served plate was identical to the planned menu. A careful opinion article should say which evidence it is using.\n\nArgument theory gives the same warning in another vocabulary. A claim needs data, a warrant linking data to claim, a qualifier showing force, and room for rebuttal [3]. In the lunch case, the claim might be that the main dish needs changing. The data might be leftover trays and student comments. The warrant might be that repeated leftovers signal poor acceptance. The qualifier might limit the claim to one dish, one week or one serving time. The rebuttal might note a substitution, a late delivery or a competing snack. Without those parts, the article asks for agreement before it has earned it.\n\nThree invented versions make the contrast visible. Version A is a taste verdict alone. It says that lunch is inedible, that students hate it and that the menu must change now. Version B separates the planned menu from the served plate. It notes that chicken with herbs was planned, that a plainer chicken was served after a delivery problem, and that the last trays waited longer than the first trays. Version C keeps that separation and adds a denominator. It states how many students were enrolled, present, served and tasting, how much food remained, what opponents could fairly reply, and what small pilot could be negotiated.\n\nThe central thesis is simple. Counting does not cool down an opinion article; counting gives its heat an address. The strongest version is not the angriest version. It is the version that tells the reader who tasted, what was served, what remained, what could explain the result besides bad cooking, and what change would count as success. Such an article can still demand better lunch. It can demand it in a form that a principal, a nutritionist, a cook and a student council can answer without guessing.\n\nFour questions guide the audit. First, how large is the claim compared with the evidence offered for it? Second, which denominator turns a count of unhappy students into a proportion? Third, does the text distinguish the menu as planned from the plate as served and eaten? Fourth, does the article refute the strongest fair reply and negotiate a next step? These questions turn a familiar school complaint into a test of argumentation. They also protect a legitimate complaint from being dismissed as exaggeration.\n\nThe lunch example is useful because everyone has a body in the argument. Hunger, queueing, noise, cutlery, friendship and the wish to leave the canteen all shape a verdict. A student who skipped breakfast may judge a portion differently. A student with a snack in a bag may taste one spoonful and stop. A student served last may receive food that waited while speeches, queues or class delays accumulated. The article that ignores these conditions may sound decisive. It is decisive only because it has deleted the conditions that could change the decision.\n\nThe audit therefore treats quality as a relation, not as a slogan. Quality can mean nutritional adequacy, taste, temperature, portion, variety, dignity in the queue or time to eat. A single adjective cannot carry all those meanings at once. When an article says that lunch quality is low, the reader deserves to know which dimension failed, for whom, on which day and compared with what. The denominator is one part of that specification. The menu and plate distinction is another. Refutation and negotiation complete the move from complaint to public reasoning."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The opinion article asks a writer to manage stance in public. Studies of opinion writing in school settings stress that argument, counterargument and response are not decorative parts [4]. A writer must also manage linguistic marks that organise the text and signal how firmly a position is held. That management is visible in the lunch case. Words such as everyone, always, nobody and inedible raise the claim to maximum force. Words such as on Tuesday, among tasters and in the last serving lower the claim to a checkable size. The second set is not weaker writing. It is writing whose force matches its evidence.\n\nEvaluation language also builds an authorial position. Research on argumentative writing by secondary students shows how attitudinal choices value behaviour and construct the writer's stance [5]. In a lunch article, evaluation can target the food, the queue, the menu planner or the cook. Each target creates a different obligation. Calling a sauce bland invites a recipe test. Calling cooks careless invites a defence of persons. Calling a menu repetitive invites a calendar comparison. A precise target lets the reply be precise as well. A blurred target lets every reader defend a different thing.\n\nThe Toulmin layout is useful because it separates claim, data, warrant, backing, qualifier and rebuttal [3]. A recent rereading of that layout treats it as a tool for examining both justification and the search for adherence in discourse [6]. Applied to lunch, the layout exposes a common gap. Students may present leftover trays as data and jump to a claim about the whole programme. The missing warrant is that leftovers on that day represent rejection of the menu rather than fullness, haste, substitution or dislike of one ingredient. Once the warrant is written, it can be tested. Once it stays hidden, disagreement looks like bad faith.\n\nArgumentation schemes add a second check. Many everyday arguments follow recognisable patterns, and each pattern carries critical questions [7]. A lunch complaint often uses an argument from consequences: change the dish or students will keep wasting food. It may use an argument from expert opinion: a nutritionist approved the menu, so taste complaints must be wrong. It may use an argument from popular opinion: many students complained, so the dish is bad. Each scheme can be reasonable. Each also needs its critical questions. How many complained, out of how many tasters, with what alternative, and at what cost?\n\nA pragma-dialectical view treats argumentation as an attempt to resolve a difference of opinion by testing acceptability [8]. That view helps the lunch article avoid two opposite failures. The first failure is a monologue that treats opponents as obstacles. The second failure is a false balance that gives every reply equal weight regardless of evidence. A school does not need endless debate about one sauce. It needs a fair test in which the complaint, the kitchen constraint and the nutrition rule can all be stated. Negotiation is then not surrender. It is the design of a test that both sides accept in advance.\n\nSchool feeding is larger than one canteen. A global review describes school feeding programmes as efforts addressing food insecurity, nutrition education and health outcomes across very different national arrangements [9]. That scale matters for argument. A local complaint enters a programme with public goals beyond immediate taste. A dish may be present because it supplies a nutrient, uses a regional product or fits a procurement rule. Those reasons do not silence taste evidence. They do mean that removing a dish is not the only possible remedy. Preparation, seasoning, portion, timing and explanation may be the negotiable variables.\n\nIn Brazil, the National School Feeding Programme is regulated nationally, including the 2020 resolution that frames execution in basic education [10]. The programme context gives an opinion article both support and discipline. Support comes from the public promise that school meals should contribute to growth, learning and healthy habits. Discipline comes from the fact that menus operate inside rules, budgets and responsibilities. A student article can invoke the promise. It should not pretend that a school kitchen is a restaurant free to change every ingredient tomorrow. The strongest complaint names the rule it respects and the margin it asks to use.\n\nAcceptability research shows why taste must be measured rather than assumed. The systematic review already cited found that five point scales were prevalent, partly because they are cheap and easy for students to understand [2]. It also found frequent use of consumption and leftover estimates. Those methods answer different questions. A scale asks whether a preparation was liked. A leftover estimate asks how much was not eaten. A questionnaire can ask about frequency, competing foods and dining conditions. An opinion article that mixes these answers into one word, rejection, loses the ability to choose a remedy.\n\nBrazilian evidence makes the same point with local detail. In a study in a Brazilian municipality, acceptance of a tested preparation fell below the programme minimum, pleasant taste was a leading reason for consumption, and inadequate cutlery was associated with not consuming school meals [11]. The cutlery result is especially instructive for argumentation. A plate can be judged harshly when the tool for eating it is wrong. A queue can shorten eating time until even a liked dish is abandoned. A dining room can be so noisy that students rush. Quality therefore sits in a system, not only in a recipe.\n\nThe distinction between served, consumed and wasted food is equally important. In Porto primary schools, weighing initial servings and plate waste showed that children wasted about a quarter of the energy provided at lunch [12]. That finding does not prove that the menu alone failed. It shows that nutritional adequacy must be judged after waste, not only on the serving counter. For an opinion article, the lesson is direct. A menu can look adequate on paper while the eaten meal is smaller. A plate can be nutritionally planned while the consumed portion is nutritionally thin. The argument must follow the food to the mouth and to the bin.\n\nThe menu and plate distinction has the same ethical weight. A planned menu is a promise and a planning document. A served plate is an event shaped by delivery, equipment, staffing, timing and portioning. An eaten plate is a further event shaped by appetite, taste, tools and time. Criticism should land on the event that failed. If the menu promised herbs and the plate arrived plain, the failure may be supply or substitution communication. If the plate matched the menu and tasters still left it, the failure may be recipe acceptance. If early trays were eaten and late trays were left, the failure may be holding time. One verdict cannot repair three different failures."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit. The procedure follows a fixed protocol in five steps: define the composite lunch, write three versions, apply selection criteria, compare scores and review the arithmetic. It invents one school lunch, three opinion article versions, five scoring criteria and a reader exercise. The invention is explicit so that no number can be mistaken for field data. The audit asks whether the argumentative form is sound when the numbers are held constant. That design follows the genre point that sustaining, refuting and negotiating are capacities to be examined in the text itself [1]. It also follows the acceptability point that liking, consumption and leftovers are different measures [2].\n\nThe composite lunch is set on a Tuesday. The planned menu lists rice, beans, herb chicken, cabbage salad and an orange. The served plate keeps rice, beans, salad and orange, but the chicken arrives without the herb marinade after a delivery substitution. The first trays are served at 11:30 and the last trays at 12:20. The invented temperature of the main dish falls from 68 degrees Celsius in the first serving to 54 degrees in the last serving. These details are not food safety findings. They are narrative variables that let the audit separate menu, plate and waiting time.\n\nThe denominator chain is fixed across versions. The school has 240 enrolled students in the lunch group. On the composite day, 216 students are present. Of those present, 180 collect a tray. Of those who collect a tray, 150 taste the main dish. Of those tasters, 45 leave most of the main dish, 60 eat about half, and 45 finish most or all of it. Separately, 60 loud comments are recorded in the invented scene, and all 45 students who left most of the dish are among those commenters. That last assumption is deliberately unfavourable to Version A, because it shows how a comment count can sound larger than the taster proportion.\n\nVersion A contains 140 invented words. Its headline calls the lunch inedible. It says that students hate the chicken, that the menu is a failure and that the dish must disappear. It quotes three angry comments. It does not state enrolment, attendance, trays, tasters, substitution or serving time. It does not answer a reply. Its only proposal is removal. Version A is not presented as a caricature of student writing. It is the pure form of a common move: a true feeling is promoted into a total claim.\n\nVersion B contains 260 invented words. It keeps the complaint but separates the planned menu from the served plate. It states the herb substitution, the serving window and the temperature fall. It says that late trays drew more complaints than early trays. It still does not give the full denominator chain. It mentions leftovers without weighing them. It answers one reply, namely that the menu looked balanced on paper. Its proposal is to repeat the planned dish properly before judging it. Version B therefore improves causal accuracy while leaving the size of rejection vague.\n\nVersion C contains 430 invented words. It reports the full chain from 240 enrolled students to 45 students leaving most of the main dish. It reports leftover weighing: 180 trays at an invented average of 420 grams give 75.6 kilograms served, and 18.9 kilograms remain, which is 25 percent. It distinguishes comments, tasters and enrolled students. It answers three replies: nutrition rules, ingredient cost and kitchen workload. It proposes a two week pilot with the planned marinade restored, a smaller first portion with optional seconds, and a recount of tasters and leftovers. It states in advance what result would weaken its own claim.\n\nFive criteria score each version from 0 to 20 points. Claim scope rewards a claim sized to the dish, day and group actually described. Evidence denominator rewards explicit counts and proportions with the right base. Menu and plate distinction rewards separation of planned, served, tasted and eaten food. Fairness of refutation rewards answering the strongest reasonable reply rather than a weak invented opponent. Negotiation and actionability reward a testable next step with cost, responsibility and a success rule. The anchors are strict: 0 to 4 means absent or misleading, 5 to 9 means mentioned without support, 10 to 14 means supported but incomplete, 15 to 17 means clear with a minor gap, and 18 to 20 means explicit, checkable and qualified.\n\nThe scoring follows argument theory rather than taste preference. A version earns claim scope points when its qualifier matches its data, as the Toulmin layout requires [3]. It earns refutation points when the opposing position is tested rather than mocked, in line with a dialectical view of argument [8]. It earns denominator points when the base for a proportion is named, because acceptability methods distinguish liking from consumption and leftovers [2]. No version earns points for being polite in a general sense. Politeness without a denominator can still mislead. Anger with a denominator can still be fair.\n\nA reader exercise adds a second invented check. Sixty imagined readers are assigned to each version. Each reader is classified as acting with a stated reason, hesitating before deciding, or misreading the article as certainty or dismissal. Acting with a stated reason means the reader can name the dish, the group and the proposed test. Hesitating means the reader wants one missing fact before deciding. Misreading means the reader either treats the complaint as proof about the whole programme or dismisses it as mere complaining. These counts are not survey results. They are a teaching device showing what each text makes easy or hard to do.\n\nArithmetic is checked in plain form. Attendance is 216 divided by 240, which is 90 percent. Tray collection is 180 divided by 216, which is about 83.3 percent of present students. Tasting is 150 divided by 180, which is about 83.3 percent of tray collectors. Leaving most of the dish is 45 divided by 150, which is 30 percent of tasters. The same 45 students are 18.8 percent of 240 enrolled students and 75 percent of 60 loud comments. The numerator never changes. The argument changes because the denominator tells the reader what the numerator can honestly mean.\n\nCost arithmetic is also invented and bounded. The pilot adds an invented herb and seasoning cost of 0.08 currency units per tray. For 180 trays, the added cost is 14.40 currency units per day. Over 20 school days, the added cost is 288 currency units. The invented ingredient value of a tray is 3.20 currency units. At 25 percent leftover, the wasted ingredient value is 144 currency units per day. At 18 percent leftover, it would be 103.68 currency units per day. The difference is 40.32 currency units per day, which would cover the seasoning cost if the leftover reduction actually occurred. The conditional wording is essential. The audit does not promise savings; it states the break even logic that a pilot could test.\n\nLimits are part of the method. The composite scene cannot prove that seasoning causes acceptance. It cannot prove that late serving caused complaints. It cannot represent students with allergies, religious restrictions, sensory needs or medical diets. It does not measure nutrient intake. It does not observe cooks, procurement or storage. Its scores are judgement anchors applied to invented texts, not measurements of real student writing. Those limits do not make the audit empty. They mark the border between a form that can be taught and a claim that would need field evidence."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The scores show a steep but instructive climb. Version A receives 18 points out of 100. Version B receives 58 points. Version C receives 90 points. The gap is not produced by length alone, although Version C is longer. The gap is produced by the removal of three ambiguities: who is counted, what object is judged and what reply must be answered. Version A asks the reader to feel the size of the problem. Version B asks the reader to locate the problem. Version C asks the reader to test the problem. Only the third request gives a school a decision it can defend.\n\nClaim scope explains the first difference. Version A moves from three comments to all students and from one dish to the whole menu. That move violates the qualifier discipline in the Toulmin layout [3]. Version B limits the claim to the substituted chicken and the late serving, so its scope improves. Version C limits the claim further: on that Tuesday, among 150 tasters, 45 left most of a substituted dish, with late trays plausibly worse. The claim is smaller and stronger. It can survive the discovery that many students ate happily, because it never denied them.\n\nThe denominator is the centre of the audit. Forty five unhappy students can be framed as 75 percent, 30 percent or 18.8 percent. All three percentages are arithmetically correct under different bases. Only one base matches the claim that tasters rejected the dish. The comment base, 60 loud comments, measures who spoke, not who tasted. The enrolled base, 240 students, measures the whole group, including absent students and students who never collected a tray. The taster base, 150 students, measures the group exposed to the main dish. An article that hides the base lets the reader choose the most dramatic percentage. An article that shows the chain lets the reader judge proportion.\n\nThis point matters because silence is ambiguous in a canteen. A student who says nothing may be satisfied, shy, hungry, rushed or resigned. A student who complains loudly may be representative or may simply be near the writer. Opinion writing research warns that counterargument and response must be managed, not assumed [4]. The denominator is one way to manage the silent reader. It does not give silent students a voice they did not use. It prevents loud students from borrowing the authority of the whole school without evidence.\n\nThe menu and plate distinction changes the remedy. If the planned herb chicken was never served, removing herb chicken from the menu would punish a dish that students did not taste. The correct first remedy is to serve the planned dish under normal conditions and recount. Version B earns credit for noticing the substitution. Version C earns more credit because it joins substitution to serving time and leftovers. It can ask whether the problem is recipe, supply communication or holding time. Each answer points to a different owner: menu planner, supplier process or serving schedule. Argument becomes administration in the best sense: the right problem reaches the right desk.\n\nLeftover weighing adds discipline but also temptation. The composite leftover rate is 25 percent of served weight. That figure resembles the scale of waste reported when served, consumed and wasted lunch were weighed in Porto schools [12]. Resemblance is not confirmation. The composite number was invented. Its function is to show what a weighed figure can and cannot say. It can say that a quarter of served food remained. It cannot say which component remained unless components are weighed separately. It cannot say whether students were full, rushed or disgusted. Version C therefore pairs leftovers with taster counts and a pilot. Weight without voice is mute; voice without weight is unscaled.\n\nRefutation separates a complaint from a campaign. The strongest reply is not that students should be grateful. Gratitude is not an argument about taste, temperature or waste. The strong replies are practical. A nutritionist may say that the dish supplies protein within programme rules [10]. A cook may say that the substitution arrived late and staffing did not allow a second preparation. A principal may say that seasoning, herbs or smaller portions affect cost and queue time. A student who liked the dish may say that removal would punish satisfied tasters. Version C answers these replies by proposing a bounded pilot rather than permanent removal. That answer respects the programme while keeping pressure on the result.\n\nThe Brazilian acceptability evidence supports that broader reply set. Pleasant taste mattered for consumption, but cutlery and dining conditions also mattered [11]. A fair article should therefore ask about tools, queue, noise and time before it finalises a verdict on recipe. In the composite scene, those variables are not measured. Version C names them as rival explanations to check during the pilot. That naming is not evasion. It is the critical questioning that argumentation schemes require [7]. A consequence argument, change this or waste continues, must ask whether waste has another cause that change would not repair.\n\nNegotiation is where the article becomes useful to opponents. Version A offers removal, which forces defenders to protect the whole menu. Version B offers a fair retest of the planned dish, which is easier to accept. Version C offers a two week pilot with restored marinade, optional seconds after a smaller first portion, and a recount. It also states a success rule: if students leaving most of the dish fall from 30 percent of tasters to below 20 percent, and leftovers fall below 18 percent, the pilot continues; if not, the recipe returns to review. A success rule stated in advance prevents both sides from moving the goalposts after tasting.\n\nThe reader exercise mirrors the score pattern. With Version A, 16 of 60 imagined readers act with a stated reason, 29 hesitate and 15 misread. With Version B, 33 act with a reason, 19 hesitate and 8 misread. With Version C, 50 act with a reason, 7 hesitate and 3 misread. These are invented counts, not evidence about real readers. Their teaching value is that hesitation is not always a failure. In Version A, hesitation is rational because the base is missing. In Version C, remaining hesitation can focus on cost or nutrition rather than on what the claim means. Good argument does not eliminate questions. It improves the questions that remain.\n\nSensitivity checks keep Version C honest. If only 100 students had tasted and 45 left most of the dish, the taster rejection rate would be 45 percent, not 30 percent. If 200 students had tasted and 45 left most, the rate would be 22.5 percent. The same numerator would support a stronger or weaker claim. If leftovers were mostly salad rather than chicken, the main dish claim would weaken even at the same total weight. If late trays accounted for most leftovers, serving schedule would rise as an explanation. A robust article invites these checks instead of fearing them. It tells the reader which new fact would change its mind.\n\nThere is a risk in denominator discipline: it can be used to minimise a minority problem. Suppose the 45 students leaving most of the dish include many students who depend most on school lunch. Then 18.8 percent of enrolled students is not a small moral fact. Suppose the dish is the only protein source some students will eat that day. Then waste has a nutritional cost beyond ingredient value. The global school feeding literature frames meals as protection against food insecurity as well as education [9]. A fair denominator should therefore be shown, not used as a sedative. Proportion informs urgency; it does not abolish it.\n\nFor teaching Portuguese argumentation, the lunch article offers a compact exercise. Students can underline every totalising word, circle every number and draw an arrow from each number to its base. They can rewrite one sentence three ways: comment base, taster base and enrolled base. They can separate menu, served plate and eaten plate in three columns. They can write the strongest reply from a cook, a nutritionist and a satisfied student. Finally, they can negotiate a pilot with a success rule. That sequence teaches sustaining, refuting and negotiating as operations, not as labels memorised for an exam [1].\n\nThe exercise also teaches respect without softening criticism. Evaluation language can target a dish, a schedule or a substitution process rather than the worth of workers [5]. A student can write that the substituted chicken was bland for many tasters and still recognise kitchen constraints. A school can answer that recognition with data rather than defensiveness. The public sphere of a school is small, but it is real. Reputations are formed in canteens and corridors. Argument quality there is not an abstract virtue. It decides whether a complaint becomes a repair or a feud.\n\nWhat would falsify the thesis of this audit? A version with no denominator could still be excellent if its claim were purely expressive, such as a chronicle of one student's lunch. A version with a full denominator could still fail if the counts were fabricated, the reply was straw, or the pilot was impossible. Denominator discipline is therefore necessary for this kind of public claim, not sufficient for every good text. The audit claims a narrower result: when an opinion article asks a community to change a shared service, showing who tasted, what was served and what remained makes the argument more answerable. That result survives the composite limits because it concerns form, evidence fit and negotiation design."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The menu is not the plate, and the loudest comments are not the school. Those two sentences summarise the audit. An opinion article about school lunch quality becomes stronger when it separates the planned menu, the served plate and the eaten portion. It becomes fairer when it shows the chain from enrolled students to present students, tray collectors, tasters and students who left most of the dish. It becomes more persuasive when it answers nutrition, cost and workload replies instead of treating them as excuses. It becomes useful when it negotiates a pilot with a success rule stated before the first tray is served.\n\nThe composite numbers make the point without pretending to be field evidence. Forty five students are 75 percent of 60 comments, 30 percent of 150 tasters and 18.8 percent of 240 enrolled students. The numerator is constant; the public meaning changes with the denominator. Scores of 18, 58 and 90 for the three versions reward that discipline. The reader exercise, also invented, shows the same movement from misreading and hesitation toward reasoned action. Neither result proves what a real school should cook tomorrow. Both show what a real article should disclose before asking others to decide.\n\nFor Portuguese teaching, the value is practical. Students can learn argumentation by repairing a complaint they care about. They can keep the heat of the first sentence and add the qualifier, denominator, refutation and negotiation that public reasoning requires [1][3]. They can learn that a counterargument is not a betrayal of their position [4]. They can learn that evaluation should target the right object [5]. They can also learn that school feeding joins taste to nutrition, rules and public purpose [9][10][11].\n\nThis contribution extends classroom work on opinion articles in a concrete direction. It does not ask students to memorise a list of argumentative moves and then hunt for labels. It asks them to repair a public claim until an opponent can answer it. That repair is original in its combination: denominator chain, menu and plate separation, leftover discipline and a negotiated pilot are treated as one argumentative system. Each part alone is familiar. Together, they show why a complaint can be emotionally true and publicly incomplete at the same time.\n\nA short checklist can carry the framework into the next school debate. Name the object judged, whether menu, plate, queue or recipe. Name the group counted and the base used for every percentage. Separate comments from tasters and tasters from the whole school. State what remained, or admit that leftovers were not weighed. Write the strongest reply in a form its defender would recognise. End with a pilot, a cost boundary and a result that would change the claim. If those six moves are present, disagreement can become evidence gathering rather than a contest of volume.\n\nThe final recommendation is therefore not to write colder opinion articles. It is to write articles whose fire can be checked. State the dish and the day. State who tasted. State what was planned and what arrived. Weigh what remained or admit that nobody weighed it. Answer the strongest fair reply. Propose a test small enough to run and clear enough to fail. A complaint written that way does not beg to be believed. It gives the school a fair chance to prove it wrong, and that is why it deserves to be taken seriously."
+    }
+  ],
+  "slug": "school-lunch-opinion-menu-served-plate-taste-denominator-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented school lunch opinion article versions.",
+      "rows": [
+        [
+          "Criterion",
+          "A taste verdict",
+          "B menu and plate",
+          "C denominator and pilot"
+        ],
+        [
+          "Claim scope",
+          "4",
+          "12",
+          "18"
+        ],
+        [
+          "Evidence denominator",
+          "3",
+          "9",
+          "19"
+        ],
+        [
+          "Menu and plate distinction",
+          "2",
+          "16",
+          "18"
+        ],
+        [
+          "Fairness of refutation",
+          "5",
+          "10",
+          "17"
+        ],
+        [
+          "Negotiation and actionability",
+          "4",
+          "11",
+          "18"
+        ],
+        [
+          "Total",
+          "18",
+          "58",
+          "90"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined readers per opinion article version.",
+      "rows": [
+        [
+          "Outcome",
+          "A taste verdict",
+          "B menu and plate",
+          "C denominator and pilot"
+        ],
+        [
+          "Act with a stated reason",
+          "16",
+          "33",
+          "50"
+        ],
+        [
+          "Hesitate before deciding",
+          "29",
+          "19",
+          "7"
+        ],
+        [
+          "Misread as certainty or dismissal",
+          "15",
+          "8",
+          "3"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, classroom or field data."
+    }
+  ],
+  "title": "The Menu Is Not the Plate: Taste Denominator, Served Lunch and Negotiation in a School Opinion Article"
+}

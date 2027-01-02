@@ -1,0 +1,261 @@
+{
+  "abstract": "The objective of this article is to audit how a hand-painted mechanic sign on a corner workshop wall can be read at a glance by passing drivers without losing its local character. The method compares three invented versions of the same sign at the same corner. Version A crowds nine services, a telephone number and a script name into small faded letters. Version B repaints the wall with two large high-contrast lines and moves detail to the door. Version C keeps that wall and adds a small projecting blade sign facing traffic, with a wrench pictogram and two words. Each version is scored on glance legibility, contrast and letterform, information load, driver attention safety, and pedestrian detail with identity. An invented reader exercise with sixty imagined passers-by per version checks identification, hesitation and misreading. The results show a steep rise from the crowded wall to the repainted wall, and a further rise when the blade sign faces the driver. Version A scores 24 of 100 points, version B scores 72 points and version C scores 87 points. The conclusion is therefore that letter height, contrast and orientation should carry the glance message, while services, hours and telephone belong where pedestrians can stop and read. This contribution offers a novel glance audit for hand-painted signs in Portuguese streets.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP001",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented sign versions, scores and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the sign versions, scores and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Angular size in degrees = 57.3 x letter height / viewing distance",
+    "Version A service letters: 57.3 x 0.07 / 30 = 0.13 degrees",
+    "Version B wall name: 57.3 x 0.45 / 30 = 0.86 degrees",
+    "Version C blade letters: 57.3 x 0.35 / 40 = 0.50 degrees",
+    "Audit total: glance legibility + contrast and letterform + information load + driver attention safety + pedestrian detail and identity = 100 points maximum",
+    "Version A total: 4 + 5 + 3 + 6 + 6 = 24 points",
+    "Version B total: 15 + 16 + 14 + 13 + 14 = 72 points",
+    "Version C total: 18 + 17 + 18 + 16 + 18 = 87 points"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "hand-painted mechanic sign",
+    "sign legibility",
+    "letter height and contrast",
+    "driver glance",
+    "linguistic landscape",
+    "Portuguese street writing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T00:55:00Z",
+  "references": [
+    {
+      "authors": "Landry, R.; Bourhis, R. Y.",
+      "database": "sage journals",
+      "source": "Journal of Language and Social Psychology",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Linguistic landscape and ethnolinguistic vitality: An empirical study",
+      "url": "https://doi.org/10.1177/0261927X970161002",
+      "year": 1997
+    },
+    {
+      "authors": "Dini, N. C.",
+      "database": "scielo",
+      "source": "Pandaemonium Germanicum",
+      "source_site": "https://www.scielo.br/",
+      "title": "A presença do alemão na paisagem linguística de uma cidade do interior de SP: discussão, aplicação e possibilidades pedagógicas",
+      "url": "https://doi.org/10.11606/1982-883727521",
+      "year": 2024
+    },
+    {
+      "authors": "Gorter, D.",
+      "database": "taylor francis",
+      "source": "International Journal of Multilingualism",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Introduction: The study of the linguistic landscape as a new approach to multilingualism",
+      "url": "https://doi.org/10.1080/14790710608668382",
+      "year": 2006
+    },
+    {
+      "authors": "Ben-Rafael, E.; Shohamy, E.; Amara, M. H.; Trumper-Hecht, N.",
+      "database": "taylor francis",
+      "source": "International Journal of Multilingualism",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Linguistic landscape as symbolic construction of the public space: The case of Israel",
+      "url": "https://doi.org/10.1080/14790710608668383",
+      "year": 2006
+    },
+    {
+      "authors": "Bullough, J. D.",
+      "database": "doaj",
+      "source": "Interdisciplinary Journal of Signage and Wayfinding",
+      "source_site": "https://doaj.org/",
+      "title": "Factors affecting sign visibility, conspicuity, and legibility: Review and annotated bibliography",
+      "url": "https://doi.org/10.15763/issn.2470-9670.2017.v1.i2.a9",
+      "year": 2017
+    },
+    {
+      "authors": "Legge, G. E.; Bigelow, C. A.",
+      "database": "pubmed",
+      "source": "Journal of Vision",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Does print size matter for reading? A review of findings from vision science and typography",
+      "url": "https://doi.org/10.1167/11.5.8",
+      "year": 2011
+    },
+    {
+      "authors": "Arditi, A.; Cho, J.",
+      "database": "elsevier",
+      "source": "Vision Research",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Serifs and font legibility",
+      "url": "https://doi.org/10.1016/j.visres.2005.06.013",
+      "year": 2005
+    },
+    {
+      "authors": "Garvey, P. M.; Klena, M. J.; Eie, W.-Y.; Meeker, D. T.; Pietrucha, M. T.",
+      "database": "sage journals",
+      "source": "Transportation Research Record",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Legibility of the Clearview typeface and FHWA standard alphabets on negative- and positive-contrast signs",
+      "url": "https://doi.org/10.3141/2555-04",
+      "year": 2016
+    },
+    {
+      "authors": "Dobres, J.; Chrysler, S. T.; Wolfe, B.; Chahine, N.; Reimer, B.",
+      "database": "sage journals",
+      "source": "Transportation Research Record",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Empirical assessment of the legibility of the Highway Gothic and Clearview signage fonts",
+      "url": "https://doi.org/10.3141/2624-01",
+      "year": 2017
+    },
+    {
+      "authors": "Beijer, D.; Smiley, A.; Eizenman, M.",
+      "database": "sage journals",
+      "source": "Transportation Research Record",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Observed driver glance behavior at roadside advertising signs",
+      "url": "https://doi.org/10.3141/1899-13",
+      "year": 2004
+    },
+    {
+      "authors": "Decker, J. S.; Stannard, S. J.; McManus, B.; Wittig, S. M.; Sisiopiku, V. P.; Stavrinos, D.",
+      "database": "taylor francis",
+      "source": "Traffic Injury Prevention",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The impact of billboards on driver visual behavior: A systematic literature review",
+      "url": "https://doi.org/10.1080/15389588.2014.936407",
+      "year": 2015
+    },
+    {
+      "authors": "Oviedo-Trespalacios, O.; Truelove, V.; Watson, B.; Hinton, J. A.",
+      "database": "elsevier",
+      "source": "Transportation Research Part A: Policy and Practice",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The impact of road advertising signs on driver behaviour and implications for road safety: A critical systematic review",
+      "url": "https://doi.org/10.1016/j.tra.2019.01.012",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is a hand-painted sign on the corner auto repair workshop. Such a sign is a small text with a large job. It must name the workshop, announce the trade and invite the customer inside. It must do that work for neighbours on foot and for drivers who pass in seconds. The wall usually runs parallel to the street, so drivers see the letters at a sharp angle. That simple fact of orientation changes what the words can do.\n\nPublic writing of this kind forms part of the linguistic landscape of a territory. Landry and Bourhis included commercial shop signs among the texts that make that landscape visible [1]. A mechanic sign therefore says more than its literal words. It marks a trade, a corner and a local history of work. Repainting it carelessly can erase identity while trying to gain readers. Keeping every old line unchanged can also leave the message unreadable. The problem is to separate identity from clutter.\n\nBrazilian research on visible language shows why such signs deserve close reading. Dini studied written records photographed and classified in a city in the interior of the state [2]. That work treated shop signs and nameplates as evidence about languages in public space [2]. A hand-painted workshop sign invites the same attention in a single trade. Its lettering, colours and word choices record who painted it and for whom. They also record the moment when the wall was last maintained. Fading is part of the message that passers-by receive.\n\nThe gap examined here lies between two common judgements. One judgement praises the old sign as charming and asks for no change. The other replaces it with a printed panel and loses the hand of the painter. Neither judgement asks how the sign is actually read in motion. A driver approaching the corner cannot stop in the lane to decode nine services. A pedestrian at the door can read hours, services and telephone at leisure. One surface is being asked to serve two reading speeds. That mismatch is the central problem of this article.\n\nThree invented versions structure the audit. Version A is the crowded wall, with a script name, nine services and a telephone number in small faded red letters. Version B repaints the same wall with two large dark lines on a light ground. It keeps the workshop name and the word for mechanic, and moves detail to a board by the door. Version C keeps the repainted wall and adds a projecting blade sign facing traffic. The blade carries a wrench pictogram and two short words. Place, trade and painter stay constant across versions.\n\nThe objective is to test which textual and visual choices carry the glance message. Letter height, contrast, orientation and word count are treated as reading conditions, not decoration. The audit also asks what should not be asked of a driver at all. Services, prices, hours and telephone numbers need a slower reader. Moving them to pedestrian distance is not hiding information. It is placing each part of the text where its reader can use it. That placement is a decision about circulation, not only about design.\n\nThe contribution is a novel glance audit for hand-painted signs in Portuguese streets. It extends linguistic landscape reading with legibility and driver attention evidence. It also gives teachers and sign painters a shared vocabulary for one familiar wall. The audit rewards large letters only when they serve a short message. It rewards contrast only when letterforms stay open and distinct. It rewards the projecting sign only when it reduces, rather than extends, driver reading time. Charm is scored too, because identity is part of how the corner is recognised.\n\nThe imagined scene is a two-lane corner with a pavement, parked cars and a bus stop nearby. Traffic moves at about 30 kilometres per hour in the model. The decision point for a driver is set 30 metres before the workshop entrance. At that point the driver must decide whether this is the mechanic sought. The pedestrian decision point is the pavement in front of the door. Those two points, and the distance between them, organise every score that follows. All names, counts and measurements in the scene are invented and declared as such.\n\nThe article proceeds from linguistic landscape theory to sign legibility evidence. It then defines scoring criteria, letter heights and invented reader counts. Development compares the three versions criterion by criterion. Worked calculations show angular size, foreshortening and reading time at the corner. Limits receive explicit attention, especially the distance between imagined readers and real traffic. The conclusion returns to wording and painting choices that a workshop could test on its own wall.\n\nThe corner also creates competing texts that the workshop does not control. Street name plates, bus stop panels, parking signs and neighbouring shopfronts crowd the same view. A driver searching for the mechanic must separate the workshop from that visual noise. Colour alone cannot do the separation when every neighbour uses bright paint. A pictogram, a short trade word and a consistent border help the eye sort the scene. The audit therefore treats distinctiveness as part of legibility, not as advertising flair. Being different in a stable way helps the returning customer as much as the stranger.\n\nOne further reader matters at this corner, the passenger giving directions. That reader often spots the workshop first and names it aloud to the driver. A short trade word and a clear pictogram make that naming easy. A crowded service list gives the passenger nothing quick to say. Designing for the glance therefore also designs for spoken directions. The sign succeeds when it can be pointed to, named and remembered in one breath."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Linguistic landscape research began by treating public signs as a field of study in their own right. Gorter presented that study as a new approach to multilingualism in public space [3]. The approach reads signs where they stand, not only what they say. Position, size, material and neighbouring texts all enter the reading. A hand-painted mechanic sign is therefore read with its wall, corner and traffic. Removing it to a photograph already changes the evidence. The audit keeps the sign in its street.\n\nSigns also construct public space symbolically, beyond their practical information. Ben-Rafael and colleagues analysed the linguistic landscape as a symbolic construction of public space [4]. Their account distinguishes signs placed by authorities from signs placed by private actors. A workshop sign belongs to the second group, shaped by the owner and painter. It claims a place in the street for a small business. That claim can be confident, modest, faded or crowded. Each state tells neighbours something about the business behind the wall.\n\nProduction conditions matter because the painter works with a wall, brushes and a budget. Hand lettering allows swelling strokes, shadows and script flourishes. Those features can make a name memorable at walking pace. They can also close the counters of letters such as a, e and s. At a distance, closed counters merge into dark blobs. The same flourish that delights a pedestrian can defeat a driver. Expressive choice and reading condition cannot be judged apart.\n\nSign visibility research separates noticing a sign from reading it. Bullough reviewed factors affecting sign visibility, conspicuity and legibility [5]. That review grouped typographic features, light and colour properties, and viewing environment [5]. A bright wall may attract the eye while its letters remain unreadable. A large pictogram may be noticed before any word is decoded. The audit therefore scores detection and reading as related but distinct achievements. Version C uses the wrench to be noticed and two words to be read.\n\nPrint size research gives the audit its basic geometry. Legge and Bigelow reviewed findings from vision science and typography on print size [6]. They described a fluent range of angular print size for reading at maximum speed [6]. Angular size depends on letter height divided by viewing distance. A letter that is generous at the door becomes small across the street. The same painted word thus changes size for each reader position. Letter height must be planned from the decision point backwards.\n\nLetterform details matter less than size and spacing in much of the evidence. Arditi and Cho tested fonts varying only in serif size [7]. They found no legibility difference between typefaces differing only in serifs [7]. Small gains came from the extra spacing that serifs imposed [7]. For a hand-painted sign, the lesson is practical rather than purist. Open spacing, clear counters and even stroke width help more than decorative endings. Script lettering remains the risky choice because letters join and shapes vary.\n\nContrast polarity and letter case affect how far signs can be read. Garvey and colleagues compared Clearview with standard highway alphabets on negative and positive contrast signs [8]. Mixed-case lettering performed well in several conditions in that study [8]. The workshop wall is not a highway guide sign, so transfer needs care. Still, the direction of evidence is useful for the audit. Distinct word shapes and strong luminance contrast support reading at distance. Faded red on cream fails on contrast before it fails on style.\n\nGlance reading imposes a stricter test than standing and reading. Dobres and colleagues measured legibility thresholds under glance-like reading conditions [9]. Thresholds were lowest for negative-contrast conditions and rose with age [9]. A driver does not grant the sign a long, steady look. The sign gets fragments of attention between road, mirrors and pedestrians. Older drivers, who may need the mechanic most, need larger and clearer letters. Designing for the youngest eye at noon is designing for the easiest reader.\n\nRoadside advertising research warns against asking drivers to read too much. Beijer, Smiley and Eizenman observed driver glance behaviour at roadside advertising signs [10]. Passive signs drew fewer glances than active signs in their observations [10]. A painted wall is passive, which limits its pull on attention. That limit is a safety virtue, not only a commercial weakness. The sign should be found by the driver who seeks it. It should not compete with the crossing, the bus and the cyclist.\n\nReviews of billboard effects sharpen that warning. Decker and colleagues reviewed the impact of billboards on driver visual behaviour [11]. They found that about 10 to 20 percent of glances at billboards lasted at least 0.75 seconds [11]. Long glances away from the road are the behaviour a small sign should avoid provoking. Nine service lines invite exactly that longer search. Two large lines can be taken in one short glance. Information load is therefore a safety variable, not a matter of taste.\n\nRoad advertising can also become environmental clutter for the driving task. Oviedo-Trespalacios and colleagues reviewed the impact of road advertising signs on driver behaviour [12]. They concluded that such signs impaired eye movement patterns of drivers [12]. Young drivers invested more attentional resources in roadside advertising [12]. A corner workshop cannot control the whole street, but it controls its own wall. Reducing its demand on driver attention is a neighbourly act. It also makes the remaining message easier to find among competing signs.\n\nOrientation completes the theoretical picture for this corner. A wall parallel to traffic is seen at an oblique angle for most of the approach. Horizontal letter width is compressed by that angle, an effect called foreshortening. A projecting sign facing traffic avoids most of that compression. The same letter height therefore buys more legibility on the blade than on the wall. That geometric fact explains why version C can use fewer, smaller words. It also explains why simply enlarging the wall text has limits.\n\nHand-painted lettering carries a further tension between uniqueness and recognition. A painter signature style makes the sign unlike any printed panel on the street. That uniqueness aids memory once the sign has been read at least once. Before that first reading, unusual letter shapes slow recognition. The audit resolves the tension by placing uniqueness in border, pictogram and colour. The letters themselves stay close to familiar shapes that strangers already know. Memory and first reading then support each other instead of competing.\n\nColour choice sits between identity and contrast in that picture. A workshop may keep its historic red or blue as border and pictogram. The glance letters themselves need the strongest luminance difference available. Keeping brand colour in supporting roles preserves recognition without sacrificing reading. That compromise respects the painter palette and the driver eye at once. It also gives repainting a rule that future maintenance can follow."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented sign versions and invented reader counts. No real workshop, painter, driver or pedestrian was observed. The imagined workshop stands on a corner with its long wall parallel to a two-lane street. The entrance and door board face the side pavement. Traffic in the model travels at 30 kilometres per hour. The driver decision point is 30 metres before the entrance. The pedestrian reading point is 2 metres from the door board.\n\nVersion A paints everything on the long wall. Its script name has capital letters 18 centimetres high. Nine services follow in letters 7 centimetres high, with a telephone number below. The paint is faded red on a cream ground, with thin shadows on the name. No projecting sign faces the traffic. A pedestrian can read the wall by stopping on the pavement. A driver receives the same crowded text at an angle and in motion.\n\nVersion B repaints the long wall with two lines only. The workshop name uses dark letters 45 centimetres high on a light ground. The trade word below uses letters 35 centimetres high, with generous spacing. Services, hours and telephone move to a board beside the door. That board uses letters 4 to 6 centimetres high for a reader standing close. The painter keeps a hand-drawn wrench and a thin painted border. Identity remains, but the glance message is reduced to name and trade.\n\nVersion C keeps the repainted wall and door board from version B. It adds a projecting blade sign mounted perpendicular to the wall. The blade faces approaching traffic and carries a wrench pictogram. Two short words under the pictogram name the trade and invite entry. Blade letters are 35 centimetres high, smaller than the wall name. Because the blade faces the driver, its letters are not foreshortened. The wall then confirms the name as the driver draws level.\n\nFive criteria score each version from 0 to 20 points. Glance legibility rewards letter height, distance and orientation that fit the decision point. Contrast and letterform reward strong luminance contrast and open, distinct letters. Information load rewards a short glance message with detail placed for pedestrians. Driver attention safety rewards a sign that can be taken in one short glance. Pedestrian detail and identity reward complete door information and recognisable hand-painted character. The maximum total is 100 points, with equal weights for transparency.\n\nScoring anchors were fixed before the versions were compared. A criterion earns 0 to 4 points when the driver cannot use the message in time. It earns 5 to 9 points when part of the message survives the glance. It earns 10 to 14 points when the main message works with a clear weakness. It earns 15 to 17 points when the message works for most imagined readers. It earns 18 to 20 points only when size, contrast, orientation and load work together. These anchors are invented teaching rules, not traffic standards.\n\nGeometry supports the scoring with three simple calculations. Angular size in degrees is approximated by 57.3 times letter height divided by distance. Foreshortening of the parallel wall is modelled at a 30 degree viewing angle. At that angle, horizontal extent is compressed to about one half. Reading time uses the model speed of 30 kilometres per hour, or 8.33 metres per second. Those calculations are declared simplifications for comparing versions. They do not replace field measurement on a real street.\n\nThe reader exercise is also invented and declared as composite data. Sixty imagined passers-by encounter each version in the model. Thirty are drivers glancing from the decision point, and thirty are pedestrians at the pavement. Each imagined reader is assigned one outcome after the encounter. Outcomes are identifying the workshop, hesitating before deciding, or misreading the sign. Counts illustrate how the versions could sort responses. They do not estimate real customers, crashes or reading rates.\n\nSelection and exclusion rules keep the audit focused on glance reading. Prices, repair quality, opening hours as a business choice and online reviews stay outside scoring. Sources were selected for linguistic landscape, sign legibility and driver glance behaviour [5] [6]. Inclusion required a direct link to public signs, letter size, contrast or roadside attention. Exclusion removed general advertising persuasion without a reading component. Analysis proceeds by criterion, then by total, then by reader outcome. That boundary between cited evidence and invented counts is repeated in captions and declarations.\n\nTwo calibration checks guarded the scoring against affection for old paint. First, each criterion was scored before totals were calculated. Second, version labels were mentally swapped to test whether charm inflated any score. Evidence anchors also constrained the strongest claims. The blade could earn high legibility points because facing orientation removes foreshortening. It could not earn a safety guarantee because traffic, weather and driver state vary. The audit thus rewards evidence-shaped painting, not enthusiasm for novelty."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear ordering across the five criteria. Version A scores 24 points, version B scores 72 points and version C scores 87 points. The gain from the crowded wall to the repainted wall is 48 points. The further gain from adding the blade sign is 15 points. Most of the improvement therefore comes from editing and enlarging the wall. Orientation then converts a readable wall into a sign found in time. Neither gain should be read as a measured change in customers.\n\nGlance legibility separates the versions most sharply. Version A earns 4 points because its service letters are far too small at 30 metres. Version B earns 15 points because the name and trade word reach usable angular size. Version C earns 18 points because the blade faces traffic without foreshortening. The wall name in version B is 45 centimetres high at 30 metres. Its angular size is about 0.86 degrees by the model formula. The service letters in version A reach only about 0.13 degrees.\n\nThat contrast in angular size explains the reader exercise. Print size research links fluent reading to angular size rather than physical size alone [6]. A 7 centimetre letter is comfortable at the door and tiny across the street. The painter who checks the wall from the pavement judges the wrong distance. Checking from the driver decision point changes the verdict completely. Teachers can reproduce that check with a tape measure and a phone photograph. The photograph must be taken from the decision point, not from the kerb.\n\nForeshortening adds a second penalty to the parallel wall. At a 30 degree viewing angle, horizontal extent compresses to about one half. Letters look narrower, spacing shrinks and joined script becomes a ribbon. Version B survives that compression because its letters are large and separated. Version A fails because small script letters merge under compression. The blade in version C avoids the penalty by facing the approaching driver. Orientation is thus worth letter height that paint alone cannot buy.\n\nContrast and letterform improve with repainting, but not by colour fashion. Version A earns 5 points for faded red letters with thin shadows. Version B earns 16 points for dark, open letters on a light ground. Version C earns 17 points because the blade repeats that contrast facing traffic. Evidence on contrast polarity supports strong luminance difference for glance reading [9]. Evidence on serifs warns against expecting decoration to rescue small letters [7]. The hand of the painter shows in spacing and border, not in closed counters.\n\nInformation load is where editing does its quiet work. Version A earns 3 points because nine services compete with the name. Version B earns 14 points because the wall carries name and trade only. Version C earns 18 points because the blade carries a pictogram and two words. Each removed line returns attention to the remaining words. The services are not deleted from the workshop communication. They move to the door board, where a standing reader can compare them. Placement, not silence, is the editorial act.\n\nDriver attention safety follows from that reduction in load. Version A earns 6 points because a seeking driver must search nine lines. Version B earns 13 points because two lines fit a short glance. Version C earns 16 points because the blade can be taken before the corner. Billboard research shows that a share of roadside glances become long glances [11]. Road advertising reviews link clutter to impaired eye movement patterns [12]. A small workshop sign should not add a search task at a corner. Being easy to finish reading is a safety feature.\n\nPedestrian detail and identity prevent the audit from rewarding bare minimalism. Version A earns 6 points because detail exists but fades and crowds the wall. Version B earns 14 points because the door board restores services, hours and telephone. Version C earns 18 points because wall, blade and door board divide the work. The hand-painted border and wrench keep the corner recognisable. Neighbours who navigate by the old sign still find their landmark. Identity is preserved by keeping the painter visible in the right places.\n\nThe invented reader counts follow the same ordering as the scores. Identifying the workshop rises from 17 readers in version A to 38 in version B. It rises again to 51 readers in version C. Hesitation falls from 25 to 14 and then to 6 readers. Misreading falls from 18 to 8 and then to 3 readers. These counts are illustrative, yet they reveal the intended mechanism. Larger letters, fewer words and facing orientation sort readers toward identification.\n\nMisreading changes character as the sign improves. In version A, misreading means taking the workshop for a parts shop or a tyre service. In version B, misreading mainly means missing the entrance after reading the name. In version C, misreading mainly means reading the blade but doubting whether cars may enter. Each stronger version must therefore answer the next question. An arrow, an open gate and a visible ramp answer that last doubt. Text alone cannot finish the wayfinding task at the corner.\n\nReading time makes the same point in seconds. At 30 kilometres per hour, the car covers 30 metres in about 3.6 seconds. Those seconds also contain the crossing, parked cars and the bus stop. A glance of 0.75 seconds is already a large share of that budget. Decker and colleagues found many billboard glances reaching that length [11]. Version A asks for several such glances to search its services. Version C asks for one glance at the blade and a confirming look at the wall.\n\nAge strengthens the case for the stronger versions. Glance legibility thresholds rose with age in the study by Dobres and colleagues [9]. Older drivers may also be the customers least willing to circle the block. A sign that only the young can read at speed excludes them quietly. Larger letters and stronger contrast are therefore access measures. They cost paint and wall space, not new technology. The audit treats that access as part of good Portuguese street writing.\n\nThe symbolic reading of the sign also changes across versions. A faded crowded wall can signal neglect, however skilled the mechanic inside. A repainted wall signals care before any repair is discussed. Ben-Rafael and colleagues showed that signs construct public space symbolically [4]. For a private workshop, that construction is a promise about order and attention. The blade sign adds confidence, because it addresses strangers, not only neighbours. Together they say that the workshop expects to be found.\n\nClassroom use follows naturally from the audit. Students can photograph a local sign from pedestrian and driver positions. They can measure letter heights and estimate angular size at each position. They can then rewrite the sign as a glance line and a door board. Disagreement about identity becomes part of the lesson. One class may keep the script name, another may keep only the border. Both must defend the choice with distance, angle and word count.\n\nSeveral limits bound the interpretation of this audit. The sign versions, scores and reader counts are invented composite materials. Equal criterion weights are transparent but contestable. A workshop serving mostly neighbours might weight identity more heavily. Local rules on projecting signs, heritage walls and pavement clearance were not modelled. Paint durability, night lighting and rain were treated only through contrast. The audit is best used to generate testable repainting variants.\n\nFuture testing could compare the three versions as full-size mock-ups. Outcomes should include identification distance, glance count and entrance finding. Pedestrian interviews could check whether door detail remains complete. Painter interviews could check whether the design still feels hand-made. Such testing would move the model from imagined readers to accountable evidence. Until then, the numbers remain a teaching device with a clear mechanism. The mechanism is that orientation and load govern what letter height can achieve.\n\nNight and rain expose weaknesses that noon hides. Faded red letters lose contrast first under street lighting and wet glare. Dark letters on a light ground keep a larger luminance difference in those conditions. The blade sign also catches headlights earlier because it faces the traffic stream. None of that makes the painted sign a traffic device, and it should not imitate one. It simply keeps the commercial message available in ordinary poor conditions. A workshop open into the evening needs that availability more than a daytime-only trade.\n\nThe door board deserves the same care as the wall, at its own scale. Services should be grouped so that a standing reader can scan them in seconds. Hours and telephone should sit apart from the service list, not inside it. Letter height of 4 to 6 centimetres suits a reader 2 metres away in the model. That reader can step closer, unlike the driver held in the traffic lane. Pedestrian detail is therefore not small print in the dismissive sense. It is print sized for the person who can stop.\n\nCost and maintenance argue for the repainted versions over printed replacement. Paint, brushes and a blade board are within the reach of a small workshop. A local painter can refresh contrast every few years without replacing the whole sign. Each refresh can keep name, border and pictogram stable for returning customers. Stability matters because neighbours give directions by landmarks. Changing the sign completely breaks those verbal directions for a season. The audit rewards continuity that a printed rebrand would casually destroy.\n\nThe strongest version still leaves residual risk and residual doubt. Some drivers will miss the blade behind a bus or a delivery van. Some pedestrians will want prices that no sign can honestly promise. Some neighbours will mourn the old script name on the wall. Those outcomes do not automatically mark the repainting as failure. Failure would be hiding the trade, crowding the glance or erasing identity. Success includes being found in time and recognised on return."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit how a hand-painted mechanic sign can be read at a glance. The method compared a crowded wall, a repainted wall and a repainted wall with a blade sign. The results show scores rising from 24 to 72 and then to 87 points. Identifying the workshop also rose in the invented reader exercise. Hesitation and misreading fell as letter height, contrast and orientation improved. The conclusion is therefore that the glance message must be short, large and facing its reader.\n\nA corner workshop should paint name and trade in large dark letters on a light ground. It should keep letterforms open, spacing generous and shadows away from small text. It should move services, hours and telephone to a board where pedestrians stop. Where rules allow, it should add a projecting blade with a pictogram and two words. That division respects both reading speeds at the corner. Drivers receive a sign they can finish in one glance. Pedestrians receive the detail they need before entering.\n\nThe novel contribution is a glance audit that Portuguese teaching can reuse on local signs. It extends linguistic landscape reading into letter height, contrast and driver attention. It also gives painters a defence against both clutter and sterile replacement. Identity survives in border, pictogram, colour and the visible hand. Legibility improves because each surface carries only its proper load. The sign remains a neighbourhood landmark and becomes easier to find.\n\nThe invented scores must not be mistaken for traffic or sales evidence. Real repainting needs local permission, painter judgement and reader testing. Even with that limit, the ordering is instructive for drafting. Crowding wastes wall space, repainting earns the glance and orientation finishes the task. A hand-painted sign can stay hand-painted without staying hard to read. It can welcome the neighbour on foot and the stranger in traffic.\n\nThe final test is simple enough for a workshop wall. Stand where the driver must decide and read the sign in one glance. Ask whether name and trade arrive before the entrance does. Then stand at the door and ask whether services, hours and telephone are complete. Ask whether the painter hand is still visible in border and pictogram. Ask whether an older driver could finish the glance without searching. A sign passing those questions has done serious work in Portuguese street writing.\n\nA painter can apply the audit in one visit to the corner. First, photograph the wall from the driver decision point and from the pavement. Second, measure the main letter heights and count the words competing for the glance. Third, draft the glance line, the blade and the door board as separate texts. Each draft can be checked against distance, angle and contrast before paint is bought. That discipline protects the workshop money as much as the driver attention.\n\nThe mechanic sign case also speaks to other hand-painted trades on Portuguese streets. Bakeries, barbers, tyre shops and small grocers face the same two reading speeds. None should ask a driver to read a price list at a corner. Each needs a short glance line, a facing cue where allowed and detail at the door. The trades differ, but the reading geometry remains stable. Respectful editing is the common thread across those walls.\n\nThat final check also keeps the painter inside the decision. The painter knows which strokes the brush can repeat and which colours fade fastest. The owner knows which services customers ask for at the door. The driver and pedestrian positions supply the missing third voice. Bringing those voices together is the practical meaning of production conditions. A sign painted with all three in mind belongs to its corner. It also earns its place in the linguistic landscape it helps to form."
+    }
+  ],
+  "slug": "hand-painted-mechanic-sign-driver-glance-letter-height-contrast-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion glance audit scores for three invented hand-painted mechanic sign versions at the same corner.",
+      "rows": [
+        [
+          "Criterion",
+          "A crowded wall",
+          "B repainted wall",
+          "C wall and blade"
+        ],
+        [
+          "Glance legibility",
+          "4",
+          "15",
+          "18"
+        ],
+        [
+          "Contrast and letterform",
+          "5",
+          "16",
+          "17"
+        ],
+        [
+          "Information load",
+          "3",
+          "14",
+          "18"
+        ],
+        [
+          "Driver attention safety",
+          "6",
+          "13",
+          "16"
+        ],
+        [
+          "Pedestrian detail and identity",
+          "6",
+          "14",
+          "18"
+        ],
+        [
+          "Total",
+          "24",
+          "72",
+          "87"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined passers-by per hand-painted mechanic sign version.",
+      "rows": [
+        [
+          "Outcome",
+          "A crowded wall",
+          "B repainted wall",
+          "C wall and blade"
+        ],
+        [
+          "Identify the workshop",
+          "17",
+          "38",
+          "51"
+        ],
+        [
+          "Hesitate before deciding",
+          "25",
+          "14",
+          "6"
+        ],
+        [
+          "Misread the sign",
+          "18",
+          "8",
+          "3"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented composite teaching counts declared in this article; not survey, traffic, classroom or field data."
+    }
+  ],
+  "title": "Read at a Glance from the Corner: Letter Height, Contrast and Driver Attention in a Hand-Painted Mechanic Sign"
+}

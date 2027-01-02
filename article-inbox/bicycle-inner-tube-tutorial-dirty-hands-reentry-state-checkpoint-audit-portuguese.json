@@ -1,0 +1,335 @@
+{
+  "abstract": "The objective of this article is to audit re-entry after interruption in an invented Portuguese bicycle inner tube tutorial read with dirty hands. The method compares three versions of the same segment through ten answer slots and five scoring criteria. Version A is a bare numbered list, version B repeats full noun phrases with progress labels, and version C adds a state checkpoint describing the scene that confirms the step. The result is that version A scores 24 points, version B scores 57 and version C scores 92, closing two, five and ten slots respectively. The conclusion is that procedural cohesion needs state description, not only ordered imperatives, when the reader can be interrupted. The contribution is a new framework joining referential maintenance, place recovery and state verification in one checkpoint sentence. The audit separates losing the place from misunderstanding a step, because dirty hands and a locking phone mainly produce the first failure. It also counts words, so each gain is weighed against textual cost. The framework is intended for Portuguese teaching, tutorial editing and classroom rewriting exercises.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP002",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented tutorial versions, slots and scores described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the tutorial versions, interruption scenario, slots and scores are invented teaching materials, and the article gives no repair or safety advice for any real bicycle.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total = place recovery + referential clarity + state verification + branch guidance + dirty-hands usability = 100 points maximum",
+    "Version A total: 5 + 6 + 2 + 3 + 8 = 24 points, with 2 of 10 slots closed",
+    "Version B total: 11 + 15 + 7 + 8 + 16 = 57 points, with 5 of 10 slots closed",
+    "Version C total: 19 + 18 + 19 + 18 + 18 = 92 points, with 10 of 10 slots closed",
+    "Gain decomposition: A to B = 57 minus 24 = 33 points; B to C = 92 minus 57 = 35 points; A to C = 68 points",
+    "Word counts: version A 26 words, version B 62 words, version C 145 words; C minus A = 119 additional words",
+    "Points per added word: A to B 33 points / 36 words = 0.92 approximately; B to C 35 points / 83 words = 0.42 approximately",
+    "Slot closure rates: A 2/10 = 20 percent, B 5/10 = 50 percent, C 10/10 = 100 percent",
+    "Checkpoint formula: scene description + confirmation + branch + optional non-repeat warning = one re-entry checkpoint",
+    "Checkpoint positions in a complete tutorial: 4 boundaries, at 1 to 2 sentences each = 4 to 8 sentences total"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "tutorial trocar câmara de ar bicicleta passo a passo coesão português",
+    "bicycle inner tube tutorial dirty hands reentry state checkpoint audit Portuguese",
+    "coesão coerência progressão temática texto instrucional interrupção retomada",
+    "BNCC EM13LP02 coesão coerência progressão temática tutorial",
+    "placekeeping sequence errors interruption procedural text checkpoint",
+    "state cohesion scene confirmation branch non-repeat warning tutorial"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:09:00Z",
+  "references": [
+    {
+      "authors": "Ferreira, H. R. de M.; Guimarães, S. A. H.",
+      "database": "crossref",
+      "source": "Signum: Estudos da Linguagem",
+      "source_site": "https://doi.org/",
+      "title": "A intencionalidade marcada nos textos instrucionais: o que há de novo nisso?",
+      "url": "https://doi.org/10.5433/2237-4876.2016v19n1p369",
+      "year": 2016
+    },
+    {
+      "authors": "Pereira, A. A. de O.",
+      "database": "crossref",
+      "source": "Revista Iniciação & Formação Docente",
+      "source_site": "https://doi.org/",
+      "title": "Recursos de progressão no texto Mistérios tem a arte",
+      "url": "https://doi.org/10.18554/ifd.v9i3.6687",
+      "year": 2022
+    },
+    {
+      "authors": "Garantizado Júnior, J. O. da S.",
+      "database": "crossref",
+      "source": "Dialogia",
+      "source_site": "https://doi.org/",
+      "title": "Para além da coesão textual apenas como elos coesivos",
+      "url": "https://doi.org/10.5585/Dialogia.n19.4414",
+      "year": 2014
+    },
+    {
+      "authors": "Lins, M. A. M.; Toneli, P. M.; Barbosa, J. B.",
+      "database": "crossref",
+      "source": "Intertexto",
+      "source_site": "https://doi.org/",
+      "title": "A coesão referencial lexical por anáfora em produções textuais dissertativo-argumentativas estilo ENEM",
+      "url": "https://doi.org/10.18554/it.v17i1.8432",
+      "year": 2024
+    },
+    {
+      "authors": "Bruscato, A. M.; Baptista, J.",
+      "database": "scielo",
+      "source": "Alfa",
+      "source_site": "https://doi.org/",
+      "title": "Resolução de ambiguidade anafórica em português, inglês e espanhol (estudo-piloto)",
+      "url": "https://doi.org/10.1590/1981-5794-13626",
+      "year": 2021
+    },
+    {
+      "authors": "Castanheira, D.; Cezario, M. M.",
+      "database": "scielo",
+      "source": "Gragoatá",
+      "source_site": "https://doi.org/",
+      "title": "(Re)discutindo o estatuto informacional das anáforas encapsuladoras: para além da classificação dado e novo",
+      "url": "https://doi.org/10.22409/gragoata.v27i58.51804",
+      "year": 2022
+    },
+    {
+      "authors": "Irrazabal, N.; Saux, G.; Burin, D.",
+      "database": "crossref",
+      "source": "Applied Cognitive Psychology",
+      "source_site": "https://doi.org/",
+      "title": "Procedural multimedia presentations: The effects of working memory and task complexity on instruction time and assembly accuracy",
+      "url": "https://doi.org/10.1002/acp.3299",
+      "year": 2016
+    },
+    {
+      "authors": "Guthrie, J. T.; Bennett, S.; Weber, S.",
+      "database": "crossref",
+      "source": "Educational Psychology Review",
+      "source_site": "https://doi.org/",
+      "title": "Processing procedural documents: A cognitive model for following written directions",
+      "url": "https://doi.org/10.1007/BF01320078",
+      "year": 1991
+    },
+    {
+      "authors": "Dixon, P.",
+      "database": "crossref",
+      "source": "Journal of Memory and Language",
+      "source_site": "https://doi.org/",
+      "title": "The processing of organizational and component step information in written directions",
+      "url": "https://doi.org/10.1016/0749-596X(87)90060-X",
+      "year": 1987
+    },
+    {
+      "authors": "Altmann, E. M.; Trafton, J. G.; Hambrick, D. Z.",
+      "database": "crossref",
+      "source": "Journal of Experimental Psychology: General",
+      "source_site": "https://doi.org/",
+      "title": "Momentary interruptions can derail the train of thought",
+      "url": "https://doi.org/10.1037/a0030986",
+      "year": 2014
+    },
+    {
+      "authors": "Altmann, E. M.; Trafton, J. G.; Hambrick, D. Z.",
+      "database": "crossref",
+      "source": "Journal of Experimental Psychology: Applied",
+      "source_site": "https://doi.org/",
+      "title": "Effects of interruption length on procedural errors",
+      "url": "https://doi.org/10.1037/xap0000117",
+      "year": 2017
+    },
+    {
+      "authors": "Trafton, J. G.; Altmann, E. M.; Brock, D. P.; Mintz, F. E.",
+      "database": "crossref",
+      "source": "International Journal of Human-Computer Studies",
+      "source_site": "https://doi.org/",
+      "title": "Preparing to resume an interrupted task: Effects of prospective goal encoding and retrospective rehearsal",
+      "url": "https://doi.org/10.1016/S1071-5819(03)00023-5",
+      "year": 2003
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bicycle inner tube tutorial is usually read in the worst reading conditions. The reader has dirty hands, a phone screen that keeps locking and a wheel leaning against a wall. Grease makes scrolling imprecise, and every scroll risks losing the line that was just read. A neighbour, a child or a ringing phone can interrupt the repair at any moment. The text therefore has to work for a reader who returns, not only for a reader who starts.\n\nInstructional texts designate procedures for readers who need to perform tasks of different natures [1]. That simple definition hides a demanding condition in the present case. The reader does not merely understand a sequence while sitting still. The reader changes the world step by step, and the changed objects become part of the text's context. A removed wheel and a tube on the ground are, in effect, punctuation marks made of rubber and metal.\n\nThe catalogue variant behind this article is a step-by-step tutorial for changing a bicycle inner tube. The new angle taken here is re-entry after interruption with dirty hands. Earlier audits of such tutorials can ask about reference chains, valve seating or staged inflation. This article asks a different question: can a returning reader locate the exact step from the visible state of the objects? The answer depends on cohesion, but on cohesion of a special, state-describing kind.\n\nPortuguese makes the problem visible in miniature. The phrase a nova, the new one, works only while the reader still holds the contrast between the old tube and the new tube. After an interruption, that contrast may have faded from memory. The two tubes may also lie near each other on the ground. A pronoun or a shortened noun phrase then points to a distinction that the scene no longer makes obvious. Reference that was economical in continuous reading becomes fragile in interrupted reading.\n\nCohesion devices contribute to the progression of saying and to the construction of meaning in a text [2]. In a tutorial, progression is not only thematic but also physical. Each step moves an object from one state to another state. The wheel leaves the frame, one bead of the tyre leaves the rim and the old tube leaves the tyre. If the text names only actions, the reader must reconstruct those states from memory after every interruption.\n\nCohesion and coherence should not be reduced to links inside the cotext alone [3]. The returning reader reads the ground, the wheel and the tyre together with the screen. A coherent tutorial anticipates that joint reading. It tells the reader which visible arrangement corresponds to which step. It also tells the reader which arrangement means that a step was skipped or must not be repeated. The scene becomes a check on the text, and the text becomes a caption for the scene.\n\nThe invented scenario used throughout this article is deliberately narrow. A reader is changing the inner tube of a bicycle at home, following a Portuguese tutorial on a phone. The wheel is off, one side of the tyre is unseated and the old tube has just been removed. At that moment the phone locks and the reader answers the door. Two minutes later the reader returns with dirty hands and an uncertain memory of the next step.\n\nThree invented versions of the same tutorial segment are compared. Version A is a bare numbered list with shortened reference, such as a nova for the new tube. Version B repeats full noun phrases and adds progress labels, such as passo 4 de 6, step 4 of 6. Version C keeps those devices and adds a state checkpoint addressed to the returning reader. The checkpoint describes the scene that confirms the step and the scene that sends the reader back.\n\nThe objective of this article is to audit those three versions for re-entry after interruption. The audit uses ten answer slots that a returning reader needs to fill. It also uses five scoring criteria, each worth twenty points, for a maximum of one hundred points. The slots and criteria are stated in full in the Approach section. Every score in this article judges invented teaching materials, not a real tutorial, reader or bicycle.\n\nThe contribution of this article is a new framework for procedural cohesion under interruption. The framework joins three elements that are usually treated separately. The first element is referential maintenance, the repeated naming of objects that could be confused. The second element is place recovery, the reader's ability to find the current step again. The third element is state verification, a description of the scene that confirms or refutes that position. A novel checkpoint sentence can carry all three elements at once.\n\nThis framing matters for Portuguese teaching under the BNCC skill EM13LP02. That skill concerns cohesion, coherence and thematic progression between the parts of a text. A tutorial shows students that progression can be measured against objects, not only against ideas. Students can rewrite a bare step list, interrupt a partner and observe where the partner hesitates. The hesitation points reveal exactly which cohesive devices were carrying hidden memory work.\n\nThe article also separates two failures that are often confused. A reader may fail to understand a step, or may understand every step and still lose the place. Dirty hands and a locking phone produce the second failure more than the first. Version B, with fuller noun phrases, mainly repairs understanding and reference. Version C, with its checkpoint, mainly repairs place. The audit is designed to show that these are different repairs with different textual costs.\n\nA final caution belongs at the start. This article is theoretical and gives no repair advice for any real bicycle. The invented segment simplifies a real tube change, omitting tools, safety checks and tyre inspection. Its purpose is to isolate a textual mechanism. Real tutorials need more content than the segment contains. The question is whether, whatever content they contain, they also contain a way back in for the interrupted reader."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Instructional genres share an injunctive purpose, but their forms of enunciation differ by genre [1]. A tutorial speaks to a reader who is expected to act during or immediately after reading. Its verbs are typically imperative, and its sequence is typically chronological. Those two features create an illusion of self-sufficiency. Imperatives sound complete, and numbers sound like a map. Yet neither feature tells a returning reader which imperatives have already been obeyed.\n\nTextual cohesion devices support the progression of a text and the construction of its meaning [2]. In narrative or argumentative prose, progression moves a topic forward. In a tutorial, progression also moves objects through states. The topic at step 4 is not merely the new tube in general. The topic is the new tube at a specific stage: still outside the tyre, valve not yet through the rim, not yet inflated. Thematic progression and object-state progression advance together or fail together.\n\nCohesion and coherence form an inseparable pair that includes pragmatic and cognitive factors [3]. That position is directly relevant to the dirty-hands reader. The reader's hands, phone and floor are pragmatic factors in the reading situation. The reader's fading memory of the last completed step is a cognitive factor. A tutorial that ignores those factors may be cohesive on the page and incoherent in use. Coherence is tested at the moment of return, not at the moment of first reading.\n\nReferential cohesion by anaphora is a central mechanism for maintaining and progressing a text [4]. Anaphora lets a writer resume an entity without repeating its full name. In continuous reading, that economy is usually a virtue. In interrupted reading, the same economy can become a liability. The antecedent of a nova may be several screens above the visible line. Worse, the scene contains two tubes that both fit the shortened description. Full repetition is then not redundancy but insurance.\n\nAnaphoric ambiguity resolution differs across languages and depends on antecedent position [5]. Portuguese readers, like other readers, use structural cues to resolve pronouns and shortened forms. Those cues assume that the antecedent is still active in memory. Interruption weakens exactly that assumption. The returning reader may resolve a nova correctly by grammar and still hesitate in action. Hesitation matters because the reader must pick up one physical tube, not merely interpret a phrase.\n\nEncapsulating anaphors resume stretches of prior discourse in a compact nominal expression [6]. A checkpoint sentence uses a related but distinct device. Instead of resuming prior discourse, it resumes a prior state of the world. The phrase um lado do pneu está solto, one side of the tyre is loose, encapsulates the result of earlier steps. It converts completed actions into a present-tense description. That conversion is the grammatical heart of re-entry: past imperatives become present evidence.\n\nProcedural text conveys a series of steps to be performed, and format affects execution [7]. Studies of assembly instructions show that presentation format changes time and errors. A phone tutorial is a format with specific weaknesses. The visible window is small, scrolling is imprecise with dirty hands and the screen locks. Designers cannot change the grease, but they can change what a single screen contains. A checkpoint that fits on one screen respects the format instead of fighting it.\n\nProcessing procedural documents requires forming a model, encoding steps and self-testing [8]. The self-testing component is often left to the reader's initiative. A checkpoint externalises self-testing into the text itself. It asks the reader to compare the scene with a described scene before acting. That comparison is a small act of verification inserted between memory and movement. It can catch a skipped step before the error becomes expensive to undo.\n\nOrganisational information placed before component steps changes how directions are processed [9]. Progress labels such as passo 4 de 6 are a minimal form of organisational information. They tell the reader where the current step sits in the whole procedure. A checkpoint goes one level deeper. It tells the reader how to recognise that position from the objects at hand. Organisation by number answers where am I in the text; organisation by state answers where am I in the repair.\n\nMomentary interruptions can triple sequence errors in a task that requires placekeeping [10]. That finding reframes the tutorial problem. The returning reader's main risk is not misunderstanding a verb or a noun. The main risk is a sequence error: repeating a completed step or skipping the next one. Repeating tube removal is wasteful, but skipping the valve check can trap the tube. Sequence errors have asymmetric costs, and the text should spend words where the cost is highest.\n\nInterruption length affects errors involving loss of place in a procedure [11]. Longer interruptions degrade memory for past performance more than memory for step content. A two-minute doorbell interruption is long relative to a six-step repair. The reader may remember perfectly how to seat a tyre bead. What fades is whether the old tube was already checked, or whether the new tube was already partly inflated. Placekeeping memory, not procedural knowledge, is the fragile component.\n\nPreparing to resume an interrupted task can be supported during the interruption lag [12]. In laboratory tasks, a warning interval lets people encode their place prospectively. The dirty-hands reader gets no such interval when the phone locks or the doorbell rings. The tutorial must therefore do the encoding in advance, on the reader's behalf. A checkpoint written before any interruption is a stored resumption cue. It waits on the screen until the moment it is needed.\n\nThese strands converge on a distinction between action cohesion and state cohesion. Action cohesion links imperatives in a plausible order with connectors and numbers. State cohesion links each step to a verifiable arrangement of objects. Most short tutorials are rich in the first and poor in the second. The deficit is invisible while reading continuously, because the reader's memory supplies the states. Interruption removes that invisible subsidy and exposes the deficit at once.\n\nPortuguese grammar offers specific resources for state cohesion. Present-tense descriptions with estar mark temporary, checkable arrangements: a roda está fora, the wheel is off. Definite noun phrases with distinguishing adjectives keep confusable objects apart: a câmara velha, a câmara nova. Conditional clauses attach a branch to a scene: se a câmara velha ainda está dentro, volte, if the old tube is still inside, go back. Negative imperatives protect completed work: não tire o outro lado, do not remove the other side.\n\nEach of those resources answers a different re-entry question. The present-tense description answers what should the scene look like now. The full noun phrase answers which object is meant. The conditional answers what to do if the scene disagrees. The negative imperative answers what must not be repeated. A bare numbered list answers none of these questions explicitly. It assumes the reader never left, which is precisely the assumption that dirty hands falsify.\n\nThe framework proposed here can be stated as a checkpoint formula. A re-entry checkpoint contains a scene description, a confirmation and a branch. The scene description names the objects and their arrangement. The confirmation tells the reader that this arrangement means a specific step. The branch tells the reader where to go if the arrangement differs. Optional elements include a non-repeat warning and a pre-closing check. The audit in this article tests how much of that formula each version contains.\n\nTwo objections deserve a theoretical answer before the audit begins. The first objection is that checkpoints make tutorials longer and slower. Length is a real cost, and the audit therefore counts words as well as points. The second objection is that experienced readers do not need checkpoints. That is true, and irrelevant: checkpoints are written for the interrupted novice, and experienced readers can skip them. A text that only works for experts has mistaken its audience.\n\nA related objection concerns repetition of full noun phrases. Style teaching often treats repetition as a flaw to be replaced by pronouns. In procedural writing with confusable objects, that rule reverses. Repetition is the cohesive device, and the pronoun is the risk. Students of Portuguese can learn this reversal from the tutorial genre. Cohesion is not a fixed inventory of elegant links; it is whatever keeps reference recoverable under the actual conditions of reading.\n\nThe distinction also clarifies what thematic progression means in an injunctive genre. In an essay, progression is visible in topic sentences and paragraph order. In a tutorial, progression is visible in the changing arrangement of tools and parts. A reader who can describe that arrangement can prove progression without quoting the text. A reader who cannot describe it may have followed every imperative and still be lost. Teaching progression through objects therefore makes an abstract BNCC concept directly observable in the classroom [2]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method of this article is a comparative textual audit of three invented versions. The sample is a single tutorial segment, steps 3 to 6 of a six-step inner tube change. The segment was chosen because it contains two confusable objects and one hard-to-reverse action. Closing the tyre over a trapped tube is costly to undo. The selection criteria therefore favour a segment where place errors have visible consequences. No real tutorial, reader or bicycle was examined.\n\nThe source materials are the three invented versions, quoted here in full. Version A reads: 3. Retire a câmara velha. 4. Coloque a nova e encha um pouco. 5. Feche o pneu. 6. Encha até o fim e recoloque a roda. Version B reads: Passo 3 de 6: retire a câmara velha de dentro do pneu e deixe a câmara velha longe da câmara nova. Passo 4 de 6: coloque a câmara nova dentro do pneu e encha a câmara nova só um pouco. Passo 5 de 6: feche o pneu. Passo 6 de 6: encha a câmara nova até o fim e recoloque a roda. Version C reads: Voltou agora? Você está no passo 4 se a roda está fora da bicicleta, um lado do pneu está solto e a câmara velha está no chão, longe da câmara nova. Se a câmara velha ainda está dentro do pneu, volte ao passo 3. Não tire o outro lado do pneu. Passo 3 de 6: tire a câmara velha de dentro do pneu e mantenha a câmara velha afastada da câmara nova. Passo 4 de 6: ponha a câmara nova dentro do pneu e infle a câmara nova só um pouco. Passo 5 de 6: feche o pneu. Passo 6 de 6: infle a câmara nova até o fim e recoloque a roda. Antes de fechar o pneu no passo 5, confira se a válvula da câmara nova está reta e se nenhum trecho da câmara nova ficou preso entre o pneu e o aro. The three versions describe the same actions in the same order. They differ only in referential explicitness, progress labelling and checkpoint content. That controlled difference is what the audit measures.\n\nThe canonical interruption point is fixed for all three versions. The reader has just removed the old tube and has not yet placed the new tube. The phone locks, the reader answers the door and returns two minutes later. The wheel is off the bicycle, one side of the tyre is unseated and the old tube lies on the ground. The new tube lies nearby, still folded. The reader unlocks the phone with a knuckle and must decide what to do next.\n\nTen answer slots define what the returning reader needs to know. The slots are: current step; last completed action; next action; wheel state; tyre state; old tube location; new tube identity; check before closing; branch if the scene disagrees; and action not to repeat. A slot counts as closed when the version states the answer explicitly. A slot counts as open when the reader must reconstruct the answer from memory or inference alone.\n\nFive scoring criteria convert slot closure into points. Place recovery measures whether the reader can find the current step. Referential clarity measures whether confusable objects stay distinct. State verification measures whether the scene can confirm the position. Branch and non-repeat guidance measures protection against skipped or repeated steps. Dirty-hands usability measures whether the answer fits one screen without precise scrolling. Each criterion is worth twenty points, giving a maximum of one hundred.\n\nThe scoring protocol applies the same criteria to each version independently. Scores judge textual completeness for the canonical interruption, not repair quality. A version can score well here and still be a poor complete tutorial. Conversely, a technically rich tutorial could score poorly if it offers no way back in. The analysis compares versions criterion by criterion before comparing totals. Word counts are recorded so that gains can be weighed against textual cost.\n\nThe criteria were derived from the literature reviewed in the Theoretical Background. Instructional genre analysis motivates the focus on imperative sequences [1]. Placekeeping research motivates the emphasis on sequence errors after interruption [12]. The checkpoint formula supplies the positive model against which versions are judged. Each criterion corresponds to one element of that formula or to the reading conditions. The framework is therefore stated before scoring, not fitted afterwards to the results.\n\nSeveral exclusions keep the audit honest. Photographs, videos and diagrams are excluded, although real tutorials often include them. The audit judges the verbal text alone, because the catalogue variant is a written tutorial. Voice playback is also excluded, although it could help dirty hands. Tools, tyre inspection and safety warnings are excluded from the segment. Those exclusions are declared so that the scores are not mistaken for a complete evaluation.\n\nThe procedure also records what each version forces the reader to do physically. Version A requires scrolling back to recover the antecedent of a nova. Version B requires reading longer lines but no scrolling for reference. Version C requires one comparison between screen and scene. With dirty hands, scrolling is the most expensive operation. The usability criterion therefore penalises versions that demand it at the moment of return. This is a textual judgement about stated content, not a measurement of real hands.\n\nA final methodological note concerns invented scenarios. The scenario, versions, slots and scores are teaching materials created for this article. They are declared as invented in the tables and declarations. The audit demonstrates a way of reading tutorials, not a measured effect on real readers. Any classroom use should repeat the comparison with students and observe real hesitations. The framework predicts where those hesitations will occur, and that prediction is testable."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result of the audit is a clear separation between the three versions. Version A scores 24 points, version B scores 57 points and version C scores 92 points. The finding is not that longer text is automatically better. The finding is that specific added sentences close specific slots. Each gain can be traced to a named device: full noun phrases, progress labels or the checkpoint. The evidence is presented criterion by criterion in this section.\n\nPlace recovery shows the largest single contrast. Version A offers numbers without a scene, so the returning reader must remember which number was reached. It scores 5 of 20 on this criterion. Version B adds passo 4 de 6 labels, which locate the step inside the whole procedure. It scores 11 of 20, because a label still does not confirm that the reader is truly at that step. Version C describes the scene that means step 4, and scores 19 of 20.\n\nReferential clarity improves earlier, already in version B. Version A uses a nova once, forcing the reader to recover the contrast with the old tube. It scores 6 of 20. Version B repeats a câmara velha and a câmara nova at every mention, scoring 15 of 20. Version C keeps that repetition and adds a spatial distinction, the old tube on the ground far from the new tube. It scores 18 of 20, losing points only because the folded new tube is not described.\n\nState verification is where the bare list nearly disappears. Version A states no checkable arrangement at all and scores 2 of 20. Version B implies states through completed actions, but never describes them in the present tense. It scores 7 of 20. Version C states three verifiable facts: wheel off, one tyre side loose, old tube on the ground. It scores 19 of 20. The evidence demonstrates that present-tense description, not numbering, is what lets a scene confirm a step.\n\nBranch and non-repeat guidance follows the same pattern. Version A gives no instruction for a scene that disagrees and scores 3 of 20. Version B also lacks a branch, although its clearer reference reduces some confusion. It scores 8 of 20. Version C states the branch explicitly: if the old tube is still inside, return to step 3. It also forbids removing the other side of the tyre. It scores 18 of 20 on this criterion.\n\nDirty-hands usability is the one criterion where version A is not last by much. Its short lines fit one screen easily, and it scores 8 of 20. Version B is longer but still readable without scrolling for reference, scoring 16 of 20. Version C is the longest, yet its checkpoint is placed first, where the returning reader lands. It scores 18 of 20. Placement, the result shows, can compensate for length when hands cannot scroll precisely.\n\nSlot closure tells the same story in discrete form. Version A closes 2 of the 10 slots: the next action and, partially, the last completed action. Version B closes 5 slots, adding current step, new tube identity and old tube location. Version C closes all 10 slots. The slots that only version C closes are the branch, the non-repeat warning and the check before closing. Those three slots are precisely the ones that prevent costly sequence errors.\n\nWord counts discipline any enthusiasm for checkpoints. Version A has 26 words, version B has 62 words and version C has 145 words. The gain from A to B is 33 points for 36 added words. The gain from B to C is 35 points for 83 added words. Points per added word therefore fall as the text grows, which is expected. The relevant comparison is not efficiency alone, but which errors the added words prevent.\n\nA trapped tube illustrates the asymmetry of error costs. If the reader closes the tyre over part of the new tube, inflation can pinch and puncture it. The repair then restarts from tube removal, wasting the whole segment. Version C spends one sentence on the valve and trapped-tube check before closing. That sentence is cheap insurance against the most expensive error in the segment. Version A and version B spend no words there, and their scores reflect the omission.\n\nThe checkpoint sentence also changes the reader's relationship to the floor. In version A, the old tube on the ground is clutter. In version C, it is evidence: its position confirms that step 3 is complete. The tutorial teaches the reader to read the workspace as a progress display. That is a transferable reading skill, not only a repair trick. Students can apply the same scene-reading to recipes, assembly instructions and laboratory protocols.\n\nGeneralising beyond the canonical interruption point requires care. The audit tested one return moment, just after old tube removal. Other moments have other confusable states. After partial inflation, the question is whether the bead is seated evenly. After full inflation, the question is whether the wheel was refitted and tightened. A complete tutorial would place a checkpoint at each hard-to-reverse boundary. The framework predicts diminishing returns from checkpoints at easily reversible steps.\n\nFour checkpoint positions follow from that principle. The first is after wheel removal, confirming which side of the bicycle the wheel came from. The second is the audited position, after old tube removal. The third is before closing the tyre, with the valve and trapped-tube check. The fourth is before riding, confirming wheel seating and brake reconnection where applicable. Each checkpoint is one or two sentences. Together they convert the tutorial from a list into a series of verifiable states.\n\nThe Portuguese wording of the checkpoint deserves close attention. Voltou agora, did you just come back, addresses the returning reader directly. That direct address acknowledges interruption instead of pretending continuity. Você está no passo 4 se, you are at step 4 if, makes position conditional on evidence. The conditional se is the grammatical hinge of the whole device. Without it, the sentence would merely assert a position that the reader cannot verify.\n\nNegative guidance is equally deliberate. Não tire o outro lado do pneu, do not remove the other side of the tyre, protects completed work. Novices often undo correct steps when they lose their place, restarting from a familiar point. A non-repeat warning interrupts that restart impulse. It tells the reader that the current arrangement is intentional, not accidental. Few short tutorials include such warnings, because they imagine only forward motion.\n\nAnother finding concerns the order of information inside version C. The checkpoint appears before the steps it verifies, not after them. That placement follows the organisational principle that general information should precede component steps [9]. A returning reader meets the scene description first and only then rereads the imperatives. If the checkpoint were placed at the end, dirty hands would have to scroll to find it. The evidence shows that position inside the segment is part of the cohesive device, not decoration.\n\nThe audit also demonstrates a difference between redundancy that repeats and redundancy that verifies. Version B repeats noun phrases, and that repetition protects reference. Version C repeats the scene in words that the floor already displays. That second redundancy looks wasteful to a reader who never left. To the returning reader, it is the only bridge between memory and evidence. Procedural writing should therefore be edited by simulating interruption, not by deleting every repeated element in the name of elegance.\n\nConsider a counterfactual in which the phone screen shows only step 5 when the reader returns. Version A would display an instruction to close the tyre, with no way to confirm the tube inside it. Version B would display passo 5 de 6 and a full noun phrase, still without a check. Version C, if its checkpoint is repeated or pinned at the segment head, would direct the reader to the valve first. The counterfactual shows why checkpoints belong at boundaries rather than in a single introduction.\n\nEquity of access is a further implication that the scores only partly capture. A novice reader, an older reader or a reader with low literacy loses place more easily than an expert. Checkpoint sentences distribute the memory burden from the reader to the text. That distribution is a form of textual hospitality. It says that interruption and forgetfulness are normal reading conditions, not reader failures. Tutorials written in Portuguese for a broad public should assume those conditions from the first draft [1].\n\nFinally, the result invites a revision checklist for tutorial editors. For each hard-to-reverse step, ask what the scene looks like before it. Write that scene in the present tense, attach the step number with a conditional and add the branch for disagreement. Repeat full noun phrases wherever two objects could be confused. Add one non-repeat warning wherever restarting is tempting. Those five editorial moves reproduce version C from version A without changing the underlying repair sequence at all.\n\nLimitations of the audit must be stated plainly. The versions and scores are invented, and no real readers were observed. The criteria weights are declared but not empirically calibrated. A different weighting could change the totals, although not the ordering. Photographs could close several slots that version A leaves open. The audit therefore demonstrates a textual mechanism and a scoring method, not a measured learning gain.\n\nClassroom application is the natural next step. Students can write a bare tutorial for a familiar task, then exchange texts and interrupt each other. The returning student marks the exact line where hesitation occurred. The pair then rewrites that point as a checkpoint with scene, confirmation and branch. This exercise teaches cohesion as a response to observed reading failure. It also gives the BNCC skill a concrete, assessable product: a revised text that survives interruption.\n\nThe broader discussion concerns how procedural genres are taught. School treatment of injunctive texts often stops at imperative verbs and sequence connectors [1]. Those features are necessary but not sufficient for a reader who acts while reading. State cohesion, checkpoint conditionals and non-repeat warnings belong in the same lesson. They are cohesive devices in the full sense: they keep the text and the world referring to each other. A tutorial that achieves that is coherent in use, not only on the page."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article audited three invented versions of a Portuguese bicycle inner tube tutorial segment. The objective was to test re-entry after interruption with dirty hands. The method compared a bare numbered list, a version with full noun phrases and progress labels, and a version with an added state checkpoint. Ten answer slots and five criteria structured the comparison. The scenario and scores were declared as invented teaching materials throughout.\n\nThe result is that the bare list scores 24 points, the explicit version scores 57 and the checkpoint version scores 92. Referential repetition repairs object identity, as the anaphora literature would predict [4]. Progress labels repair position inside the text. Only the checkpoint repairs position inside the repair, because only it describes the scene. Sequence errors after interruption are the failure that the checkpoint is built to prevent [10].\n\nThe conclusion is that procedural cohesion has two layers. Action cohesion orders imperatives; state cohesion ties each step to a verifiable arrangement of objects. Tutorials written only in the first layer borrow the reader's memory without declaring the loan. Interruption calls in that loan. A checkpoint sentence, with scene, confirmation and branch, repays it in advance. The added words are few, and they are spent where error costs are highest.\n\nFor Portuguese teaching, the framework turns cohesion into an observable craft. Students can interrupt each other, locate hesitation and rewrite the exact point of failure. Instructional genre study then includes the returning reader, not only the starting reader [1]. Cohesion devices are judged by whether reference survives real reading conditions [2]. That judgement is stricter and more useful than counting connectors on a page.\n\nFuture work should test the framework with real readers and real tutorials. Photographs, voice playback and video may close slots that verbal checkpoints close here. The relative contribution of each medium is an empirical question. What this theoretical audit establishes is the slot structure itself. Any medium that claims to guide an interrupted reader should be asked the same ten questions. A tutorial that answers them, in words or images, has earned its reader's dirty hands.\n\nThe practical recommendation is modest and cheap. Editors of Portuguese tutorials should simulate one interruption at each hard-to-reverse boundary. Wherever the simulated reader hesitates, a checkpoint sentence should be inserted at that exact point. The sentence needs a scene, a confirmation and a branch, in that order. Full noun phrases should replace shortened forms wherever objects can be confused. Those changes cost a few lines and protect the most expensive steps in the procedure [12].\n\nFor the student of Portuguese, the lesson generalises beyond bicycles. Cohesion is the set of devices that let a text survive its actual conditions of use. Sometimes that device is a connector, sometimes a repeated noun and sometimes a conditional description of a floor. Learning to choose among them is learning to write for a reader who exists. The dirty-hands reader, phone locked and tube on the ground, is exactly such a reader [3].\n\nOne sentence summarises the whole audit for editors and teachers. Write the scene that the returning reader will actually see, and let that scene carry the step number. When the floor, the wheel and the two tubes can be read at a glance, the text and the world confirm each other. That mutual confirmation is cohesion in its most practical form. It costs little, it survives interruption and it respects the reader whose hands are dirty [11]."
+    }
+  ],
+  "slug": "bicycle-inner-tube-tutorial-dirty-hands-reentry-state-checkpoint-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Ten answer slots for a returning reader in three invented versions of a Portuguese bicycle inner tube tutorial segment.",
+      "rows": [
+        [
+          "Slot",
+          "A bare list",
+          "B full nouns and labels",
+          "C state checkpoint"
+        ],
+        [
+          "Current step",
+          "number only",
+          "passo 4 de 6 label",
+          "label plus scene"
+        ],
+        [
+          "Last completed action",
+          "inferred",
+          "stated in step 3",
+          "confirmed by old tube on ground"
+        ],
+        [
+          "Next action",
+          "stated",
+          "stated",
+          "stated"
+        ],
+        [
+          "Wheel state",
+          "unstated",
+          "unstated",
+          "wheel off bicycle"
+        ],
+        [
+          "Tyre state",
+          "unstated",
+          "implied",
+          "one side loose"
+        ],
+        [
+          "Old tube location",
+          "unstated",
+          "away from new tube",
+          "on ground, far from new tube"
+        ],
+        [
+          "New tube identity",
+          "a nova, shortened",
+          "full noun phrase repeated",
+          "full noun phrase plus place"
+        ],
+        [
+          "Check before closing",
+          "absent",
+          "absent",
+          "valve straight, tube not trapped"
+        ],
+        [
+          "Branch if scene disagrees",
+          "absent",
+          "absent",
+          "return to step 3"
+        ],
+        [
+          "Action not to repeat",
+          "absent",
+          "absent",
+          "do not remove other tyre side"
+        ]
+      ],
+      "source": "Invented teaching materials and ten-slot definition stated in the Approach section; no real tutorial, reader or bicycle was examined."
+    },
+    {
+      "caption": "Criterion scores out of twenty for the three invented Portuguese tutorial versions under the declared theoretical framework.",
+      "rows": [
+        [
+          "Criterion",
+          "A bare list",
+          "B full nouns and labels",
+          "C state checkpoint"
+        ],
+        [
+          "Place recovery",
+          "5",
+          "11",
+          "19"
+        ],
+        [
+          "Referential clarity",
+          "6",
+          "15",
+          "18"
+        ],
+        [
+          "State verification",
+          "2",
+          "7",
+          "19"
+        ],
+        [
+          "Branch and non-repeat guidance",
+          "3",
+          "8",
+          "18"
+        ],
+        [
+          "Dirty-hands usability",
+          "8",
+          "16",
+          "18"
+        ],
+        [
+          "Total",
+          "24",
+          "57",
+          "92"
+        ]
+      ],
+      "source": "Author scoring inside the declared theoretical framework; scores judge textual completeness for re-entry, not any real repair."
+    },
+    {
+      "caption": "Four proposed checkpoint positions in a complete inner tube tutorial, with the scene each checkpoint verifies.",
+      "rows": [
+        [
+          "Boundary",
+          "Scene to verify",
+          "Branch if scene disagrees",
+          "Cost of error"
+        ],
+        [
+          "After wheel removal",
+          "wheel off, side identified",
+          "refit and restart removal",
+          "low"
+        ],
+        [
+          "After old tube removal",
+          "one tyre side loose, old tube out",
+          "return to removal step",
+          "medium"
+        ],
+        [
+          "Before closing tyre",
+          "valve straight, tube not trapped",
+          "reopen and reseat tube",
+          "high, pinch puncture"
+        ],
+        [
+          "Before riding",
+          "wheel seated, brake reconnected",
+          "do not ride, refit wheel",
+          "high, safety"
+        ]
+      ],
+      "source": "Framework proposal derived in the Development and Discussion section; positions are theoretical, not observed reader data."
+    }
+  ],
+  "title": "Dirty Hands, Locked Phone: State Checkpoints and Re-entry Cohesion in a Portuguese Bicycle Inner Tube Tutorial"
+}

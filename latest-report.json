@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "portuguese-cat-shelter-adoption-form-names-temperament-home-visit-trial-week",
-      "title": "Portuguese cat shelter adoption form names temperament home visit and trial week",
+      "slug": "portuguese-rent-receipt-book-names-tenant-landlord-month-paid-balance-due",
+      "title": "Portuguese rent receipt book names tenant landlord month paid and balance due",
       "discipline": "Portuguese",
       "bncc": "",
       "article_type": "review",
@@ -10,98 +10,43 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T16:40:00Z",
       "published_long": "26 December 2026, 16:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a Portuguese cat shelter adoption form that names temperament, the home visit and the trial week for one animal. The method compares genre and discourse research with declared composite cases involving a shy cat described as affectionate, a flat with an open balcony, a child eager to hold the animal, a return after three nights and an adopter who works long hours. The result is a three part standard covering observed behaviour separated from hopeful adjectives, home conditions recorded as checkable facts, and a trial week written as supported adjustment rather than as a test to pass. The conclusion is that the form protects cat and adopter alike when it replaces sales language with honest description. This contribution is original in treating the adoption form as a matching genre rather than as a transfer receipt. Evidence from the composite cases shows returns, scratches and broken trust following wording gaps. A further case confirms that plain temperament notes can create a durable match.",
+      "abstract": "The objective of this review is to examine a Portuguese rent receipt book that names the tenant, the landlord, the month paid and the balance due for one household. The method compares genre and discourse research with declared composite cases involving a part payment after illness, a receipt written for the wrong month, a deposit confused with rent, a landlord who delays receipts and a tenant who needs proof for a school application. The result is a three part standard covering period and amount separated from arrears, balance carried forward in explicit figures and words, and a duplicate retained by each party. The conclusion is that the receipt book protects tenant and landlord alike when it records partial truth without turning it into total debt. This contribution is original in treating the receipt as a trust genre rather than as a fiscal formality. Evidence from the composite cases shows disputes, shame and eviction threats following wording gaps. A further case confirms that one balance line can preserve a tenancy through a hard winter.",
       "keywords": [
         "Portuguese language",
-        "cat shelter adoption form",
-        "temperament",
-        "home visit",
-        "trial week"
+        "rent receipt book",
+        "tenant and landlord",
+        "month paid",
+        "balance due"
       ],
-      "code": "cNH2K5B2cQtd"
-    },
-    {
-      "slug": "portuguese-passport-renewal-checklist-names-photograph-proof-address-old-document",
-      "title": "Portuguese passport renewal checklist names photograph proof of address and old document",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:40:00Z",
-      "published_long": "26 December 2026, 16:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a Portuguese passport renewal checklist that names the photograph, proof of address and the old document for one applicant. The method compares genre and discourse research with declared composite cases involving a rejected photograph, an address proof in another name, an expired document left at home, a child applicant with one parent present and a traveller whose departure cannot move. The result is a three part standard covering items ordered by failure risk, conditions written as subordinate clauses attached to each item, and a final check that separates what to bring from what to leave behind. The conclusion is that the checklist protects applicants and clerks alike when it prevents the wasted journey. This contribution is original in treating the checklist as a prevention genre rather than as a bureaucratic hurdle. Evidence from the composite cases shows refused counters, repeated queues and missed departures following wording gaps. A further case confirms that one conditional clause can save a family a second journey.",
-      "keywords": [
-        "Portuguese language",
-        "passport renewal checklist",
-        "photograph",
-        "proof of address",
-        "old document"
-      ],
-      "code": "bbFARuyGqgnH"
-    },
-    {
-      "slug": "portuguese-piano-practice-card-names-scales-piece-tempo-parent-initial",
-      "title": "Portuguese piano practice card names scales piece tempo and parent initial",
-      "discipline": "Portuguese",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:40:00Z",
-      "published_long": "26 December 2026, 16:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a Portuguese piano practice card that names the scales, the piece, the tempo and the parent initial for one week. The method compares genre and discourse research with declared composite cases involving practice signed without listening, tempo raised before accuracy, a piece practised from the beginning only, scales skipped for a favourite song and a child who practises in secret bursts. The result is a three part standard covering tasks separated into small named sections, tempo written as a ceiling tied to accuracy, and initials that attest listening rather than mere presence. The conclusion is that the card protects musical growth and family peace alike when it records how practice happened, not only that it happened. This contribution is original in treating the practice card as a coaching genre rather than as a surveillance sheet. Evidence from the composite cases shows false signatures, rushed pieces and tears following wording gaps. A further case confirms that one section line can turn a stuck piece into progress.",
-      "keywords": [
-        "Portuguese language",
-        "piano practice card",
-        "scales and piece",
-        "tempo",
-        "parent initial"
-      ],
-      "code": "bZtUVCwcSY6n"
+      "code": "yct3hA0mbWg0"
     }
   ],
   "rejected": [
     {
-      "file": "portuguese-fishing-licence-application-names-river-stretch-season-catch-limit.json",
-      "reasons": [
-        "theme already published or too similar to published 'portuguese-fishing-boat-name-painted-stern-blessing' title 'Portuguese fishing boat names painted on the stern with blessings' (title word overlap 43%/21%, must be under 40%; shared words: ['fishing', 'names', 'portuguese']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-fishing-licence-application-names-river-stretch-season-catch-limit | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'portuguese-fishing-boat-name-painted-stern-blessing' title 'Portuguese fishing boat names painted on the stern with blessings' (title word overlap 43%/21%, must be under 40%; shared words: ['fishing', 'names', 'portuguese']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "portuguese-irony-coherence-study-groups-history-and-development-42501502.json",
+      "file": "portuguese-metaphor-coherence-study-groups-history-and-development-42501500.json",
       "reasons": [
         "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
         "abstract too similar to published 'portuguese-argumentation-cohesion-adult-education-history-and-development-78' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-irony-coherence-study-groups-history-and-development-42501502 | discipline: Portuguese | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'portuguese-argumentation-cohesion-adult-education-history-and-development-78' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-metaphor-coherence-study-groups-history-and-development-42501500 | discipline: Portuguese | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'portuguese-argumentation-cohesion-adult-education-history-and-development-78' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "portuguese-organ-donor-card-names-consent-witness-family-discussion-wallet-copy.json",
+      "file": "portuguese-metonymy-coherence-study-groups-history-and-development-42501501.json",
       "reasons": [
-        "theme already published or too similar to published 'proper-name-plural-portuguese-os-silvas' title 'Os Silvas, Os Souzas: Pluralising Family Names in Portuguese' (title word overlap 43%/20%, must be under 40%; shared words: ['family', 'names', 'portuguese']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'portuguese-argumentation-cohesion-adult-education-history-and-development-78' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-organ-donor-card-names-consent-witness-family-discussion-wallet-copy | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'proper-name-plural-portuguese-os-silvas' title 'Os Silvas, Os Souzas: Pluralising Family Names in Portuguese' (title word overlap 43%/20%, must be under 40%; shared words: ['family', 'names', 'portuguese']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "timor-leste-portuguese-tetum-multilingual-nation-building.json",
-      "reasons": [
-        "theme already published or too similar to published 'portuguese-tetun-contact-timor-leste-official-bilingualism-education' title 'Portuguese and Tetun in Timor-Leste: Contact, Schooling and Official Bilingualism' (title word overlap 62%/38%, must be under 40%; shared words: ['leste', 'official', 'portuguese', 'schooling', 'timor']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: timor-leste-portuguese-tetum-multilingual-nation-building | discipline: Portuguese | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'portuguese-tetun-contact-timor-leste-official-bilingualism-education' title 'Portuguese and Tetun in Timor-Leste: Contact, Schooling and Official Bilingualism' (title word overlap 62%/38%, must be under 40%; shared words: ['leste', 'official', 'portuguese', 'schooling', 'timor']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: portuguese-metonymy-coherence-study-groups-history-and-development-42501501 | discipline: Portuguese | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'portuguese-argumentation-cohesion-adult-education-history-and-development-78' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 313844,
+  "batch_inbox_bytes": 140468,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-cNH2K5B2cQtd",
-    "Dragonfly-bbFARuyGqgnH",
-    "Dragonfly-bZtUVCwcSY6n"
+    "Dragonfly-yct3hA0mbWg0"
   ]
 }

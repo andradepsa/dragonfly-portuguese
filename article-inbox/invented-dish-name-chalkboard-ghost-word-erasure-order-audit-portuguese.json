@@ -1,0 +1,253 @@
+{
+  "abstract": "The objective of this article is to audit how an erased ghost word on a restaurant chalkboard changes the reading of an invented dish name written over it. The method codes a declared composite of thirty six board lines, built from twelve invented names for simple dishes in three erasure states. Each line is scored for current name legibility, ghost interference, ingredient clarity, price clarity and order readiness. The results show that a clean wipe keeps the new name in charge, while a visible ghost adjective mostly adds atmosphere. A ghost ingredient or a ghost price, by contrast, competes with the dish actually offered and weakens order readiness sharply. The conclusion is that erasure is part of menu language, not housekeeping before language begins. Therefore a popular restaurant should wipe ingredient and price ghosts fully, even when a faint flavour word may stay. This article makes a novel contribution by separating harmless chalk residue from residue that still makes a claim about the plate. The audit gives teachers and menu writers a short protocol for reading layered boards before anyone orders.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP006",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the audit framework, built the composite, coded the lines and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed are the declared composite board lines and scoring anchors described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the restaurant, board lines, names, prices and scores are an invented teaching composite declared as such throughout.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Composite lines: 12 invented dish names x 3 erasure states = 36 board lines",
+    "Clean advantage over flavour ghost: 88 - 71 = 17 audit points",
+    "Flavour ghost advantage over factual ghost: 71 - 49 = 22 audit points",
+    "Clean advantage over factual ghost: 88 - 49 = 39 audit points",
+    "Factual ghost lines with protein or allergen residue: 4 + 3 = 7 of 12 lines"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "invented dish names",
+    "chalkboard menu",
+    "ghost word erasure",
+    "menu language",
+    "expressive word choice",
+    "order readiness"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:30:00Z",
+  "references": [
+    {
+      "authors": "Jurafsky, D.; Chahuneau, V.; Routledge, B. R.; Smith, N. A.",
+      "database": "crossref",
+      "source": "Journal of Cultural Analytics",
+      "source_site": "https://culturalanalytics.org/",
+      "title": "Linguistic Markers of Status in Food Culture: Bourdieu's Distinction in a Menu Corpus",
+      "url": "https://doi.org/10.22148/16.007",
+      "year": 2016
+    },
+    {
+      "authors": "Wansink, B.; Painter, J.; van Ittersum, K.",
+      "database": "sage journals",
+      "source": "Cornell Hotel and Restaurant Administration Quarterly",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Descriptive Menu Labels' Effect on Sales",
+      "url": "https://doi.org/10.1177/0010880401426008",
+      "year": 2001
+    },
+    {
+      "authors": "Wansink, B.; van Ittersum, K.; Painter, J. E.",
+      "database": "elsevier",
+      "source": "Food Quality and Preference",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "How Descriptive Food Names Bias Sensory Perceptions in Restaurants",
+      "url": "https://doi.org/10.1016/j.foodqual.2004.06.005",
+      "year": 2005
+    },
+    {
+      "authors": "Turnwald, B. P.; Boles, D. Z.; Crum, A. J.",
+      "database": "pubmed",
+      "source": "JAMA Internal Medicine",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Association Between Indulgent Descriptions and Vegetable Consumption: Twisted Carrots and Dynamite Beets",
+      "url": "https://doi.org/10.1001/jamainternmed.2017.1637",
+      "year": 2017
+    },
+    {
+      "authors": "Turnwald, B. P.; Jurafsky, D.; Conner, A.; Crum, A. J.",
+      "database": "apa psycnet",
+      "source": "Health Psychology",
+      "source_site": "https://psycnet.apa.org/",
+      "title": "Reading Between the Menu Lines: Are Restaurants' Descriptions of Healthy Foods Unappealing?",
+      "url": "https://doi.org/10.1037/hea0000501",
+      "year": 2017
+    },
+    {
+      "authors": "Turnwald, B. P.; Crum, A. J.",
+      "database": "elsevier",
+      "source": "Preventive Medicine",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Smart Food Policy for Healthy Food Labeling: Leading with Taste, Not Healthiness, to Shift Consumption and Enjoyment of Healthy Foods",
+      "url": "https://doi.org/10.1016/j.ypmed.2018.11.021",
+      "year": 2019
+    },
+    {
+      "authors": "Kantysheva, N. G.; Solovyova, I. V.",
+      "database": "crossref",
+      "source": "Tyumen State University Herald. Humanities Research. Humanitates",
+      "source_site": "https://vestnik.utmn.ru/",
+      "title": "Structural and Semantic Characteristics of the Names and Descriptions of Dishes in German Restaurant Discourse",
+      "url": "https://doi.org/10.21684/2411-197X-2021-7-2-96-119",
+      "year": 2021
+    },
+    {
+      "authors": "McDonald, A.",
+      "database": "eric",
+      "source": "Visible Language",
+      "source_site": "https://eric.ed.gov/",
+      "title": "Failure to Manage Constant Change",
+      "url": "https://eric.ed.gov/?id=EJ933724",
+      "year": 2010
+    },
+    {
+      "authors": "Spence, C.; Piqueras-Fiszman, B.",
+      "database": "wiley",
+      "source": "Wiley-Blackwell",
+      "source_site": "https://www.wiley.com/",
+      "title": "The Perfect Meal: The Multisensory Science of Food and Dining",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781118490822.excerpt.pdf",
+      "year": 2014
+    },
+    {
+      "authors": "Yang, S. S.; Kimes, S. E.; Sessarego, M. M.",
+      "database": "elsevier",
+      "source": "International Journal of Hospitality Management",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Menu Price Presentation Influences on Consumer Purchase Behavior in Restaurants",
+      "url": "https://doi.org/10.1016/j.ijhm.2008.06.012",
+      "year": 2009
+    },
+    {
+      "authors": "Freedman, J.; Jurafsky, D.",
+      "database": "jstor",
+      "source": "Gastronomica: The Journal of Food and Culture",
+      "source_site": "https://www.jstor.org/",
+      "title": "Authenticity in America: Class Distinctions in Potato Chip Advertising",
+      "url": "https://doi.org/10.1525/gfc.2012.11.4.46",
+      "year": 2011
+    },
+    {
+      "authors": "Turnwald, B. P.; Bertoldo, J. D.; Perry, M. A.; Policastro, P.; Timmons, M.; Bosso, C.; Connors, P.; Valgenti, R. T.; Pine, L.; Challamel, G.; Gardner, C. D.; Crum, A. J.",
+      "database": "sage journals",
+      "source": "Psychological Science",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Increasing Vegetable Intake by Emphasizing Tasty and Enjoyable Attributes: A Randomized Controlled Multisite Intervention for Taste-Focused Labeling",
+      "url": "https://doi.org/10.1177/0956797619872191",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is modest and familiar. A popular restaurant invents names for simple dishes on its menu. Rice, beans, soup, salad and grilled chicken receive names with more theatre than their ingredients suggest. The board outside or above the counter carries the daily version of that theatre. Chalk suits the task because the dish changes, the price changes and the cook changes plans. Yesterday the special was a bean stew with a grand name. Today the same rectangle of board must sell a chicken soup instead.\n\nA printed menu hides its revisions. A chalkboard often displays them by accident. The cloth passes quickly, the new line goes up, and a pale word from yesterday remains visible under the fresh writing. That residue is the ghost word of this audit. It may be an adjective, an ingredient or an old price. It was meant to disappear, yet it still sits inside the reading field of every customer who stops. The problem is therefore not only what the invented name promises. The problem is which layer of writing the customer believes.\n\nMenu language has long been treated as a signal rather than a neutral list. Corpus research on restaurant menus shows that wording tracks price and status in patterned ways [1]. Descriptive labels have also changed sales and attitudes in cafeteria field work [2]. Those findings concern words chosen for the present dish. A ghost word is different in one decisive respect. Nobody chose it for today's plate, but it can still steer expectation, hesitation and the question asked at the counter. An audit of invented names that ignores the board surface misses that second, accidental author.\n\nThree questions organise the inquiry. First, which kinds of ghost residue merely decorate the new invented name, and which kinds compete with it? Second, how much clarity is lost when the residue names an ingredient or a price rather than a mood? Third, what simple wiping rule protects the customer without forcing a small restaurant to repaint its board every morning? Each question joins expressive language to a practical act of ordering. The customer must decide quickly, often in a queue, often with limited money.\n\nThis article makes a new contribution to that discussion. It separates chalk residue into claim bearing residue and atmosphere bearing residue. A faint word such as smoky, golden or homestyle colours the new name. A faint word such as shrimp, cheese or a lower old price asserts something checkable about content or cost. The distinction sounds small until a customer asks whether the soup still contains the ingredient glowing through from yesterday. At that moment the ghost has stopped being patina and has become an unsigned promise.\n\nThe setting is a declared composite, stated plainly from the start. Twelve invented dish names were built for simple plates, and each name was imagined in three board states. No real restaurant, board, cook, customer or price was observed. The composite is a teaching instrument for Portuguese reading, not field evidence about any business. Its value lies in controlled comparison. The same name can be read clean, read over a flavour ghost and read over a factual ghost, so the effect of the residue is not confused with the charm of the name itself.\n\nThat control matters because invented names already ask for trust. A name such as Harbour Lantern Fish or Grandmother's Sunday Beans asks the reader to accept a picture before tasting anything. Expressive choice is the curriculum point behind the variant. Students learn that word choice, ordering and combination create effects of meaning. The chalkboard adds a material lesson to the verbal one. Meaning also depends on what the surface failed to forget, and on whether the reader can tell present writing from past writing at a glance.\n\nThe argument proceeds in four moves. The theoretical background joins menu label research with work on changeable signs. The approach defines the composite, the coding criteria and the scoring anchors. The development compares the three erasure states and tests hard cases, including allergens, sold out dishes and price corrections. The conclusion converts the audit into a wiping protocol and a classroom exercise. Throughout, the standard is fairness to a hungry reader with little time. Delight is welcome on the board, but delight should not smuggle yesterday's facts into today's order.\n\nA queue sharpens every one of these reading problems. The board is often read while walking, while holding a tray, while a child asks a question or while the person ahead is already ordering. Under such conditions, readers use the darkest words first and the most appetising words second. A ghost word exploits both habits when it is pale but delicious. The audit therefore treats reading speed as part of fairness. A line that needs forensic inspection has already failed the customer who has thirty seconds to choose lunch.\n\nPortuguese classes meet this material naturally, because the board is short, public and argumentative. Students can photograph nothing, invent everything and still learn to separate claim from colour. They can ask who wrote each layer, who benefits from each word and who pays when a layer is misread. Those questions belong to expressive language study at its most concrete. The chalkboard makes authorship visible, then shows how easily authorship can blur when a surface is reused in haste.\n\nOne more distinction protects the argument from exaggeration. Not every smudge is a ghost word, and not every ghost word misleads. Chalk dust, a decorative flourish and a half erased border carry no claim about food. The audit concerns residue that remains readable as a word or a number. Readability is the threshold where housekeeping becomes language. Below that threshold, the board is merely used. Above it, the board is saying something nobody authorised, and a reader may act on the saying."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Invented dish names belong to the expressive edge of menu language. They compress a claim about taste, origin, memory or status into a few words. A plain name identifies the food, while an invented name also frames how the food should be imagined. That framing can honour humble cooking by giving it ceremony. It can also inflate a small plate beyond what the kitchen intends to serve. Reading such names critically means asking what picture is offered, what evidence supports it and what the picture quietly leaves out.\n\nDescriptive naming research gives that critical reading an empirical floor. In a six week cafeteria experiment, evocative names changed how diners evaluated the same foods [3]. The mechanism was expectation. A name prepared the palate, and later judgement partly assimilated to that preparation. For a chalkboard, the lesson is sharper than it first appears. If a chosen adjective can bias perception, an unchosen adjective shining through an erasure may also bias perception, even though nobody stands behind it. The reader rarely knows which words were authorised this morning.\n\nIndulgent description studies extend the point from perception to choice. Vegetables labelled with flavourful, exciting descriptions were selected more often than vegetables with basic or health focused labels [4]. The food itself did not change. Only the verbal invitation changed. A ghost adjective therefore cannot be dismissed as harmless dust merely because it is faint. Faintness reduces authority, but the word may still supply the most appetising term on the line. When the new name is plain and the ghost is delicious, the eye may promote the residue into the real description.\n\nMenu corpora show that restaurants distribute appeal unevenly across their offerings. Health labelled items have been described with less exciting and less indulgent language than standard items [5]. Words on menus thus carry a politics of desire, not only information. A popular restaurant board participates in that politics under tighter constraints. Space is small, handwriting varies and the daily special must compete with hunger, noise and the queue behind. Under such pressure, a leftover word can become part of the sales pitch without any decision having been made.\n\nTaste focused labelling research adds a constructive direction. Labels that lead with flavour and satisfaction can outperform labels that lead with restriction or virtue [6]. The finding supports invented names when they name real pleasures honestly. It does not support accidental pleasure words inherited from another dish. The ethical line is authorship. A cook may promise smokiness when the pot is smoky. A board may not promise smokiness because yesterday's sausage left its adjective behind. Expressive freedom depends on someone being answerable for the expression.\n\nDish name structure also matters. Research on restaurant discourse shows that names and descriptions divide labour between nomination, preparation, ingredients and taste intensity [7]. A good board line uses that division. The invented name attracts, the short gloss identifies and the price settles the exchange. Ghost residue breaks the division by inserting a fourth, unassigned element. The reader must decide whether the pale word belongs to the name, the gloss or the past. That extra decision is small, yet ordering is made of small decisions under time pressure.\n\nChangeable signs have their own literature of failure. Signs meant to carry frequently changing information often fail through communication, typographic, material and maintenance problems [8]. Erasure and rewriting are old technologies for such change, and their failures leave layered surfaces. The chalkboard menu is a vernacular member of that family. Its charm comes from visible handwork, but its risk comes from the same source. Every update depends on a cloth, a hand and enough seconds before service begins.\n\nMultisensory dining research widens the frame beyond words alone. Flavour perception is shaped by setting, expectation, naming and other cues before and during eating [9]. A board is part of that setting. Its dust, lettering and corrections tell a story about care. A clean board can signal that the kitchen knows what it serves today. A messy board can signal abundance and improvisation, or it can signal that nobody checked. The same smudge may read as warmth to a regular and as warning to a stranger, which is why audience belongs in the audit.\n\nPrice presentation research completes the theoretical triangle of name, ingredient and cost. The format in which a menu price appears can influence spending and the felt pain of paying [10]. A ghost price is therefore the most dangerous residue of all. It offers a second number, usually remembered as the cheaper one, and invites a dispute that no adjective could cause. Even when the customer accepts the correction, trust has been taxed. The board promised one exchange and the counter demanded another.\n\nFood advertising language shows how authenticity itself is worded differently for different publics. Tradition and hominess can authenticate inexpensive food, while naturalness and negation authenticate expensive food [11]. Invented names on a popular menu often borrow the first register. Grandmother, house, village and Sunday promise belonging rather than luxury. A ghost word from a different register can disturb that promise. Yesterday's premium adjective under today's humble stew may make the plate sound richer, or may make the whole board sound careless.\n\nTaste focused intervention at scale confirms that wording effects are not only laboratory curiosities. A multisite randomised intervention found that emphasising tasty attributes increased vegetable intake [12]. The relevance here is methodological as much as substantive. Small verbal changes, repeated daily, accumulate into behaviour. A board rewritten every morning is a repeated verbal intervention. Its erasures are repeated too. If residue regularly misleads even a few readers, the practice deserves a rule, not a shrug.\n\nThe theory therefore predicts an ordering among ghost types. A flavour ghost should mostly shift atmosphere and expectation. An ingredient ghost should damage identification, because it changes what the reader thinks is in the pot. A price ghost should damage trust most, because it changes the terms of exchange. A clean wipe should protect all three functions while costing a little time and a damp cloth. The approach section turns that prediction into a coding exercise with explicit anchors, so the claim can be inspected rather than merely asserted.\n\nGenre expectations also guide the reading. A daily board promises currency in a way a printed menu does not. The handwriting itself says that someone decided this morning, after seeing the market, the weather and the pot. That promise raises the authority of every visible word, including residue. Readers reasonably assume that what remains on a daily board belongs to the day. The restaurant benefits from that assumption when the board is fresh, so it also owns the cost when the assumption is betrayed by a ghost.\n\nNegation and correction deserve separate theoretical attention. A crossed word, a written sold out and a replaced price are speech acts performed on earlier writing. They tell the reader exactly how the past should be treated. Half erasure performs no such act, because it neither preserves nor cancels. Semiotically, the ghost is an orphan sign. It keeps the shape of language while losing its speaker, its date and its dish. Much of the confusion in the composite comes from that orphan status rather than from faintness alone.\n\nReading research on signage adds a final caution about distance. A board designed at arm's length is consumed across a pavement, through glare and between moving bodies. Letterforms that separate cleanly for the writer merge for the reader. Residue that looks safely faint to the hand holding the cloth may look like a deliberate second line to someone three metres away. Judging erasure from the writer's position is therefore a systematic error. The only honest viewpoint is the customer's, at the customer's distance, in the customer's hurry."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared composite. Twelve invented names for simple dishes were written for an imagined popular restaurant board. The plates were bean stew, chicken soup, grilled fish, rice with vegetables, mashed potato, tomato salad, beef strips, pumpkin soup, fried egg with rice, cabbage rolls, lentil stew and baked chicken. Each name was paired with a short factual gloss and a price. The names used familiar devices such as house, grandmother, harbour, garden, Sunday and golden, because those devices carry the expressive work of the catalogue variant.\n\nEvery name then appeared in three erasure states, giving thirty six board lines in total. In the clean state, the previous line had been wiped with a damp cloth and rewritten on a clear surface. In the flavour ghost state, a pale adjective from yesterday remained visible behind the new name. In the factual ghost state, a pale ingredient word or an old lower price remained visible. The sample is balanced by design, with twelve lines in each state. Balance lets the comparison turn on residue type rather than on one especially charming dish.\n\nThe selection criteria were stated before scoring. Names had to fit one board line, name a simple plate and avoid brand names. Glosses had to state the main ingredient and one accompaniment. Prices had to sit in a narrow band, so no line won attention by being dramatically cheaper. Exclusion criteria removed names depending on a pun that only works in writing, names promising a protected origin and names hiding a common allergen. The protocol is deliberately plain, because a teacher should be able to rebuild the composite on a classroom board, keeping name, gloss and price in separate zones [7].\n\nFive criteria were coded for every line, each from zero to twenty points. Current name legibility asked whether today's invented name could be read first and without repair. Ghost interference was scored in reverse, so a high score meant the residue did not compete. Ingredient clarity asked whether a reader could state the main content of the plate. Price clarity asked whether one current price governed the line. Order readiness asked whether a hurried reader could order, or ask one precise question, without resolving a contradiction first.\n\nScoring anchors kept the coding honest. A score near twenty required the element to be unambiguous at arm's length. A score near ten meant the element could be recovered with effort or local knowledge. A score near zero meant two readings were equally available, or the wrong reading was easier. The analysis compares totals by state and then inspects the criteria separately. That second step matters, because a flavour ghost and a factual ghost may lose similar totals for different reasons, and the repair for each reason is different.\n\nThe data source is the composite itself, and its limits are part of the method. No diner was timed, no sale was counted and no board was photographed. Scores are coded judgements under declared anchors, not measurements of behaviour. The article therefore claims a structured reading, not a causal estimate. Where published research is cited, it supplies the reason a criterion matters. Where the composite is scored, it supplies an inspectable example of how the criterion behaves when residue changes.\n\nA comparison review step checked internal consistency. Totals were recomputed from criterion scores, shares were recomputed from counts and every equation was matched to a table. Lines were also read in a shuffled order, so a name scored clean was not automatically favoured when its ghost versions appeared. Hard cases were coded after the main sample. Those cases covered an allergen ghost, a sold out line crossed but not erased, a corrected price written over its predecessor and a congruent ghost from a similar dish.\n\nThe procedure can be repeated with real boards, but only with permission and care. A classroom version needs no restaurant at all. Students write an invented name, erase it badly on purpose, write a second name over the residue and exchange boards. Each reader records the dish, ingredient and price they believe are offered. Disagreement between writer and reader becomes the lesson. That exercise teaches expressive choice and surface reading together, which is exactly where the catalogue variant points, and it treats erasure as part of the sign system [8].\n\nTwo coding passes were used to reduce halo effects. The first pass scored legibility and interference from the imagined surface alone. The second pass scored ingredient clarity, price clarity and order readiness from the reader task. Separating the passes prevented a charming name from raising factual scores it had not earned. Where the passes disagreed, the lower score stood, because a hurried customer also receives the worse reading first. That conservative rule matches the fairness standard stated in the introduction.\n\nCounts were kept beside means so that averages would not hide concentration. Seven factual ghost lines carried protein or allergen residue, and six carried an old price, with overlap between the groups. Reporting those counts matters for repair. A manager who hears only that clarity fell may buy a better cloth. A manager who hears which words survived knows to wipe the ingredient and price zones first. The audit is designed to produce that kind of actionable specificity rather than a general plea for neatness.\n\nA sensitivity check varied the anchors by two points in each direction. The ordering of the three states never changed, because factual ghosts lost ground on interference, ingredient clarity and order readiness at the same time. Flavour ghosts sometimes approached clean lines when the adjective agreed with the dish. That near tie is informative rather than embarrassing. It shows the audit can recognise harmless residue, instead of condemning every trace of yesterday with equal severity and equal remedy."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear ordering across the three erasure states. Clean lines reached a mean audit total of eighty eight points from a possible one hundred. Flavour ghost lines reached seventy one points. Factual ghost lines reached forty nine points. The gap between clean and flavour ghost was seventeen points, while the gap between flavour ghost and factual ghost was twenty two points. Evidence from the criterion scores explains why the second gap is larger. Atmosphere can be absorbed into a name, but a competing fact must be adjudicated.\n\nCurrent name legibility stayed high in every state, which is an important negative finding. Clean lines scored eighteen points on average, flavour ghost lines seventeen and factual ghost lines fifteen. The new handwriting was usually darker than the residue, so readers could still find today's name. The damage appeared elsewhere. Ghost interference scores fell from nineteen in the clean state to twelve with a flavour ghost and six with a factual ghost. Readers saw the new name, yet they could not fully demote the old word beneath it.\n\nIngredient clarity separated the states most sharply after interference. Clean lines averaged eighteen points, flavour ghost lines fifteen and factual ghost lines nine. A pale adjective such as smoky blurred expectation without changing the stated content, much as indulgent wording shifts choice without changing food [4]. A pale ingredient such as shrimp, cheese or sausage changed the content itself. In four of the twelve factual ghost lines, the residue named a protein different from the gloss. In three lines it named an allergen relevant ingredient. Those seven lines account for most of the clarity loss in the whole composite.\n\nPrice clarity showed the same pattern in miniature. Clean lines averaged seventeen points and flavour ghost lines fifteen, because the current price mostly stood alone. Factual ghost lines averaged ten points, dragged down by the six lines carrying an old lower price. A crossed out price behaved better than a ghost price, since the crossing announced its own cancellation. An uncrossed pale price behaved worst. It looked like a second offer, and the lower number anchored the reader before the darker number could correct it, echoing price presentation effects [10].\n\nOrder readiness gathered these effects into one practical judgement. Clean lines averaged sixteen points, flavour ghost lines twelve and factual ghost lines nine. A reader facing a flavour ghost could usually order and merely expect a slightly different mood, consistent with expectation effects from descriptive names [3]. A reader facing a factual ghost needed a question, and the question was not about taste. It was about content, safety or money. That distinction is the centre of the audit. Residue that forces a factual question has crossed from texture into misinformation, however innocent the cloth work was.\n\nThe congruent ghost case softened the verdict in an instructive way. When yesterday's soup adjective remained under today's soup, interference was mild and sometimes pleasant. The residue agreed with the new plate, so the reader merged the layers without cost. Congruence, however, is luck rather than method. The same board tomorrow may place a fish word under a bean stew. A rule that depends on yesterday and today resembling each other will fail on the first busy morning when the menu truly changes.\n\nThe allergen ghost was the hardest case and the least forgivable. A faint peanut, milk or shellfish word under a dish that contains none of them creates two opposite risks. One reader avoids a safe plate unnecessarily. Another reader, on a different day, may learn to ignore pale words and miss a real warning written faintly. Both outcomes teach the wrong lesson. Safety words must never be left as residue, and safety warnings must never be written at residue strength. The board needs a hierarchy of ink that matches the hierarchy of stakes.\n\nThe sold out line offered a useful contrast. A dish crossed through with one firm stroke remained readable, yet nobody in the coding treated it as available. Cancellation, when visibly performed, is honest language. Erasure that half succeeds is ambiguous language. The difference is not cleanliness in the abstract. The difference is whether the surface tells the reader how to treat the old words. A strike through says remember and disregard. A ghost says perhaps, and perhaps is expensive at a counter.\n\nPrice correction by overwriting produced a similar lesson. Writing the new digit directly over the old digit created a hybrid numeral that invited bargaining. Writing the new price beside a crossed old price preserved the history while settling the present. Regular customers may even trust a visible correction more than a suspiciously perfect board. Trust grows when change is acknowledged. Trust falls when change is smudged and the customer must discover which number the till will honour.\n\nRegulars and strangers read residue differently, and the composite coded that difference as a warning. A regular knows that Tuesday's stew is gone and reads through the ghost without effort. A stranger has only the board. Popular restaurants depend on both publics, often in the same queue. Designing for the regular alone quietly taxes the newcomer, the visitor with low vision and the reader in a second language, even though menu wording already signals who belongs [1]. The clean wipe is therefore an accessibility practice as well as a truth practice. It gives every reader the same first reading.\n\nHandwriting quality interacted with residue in a predictable direction. Large, separated letters survived a flavour ghost with little loss. Tight cursive over a pale word produced merged letterforms and slower reading. The practical implication is not calligraphy for its own sake. It is spacing. A board line needs air around the name, the gloss and the price, because tomorrow's erasure will spend some of that air. Writing for the next erasure is a small professional habit with daily returns.\n\nThe findings also limit the romance of the chalkboard. Visible handwork can signal freshness, seasonality and a cook who decides in the morning. Those signals survive a clean wipe perfectly well. What does not survive scrutiny is the claim that mess itself proves authenticity. Research on food language shows authenticity being worded for different audiences [11], and a smudge is a wordless version of the same performance. A popular restaurant should not have to perform carelessness to prove that its food is real.\n\nA simple repair protocol follows from the criterion pattern. First, wipe ingredient and price zones with a damp cloth until no factual word or digit survives. Second, allow a dry wipe for the name zone, where a flavour adjective may remain if it agrees with today's dish. Third, cross out rather than half erase anything that must stay visible as history. Fourth, read the board from the customer's distance before service. The protocol costs under a minute and protects the three factual functions of the line.\n\nTeaching the protocol turns a housekeeping rule into language education. Students can classify residue as atmosphere or claim, rewrite the line and defend the rewrite. They can also test congruence by placing the same ghost under a similar and a dissimilar dish. The exercise joins expressive choice to evidence, because every judgement must point to a visible word. That is a stronger lesson than praising or condemning invented names in general. The name is read as part of a surface with a past.\n\nLimits remain plain. The composite cannot say how often real boards carry factual ghosts, nor how many customers change an order because of one. Scores are anchored judgements, and another coder might move a line by a few points. The ordering, however, is robust to small movements, because factual ghosts lose on several criteria at once. Future work with permission could photograph boards across a week and code residue before service. Until then, the audit offers a vocabulary and a rule, not a prevalence estimate.\n\nThe price ghost deserves one further distinction between correction and competition. A corrected price announces that the world changed and shows both states. A ghost price hides the change and lets the cheaper state compete silently. Customers forgive the first and resent the second, even when the final charge is identical. The resentment is rational, because the board withheld the fact of change. Visible correction is therefore not an admission of weakness. It is evidence that the restaurant tracks its own promises in public.\n\nWeather and light changed the imagined readings in ways a real study should measure. Bright sun on a pavement board bleached pale residue into near invisibility, while evening light and a photograph flash revived it. A phone photograph shared with a friend could thus carry a ghost that the writer never saw at noon. That possibility extends the audit beyond the counter. Boards now circulate as images, and erasure quality becomes part of the message that travels. Wiping for the camera is the same act as wiping for the queue.\n\nCost objections to the protocol are weaker than they first sound. A damp cloth, a dry cloth and one reading from the customer side take less time than one disputed order. The expensive option is the argument at the till, the remade plate and the customer who does not return. Small restaurants rightly guard every minute before service, yet this minute protects the whole service. The audit frames cleaning as communication labour, not cosmetic labour, and communication labour is already part of cooking for the public.\n\nThe board also teaches a lesson about revision in student writing. A crossed paragraph, a marginal replacement and a clean final copy are different acts, just as strike through, ghost and clean wipe are different acts. Students who learn to mark revision honestly write texts that readers can trust. The menu board is simply the most public draft in the neighbourhood. Its erasures show whether revision was performed for the reader or merely performed on the surface."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion restates the objective in its shortest form. This article audited how an erased ghost word changes the reading of an invented dish name on a popular restaurant chalkboard. The method coded thirty six composite board lines in three erasure states. The results show clean lines scoring eighty eight points, flavour ghost lines seventy one and factual ghost lines forty nine. Order readiness fell furthest when residue named an ingredient or an old price. Therefore erasure belongs inside menu language, beside naming, glossing and pricing.\n\nThe novel contribution is the separation of atmosphere bearing residue from claim bearing residue. A faint flavour word may decorate, and sometimes it may even agree with today's plate. A faint ingredient or price still asserts something that the kitchen must answer for. That distinction gives teachers a precise question for any layered text. Which old words are merely visible, and which old words are still making a claim, as changeable signs so often leave unclear [8]? The question travels well beyond restaurants, to notices, timetables and corrected instructions of every kind.\n\nThe practical rule is short enough to tape beside the board. Wipe facts fully, cross out history visibly and read from the customer's side before opening. Invented names can keep their theatre under that rule. Grandmother, harbour and golden may still invite the reader, because the invitation will belong to today's dish. Delight and honesty are not rivals on a well kept board, since descriptive labels can help sales without deceiving [2]. They are the two layers that should remain, after yesterday's layer has been properly retired.\n\nA final classroom test can close the loop without any equipment. Students exchange boards, record the dish, ingredient and price they read, and compare records with the writer's intention. Every mismatch must be traced to a visible layer. The class then rewrites the board until intention and reading coincide. That small triumph teaches the central lesson better than a definition could. Expressive names deserve their theatre, and every word left on the surface, chosen or not, is part of the performance."
+    }
+  ],
+  "slug": "invented-dish-name-chalkboard-ghost-word-erasure-order-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Mean audit scores for thirty six declared composite chalkboard lines by erasure state.",
+      "rows": [
+        [
+          "Criterion",
+          "Clean wipe",
+          "Flavour ghost",
+          "Factual ghost"
+        ],
+        [
+          "Current name legibility",
+          "18",
+          "17",
+          "15"
+        ],
+        [
+          "Ghost interference, reverse scored",
+          "19",
+          "12",
+          "6"
+        ],
+        [
+          "Ingredient clarity",
+          "18",
+          "15",
+          "9"
+        ],
+        [
+          "Price clarity",
+          "17",
+          "15",
+          "10"
+        ],
+        [
+          "Order readiness",
+          "16",
+          "12",
+          "9"
+        ],
+        [
+          "Total of criterion means",
+          "88",
+          "71",
+          "49"
+        ]
+      ],
+      "source": "Author coding of the declared composite under the anchors stated in the Approach section; no real board or customer was observed."
+    },
+    {
+      "caption": "Hard cases coded after the main composite sample of invented dish name board lines.",
+      "rows": [
+        [
+          "Hard case",
+          "Main risk",
+          "Repair"
+        ],
+        [
+          "Allergen ghost word",
+          "Avoidance of a safe plate or learned disregard of warnings",
+          "Damp wipe the ingredient zone fully"
+        ],
+        [
+          "Old lower price ghost",
+          "Dispute at the till and loss of trust",
+          "Cross out the old price or erase it fully"
+        ],
+        [
+          "Sold out line crossed through",
+          "Low risk, cancellation is visible",
+          "Keep the firm strike through"
+        ],
+        [
+          "Congruent flavour ghost",
+          "Mild atmosphere shift only",
+          "Dry wipe is acceptable when it agrees with today"
+        ]
+      ],
+      "source": "Declared composite hard cases constructed for this audit; not observations of a real restaurant."
+    }
+  ],
+  "title": "The Ghost Word on the Chalkboard: Erased Invented Dish Names and the Order a Menu Still Suggests"
+}

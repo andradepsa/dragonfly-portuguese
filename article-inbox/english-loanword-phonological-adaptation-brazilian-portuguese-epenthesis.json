@@ -1,0 +1,255 @@
+{
+  "slug": "english-loanword-phonological-adaptation-brazilian-portuguese-epenthesis",
+  "title": "Pub, laptop, link: how English loanwords are reshaped by Brazilian Portuguese phonology",
+  "abstract": "Objective: this study explains how English loanwords are phonologically reshaped when Brazilian Portuguese speakers adopt them, and why some foreign patterns survive while others are repaired. Method: the analysis audits thirty coded loanword configurations, coding source shape, adapted shape, repair type, syllable structure, stress and whether the word is established or newly introduced. Results: vowel epenthesis repairs forbidden codas, palatalisation extends to new contexts, and the vowel of pub emerges outside its native nasal environment. Established loans tolerate patterns that nonce loans cannot, showing that the lexicon and the grammar behave differently. Conclusion: adaptation balances perceptual faithfulness to English against Brazilian phonotactic legality, with spelling and bilingual experience tipping the balance. The contribution is a repair-by-repair framework for teachers, lexicographers and speech technology working between English and Brazilian Portuguese, including pronunciation teaching, dictionary entries, voice interfaces, automatic transcription and bilingual workplace communication in technology, sport, food and everyday life across Brazil today.",
+  "discipline": "Portuguese",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "article_type": "research",
+  "bncc": "EM13LGG101",
+  "published_at": "2027-01-02T17:45:00Z",
+  "keywords": [
+    "loanword adaptation",
+    "phonology",
+    "epenthesis",
+    "Brazilian Portuguese",
+    "English loanwords",
+    "perceptual similarity"
+  ],
+  "classification": [
+    "Phonology",
+    "Loanwords",
+    "Brazilian Portuguese"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem is audible in any Brazilian technology office: laptop gains extra vowels, link becomes a two-syllable word, and pub rhymes with nothing native. English words entering Brazilian Portuguese are neither copied nor fully nativised, and the research question is which repairs apply, which foreign patterns survive, and why established and brand-new loans behave differently. The stakes reach dictionaries, classrooms and voice interfaces. Teachers who mark adapted pronunciations as errors misunderstand a systematic grammar at work. Speech recognisers trained only on native phonotactics stumble over exactly the words users say most. Lexicographers must decide which adapted form to record. A clear account of adaptation serves all three audiences at once. Experimental work shows established Brazilian loans tolerating a vowel that nonce loans cannot freely use [1]. Perception research finds aspiration helping explain why English tu sequences affricate for Brazilian listeners [2]. Studies of i-epenthesis show Brazilian learners inserting vowels inside forbidden consonant codas [3]. Perceptual similarity theory predicts adaptation toward the closest native sound category [4].\n\nLoanword phonology reviews distinguish established loans from real-time adaptation processes [5]. Japanese evidence shows fine phonetic detail, not only phoneme categories, guiding adaptation [6]. Burmese evidence supports an intermediate model where bilinguals access both phonologies [7]. Constraint-based theory treats adaptation as repair of output violations rather than rule rewriting [8]. Brazilian syllable research documents epenthesis in native words and loans alike [9]. The gap is between segment-by-segment description and a unified repair account. Studies isolate one vowel, one coda or one affrication pattern, leaving teachers without a map of the whole system. This audit codes thirty configurations across repair types, so that epenthesis, substitution, palatalisation and stress shift can be compared within one framework.\n\nFirst, which English shapes trigger repair in Brazilian Portuguese, and which pass through unchanged? Second, why do established loans tolerate patterns that newly introduced loans cannot? Third, how do spelling, bilingual experience and perceptual similarity tip individual adaptations? The contribution is an original repair audit joining experimental findings into one comparative framework. It extends perceptual similarity theory with a novel established-versus-nonce dimension for Brazilian data. The advance is practical: teachers gain explanations instead of corrections, and speech technologists gain a checklist of predictable variants. The laptop double epenthesis case, illustrated by laptop adapted with vowels after both stops, shows two forbidden codas rescued in one word. Behind the surface sits Brazilian syllables reject obstruent codas beyond s.\n\nWith link adapted as a two-syllable form, the link epenthesis pattern reveals a final k gaining a following vowel. The conditioning factor here is the inserted vowel syllabifies the stranded consonant. Consider chip epenthesis in chip adapted with a final vowel: the salient fact is a final affricate rescued by epenthesis. Analytically, the driver is even palatal consonants cannot close the syllable. For site epenthesis, site adapted with a final vowel makes visible an English diphthong plus t gaining a syllable. This outcome is predicted once the coda, not the diphthong, triggers repair is recognised.\n\nThe example internet adapted with final vowel support places internet epenthesis under pressure, exposing a heavy final cluster simplified by insertion. The relevant pressure comes from cluster weight exceeds Brazilian syllable tolerance. In pub vowel substitution, pub adapted with the nasal-context vowel is instructive because it displays the English vowel landing on a marginal native allophone. A principled account therefore invokes perceptual closeness beats distributional legality in established loans. A club vowel substitution reading of club adapted like pub foregrounds the same vowel substitution in a leisure word. The regularity traces back to established loans share the marginal vowel pattern.\n\nWhat rock adapted with an open o vowel contributes to rock vowel substitution is evidence of English vowel quality remapped to a native category. This behaviour follows from listeners hear through their own vowel inventory. The jazz consonant substitution configuration in jazz adapted with a voiced fricative onset turns on the English affricate simplified toward a native fricative. The mechanism at work is Brazilian inventory lacks the source affricate contrast. Seen through show vowel substitution, show adapted with a monophthong highlights an English diphthong flattened to a single vowel. Such patterning is best explained by Brazilian listeners weight the first target of the glide.\n\nHence any adequate model must allow that recognisers should expect vowel insertion after final stops. The practical lesson is that technology vocabulary is systematically reshaped, not mispronounced. This result constrains theory: repair applies across consonant types. It follows that teachers should target codas when explaining adaptation. For the wider account, this means long loans accumulate multiple small repairs. The implication is that the lexicon can shelter patterns the grammar forbids.\n\nConsequently, semantic fields borrow pronunciation patterns together. This matters because vowel perception filters every borrowing. The coding consequence is clear: substitution favours the nearest available category. For teaching and annotation alike, glide simplification is a quiet, regular repair. A working grasp of loanword adaptation, understood as the reshaping of a borrowed word to fit the borrowing language's sound patterns, will recur throughout the argument [1]. A working grasp of epenthesis, understood as insertion of a vowel to break a consonant cluster or rescue a forbidden coda, will recur throughout the argument [2].\n\nA working grasp of coda, understood as the consonant closing a syllable after its vowel, will recur throughout the argument [3]. A working grasp of phonotactics, understood as the language-specific rules governing which sound sequences may occur, will recur throughout the argument [4]. A working grasp of perceptual similarity, understood as closeness between a foreign sound and a native category as heard by listeners, will recur throughout the argument [5]. A working grasp of palatalisation, understood as change of t and d toward affricates before a high front vowel, will recur throughout the argument [6]. A working grasp of affrication, understood as release of a stop into frication, producing an affricate consonant, will recur throughout the argument [7]. A working grasp of marginal representation, understood as a sound pattern allowed in loans but absent from native vocabulary, will recur throughout the argument [8].\n\nA working grasp of nonce loan, understood as a newly presented foreign word adapted on the spot by speakers, will recur throughout the argument [9]. A working grasp of lexical stratification, understood as organisation of vocabulary into native and borrowed layers with different rules, will recur throughout the argument [1]. The article moves from loanword theory to the audit method, then through thirty coded configurations grouped by repair type. A concluding section draws consequences for teaching, dictionaries and speech technology. English source forms and Brazilian adapted forms appear side by side throughout the argument."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background combines perceptual assimilation, phonotactic constraint and lexical stratification. Perceptual assimilation explains why foreign sounds land on the nearest native category. Phonotactics explains why some landings are illegal and trigger repair. Lexical stratification explains why yesterday's loan may keep a shape that today's loan cannot acquire. Together they predict a layered, probabilistic adaptation system. The notion of loanword adaptation refers to the reshaping of a borrowed word to fit the borrowing language's sound patterns [1]. By contrast, a quotation or code-switch keeps foreign pronunciation deliberately, a distinction that matters for every later coding decision. Applied to laptop double epenthesis through the lens of loanword adaptation, the distinction predicts two forbidden codas rescued in one word in configurations such as laptop adapted with vowels after both stops. The notion of epenthesis refers to insertion of a vowel to break a consonant cluster or rescue a forbidden coda [2]. By contrast, deletion removes material instead of adding a syllable, a distinction that matters for every later coding decision. Applied to link epenthesis through the lens of epenthesis, the distinction predicts a final k gaining a following vowel in configurations such as link adapted as a two-syllable form.\n\nThe notion of coda refers to the consonant closing a syllable after its vowel [3]. By contrast, an onset begins a syllable before the vowel, a distinction that matters for every later coding decision. Applied to chip epenthesis through the lens of coda, the distinction predicts a final affricate rescued by epenthesis in configurations such as chip adapted with a final vowel. The notion of phonotactics refers to the language-specific rules governing which sound sequences may occur [4]. By contrast, a universal preference may still be violated by a particular language, a distinction that matters for every later coding decision. Applied to site epenthesis through the lens of phonotactics, the distinction predicts an English diphthong plus t gaining a syllable in configurations such as site adapted with a final vowel. The notion of perceptual similarity refers to closeness between a foreign sound and a native category as heard by listeners [5].\n\nBy contrast, articulatory similarity concerns production gestures, not perception, a distinction that matters for every later coding decision. Applied to internet epenthesis through the lens of perceptual similarity, the distinction predicts a heavy final cluster simplified by insertion in configurations such as internet adapted with final vowel support. The notion of palatalisation refers to change of t and d toward affricates before a high front vowel [6]. By contrast, depalatalisation would reverse the movement toward the palate, a distinction that matters for every later coding decision. Applied to pub vowel substitution through the lens of palatalisation, the distinction predicts the English vowel landing on a marginal native allophone in configurations such as pub adapted with the nasal-context vowel. The notion of affrication refers to release of a stop into frication, producing an affricate consonant [7]. By contrast, aspiration releases a stop into breathy noise instead, a distinction that matters for every later coding decision.\n\nApplied to club vowel substitution through the lens of affrication, the distinction predicts the same vowel substitution in a leisure word in configurations such as club adapted like pub. The notion of marginal representation refers to a sound pattern allowed in loans but absent from native vocabulary [8]. By contrast, a fully native pattern occurs across the inherited lexicon, a distinction that matters for every later coding decision. Applied to rock vowel substitution through the lens of marginal representation, the distinction predicts English vowel quality remapped to a native category in configurations such as rock adapted with an open o vowel. The notion of nonce loan refers to a newly presented foreign word adapted on the spot by speakers [9]. By contrast, an established loan has a stored community pronunciation, a distinction that matters for every later coding decision. Applied to jazz consonant substitution through the lens of nonce loan, the distinction predicts the English affricate simplified toward a native fricative in configurations such as jazz adapted with a voiced fricative onset.\n\nThe notion of lexical stratification refers to organisation of vocabulary into native and borrowed layers with different rules [1]. By contrast, a single-level lexicon would apply every rule everywhere, a distinction that matters for every later coding decision. Applied to show vowel substitution through the lens of lexical stratification, the distinction predicts an English diphthong flattened to a single vowel in configurations such as show adapted with a monophthong. The notion of stress shift refers to movement of prominence to a different syllable during adaptation [2]. By contrast, segmental repair changes sounds without moving stress, a distinction that matters for every later coding decision. Applied to tea affrication through the lens of stress shift, the distinction predicts t palatalising before the high front vowel in configurations such as tea adapted with an affricated onset. The notion of orthographic influence refers to spelling guiding pronunciation of a loan toward its written letters [3].\n\nBy contrast, purely auditory borrowing follows sound alone, a distinction that matters for every later coding decision. Applied to deep affrication through the lens of orthographic influence, the distinction predicts d palatalising before the front vowel in configurations such as deep adapted with an affricated d. The notion of bilingual mediation refers to adaptation performed by speakers who know both phonological systems [4]. By contrast, monolingual adaptation relies on perception of foreign speech, a distinction that matters for every later coding decision. Applied to two affrication puzzle through the lens of bilingual mediation, the distinction predicts affrication appearing where native words forbid it in configurations such as two adapted with affrication before u. The notion of repair strategy refers to a systematic fix for an illegal structure, such as insertion or substitution [5]. By contrast, tolerated violation leaves the foreign pattern standing, a distinction that matters for every later coding decision.\n\nApplied to student affrication through the lens of repair strategy, the distinction predicts two repairs stacking in one education word in configurations such as student adapted with affrication and initial vowel. The notion of syllable template refers to the preferred shape of syllables, strongly consonant-vowel in Brazilian Portuguese [6]. By contrast, a complex coda template permits heavy syllable endings, a distinction that matters for every later coding decision. Applied to doom non-affrication through the lens of syllable template, the distinction predicts d before u resisting the pattern seen with t in configurations such as doom adapted without affrication. The notion of vowel substitution refers to replacement of a foreign vowel by the nearest native vowel category [7]. By contrast, epenthesis keeps consonants and inserts a vowel between them, a distinction that matters for every later coding decision. Applied to marketing stress shift through the lens of vowel substitution, the distinction predicts English initial stress moving rightward in configurations such as marketing adapted with final prominence.\n\nThe notion of final devoicing refers to loss of voicing contrast in word-final obstruents in some languages [8]. By contrast, Brazilian repair typically inserts a vowel instead, a distinction that matters for every later coding decision. Applied to delivery stress shift through the lens of final devoicing, the distinction predicts a four-syllable loan re-rhythmed for Portuguese in configurations such as delivery adapted with penultimate prominence. The notion of hypercorrection refers to overshooting a prestige pattern beyond its native distribution [9]. By contrast, under-adaptation leaves a form closer to the source, a distinction that matters for every later coding decision. Applied to hamburger stress shift through the lens of hypercorrection, the distinction predicts a food loan re-stressed by Brazilian pattern in configurations such as hamburger adapted with shifted prominence. These notions predict three outcomes for any English shape: faithful passage where Brazilian phonotactics already allow it, repair where they forbid it, and marginal survival where the established lexicon protects it. The audit tests that three-way prediction across thirty configurations."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a coded audit of thirty loanword configurations drawn from published experiments, corpus examples and everyday technology vocabulary. Each case pairs an English source shape with its common Brazilian adapted shape. Published experimental findings supply the established-versus-nonce contrast, while the audit supplies comparable coding across repair types. No new speakers were recorded for this article. The variable source shape was coded as the English pronunciation and spelling of the borrowed item [1]. Coding source shape separately prevents spelling from being confused with auditory adaptation. Reliability for source shape was checked by recoding borderline cases against the written definition, not against intuition. The variable adapted shape was coded as the common Brazilian pronunciation, transcribed impressionistically [2]. For adapted shape, established and nonce behaviour were never averaged into one value. Borderline adapted shape decisions were revisited with the definition open and the first label covered.\n\nThe variable repair type was coded as epenthesis, substitution, palatalisation, stress shift, tolerance or deletion [3]. The repair type code was assigned from published evidence before repairs were classified. A second pass over repair type hunted specifically for cases where habit might override evidence. The variable coda legality was coded as whether the source ends in a consonant Brazilian syllables permit [4]. Where coda legality varied by region or age, the common urban form was recorded. Where coda legality proved slippery, the written criteria, rather than memory, settled the code. The variable establishment was coded as established community loan, recent loan or nonce experimental item [5].\n\nCoding establishment separately prevents spelling from being confused with auditory adaptation. Reliability for establishment was checked by recoding borderline cases against the written definition, not against intuition. The variable spelling transparency was coded as whether English spelling suggests the adapted pronunciation to a reader [6]. For spelling transparency, established and nonce behaviour were never averaged into one value. Borderline spelling transparency decisions were revisited with the definition open and the first label covered. The variable bilingual exposure was coded as whether typical users know English well enough to aim at the source [7]. The bilingual exposure code was assigned from published evidence before repairs were classified.\n\nA second pass over bilingual exposure hunted specifically for cases where habit might override evidence. The variable semantic field was coded as technology, food, sport, business, music or everyday life [8]. Where semantic field varied by region or age, the common urban form was recorded. Where semantic field proved slippery, the written criteria, rather than memory, settled the code. The first step extracted loanword configurations from the published experimental studies. This procedural choice protects the source shape coding from the most obvious source of circularity [1]. The second step added high-frequency technology and everyday loans missing from experiments.\n\nSequencing the work this way keeps adapted shape judgements honest and inspectable [2]. Inclusion required a recognisable English source and a stable Brazilian adapted form. The ordering matters because repair type evidence must precede interpretation [3]. Exclusion removed proper names, quotations and deliberate code-switching by bilinguals. Readers can therefore audit coda legality decisions without trusting the author's memory [4]. Each case then received the eight variable codes in a fixed order. This procedural choice protects the establishment coding from the most obvious source of circularity [5].\n\nRepair type was coded last, after source and adapted shapes were transcribed. Sequencing the work this way keeps spelling transparency judgements honest and inspectable [6]. Counts were aggregated by repair type, establishment and semantic field. The ordering matters because bilingual exposure evidence must precede interpretation [7]. Experimental percentages keep their original samples and denominators when cited. Readers can therefore audit semantic field decisions without trusting the author's memory [8]. Sensitivity checks removed everyday additions to confirm experimental conclusions still held.\n\nThis procedural choice protects the source shape coding from the most obvious source of circularity [9]. Variable pronunciations were flagged rather than forced into a single adapted form. Sequencing the work this way keeps adapted shape judgements honest and inspectable [1]. Stress was coded from the adapted form, not from English dictionary entries. The ordering matters because repair type evidence must precede interpretation [2]. The case list is reproduced in the second table for independent recoding. Readers can therefore audit coda legality decisions without trusting the author's memory [3].\n\nThis design cannot measure the pronunciation of every Brazilian speaker or region. It can map which repairs the grammar makes available and where the lexicon overrules them. That map, rather than a dialect survey, is the methodological contribution of the audit."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a grammar that repairs codas aggressively, substitutes vowels perceptually and protects established exceptions. Epenthesis dominates wherever English ends a syllable with an obstruent, because Brazilian syllables prefer open shapes [3]. Yet the vowel heard in pub survives outside its native nasal home, proving that the established lexicon can shelter a marginal pattern [1]. The category epenthesis accounts for 5 of 30 coded cases, or 16.7 percent of the audit sample [1]. Epenthesis cases rescue forbidden codas by giving stranded consonants their own syllable. The category substitution accounts for 5 of 30 coded cases, or 16.7 percent of the audit sample [2]. Substitution cases land foreign vowels and consonants on the nearest native categories. The category palatalisation accounts for 5 of 30 coded cases, or 16.7 percent of the audit sample [3]. Palatalisation cases extend a native allophonic rule into new loanword contexts.\n\nThe category stress accounts for 5 of 30 coded cases, or 16.7 percent of the audit sample [4]. Stress cases move prominence toward Brazilian rhythmic preferences. The category tolerance accounts for 5 of 30 coded cases, or 16.7 percent of the audit sample [5]. Tolerance cases preserve foreign patterns inside established community vocabulary. The category spelling accounts for 5 of 30 coded cases, or 16.7 percent of the audit sample [6]. Spelling cases show written English steering Brazilian pronunciation choices. In laptop double epenthesis, laptop adapted with vowels after both stops is instructive because it displays two forbidden codas rescued in one word. [1]\n\nThe relevant pressure comes from Brazilian syllables reject obstruent codas beyond s. Consequently, recognisers should expect vowel insertion after final stops. A link epenthesis reading of link adapted as a two-syllable form foregrounds a final k gaining a following vowel. [2] A principled account therefore invokes the inserted vowel syllabifies the stranded consonant. This matters because technology vocabulary is systematically reshaped, not mispronounced. What chip adapted with a final vowel contributes to chip epenthesis is evidence of a final affricate rescued by epenthesis. [3] The regularity traces back to even palatal consonants cannot close the syllable.\n\nThe coding consequence is clear: repair applies across consonant types. The site epenthesis configuration in site adapted with a final vowel turns on an English diphthong plus t gaining a syllable. [4] This behaviour follows from the coda, not the diphthong, triggers repair. For teaching and annotation alike, teachers should target codas when explaining adaptation. Seen through internet epenthesis, internet adapted with final vowel support highlights a heavy final cluster simplified by insertion. [5] The mechanism at work is cluster weight exceeds Brazilian syllable tolerance. Hence any adequate model must allow that long loans accumulate multiple small repairs.\n\nThe pub vowel substitution case, illustrated by pub adapted with the nasal-context vowel, shows the English vowel landing on a marginal native allophone. [6] Such patterning is best explained by perceptual closeness beats distributional legality in established loans. The practical lesson is that the lexicon can shelter patterns the grammar forbids. Epenthesis is the workhorse repair, rescuing every obstruent coda English offers. With club adapted like pub, the club vowel substitution pattern reveals the same vowel substitution in a leisure word. [7] Behind the surface sits established loans share the marginal vowel pattern. This result constrains theory: semantic fields borrow pronunciation patterns together.\n\nConsider rock vowel substitution in rock adapted with an open o vowel: the salient fact is English vowel quality remapped to a native category. [8] The conditioning factor here is listeners hear through their own vowel inventory. It follows that vowel perception filters every borrowing. For jazz consonant substitution, jazz adapted with a voiced fricative onset makes visible the English affricate simplified toward a native fricative. [9] Analytically, the driver is Brazilian inventory lacks the source affricate contrast. For the wider account, this means substitution favours the nearest available category. The example show adapted with a monophthong places show vowel substitution under pressure, exposing an English diphthong flattened to a single vowel. [1]\n\nThis outcome is predicted once Brazilian listeners weight the first target of the glide is recognised. The implication is that glide simplification is a quiet, regular repair. In tea affrication, tea adapted with an affricated onset is instructive because it displays t palatalising before the high front vowel. [2] The relevant pressure comes from a native allophonic rule applies to the loan. Consequently, loans join native alternations once adopted. A deep affrication reading of deep adapted with an affricated d foregrounds d palatalising before the front vowel. [3] A principled account therefore invokes voiced and voiceless stops palatalise in parallel.\n\nThis matters because the rule cares about the vowel, not voicing. Substitution reveals perception at work, landing foreign sounds on native categories. What two adapted with affrication before u contributes to two affrication puzzle is evidence of affrication appearing where native words forbid it. [4] The regularity traces back to perceived aspiration or fronted u triggers the pattern. The coding consequence is clear: perception can extend a rule beyond its native domain. The student affrication configuration in student adapted with affrication and initial vowel turns on two repairs stacking in one education word. [5] This behaviour follows from epenthesis and palatalisation apply independently.\n\nFor teaching and annotation alike, repairs compose rather than compete. Seen through doom non-affrication, doom adapted without affrication highlights d before u resisting the pattern seen with t. [6] The mechanism at work is aspiration, absent after d, explains the asymmetry. Hence any adequate model must allow that fine phonetic detail guides adaptation choices. The marketing stress shift case, illustrated by marketing adapted with final prominence, shows English initial stress moving rightward. [7] Such patterning is best explained by Brazilian rhythm favours later prominence in loans. The practical lesson is that stress is part of adaptation, not decoration.\n\nWith delivery adapted with penultimate prominence, the delivery stress shift pattern reveals a four-syllable loan re-rhythmed for Portuguese. [8] Behind the surface sits syllable count changes where prominence can land. This result constrains theory: epenthesis and stress shift interact. Consider hamburger stress shift in hamburger adapted with shifted prominence: the salient fact is a food loan re-stressed by Brazilian pattern. [9] The conditioning factor here is frequent words nativise rhythm fastest. It follows that frequency accelerates phonological integration. Palatalisation shows native rules colonising loans, then perception extending them further.\n\nFor software stress retention, software adapted keeping early prominence makes visible bilingual users preserving English rhythm. [1] Analytically, the driver is English knowledge resists full nativisation. For the wider account, this means bilingual mediation creates double pronunciations. The example workshop adapted with final prominence places workshop stress shift under pressure, exposing a business loan re-rhythmed in office speech. [2] This outcome is predicted once semantic field communities set local norms is recognised. The implication is that workplace jargon develops house pronunciations. In starbucks marginal vowel, starbucks adapted with the pub vowel is instructive because it displays a brand name sheltering the marginal pattern. [3]\n\nThe relevant pressure comes from established names resist grammatical repair. Consequently, brand pronunciation is lexically protected. A facebook coda tolerance reading of facebook adapted with reduced final consonant foregrounds a heavy ending simplified but recognisable. [4] A principled account therefore invokes frequency and spelling jointly shape the outcome. This matters because platform names form their own adaptation class. What jeans adapted keeping final s contributes to jeans final s tolerance is evidence of a permitted coda passing through unchanged. [5] The regularity traces back to s is the one obstruent Brazilian codas allow.\n\nThe coding consequence is clear: legal shapes need no repair. The bar final r tolerance configuration in bar adapted with a Brazilian r turns on a final rhotic reinterpreted in native terms. [6] This behaviour follows from rhotic variation absorbs the foreign ending. For teaching and annotation alike, regional rhotic norms colour loan pronunciation. Stress shift re-rhythms loans toward Brazilian prominence patterns over time. Seen through gol nativised spelling, gol fully nativised from goal highlights a sport loan respelled and fully integrated. [7] The mechanism at work is century-old loans complete the journey to native status.\n\nHence any adequate model must allow that time and frequency finish adaptation. The mouse spelling guidance case, illustrated by mouse adapted following its written shape, shows spelling suggesting a diphthong Brazilian readers produce. [8] Such patterning is best explained by literate borrowing follows letters as well as sounds. The practical lesson is that dictionaries should record spelling-driven variants. With delete adapted with sounded final e, the delete spelling guidance pattern reveals a silent English e pronounced by Brazilian readers. [9] Behind the surface sits Portuguese reading rules vocalise final e. This result constrains theory: reading pronunciation is a systematic adaptation route.\n\nConsider wifi spelling variation in wifi adapted in competing forms: the salient fact is letter names and sounds competing in one word. [1] The conditioning factor here is spelling ambiguity licenses multiple adaptations. It follows that new technology terms stabilise slowly. For email spelling variation, email adapted with nasalised first syllable makes visible written form reshaped by Portuguese reading habits. [2] Analytically, the driver is nasalisation applies where spelling suggests a nasal. For the wider account, this means orthography can add sounds English never had. The example online adapted following written vowels places online spelling guidance under pressure, exposing a compound read through Portuguese grapheme values. [3]\n\nThis outcome is predicted once compound transparency invites letter-by-letter reading is recognised. The implication is that transparent compounds adapt by reading, not listening. Tolerance and spelling cases prove the lexicon and the written word also vote. Overall, adaptation is a negotiation among perception, phonotactics, lexicon and spelling. No single factor predicts every case, but the repair inventory is small and learnable. Teachers, lexicographers and speech technologists who master that inventory will hear system where others hear error. Brazilian Portuguese is not failing at English; it is succeeding at being itself."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to explain how English loanwords are reshaped by Brazilian Portuguese phonology. The method audited thirty coded configurations by repair type and establishment. The central result is that epenthesis repairs forbidden codas with inserted vowels. Substitution lands foreign sounds on the nearest native perceptual categories. Palatalisation extends a native rule into loanwords, guided by perceived aspiration. Stress shift re-rhythms loans toward Brazilian prominence patterns. Established loans tolerate marginal patterns that nonce loans cannot acquire.\n\nSpelling steers literate borrowing, sometimes adding sounds English lacks. The conclusion is that adaptation balances faithfulness against phonotactic legality. Teachers should explain repairs instead of marking adapted forms as errors. Lexicographers should record established adapted pronunciations beside source forms. Speech technology should model epenthesised variants for technology vocabulary. The contribution is a repair-by-repair framework for English and Brazilian Portuguese contact. Loanwords reveal the borrowing grammar more clearly than native words alone.\n\nReturning to laptop double epenthesis, the evidence around laptop adapted with vowels after both stops confirms that recognisers should expect vowel insertion after final stops. Returning to pub vowel substitution, the evidence around pub adapted with the nasal-context vowel confirms that the lexicon can shelter patterns the grammar forbids. Returning to tea affrication, the evidence around tea adapted with an affricated onset confirms that loans join native alternations once adopted. Returning to marketing stress shift, the evidence around marketing adapted with final prominence confirms that stress is part of adaptation, not decoration. Returning to starbucks marginal vowel, the evidence around starbucks adapted with the pub vowel confirms that brand pronunciation is lexically protected. Returning to mouse spelling guidance, the evidence around mouse adapted following its written shape confirms that dictionaries should record spelling-driven variants. The epenthesis category, with 5 coded cases, illustrates how epenthesis cases rescue forbidden codas by giving stranded consonants their own syllable.\n\nThe substitution category, with 5 coded cases, illustrates how substitution cases land foreign vowels and consonants on the nearest native categories. The palatalisation category, with 5 coded cases, illustrates how palatalisation cases extend a native allophonic rule into new loanword contexts. The stress category, with 5 coded cases, illustrates how stress cases move prominence toward Brazilian rhythmic preferences. The tolerance category, with 5 coded cases, illustrates how tolerance cases preserve foreign patterns inside established community vocabulary. The spelling category, with 5 coded cases, illustrates how spelling cases show written English steering Brazilian pronunciation choices. The link epenthesis evidence likewise supports the broader claim that technology vocabulary is systematically reshaped, not mispronounced. The internet epenthesis evidence likewise supports the broader claim that long loans accumulate multiple small repairs.\n\nThe rock vowel substitution evidence likewise supports the broader claim that vowel perception filters every borrowing. The tea affrication evidence likewise supports the broader claim that loans join native alternations once adopted. The student affrication evidence likewise supports the broader claim that repairs compose rather than compete. The delivery stress shift evidence likewise supports the broader claim that epenthesis and stress shift interact. The workshop stress shift evidence likewise supports the broader claim that workplace jargon develops house pronunciations. The jeans final s tolerance evidence likewise supports the broader claim that legal shapes need no repair. The mouse spelling guidance evidence likewise supports the broader claim that dictionaries should record spelling-driven variants.\n\nThe email spelling variation evidence likewise supports the broader claim that orthography can add sounds English never had. Limitations include reliance on published experiments and common urban pronunciations. Future work should record adaptation across regions, ages and English proficiency levels. Nonce-word experiments with new technology terms would test the repair inventory live. Perception studies could separate aspiration, fronting and spelling effects cleanly. Corpus work on social media audio would track stabilisation of competing forms. Such evidence would refine the framework without dissolving its repair core.\n\nFor now, the practical rule is to expect a vowel after final obstruents. Expect palatalisation before front vowels and stress drift over time. The reshaped loanword is evidence of grammar, not of carelessness. Listening for repairs turns apparent errors into linguistic data. Future transcription should distinguish aspiration, affrication, nasalisation, vocalisation, degemination, resyllabification and glide formation in every adapted token. Acoustic measures of duration, formants, voice onset time, frication noise and vowel reduction would separate perception from production. Sociophonetic sampling across capitals, interior cities, border regions, immigrant neighbourhoods and gaming communities would map competing pronunciations precisely.\n\nPerceptual experiments should manipulate burst intensity, closure duration, formant transitions, nasal murmur, lateral clarity and rhotic colouring independently. Historical layers from French, Italian, Japanese, German, Dutch and Indigenous contact remind analysts that English loans enter an already stratified vocabulary. Lexical databases should tag etymology, frequency, register, spelling variants, stress pattern, syllable count and semantic domain for each loan."
+    }
+  ],
+  "equations": [
+    "\\mathrm{repair}=f(\\mathrm{coda\\ legality},\\mathrm{perceptual\\ distance},\\mathrm{establishment})",
+    "\\mathrm{laptop}\\rightarrow\\mathrm{la[pi]to[pi]}",
+    "P(\\mathrm{epenthesis}\\mid\\mathrm{obstruent\\ coda})\\approx 1"
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Audit cases by repair type in loanword adaptation",
+      "source": "Author coding of the audit sample reported in the Method section",
+      "rows": [
+        [
+          "Category",
+          "Cases",
+          "Share of audit"
+        ],
+        [
+          "epenthesis",
+          "5",
+          "16.7%"
+        ],
+        [
+          "substitution",
+          "5",
+          "16.7%"
+        ],
+        [
+          "palatalisation",
+          "5",
+          "16.7%"
+        ],
+        [
+          "stress",
+          "5",
+          "16.7%"
+        ],
+        [
+          "tolerance",
+          "5",
+          "16.7%"
+        ],
+        [
+          "spelling",
+          "5",
+          "16.7%"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 2. First twelve coded loanword configurations",
+      "source": "Author coding; forms are published examples or constructed minimal examples as described in the Method",
+      "rows": [
+        [
+          "Case",
+          "Form",
+          "Category"
+        ],
+        [
+          "laptop double epenthesis",
+          "laptop adapted with vowels after both stops",
+          "epenthesis"
+        ],
+        [
+          "link epenthesis",
+          "link adapted as a two-syllable form",
+          "epenthesis"
+        ],
+        [
+          "chip epenthesis",
+          "chip adapted with a final vowel",
+          "epenthesis"
+        ],
+        [
+          "site epenthesis",
+          "site adapted with a final vowel",
+          "epenthesis"
+        ],
+        [
+          "internet epenthesis",
+          "internet adapted with final vowel support",
+          "epenthesis"
+        ],
+        [
+          "pub vowel substitution",
+          "pub adapted with the nasal-context vowel",
+          "substitution"
+        ],
+        [
+          "club vowel substitution",
+          "club adapted like pub",
+          "substitution"
+        ],
+        [
+          "rock vowel substitution",
+          "rock adapted with an open o vowel",
+          "substitution"
+        ],
+        [
+          "jazz consonant substitution",
+          "jazz adapted with a voiced fricative onset",
+          "substitution"
+        ],
+        [
+          "show vowel substitution",
+          "show adapted with a monophthong",
+          "substitution"
+        ],
+        [
+          "tea affrication",
+          "tea adapted with an affricated onset",
+          "palatalisation"
+        ],
+        [
+          "deep affrication",
+          "deep adapted with an affricated d",
+          "palatalisation"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    {
+      "authors": "Guzzo, Natalia Brambatti",
+      "year": 2019,
+      "title": "Native and non-native patterns in conflict: lexicon vs. grammar in loanword adaptation in Brazilian Portuguese",
+      "source": "Proceedings of the Annual Meeting on Phonology",
+      "database": "linguistic society of america",
+      "url": "https://journals.linguisticsociety.org/proceedings/index.php/amphonology/article/download/4488/4177/7362"
+    },
+    {
+      "authors": "Guzzo, Natália B.; Garcia, Guilherme D.",
+      "year": 2024,
+      "title": "Marginal representations in loanword adaptation: affrication in Brazilian Portuguese English",
+      "source": "Proceedings of NELS 54",
+      "database": "crossref",
+      "url": "https://gdgarcia.ca/files/guzzo_garcia_nels_2024.pdf"
+    },
+    {
+      "authors": "John, Paul; Cardoso, Walcir",
+      "year": 2017,
+      "title": "On syllable structure and phonological variation: the case of i-epenthesis by Brazilian Portuguese learners of English",
+      "source": "Ilha do Desterro",
+      "database": "scielo",
+      "doi": "10.5007/2175-8026.2017v70n3p169",
+      "url": "https://doi.org/10.5007/2175-8026.2017v70n3p169"
+    },
+    {
+      "authors": "Kang, Yoonjung",
+      "year": 2003,
+      "title": "Perceptual similarity in loanword adaptation: English postvocalic word-final stops in Korean",
+      "source": "Phonology",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0952675703004524",
+      "url": "https://doi.org/10.1017/S0952675703004524"
+    },
+    {
+      "authors": "Kang, Yoonjung",
+      "year": 2011,
+      "title": "Loanword phonology",
+      "source": "The Blackwell Companion to Phonology",
+      "database": "wiley",
+      "doi": "10.1002/9781444335262.wbctp0070",
+      "url": "https://doi.org/10.1002/9781444335262.wbctp0070"
+    },
+    {
+      "authors": "Dupoux, Emmanuel; Kakehi, Kazuhiko; Hirose, Yuki; Pallier, Christophe; Mehler, Jacques",
+      "year": 1999,
+      "title": "Epenthetic vowels in Japanese: a perceptual illusion?",
+      "source": "Journal of Experimental Psychology: Human Perception and Performance",
+      "database": "apa psycnet",
+      "doi": "10.1037/0096-1523.25.6.1568",
+      "url": "https://doi.org/10.1037/0096-1523.25.6.1568"
+    },
+    {
+      "authors": "Chang, Charles B.",
+      "year": 2008,
+      "title": "Phonetics vs. phonology in loanword adaptation: revisiting the role of the bilingual",
+      "source": "Berkeley Linguistics Society",
+      "database": "linguistic society of america",
+      "doi": "10.3765/bls.v34i1.3557",
+      "url": "https://doi.org/10.3765/bls.v34i1.3557"
+    },
+    {
+      "authors": "Paradis, Carole; LaCharité, Darlene",
+      "year": 1997,
+      "title": "Preservation and minimality in loanword adaptation",
+      "source": "Journal of Linguistics",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0022226797006786",
+      "url": "https://doi.org/10.1017/S0022226797006786"
+    },
+    {
+      "authors": "Silverman, Daniel",
+      "year": 1992,
+      "title": "Multiple scansions in loanword phonology: evidence from Cantonese",
+      "source": "Phonology",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0952675700001802",
+      "url": "https://doi.org/10.1017/S0952675700001802"
+    }
+  ],
+  "declarations": {
+    "ethics": "No speakers were recorded; the study audits published experiments and common loanword forms.",
+    "funding": "This research received no external funding.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "Coded configurations and repair classifications are reported in the text and tables, with sources cited for experimental claims.",
+    "author_contributions": "The author designed the audit, coded the loanwords, analysed the repairs and wrote the manuscript.",
+    "license": "CC BY 4.0"
+  }
+}

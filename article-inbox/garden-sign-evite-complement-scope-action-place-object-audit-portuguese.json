@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to audit the complement scope of a soft garden sign that says avoid instead of forbidden at a garden entrance. The method compares four invented Portuguese wordings for the same imagined flowerbed beside a stone path. Version A tells visitors to avoid the garden, version B tells them to avoid stepping on the grass, version C forbids stepping on the grass, and version D pairs the soft verb with a named alternative route. Each wording is scored on complement scope clarity, action specificity, place boundary, force calibration and next-step guidance. An invented reader exercise with sixty imagined visitors per version checks correct action choice, over-avoidance, under-avoidance and hesitation. The results show that the soft verb fails mainly when its complement names a whole place rather than a precise action. Version A scores 28 of 100 points, version B scores 62 points, version C scores 68 points and version D scores 88 points. Over-avoidance falls from 31 of 60 imagined readers under version A to 4 of 60 under version D. The conclusion is therefore that gentleness should be kept in the verb while precision is added in the complement, the boundary and the alternative path.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP006",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used to draft and check this article under the author's direction; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, wrote the article and checked every score, equation and table total.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented sign wordings, scores, costs and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the garden, sign wordings, scores, costs and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published open access under a CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: scope clarity + action specificity + place boundary + force calibration + next-step guidance = 100 points maximum",
+    "Version A total: 6 + 3 + 8 + 9 + 2 = 28 points",
+    "Version B total: 15 + 17 + 13 + 13 + 4 = 62 points",
+    "Version C total: 17 + 18 + 15 + 14 + 4 = 68 points",
+    "Version D total: 18 + 18 + 17 + 16 + 19 = 88 points",
+    "Complement gain under the same soft verb: 62 - 28 = 34 points"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "garden sign wording",
+    "complement scope",
+    "directive politeness",
+    "deontic modality",
+    "sign comprehension",
+    "avoid instead of forbidden"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:42:00Z",
+  "references": [
+    {
+      "authors": "Austin, J. L.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "How to Do Things with Words",
+      "url": "https://academic.oup.com/",
+      "year": 1962
+    },
+    {
+      "authors": "Searle, J. R.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Speech Acts: An Essay in the Philosophy of Language",
+      "url": "https://www.cambridge.org/",
+      "year": 1969
+    },
+    {
+      "authors": "Brown, P.; Levinson, S. C.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Politeness: Some Universals in Language Usage",
+      "url": "https://www.cambridge.org/",
+      "year": 1987
+    },
+    {
+      "authors": "Blum-Kulka, S.; House, J.; Kasper, G.",
+      "database": "john benjamins",
+      "source": "Ablex Publishing",
+      "source_site": "https://benjamins.com/",
+      "title": "Cross-Cultural Pragmatics: Requests and Apologies",
+      "url": "https://benjamins.com/",
+      "year": 1989
+    },
+    {
+      "authors": "Palmer, F. R.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Mood and Modality",
+      "url": "https://www.cambridge.org/",
+      "year": 2001
+    },
+    {
+      "authors": "Leech, G. N.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Pragmatics of Politeness",
+      "url": "https://doi.org/10.1093/acprof:oso/9780195341386.001.0001",
+      "year": 2014
+    },
+    {
+      "authors": "Ronan, P.",
+      "database": "springer",
+      "source": "Corpus Pragmatics",
+      "source_site": "https://link.springer.com/",
+      "title": "Directives and Politeness in SPICE-Ireland",
+      "url": "https://doi.org/10.1007/s41701-022-00122-x",
+      "year": 2022
+    },
+    {
+      "authors": "Veres-Guśpiel, A.",
+      "database": "crossref",
+      "source": "New Horizons in English Studies",
+      "source_site": "https://journals.umcs.pl/",
+      "title": "Social Contexts of Indirect Requests in Polish and Hungarian",
+      "url": "https://doi.org/10.17951/nh.2020.5.24-47",
+      "year": 2020
+    },
+    {
+      "authors": "Corbari, A. T.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://www.scielo.br/",
+      "title": "Modalizadores: a negociação em artigo de opinião",
+      "url": "https://doi.org/10.1590/1982-4017-160106-3715",
+      "year": 2016
+    },
+    {
+      "authors": "Landry, R.; Bourhis, R. Y.",
+      "database": "sage journals",
+      "source": "Journal of Language and Social Psychology",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Linguistic Landscape and Ethnolinguistic Vitality: An Empirical Study",
+      "url": "https://doi.org/10.1177/0261927X970161002",
+      "year": 1997
+    },
+    {
+      "authors": "Hancock, H. E.; Rogers, W. A.; Schroeder, D.; Fisk, A. D.",
+      "database": "sage journals",
+      "source": "Human Factors",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Safety Symbol Comprehension: Effects of Symbol Type, Familiarity, and Age",
+      "url": "https://doi.org/10.1518/hfes.46.2.183.37344",
+      "year": 2004
+    },
+    {
+      "authors": "Charlton, S. G.",
+      "database": "elsevier",
+      "source": "Accident Analysis and Prevention",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Conspicuity, Memorability, Comprehension, and Priming in Road Hazard Warning Signs",
+      "url": "https://doi.org/10.1016/j.aap.2005.11.007",
+      "year": 2006
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is a sign at a garden entrance that says avoid instead of forbidden. In Portuguese the contrast can be heard in two short boards. One board reads evite, a soft imperative that asks the visitor to steer clear. The other board reads proibido, a hard word that announces a ban before any reason is given. The difference looks like a difference of tone, and tone is indeed part of the story. Yet tone alone does not explain why one gentle sign works and another gentle sign confuses everyone who passes. This article argues that the decisive variable is often the complement, the part of the sentence that says what exactly must be avoided. A visitor can avoid a place, avoid an action, avoid an object or avoid a route, and each choice draws a different map in the reader's head.\n\nConsider a small public garden with a flowerbed, a lawn strip and a stone path. The gardener wants feet off the young grass, but the garden itself is open and welcoming. A board saying evite o jardim, avoid the garden, protects the grass by sacrificing the whole visit. A board saying evite pisar na grama, avoid stepping on the grass, protects the same grass while keeping the garden open. The verb did not change between those two boards. What changed was the scope of its complement, from a whole place to one named action on one named surface. That small grammatical move carries the entire practical difference. Auditing that move, rather than praising or blaming softness in general, is the purpose of the pages that follow.\n\nSpeech act theory gives the first reason to take such a board seriously as an act, not as decoration [1]. A sign does something to the person who reads it, because it tries to steer feet before they move. Directives form the family of acts that attempt to get a hearer to act, and signs are directives without a present speaker [2]. The absent speaker makes wording carry unusual weight, since no gardener stands nearby to repair a misunderstanding. Whatever the board leaves vague must be guessed by a stranger in a few seconds. Guessing is where over-avoidance and under-avoidance are born. One visitor turns away from an open garden, while another crosses the lawn believing the request was optional.\n\nPoliteness research explains why institutions reach for the soft verb in the first place [3]. A direct ban can threaten the reader's freedom and make a welcoming place feel policed. Softening strategies reduce that threat, but they also risk weakening the message beyond recognition. Cross-cultural work on requests shows that indirectness is graded, not a simple switch between rude and kind [4]. A board can therefore be gentle and clear, gentle and vague, harsh and clear, or harsh and vague. Those four combinations are often collapsed into a single argument about tone. Separating force from scope is the analytical step this audit performs. Once separated, the soft verb stops looking like the problem and starts looking like a resource.\n\nThe research question can now be stated plainly. When a garden sign replaces forbidden with avoid, how much of the resulting confusion comes from the softer force, and how much comes from a complement that names the wrong thing? The audit answers by holding the scene constant and changing only the wording. Four invented boards face the same flowerbed, the same lawn and the same stone path. Scores then compare what each board makes easy, what it makes hard and what it leaves to luck. An invented reader exercise translates those scores into imagined behaviour at the gate. Costs enter last, because a cheap board that misdirects hundreds of feet is not cheap at all.\n\nThree claims organise the argument. First, complement scope is a measurable property of a sign, because a reader can be asked what exactly must be avoided. Second, force calibration matters less than scope once the prohibited action is named precisely. Third, a soft directive becomes fully usable only when it also names the permitted alternative. Each claim is tested against the four boards rather than asserted from taste. The garden is invented, the readers are imagined and the scores are declared teaching values. That honesty about invention is deliberate, since the article audits wording logic rather than reporting fieldwork. A real garden could later replace every invented number with observed counts.\n\nThe stakes extend beyond one flowerbed. Schools, clinics, libraries and parks all post soft directives at doors, lawns, queues and counters. Each board balances welcome against protection, and each board can fail in the same two directions. Over-avoidance quietly excludes people who were allowed to enter, sit, ask or pass. Under-avoidance quietly destroys the thing the board was meant to protect. A wording audit that separates verb force from complement scope gives those institutions a cheap diagnostic tool. The tool needs no survey company, no new furniture and no legal review. It needs one reader asking, with discipline, what exactly this sentence tells me to avoid.\n\nA note on language keeps the audit honest about its object. The boards are quoted in Portuguese because the catalogue variant is Portuguese and the verb contrast lives there. The analysis is written in English, with each board translated at first mention. Nothing in the argument depends on untranslatable magic, since English avoid and forbidden show the same scope behaviour. A sign saying avoid the garden misleads in either language for the same grammatical reason. Translation therefore becomes a check rather than a risk. If the scope problem survives translation, it was never a quirk of one verb."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Directive language has a long theoretical pedigree, and the garden board sits at its modest end. Austin treated utterances as actions performed in saying something, not merely as descriptions of the world [1]. A prohibition board performs a small act of governance every time a visitor reads it. Searle placed directives among the basic illocutionary families, defined by the attempt to get the hearer to do something [2]. Requests, orders, warnings and advice all belong to that family, despite their different strengths. The soft evite and the hard proibido are therefore relatives, not opposites from different worlds. Both try to move feet, and they differ in how much authority they claim while doing so.\n\nModality theory names that difference in authority more precisely. Deontic modality concerns obligation, permission and prohibition, the territory where garden rules live [5]. A ban presents the act as not permitted, while a soft request presents it as undesired but conceivable. Readers feel that contrast instantly, even without grammatical training. The feeling, however, is not the whole message, because modality still needs a proposition to govern. Forbidden what, and avoid what, are questions the modal word cannot answer alone. The complement supplies the governed content, and its scope decides how much behaviour the rule captures. Theory thus predicts the audit's central finding before any scoring begins.\n\nPoliteness theory explains the social price of claiming too much authority. Brown and Levinson described face as the public self-image every interactant wants to protect [3]. A blunt ban at a welcoming gate can wound the visitor's sense of freedom before the visit starts. Institutions soften directives to avoid that wound, especially where hospitality is part of the mission. Yet softening has its own cost when the reader can no longer tell what is required. Leech later refined politeness as a balance of costs and benefits between speaker and hearer [6]. A board that saves face but loses the lawn has balanced badly, however kind its verb sounds.\n\nRequest research adds a useful scale between the blunt order and the vague hint. Blum-Kulka and colleagues showed that request strategies range from direct imperatives to hints that barely name the desired act [4]. The garden boards occupy different points on that scale, even though all four are short. Evite o jardim behaves almost like a hint, because the protected thing must be inferred. Evite pisar na grama names the act directly while keeping a courteous verb. Proibido pisar na grama names the act and raises the force to a ban. Adding the stone path turns the directive into guidance, which is a different speech act again.\n\nRecent corpus work confirms that directives and politeness interact with setting and genre. Ronan found impositive directives frequent in private spoken settings and indirect strategies more prominent in public formal ones [7]. A public garden board is formal in placement but intimate in effect, since it addresses one reader at a time. That hybrid position explains why neither pure bluntness nor pure softness feels right. Social context also shapes how indirect a directive can afford to be. Veres-Guśpiel showed that indirect requests grow with social distance and with the weight of what is asked [8]. A stranger at a gate is socially distant, so the board must work harder to stay intelligible.\n\nPortuguese modalization studies bring the discussion closer to the exact words on the board. Corbari analysed modalizers as negotiation devices that position the speaker toward the reader and the content [9]. A soft imperative negotiates, inviting cooperation instead of announcing punishment. Negotiation succeeds only when the reader knows what cooperation would look like in practice. Stepping on the stone path is cooperation made visible, while avoiding the whole garden is cooperation overshooting its target. The modalizer therefore needs a complement with the right grain size. Too coarse a complement negotiates about the wrong object, however friendly the tone may be.\n\nLinguistic landscape research treats public signs as a visible layer of social order. Landry and Bourhis defined that landscape through the salience of language on public and commercial signs [10]. A garden board is a tiny piece of that landscape, but it still signals who belongs and on what terms. Visitors read welcome or exclusion from such boards before they read any rule. Over-avoidance is thus not a private misunderstanding but a landscape effect repeated at every gate. Each board teaches passers-by whether the place expects them. Wording that protects grass by implying exclusion teaches the wrong lesson at scale.\n\nSign comprehension research supplies the behavioural warning behind the audit. Hancock and colleagues found safety symbol comprehension below recommended levels, with prohibition symbols understood best [11]. Familiarity helped, which matters for a board read once by a hurried stranger. Charlton showed that warning sign formats differ in conspicuity, memorability and comprehension among drivers [12]. Words and symbols together usually beat either channel alone for unfamiliar messages. A garden board has only a few words, so each word must carry its full share. The complement is where those words either specify the act or waste the reader's attention.\n\nFour theoretical strands now converge on one prediction. Speech act theory says the board must direct a recognisable act [2]. Modality theory says force without governed content is incomplete [5]. Politeness theory says softness is valuable but costly when clarity collapses [3]. Sign research says strangers comprehend explicit prohibitions better than vague symbols [11]. Together they predict that naming the action will rescue the soft verb. They also predict that a ban with a vague complement would still mislead. The audit tests both predictions with boards that vary force and scope independently.\n\nComplement structure deserves one more theoretical pass before scoring. Verbs select the kinds of complements they can govern, and avoid happily governs places, actions and objects. That flexibility is precisely what makes the board dangerous in careless hands. The grammar permits evite o jardim, so the sentence sounds finished and official. Nothing creaks, nothing warns the painter that the target is wrong. Forbidden shows the same flexibility, since one can forbid entry, forbid stepping or forbid dogs. Force words and scope words thus vary independently in the grammar itself. An audit that scores them separately merely follows the language's own joints.\n\nImplicature adds a final layer to the reader's side of the board. Readers assume a posted sign is relevant, informative and worth their stopping time. Faced with evite o jardim, they search for the reason the whole garden must be avoided. Perhaps the garden is closed, dangerous, private or reserved for an event. Each invented reason pushes toward turning away, which is over-avoidance with a story attached. Faced with evite pisar na grama, the search ends quickly, because the reason is visible underfoot. Good complements starve false implicatures before they grow. Bad complements feed them with silence."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a wording audit of four invented boards for one declared scene. The scene is a public garden entrance with a flowerbed, a young lawn strip and a stone path. The gardener's intention is fixed throughout, namely feet off the grass and visitors welcome on the path. Version A reads evite o jardim, avoid the garden, naming the whole place as the complement. Version B reads evite pisar na grama, avoid stepping on the grass, naming one action and one surface. Version C reads proibido pisar na grama, forbidden to step on the grass, keeping the precise complement under a ban. Version D reads evite pisar na grama and adds use o caminho de pedras, use the stone path, naming the permitted alternative.\n\nFive criteria score each board from zero to twenty points. Complement scope clarity asks whether the avoided thing matches the gardener's actual target. Action specificity asks whether the reader knows which movement is being governed. Place boundary asks whether the board separates protected ground from permitted ground. Force calibration asks whether the strength of the verb matches a lawn that needs protection without drama. Next-step guidance asks whether the reader is told what to do instead. The maximum total is one hundred points, and every anchor is declared before scoring. A board earns near twenty only when a stranger could act correctly without asking anyone.\n\nScoring follows the directive logic set out in the theoretical background [2]. A complement naming a whole place cannot earn high scope points when only the lawn is protected. A complement naming an action on a surface earns scope points even under a soft verb. Force points reward the match between verb strength and the modest harm involved. A ban earns force points for clarity but loses some for hospitality cost at a welcoming gate. Guidance points require a named alternative, not merely a hope that visitors will improvise. These anchors keep the audit about wording rather than about the scorer's mood.\n\nAn invented reader exercise then translates scores into imagined behaviour. Sixty imagined visitors read each board at the same gate on the same imagined morning. Each visitor is classified by the first action the wording makes likely. Correct action means entering the garden and using the stone path without touching the grass. Over-avoidance means turning away, waiting outside or refusing the garden altogether. Under-avoidance means crossing the grass while believing the board allowed or merely suggested otherwise. Hesitation means stopping to ask, reread or watch others before deciding. The counts are invented teaching values, stated openly so nobody mistakes them for field data.\n\nThe exercise mirrors comprehension testing in sign research, where readers must show what a sign asks of them [11]. Phrase generation and action choice both expose the gap between intended and received meaning. Here the classification is deliberately coarse, because the audit compares wordings rather than estimating population rates. Sixty readers per board keep percentages readable without pretending to statistical power. Differences of a few readers would mean little, so the discussion leans only on large gaps. That restraint matters, since invented numbers must never borrow the authority of a real survey. The numbers illustrate the wording logic; they do not certify it.\n\nCosts enter through a simple declared model. Repainting one board with a longer sentence costs a modest fixed amount in the model. Reseeding a trampled lawn strip costs more, and repeating that repair costs more again. The model asks how many avoided reseeding rounds would repay the better board. It also counts the invisible cost of visitors who never enter a garden that wanted them. That second cost cannot be priced honestly, so it is reported as lost visits instead of money. Keeping money and welcome in separate columns prevents a false precision. The audit can still show that clarity is cheap relative to repeated repair.\n\nThree safeguards protect the audit from its own invention. First, every board, score and reader count is labelled invented wherever it appears. Second, the criteria and anchors are stated before results, so scores cannot drift toward a preferred conclusion. Third, the discussion separates what wording logic guarantees from what only observation could prove. A real garden could replace the imagined readers with counted feet in one weekend. Until then, the audit offers a diagnostic grammar for boards, not a census of behaviour. That modesty is a feature, because institutions need the grammar before they can design the count.\n\nAnchor examples make the scoring reproducible by another auditor. A scope score near twenty requires the complement to match the protected target exactly. A scope score near ten means the target can be guessed from context with effort. A scope score near zero means the complement names something else entirely. Guidance near twenty requires a named, visible, permitted alternative. Guidance near zero leaves the reader with prohibition and improvisation. Force near twenty means the verb strength matches the harm and the welcome together. These anchors are crude, but crude anchors declared in advance beat refined intuition applied afterwards.\n\nThe reader classification also needs its edge cases declared. A visitor who enters, steps once on the edge and retreats counts as under-avoidance. A visitor who waits, watches another cross by the path and follows counts as hesitation. A visitor who photographs the flowerbed from outside and leaves counts as over-avoidance. A visitor who uses the path while carrying a child counts as correct action. Declaring edge cases before counting prevents quiet reclassification toward a favourite board. The invented counts respect these rules, even though no real feet were watched. Method discipline matters most exactly where data are imagined."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Version A, evite o jardim, is the gentlest board and the worst guide. Its complement names the whole garden, so a literal reader avoids the entire place. Complement scope clarity earns only six points, because the protected lawn is nowhere named. Action specificity earns three points, since no movement is governed at all. Place boundary earns eight points, because the garden edge is at least a visible line. Force calibration earns nine points for courtesy that overshoots into exclusion. Next-step guidance earns two points, because the turned-away visitor receives no alternative. The total is twenty-eight points, and the failure is grammatical before it is social.\n\nThe imagined readers confirm what the score predicts. Thirty-one of sixty visitors over-avoid under version A, turning away from an open garden. Only seventeen choose the correct action of entering by the stone path. Seven cross the grass anyway, reasoning that a board about the whole garden says nothing about lawns. Five hesitate at the gate, waiting for another visitor to reveal the local custom. Over-avoidance is the dominant error, which is the opposite of what the gardener feared. A board meant to protect grass ends up protecting it from the very public the garden exists for. Softness without scope becomes a polite locked door.\n\nVersion B changes only the complement, and the board transforms. Evite pisar na grama names the action of stepping and the surface of grass. Complement scope clarity rises to fifteen points, because the avoided thing finally matches the target. Action specificity reaches seventeen points, since feet and grass need no inference. Place boundary earns thirteen points, because the lawn edge is visible but the path is unnamed. Force calibration earns thirteen points, as the soft verb now governs a precise act. Next-step guidance stays low at four points, because the alternative route is still implied. The total is sixty-two points, more than double version A with the same gentle verb.\n\nReader behaviour moves with the complement, not with the tone. Correct action rises to thirty-nine of sixty imagined visitors under version B. Over-avoidance collapses from thirty-one readers to nine, because the garden itself is no longer the avoided object. Under-avoidance falls to eight readers, mostly those who treat the soft verb as a suggestion. Hesitation drops to four readers, who glance at the lawn edge before choosing the path. The remaining errors cluster around force and guidance, not around scope. That clustering is the audit's cleanest evidence that scope was the original disease. Cure the complement and the soft verb suddenly looks competent.\n\nVersion C keeps the precise complement and raises the force to a ban. Proibido pisar na grama earns seventeen points for complement scope clarity. Action specificity reaches eighteen points, the highest of any board without guidance. Place boundary earns fifteen points, because a ban makes the lawn edge feel legally sharp. Force calibration earns fourteen points, gaining clarity while paying a hospitality price. Next-step guidance remains four points, since the ban still names no alternative. The total is sixty-eight points, six ahead of the soft precise board. Force helps, but it helps far less than the complement change helped.\n\nImagined readers under version C show the ban's particular trade. Correct action rises to forty-four of sixty visitors, the second-best result in the audit. Under-avoidance falls to four readers, because few people argue with a prohibition. Over-avoidance, however, climbs back to eight readers who feel unwelcome or fear a fine. Hesitation holds at four readers, now worried about rules rather than meaning. The ban buys compliance with a small tax on welcome. Sign research would predict the compliance gain, since prohibition formats are comprehended best [11]. Politeness theory would predict the welcome tax, since bans threaten the reader's freedom [3].\n\nVersion D pairs the soft verb, the precise complement and the named alternative. Evite pisar na grama, use o caminho de pedras earns eighteen points for complement scope clarity. Action specificity also earns eighteen points, because stepping and path-walking are both named. Place boundary rises to seventeen points, as grass and stones define each other. Force calibration earns sixteen points, gentle enough for a garden and firm enough for young grass. Next-step guidance earns nineteen points, because the permitted route is stated outright. The total is eighty-eight points, twenty ahead of the ban. Guidance, not harshness, supplies the final large gain.\n\nReader behaviour under version D is the audit's strongest imagined result. Fifty-one of sixty visitors choose the correct action without help. Over-avoidance falls to four readers, the lowest count in the exercise. Under-avoidance falls to three readers, close to the ban's compliance level. Hesitation falls to two readers, who need only locate the first stone. The soft board with guidance nearly matches the ban on obedience and beats it on welcome. That combination is exactly what a public garden wants from its smallest piece of governance. The verb stayed gentle throughout, so gentleness was never the obstacle.\n\nComparing the four boards isolates each variable with unusual cleanliness. Moving from place complement to action complement gains thirty-four points under the same soft verb. Raising force from soft to ban gains only six points under the same precise complement. Adding the alternative route gains twenty-six points over the soft precise board. Scope first, guidance second and force third is the ranking the numbers support. Institutions arguing only about tone are therefore arguing about the smallest lever. The complement and the alternative are where a board is won or lost. That ranking is the article's main practical contribution.\n\nCounterexamples test whether the ranking survives harder scenes. A cliff edge or a chemical store rightly uses a ban, because the harm is severe and irreversible. Force calibration would score the soft verb poorly there, and correctly so. A fragile lawn after rain might need a temporary ban until the roots hold. The audit does not forbid bans; it forbids blaming softness for failures caused by scope. Where harm is modest and welcome matters, precise softness wins. Where harm is grave, the same criteria would crown the ban. Criteria that can crown either wording are criteria worth trusting.\n\nChildren, new readers and visitors in another language sharpen the lesson. A place complement forces inference, and inference is exactly what hurried or young readers cannot supply. An action complement can be mimed, pictured or translated word by word. A named alternative gives a child somewhere to go, not merely somewhere to avoid. Sign comprehension work shows familiarity and explicitness carrying much of the load [12]. The stone path sentence is explicitness in its cheapest form. It costs four extra words and rescues readers whom tone alone would lose. Accessibility, in this small case, is mostly complement design.\n\nThe cost model points the same way as the scores. Repainting the board with the longer sentence is a one-time modest expense in the declared model. Reseeding a trampled strip recurs whenever under-avoidance stays high. Under version A the garden also loses roughly half its imagined visitors at the gate. Those lost visits never appear in a maintenance budget, yet they defeat the garden's purpose. Version D spends words to save both grass and welcome. Few institutional purchases offer that exchange rate. The cheapest board is the one whose complement is right the first time.\n\nLimits must be stated before the conclusion borrows too much confidence. The readers are invented, so every count illustrates logic rather than measuring a population. The scene is one garden, and other settings will weight force and guidance differently. Scores depend on declared anchors that another auditor might set a few points apart. None of those limits dissolves the central contrast, because the complement change is grammatical, not statistical. A place complement cannot name an action it does not contain. Observation could shrink the gaps, but it cannot make evite o jardim mention grass. That hard grammatical floor is what the audit really establishes.\n\nA sensitivity check asks whether small scoring disagreements could overturn the ranking. Suppose a second auditor moves every criterion by two points in the ban's favour. Version C would rise toward seventy-eight points while version D fell toward seventy-eight as well. The tie would still leave the soft guided board equal to the ban, not behind it. Suppose instead the place complement were scored generously on every criterion. Version A might reach the high thirties, still far below every precise board. Rankings built on thirty-point gaps survive ordinary auditor disagreement. Only the six-point force gap is fragile, and the article treats it as small anyway.\n\nSeason and weather supply another stress test for the four boards. After heavy rain, the lawn is fragile and the stone path is slippery. Version D still works, because it names where feet should go even when going is awkward. Version B weakens, since the unnamed alternative may look muddy or closed. Version C gains authority from the weather, because damage is suddenly visible to everyone. Version A becomes briefly truthful if the whole garden must close for safety. Context can therefore change the right board without changing the audit grammar. The criteria absorb the change through force calibration and guidance scores.\n\nThe gardener's own behaviour after posting completes the system. A board contradicted by staff crossing the lawn teaches visitors to ignore every word. A board supported by a visible path, trimmed edges and a gate that stands open teaches trust. Wording audits sometimes pretend text acts alone, but gardens know better. Still, text is the part an institution can fix in an afternoon for almost nothing. Paths, fences and staffing cost more and change slower. Starting with the complement is therefore both linguistically correct and managerially sane. Cheap clarity first, expensive enforcement only where clarity proves insufficient.\n\nOne more comparison deserves attention, because institutions often choose between version B and version C. Both name the action, so the debate narrows to soft request against ban. The audit gives the ban six extra points and five extra correct readers. It also gives the ban a welcome tax that the soft board avoids. Which side of that trade matters depends on the garden's mission and the lawn's fragility. A botanical collection protecting rare seedlings may gladly pay the tax. A neighbourhood garden fighting for visitors should probably refuse it. The criteria make the trade visible instead of letting habit decide in the dark."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The garden board teaches a lesson larger than its flowerbed. A soft verb was blamed for confusion that its complement had caused. Naming the whole garden as the avoided object excluded the welcome public. Naming the stepping action protected the grass while keeping the gate open. Adding the stone path turned a request into usable guidance. The ban helped compliance, but by far less than scope and guidance helped. Tone, the most argued variable, proved the least decisive one [6].\n\nThree practical rules follow for any institution posting soft directives. First, make the complement name the exact action and surface being governed. Second, name the permitted alternative whenever one exists. Third, reserve bans for harms whose severity truly earns them. Those rules respect both the reader's freedom and the protected thing [3]. They also cost almost nothing beyond one careful sentence. A board rewritten under them can be audited again in minutes. The audit grammar travels from gardens to schools, clinics, libraries and parks.\n\nFuture work could replace imagined readers with counted feet at real gates. Observers could record correct action, over-avoidance, under-avoidance and hesitation across board versions. Such counts would test whether the large imagined gaps survive contact with a real morning. They would also reveal which visitors each wording quietly excludes [10]. Until then, the grammatical argument stands on its own. Avoid needs the right object, and forbidden needs one too. Gentleness with a precise complement is not weakness; it is hospitality that still protects the grass.\n\nThe audit also leaves a reusable question for every future board. Before painting, the author should ask what exactly the reader is being told to avoid. If the answer names a place while the target is an action, the board is wrong. If the answer names an action while a safe alternative exists unnamed, the board is unfinished. If the answer matches the target and names the alternative, tone can finally be chosen on hospitality grounds. That single question would have prevented the worst board in this study. It costs nothing, requires no committee and fits on the back of the board itself.\n\nNothing here romanticises softness or demonises firmness. Some doors must say forbidden, and some lawns must rest behind an uncompromising word. The claim is narrower and therefore stronger: force cannot repair a complement aimed at the wrong thing. Precision first, guidance second and force calibrated last is the order the evidence supports. A garden that follows that order welcomes more visitors and loses less grass. Its smallest sign then does the work of a fence without behaving like one. That is the quiet achievement a well-aimed evite can claim.\n\nReaders who paint signs for a living may find the lesson almost too small. Four words changed, one path named, and a gate starts working as intended. Smallness is the point, because most institutional language fails at exactly this grain. Nobody convenes a committee over a complement, so nobody catches the error. An audit habit that checks scope before tone catches it in minutes. The grass, the visitors and the gardener all benefit from those minutes. Few reforms in public language offer so much for so little.\n\nThe contribution of this article is a new framework for reading soft directives before blaming their tone. It separates complement scope, guidance and force, then scores each one against the protected target. That separation is the advance, because it turns an argument about politeness into a checkable wording decision. Institutions can apply the framework to the next board they paint, without waiting for a study. The garden gate is only the smallest classroom where the lesson can be learned. Every public sign that asks strangers to avoid something is another."
+    }
+  ],
+  "slug": "garden-sign-evite-complement-scope-action-place-object-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for four invented garden entrance sign wordings.",
+      "rows": [
+        [
+          "Criterion",
+          "A avoid the garden",
+          "B avoid stepping",
+          "C forbidden stepping",
+          "D soft plus path"
+        ],
+        [
+          "Complement scope clarity",
+          "6",
+          "15",
+          "17",
+          "18"
+        ],
+        [
+          "Action specificity",
+          "3",
+          "17",
+          "18",
+          "18"
+        ],
+        [
+          "Place boundary",
+          "8",
+          "13",
+          "15",
+          "17"
+        ],
+        [
+          "Force calibration",
+          "9",
+          "13",
+          "14",
+          "16"
+        ],
+        [
+          "Next-step guidance",
+          "2",
+          "4",
+          "4",
+          "19"
+        ],
+        [
+          "Total",
+          "28",
+          "62",
+          "68",
+          "88"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined visitors per garden sign wording.",
+      "rows": [
+        [
+          "First action",
+          "A avoid the garden",
+          "B avoid stepping",
+          "C forbidden stepping",
+          "D soft plus path"
+        ],
+        [
+          "Correct action on path",
+          "17",
+          "39",
+          "44",
+          "51"
+        ],
+        [
+          "Over-avoidance",
+          "31",
+          "9",
+          "8",
+          "4"
+        ],
+        [
+          "Under-avoidance on grass",
+          "7",
+          "8",
+          "4",
+          "3"
+        ],
+        [
+          "Hesitation at gate",
+          "5",
+          "4",
+          "4",
+          "2"
+        ],
+        [
+          "Total imagined readers",
+          "60",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; no real visitors were observed."
+    }
+  ],
+  "title": "Avoid What, Exactly: Complement Scope, Politeness and Guidance in a Garden Sign That Says Avoid Instead of Forbidden"
+}

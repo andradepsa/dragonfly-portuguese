@@ -1,0 +1,258 @@
+{
+  "abstract": "The objective of this article is to audit expiry and removal in the elevator notice genre. The case is a building manager notice about water pump repair in a residential block. A notice can be accurate on the repair morning and misleading six days later. The method compares three invented wordings for the same imagined repair. Version A gives a bare warning without a date, an expiry line or a removal owner. Version B adds posting and repair dates plus a stated moment when validity ends. Version C adds a named removal owner, a removal deadline and an all-clear closure. Each wording is scored on temporal anchoring, expiry clarity, removal responsibility, closure and trust protection. An invented reader exercise with sixty imagined residents per version checks action, hesitation and stale misreading. The results show a steep rise from 12 points for version A to 56 points for version B. Version C reaches 91 of 100 points and cuts stale misreading from 18 residents to 2. The novel contribution is a new framework that treats removal as part of notice writing. The conclusion is therefore practical: every temporary elevator notice should carry its own ending. Expiry, removal responsibility and an all-clear line protect resident trust in the next water pump repair notice.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP001",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented notice wordings, scores, encounter calculations and reader counts described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the building, elevator notice wordings, scores, encounter counts and reader counts are invented teaching materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total: temporal anchoring + expiry clarity + removal responsibility + all-clear closure + trust protection = 100 points maximum",
+    "Version A total: 4 + 1 + 2 + 0 + 5 = 12 points",
+    "Version B total: 16 + 17 + 6 + 5 + 12 = 56 points",
+    "Version C total: 18 + 19 + 18 + 18 + 18 = 91 points",
+    "Stale encounters: 48 flats x 2 elevator trips x 6 stale days = 576 encounters",
+    "Doubt cost: 576 encounters x 20 seconds = 11520 seconds = 3.2 hours",
+    "Closure gain: 91 - 56 = 35 points"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "elevator notice genre",
+    "water pump repair",
+    "notice expiry and removal",
+    "stale notice trust",
+    "building manager communication",
+    "textual genre circulation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:08:20Z",
+  "references": [
+    {
+      "authors": "Miller, C. R.",
+      "database": "taylor francis",
+      "source": "Quarterly Journal of Speech",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Genre as Social Action",
+      "url": "https://doi.org/10.1080/00335638409383686",
+      "year": 1984
+    },
+    {
+      "authors": "Bakhtin, M. M.",
+      "source": "University of Texas Press",
+      "source_site": "https://utpress.utexas.edu/",
+      "title": "Speech Genres and Other Late Essays",
+      "url": "https://utpress.utexas.edu/9780292782877/",
+      "year": 1986
+    },
+    {
+      "authors": "Swales, J. M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Genre Analysis: English in Academic and Research Settings",
+      "url": "https://www.cambridge.org/",
+      "year": 1990
+    },
+    {
+      "authors": "Bhatia, V. K.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Analysing Genre: Language Use in Professional Settings",
+      "url": "https://doi.org/10.4324/9781315844992",
+      "year": 1993
+    },
+    {
+      "authors": "Bazerman, C.",
+      "database": "taylor francis",
+      "source": "Genre and the New Rhetoric, Taylor & Francis",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Systems of Genres and the Enactment of Social Intentions",
+      "url": "https://www.taylorfrancis.com/",
+      "year": 1994
+    },
+    {
+      "authors": "Hyland, K.",
+      "database": "cambridge university press",
+      "source": "Annual Review of Applied Linguistics",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Genre: Language, Context, and Literacy",
+      "url": "https://doi.org/10.1017/S0267190502000065",
+      "year": 2002
+    },
+    {
+      "authors": "Marcuschi, L. A.",
+      "source": "Parábola Editorial",
+      "source_site": "https://www.parabolaeditorial.com.br/",
+      "title": "Produção textual, análise de gêneros e compreensão",
+      "url": "https://www.parabolaeditorial.com.br/",
+      "year": 2008
+    },
+    {
+      "authors": "Motta-Roth, D.; Heberle, V. M.",
+      "database": "elsevier",
+      "source": "Journal of English for Academic Purposes",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A Short Cartography of Genre Studies in Brazil",
+      "url": "https://doi.org/10.1016/j.jeap.2015.05.006",
+      "year": 2015
+    },
+    {
+      "authors": "Bhatia, V. K.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Critical Genre Analysis: Investigating Interdiscursive Performance in Professional Practice",
+      "url": "https://doi.org/10.4324/9781315299816",
+      "year": 2017
+    },
+    {
+      "authors": "Miller, C. R.; Devitt, A. J.; Gallagher, V. J.",
+      "database": "taylor francis",
+      "source": "Rhetoric Society Quarterly",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Genre: Permanence and Change",
+      "url": "https://doi.org/10.1080/02773945.2018.1454194",
+      "year": 2018
+    },
+    {
+      "authors": "Rundblad, G.; Knapton, O.; Hunter, P. R.",
+      "database": "bmc",
+      "source": "BMC Public Health",
+      "source_site": "https://www.biomedcentral.com/",
+      "title": "Communication, Perception and Behaviour During a Natural Disaster Involving a 'Do Not Drink' and a Subsequent 'Boil Water' Notice: A Postal Questionnaire Study",
+      "url": "https://doi.org/10.1186/1471-2458-10-641",
+      "year": 2010
+    },
+    {
+      "authors": "Heino, O.; Anttiroiko, A.-V.",
+      "database": "sage journals",
+      "source": "Public Works Management and Policy",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Utility-Customer Communication: The Case of Water Utilities",
+      "url": "https://doi.org/10.1177/1087724X15606738",
+      "year": 2016
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A sheet of paper inside an elevator looks too small for theory. It announces a water pump repair. It warns that taps may run dry for a morning. Residents glance at it between floors. Then the doors open and ordinary life resumes. Yet that small sheet keeps speaking after the repair ends. If nobody removes it, the warning outlives the event. A resident returning from travel meets an old danger as if it were new. Another resident stops believing every later notice on that wall. The problem is therefore not only what a notice says. The problem is also when a notice stops saying it.\n\nThis article studies that neglected ending. Its scene is invented and declared as a composite teaching scenario. A building manager tapes a notice beside the elevator buttons on Monday. The water pump will be repaired on Tuesday between nine and twelve. The repair succeeds and water returns before lunch. In the weakest version, the sheet remains until the following Monday. Nobody has lied in the wording. Nobody has forged a date. Still, the text now performs a false present tense. It tells late readers that a finished interruption may still be ahead.\n\nGenre theory helps name this failure. A genre is not merely a shape on paper. Miller defines genre through the social action that typified discourse performs in recurrent situations [1]. The elevator notice acts by warning, preparing and calming residents. When its situation expires, the same words begin another action. They alarm, confuse or teach disregard. Bakhtin likewise ties relatively stable utterance types to spheres of human activity [2]. A repair warning belongs to a short maintenance sphere. Left in place, it drifts into the sphere of permanent building folklore. Its stability of form then hides instability of reference.\n\nThe research question is precise. How much expiry and removal wording does a temporary notice need before residents can trust its timing? A second question follows from the first. Who owns the ending of a text that everyone can see but nobody authored alone? The building manager writes or authorizes the sheet. A caretaker may tape it up. Residents read it under time pressure. A cleaner may hesitate to remove an official warning. The gap between posting responsibility and removal responsibility is the unknown examined here. That gap is small in words and large in consequences.\n\nThree invented wordings make the comparison visible. Version A is the bare warning familiar from many walls. It says that the pump will be repaired tomorrow and water may stop. Version B keeps that warning but adds dates and an expiry moment. Version C adds a removal owner, a removal deadline and an all-clear closure. The repair itself never changes across versions. Only the textual management of time changes. This control matters because it separates plumbing success from communication success. A repaired pump cannot rescue a notice that keeps announcing danger.\n\nThe contribution of this article is a novel audit of notice endings. Most advice about public notices stresses clarity at first reading. Headlines, dates, places and requested actions receive careful attention. Removal is treated as housekeeping after communication. This article reverses that hierarchy for temporary texts. It argues that expiry and removal belong inside the genre itself. A temporary notice is incomplete when it lacks a planned disappearance. The new framework proposed here scores that disappearance with the same seriousness as the warning. It also counts stale encounters, so delay becomes measurable rather than anecdotal.\n\nTrust is the currency at stake. Residents rarely verify a pump with their own eyes. They infer management competence from small textual signals. A dated notice suggests that someone knows the schedule. An expired notice still hanging suggests that nobody owns the wall. The next warning then enters a damaged reading environment. Some residents prepare too late because earlier warnings proved stale. Others store water unnecessarily and resent the waste. Both reactions weaken coordination during a real interruption. The cost of one forgotten sheet is thus paid by future messages.\n\nThe elevator intensifies every part of this dynamic. It is a captive reading space with brief exposure. People read while holding bags, children, phones or keys. They cannot easily compare the sheet with a calendar. They may see the notice many times without studying it once. Repetition first creates familiarity and later creates blindness. A stale warning can become wallpaper that still carries authority. That combination is dangerous. It is ignored by regulars and believed by newcomers at the same time.\n\nProduction conditions explain why endings are forgotten. The manager writes under pressure from a repair contractor. The immediate fear is complaint about dry taps. Posting feels urgent and visible. Removal feels minor because the crisis has passed. No resident applauds a blank elevator wall. The reward system therefore favours beginnings over endings. A genre audit should expose that asymmetry. It should ask who benefits from posting, who pays for staleness and who is authorised to close the message. Those questions turn a housekeeping lapse into a readable social fact.\n\nThe argument proceeds through theory, method and scored comparison. The theoretical background links genre, circulation and water communication research. The approach states selection rules, criteria and invented reader counts. The discussion interprets scores, stale encounters and trust effects. The conclusion returns to the elevator wall with a usable rule. Throughout, invented materials remain clearly declared. No resident was surveyed and no building was observed. The numbers are teaching instruments for comparing wordings. Their value lies in transparent arithmetic, not in pretending to be field evidence."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Genre theory begins with recurrent situations rather than isolated forms. Miller argues that genre should be understood through typified rhetorical action [1]. A pump repair notice recurs whenever maintenance interrupts a shared service. Its expected action is to prepare residents before water stops. The same sheet after repair no longer fits that recurrent situation. It has become an accidental archive displayed as current instruction. This distinction between form and action is central here. Identical wording can change genre function when its moment passes. Expiry wording prevents that silent change by marking the action boundary.\n\nBakhtin gives a complementary account of speech genres. Relatively stable utterance types arise within particular spheres of activity [2]. The elevator notice belongs to building administration, maintenance and neighbourly warning. Its brevity reflects that sphere and its passing readers. Stability helps residents recognise the message type at a glance. Yet stability also makes an old sheet look official for too long. The genre signal survives after the maintenance event ends. A removal line is therefore a sphere marker. It tells readers when administration has closed the episode.\n\nSwales adds the role of communicative purpose within a discourse community [3]. Residents, manager, caretaker and contractor form a small community around shared water. They do not share equal knowledge or equal power. The contractor knows the pump, the manager knows the schedule and residents know their taps. A good notice translates between those positions. It states what will happen, when it matters and what residents should do. Purpose is achieved only when the right people can act at the right time. A stale notice defeats purpose even when its sentences remain grammatical.\n\nProfessional genre analysis also asks how texts serve institutional goals. Bhatia examines language use in professional settings and the purposes behind conventional forms [4]. A building notice protects the manager against surprise and complaint. It also demonstrates diligence to owners and residents. Those institutional goals can crowd out reader closure. Once the repair is done, the sheet no longer protects the manager. It may even create evidence of neglect. Removal is thus not cosmetic. It completes the professional act and prevents the document from turning against its issuer.\n\nTexts rarely travel alone, even on an elevator wall. Bazerman describes systems of genres that enact social intentions through linked documents [5]. The pump notice belongs to such a system. A contractor schedule, a manager message, a caretaker routine and resident conversation all interact. An all-clear note is another genre in that system. A removal deadline links the sheet to a work routine. Without those links, the notice floats free from the activity that produced it. Genre systems thinking therefore predicts the stale sheet problem. A document without a successor or a closing act remains socially unfinished.\n\nHyland connects genre with language, context and literacy [6]. Readers need contextual cues to know how a text should be taken. Dates, expiry lines and signatures are such cues in miniature. They tell a hurried resident whether to prepare, relax or ignore. Literacy here is not decoding words alone. It is judging the present force of a familiar form. A notice without temporal anchors demands guesswork from every reader. That guesswork is unevenly distributed. New tenants, visitors and returning travellers carry the heaviest burden.\n\nBrazilian genre scholarship stresses that textual genres are sociohistorical practices. Marcuschi treats genres as communicative entities realised in social activities and discursive domains [7]. That view fits the elevator wall especially well. The notice is shaped by condominium routines, repair markets and habits of neighbourly trust. Its meaning depends on circulation conditions, not only on wording. A sheet read on Monday instructs. The same sheet read after a holiday misleads. Circulation time is therefore part of textual meaning. Teaching genre through such a case shows students that context includes duration.\n\nGenre studies in Brazil also combine several traditions rather than copying one model. Motta-Roth and Heberle map critical genre analysis as an interdisciplinary Brazilian development [8]. That pluralism suits a mundane notice with institutional and interpersonal layers. Rhetorical theory explains action, professional analysis explains purpose and literacy explains reading cues. Water communication research adds evidence about confusion when notices change. No single tradition owns the elevator wall. The audit below deliberately joins them. It treats wording, routine and trust as one object.\n\nCritical genre analysis warns against reading professional texts at face value. Bhatia later emphasises interdiscursive performance across professional practices [9]. A pump notice mixes technical repair language with managerial reassurance. It may borrow authority from the contractor while hiding uncertainty about timing. It may sound caring while shifting preparation costs to residents. Expiry wording exposes some of that mixture. It forces the issuer to state how long the warning claims authority. A removal owner also reveals who performs the invisible closing labour. Critique becomes practical when it changes the next sheet.\n\nGenres persist by changing, and small conventions can evolve. Miller, Devitt and Gallagher discuss permanence and change in genre life [10]. Adding an expiry line is a modest change with large signalling value. It preserves the familiar warning while altering its temporal contract. Residents learn that temporary notices in this building end on schedule. That learned expectation strengthens future messages. Genre change here is not fashion. It is repair of a recurring communicative weakness. The wall becomes a place where endings are as reliable as beginnings.\n\nWater notices have a documented confusion problem beyond buildings. Rundblad, Knapton and Hunter studied communication during do-not-drink and boil-water notices after flooding [11]. Many consumers were unsure which notice applied at which time. That finding matters for the elevator case by analogy. People struggle when successive water messages lack clear succession. A stale pump warning creates a similar layering problem in miniature. Residents must decide whether the old sheet still governs their taps. Clear expiry and all-clear closure reduce that succession burden.\n\nUtility communication research points in the same direction. Heino and Anttiroiko contrast citizen information needs with water utility communication practice [12]. One-way communication remains relevant, especially during supply disruptions. The issue is not simply sending more messages. It is matching timing, clarity and responsibility to moments of need. A building manager is a tiny utility in this respect. Residents depend on shared infrastructure they cannot inspect. The notice is the visible interface of that dependence. Its ending should be communicated with the same care as its beginning.\n\nTrust links these traditions together. Genre recognition tells residents that a sheet deserves attention. Professional purpose tells them whose interest it serves. Circulation time tells them whether it still applies. Water research shows that confusion grows when messages overlap without succession. Utility research shows that disruption raises information needs sharply. The audit therefore scores trust protection as a separate criterion. A notice can be clear and still damage trust by staying too long. Conversely, a prompt removal quietly proves that management finishes what it starts.\n\nThe theory also sets limits on the claim. Expiry wording cannot fix a dishonest schedule. Removal cannot compensate for a repair that never happens. An all-clear line must not declare water safe when quality is uncertain. This article concerns a pump repair interruption, not contamination advice. Its rule applies to temporary operational notices with known endings. Safety notices need competent authority and stricter succession. The distinction matters because genre advice must respect risk. A tidy wall is never a substitute for safe water."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit of invented materials. No building, manager, caretaker or resident was observed. The sample consists of three wordings for one imagined repair. Selection followed a simple inclusion rule. Each version had to announce the same pump repair and possible water stop. Each version had to fit one elevator sheet. Exclusion removed versions that changed the repair time or promised extra services. This protocol keeps wording as the only moving part. The comparison therefore isolates expiry and removal language.\n\nVersion A reads as a bare warning. It says that water pump repair happens tomorrow and water may stop. It signs off as building management without a calendar date. Version B adds the posting day and repair window. It states that the notice is valid until Tuesday at one in the afternoon. Version C keeps those anchors and adds closure. It names the caretaker as removal owner by half past one. It promises an all-clear line after a tap check in the lobby. These texts are teaching artefacts, not quotations from a real wall.\n\nFive criteria structure the scoring analysis. Temporal anchoring asks whether readers can place the repair in calendar time. Expiry clarity asks whether the end of validity is explicit. Removal responsibility asks whether a named person must take the sheet down. All-clear closure asks whether residents learn that normal use has resumed. Trust protection asks whether the wording preserves belief in the next notice. Each criterion receives from zero to twenty points. The maximum audit total is therefore one hundred points. Anchors were fixed before scores were assigned.\n\nScoring anchors keep judgement visible and contestable. A criterion near twenty requires explicit, checkable wording. A middle score reflects partial information that still leaves guessing. A low score reflects absence, vagueness or reliance on memory. Version A cannot score well on expiry because it never mentions ending. Version B cannot score well on removal because nobody owns the sheet. Version C can still lose points for risks such as contractor delay. The criteria thus reward completeness without pretending that wording abolishes uncertainty. Readers may dispute a score while following the procedure.\n\nAn invented reader exercise complements the criterion scores. Sixty imagined residents read each version under elevator conditions. Their outcomes fall into three exclusive categories. Some act with a stated reason, such as storing water before Tuesday noon. Some hesitate because timing or validity remains unclear. Others misread a stale sheet as a current warning. Counts are invented to display the mechanism, not to estimate a population. Each version totals sixty residents, so rows can be compared directly. The exercise is a model of reading consequences, not survey data.\n\nA stale encounter calculation adds a second check. The imagined block has forty-eight flats. Each flat is assumed to make two elevator trips daily. If the sheet stays six days beyond repair, stale exposure accumulates quickly. Forty-eight multiplied by two multiplied by six equals five hundred seventy-six encounters. That figure counts meetings with the sheet, not unique residents. It shows how a minor delay multiplies across routine movement. A four minute removal task can prevent hundreds of ambiguous readings. The arithmetic is simple enough for classroom verification.\n\nCost comparison uses time rather than money. Suppose each stale encounter costs twenty seconds of doubt or checking. Five hundred seventy-six encounters then consume eleven thousand five hundred twenty seconds. That equals three point two hours of distributed resident attention. The caretaker removal task is assumed to take four minutes. Even if the doubt cost is halved, removal remains overwhelmingly worthwhile. This break-even logic avoids inventing prices for trust. It shows that the closing act is cheap compared with repeated ambiguity. Sensitivity checks are reported in the discussion.\n\nSource use follows the same transparency rule. Genre theory supplies concepts for action, purpose, systems and change. Water communication studies supply analogous evidence about notice succession [11]. Utility communication research supplies the disruption context for that analogy [12]. No source is treated as direct evidence about this invented building. Citations mark where concepts and analogies come from. The audit scores remain the article's own constructed analysis. This separation protects the argument from borrowed authority. Theory can illuminate a sheet of paper without pretending to have measured it.\n\nSeveral safeguards limit overclaiming. The repair succeeds on schedule in all versions. Water quality is never in doubt. Residents can read the language of the notice. The elevator is the main channel, although conversation may spread news. These assumptions favour clarity and still leave version A weak. Real buildings add language diversity, disability access and contractor delay. Those factors would strengthen, not weaken, the case for explicit endings. A later field study could test the framework with real notices and consent.\n\nReplicability is deliberately modest and practical. Another analyst can rewrite the three versions for a different temporary notice. The same five criteria can score a lift maintenance warning or a garage closure. Inclusion rules should keep the event constant across versions. Exclusion rules should remove unrelated promises. Reader counts must remain declared as invented unless real data are collected. Stale encounters can be recalculated from flats, trips and delay days. The method travels because its steps are explicit. Its numbers should always be rebuilt for the new setting."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep difference between warning and ending. Version A scores 12 of 100 points. Version B reaches 56 points after dates and expiry are added. Version C reaches 91 points when removal and closure join the sheet. The pattern is not subtle. Temporal anchoring improves first, but trust protection needs the full ending. A resident can know the repair date and still wonder who closes the episode. The audit separates those gains instead of hiding them in one impression. Each added line earns its place by removing a specific guess.\n\nVersion A fails mainly through the word tomorrow. Tomorrow is clear only on the posting day. On Tuesday it points to Wednesday, and by Friday it points nowhere useful. The sheet carries no posting date to repair that deictic drift. Residents must reconstruct age from memory, gossip or paper yellowing. Newcomers have no such archive. The warning therefore ages into misinformation without any new act of writing. This is the central textual mechanism of staleness. Relative time words expire faster than the paper that carries them.\n\nVersion B repairs much of that drift. Posting and repair dates anchor the event in calendar time. An expiry moment tells readers when validity ends. Temporal anchoring rises from 4 to 16 points. Expiry clarity rises from 1 to 17 points. Yet removal responsibility stays low at 6 points. Nobody is named to take the sheet down. An expired notice may still hang as evidence that endings are optional. Version B informs the careful reader but does not clean the wall. Its total of 56 points marks real progress with a visible remainder.\n\nVersion C closes the remaining circuit. The caretaker owns removal by a stated deadline. An all-clear line follows a lobby tap check. Removal responsibility rises to 18 points. Closure rises from 5 points in version B to 18 points. Trust protection reaches 18 points because the building demonstrates completion. The sheet now contains its own biography. It begins, warns, expires and disappears under named care. That biography is short enough for an elevator and complete enough for trust.\n\nThe invented reader exercise mirrors the criterion pattern. With version A, only 17 of 60 imagined residents act with a stated reason. Twenty-five hesitate and 18 misread stale wording as current. Version B raises reasoned action to 36 residents. Hesitation falls to 16 and stale misreading falls to 8. Version C raises reasoned action to 51 residents. Only 7 hesitate and only 2 misread the ending. These counts are invented, but their direction follows the wording changes. Each removed ambiguity converts some hesitation into timely action.\n\nStale misreading deserves special attention. It is not simple illiteracy or carelessness. A resident who believes an old official sheet is behaving reasonably. The genre signal says that management posted the warning for a purpose. Without expiry, the reader must decide whether that purpose continues. Blaming residents for believing the wall reverses responsibility. The issuer created the ambiguity by leaving the text in force. Version C protects reasonable readers from that trap. It also protects regulars from learning to ignore every sheet.\n\nEncounter arithmetic shows why delay matters at building scale. Forty-eight flats with two daily elevator trips produce 96 encounters per day. Six stale days produce 576 encounters with an expired warning. Even a small hesitation rate becomes a large distributed cost. At twenty seconds of doubt per encounter, the total reaches 3.2 hours. A four minute removal task prevents that waste. The comparison is intentionally conservative about trust damage. It counts seconds, not resentment, stored water or missed preparation. Removal is therefore efficient before any moral argument begins.\n\nSensitivity checks keep the conclusion honest. If each stale encounter costs only five seconds, six days still consume 48 minutes. That remains twelve times the four minute removal task. If only half the flats use the elevator daily, the cost halves again. The removal task still wins by a wide margin. If the sheet is removed one day late instead of six, exposure falls to 96 encounters. Promptness matters in a linear and easily explained way. Every extra day adds another full round of ambiguous readings.\n\nTrust effects extend beyond the repair week. A stale sheet teaches residents that dates on the wall are decorative. The next notice then competes with that lesson. Some residents will prepare late because they expect another false alarm. Others will overprepare and blame management for wasted effort. Both responses reduce coordination when water truly stops. Research on successive water notices shows similar confusion when applicability is unclear [11]. The elevator case is smaller, but the succession principle is the same. Closure protects the authority of future beginnings.\n\nUtility communication research also supports the design. Citizens need usable information most during disruptions, not generic reassurance [12]. Version C is more usable because it answers four timing questions. When was this posted, when does repair happen, when does validity end and who removes it? Those questions fit the brief elevator encounter. They also respect residents who cannot attend meetings or follow group chats. A wall notice remains valuable precisely because it reaches people in passing. Its ending should reach them with equal reliability.\n\nGenre theory explains why these small lines carry weight. Miller's action view shows that the sheet stops warning and starts misleading [1]. Bazerman's systems view shows the missing link to caretaker routine and all-clear text [5]. Hyland's context view shows why dates guide literacy in passing [6]. Marcuschi's sociohistorical view shows why circulation time changes meaning [7]. The audit joins those insights into one scoring practice. It does not ask theory to decorate a practical tip. Theory identifies the exact point where the text fails.\n\nProfessional purpose also becomes more honest in version C. Bhatia's account of professional genres highlights institutional goals behind forms [4]. A bare warning can protect management while leaving residents to guess. Expiry and removal lines share responsibility more fairly. The manager accepts a deadline and names the closing worker. Critical genre analysis would ask whether that worker has time and authority [9]. Naming a caretaker without giving minutes for the task would be theatre. The notice should therefore match a real routine, not merely sound complete.\n\nSeveral objections deserve direct answers. A contractor delay can make an expiry line wrong. The answer is an update rule, not silence about endings. Version C can state that a new sheet replaces the old one if timing changes. Replacement must include removing or crossing out the earlier sheet. Two competing warnings recreate the succession confusion seen in water notices [11]. A dated update with visible cancellation preserves trust better than hopeful vagueness. The genre convention should be succession, not accumulation.\n\nAnother objection concerns clutter. Elevator sheets compete with advertisements, rules and lost key announcements. Adding four short lines may seem to burden a small format. The audit suggests the opposite priority. Decorative logos and repeated apologies can yield space to expiry. A notice that cannot state its ending is too long in the wrong places. Brevity should mean few guesses, not few words at any cost. Version C remains short while answering the questions residents actually ask. Its discipline is functional rather than merely visual.\n\nAccessibility strengthens the same conclusion. Large print helps only when the message remains current. A resident with low vision may rely on a neighbour reading the sheet aloud. That neighbour needs dates and expiry to give a reliable answer. A resident returning after night work needs to know whether water has returned. Plain temporal language serves these readers better than institutional formulas. Removal also prevents an old sheet from blocking newer accessible information. The wall is a shared interface and should be kept current for everyone.\n\nLanguage choice matters in multilingual buildings. Dates written as weekday plus calendar date travel better than relative words. Tomorrow, soon and shortly decay at different speeds for different readers. A clock time for expiry removes another layer of inference. Names of roles travel better than personal names alone. Caretaker, manager and contractor identify responsibility even when staff change. These choices support the production conditions of the genre. They anticipate circulation beyond the first audience and first day.\n\nThe framework can transfer to other temporary notices. Lift maintenance, garage washing, facade work and water tank cleaning all create stale sheet risks. Each case needs its own event constant and safety limits. The five criteria remain stable across those settings. Temporal anchoring, expiry, removal, closure and trust still ask the right questions. Scores must be rebuilt rather than copied from the pump case. A high score should never certify technical safety. It certifies only that the temporary text manages its ending responsibly.\n\nTeaching value follows from the same transfer. Students can collect the wording of a temporary notice without naming residents. They can rewrite it in bare, dated and closed versions. Scoring then reveals how context changes textual force. Discussion can address who writes, who removes and who pays for ambiguity. That exercise joins genre theory to everyday civic literacy. It also avoids treating mundane texts as beneath analysis. The elevator wall becomes a laboratory for production and circulation conditions.\n\nLimitations remain clear. The reader counts are invented and cannot estimate real behaviour. Scores depend on anchors that another analyst might weight differently. One repair scenario cannot represent every building culture. Digital messages may supplement or replace the elevator sheet in some blocks. Even there, expiry and removal have equivalents in pinned posts and chat announcements. A stale pinned message can mislead in the same way. The principle survives the medium because it concerns temporal authority.\n\nEvidence from real settings would refine the framework. Researchers could photograph notice walls with permission over several weeks. They could record posting, expiry and removal times without identifying residents. Interviews could ask how readers judge whether a sheet still applies. Such a study would test whether closed notices improve later compliance. It would also reveal labour constraints behind removal failures. Until then, the present audit offers a transparent model. Its claim is comparative and textual, not epidemiological.\n\nThe strongest finding is conceptual rather than numerical. A temporary notice has two communicative acts, not one. The first act warns before the event. The second act releases residents after the event. Version A performs only the first act and then abandons the text. Version B dates the release but leaves it ownerless. Version C performs both acts and assigns the second to a person. That is why its score jumps beyond the sum of small edits. Completion changes the genre contract.\n\nResident trust is built in such completions. People remember whether management finished the story it started. A blank space where the warning hung can speak clearly. It says the repair ended and somebody cared enough to close the message. An all-clear line adds voice to that blank space for one day. Then it too should expire and be removed. Closure texts also need endings, or they become the next stale layer. The rule is recursive and therefore easy to teach."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit expiry and removal in the elevator notice genre. The objective was to test whether a water pump repair warning manages its own ending. The method compared three invented wordings under five explicit criteria. The results show version A at 12 points, version B at 56 and version C at 91. Stale misreading in the invented exercise falls from 18 residents to 2. Those numbers summarise a simple textual difference. Dates help, but named removal and all-clear closure complete the message.\n\nThe novel contribution is to treat removal as writing, not housekeeping. A temporary notice begins with a warning and should end with a planned disappearance. That contribution extends genre analysis to the last day of circulation. It also gives building managers a practical new framework. State the posting date and repair window. State when validity expires. Name who removes the sheet and by when. Add an all-clear closure, then remove that closure on schedule.\n\nTherefore, the rule for the elevator wall is short. No temporary notice should outlive the event it announces. Expiry wording protects residents who arrive late to the text. Removal responsibility protects them from an ownerless warning. All-clear closure protects trust in the next water pump repair notice. A manager who closes messages teaches residents to believe beginnings. That lesson is worth more than the four minutes removal requires. The blank wall after a finished repair is also communication.\n\nThe practical test for any manager is equally short. Read the sheet as a resident who arrives three days late. Ask whether the text still tells the truth about the present. Ask who will remove it, when removal happens and how closure is announced. If any answer depends on memory, the notice is not finished. Version C passes that late reader test because its ending travels with its warning. Version A fails because tomorrow has already changed its meaning. Version B helps the careful reader while leaving the wall unmanaged. The difference is visible before any score is calculated.\n\nThat late reader test also protects newcomers and visitors. They lack the building memory that regulars use to discount old sheets. A dated expiry line gives them the same temporal footing as long term residents. A named removal owner gives them a person or role to ask. An all-clear closure tells them when ordinary water use resumes. Fairness in a shared building includes fairness of timing information. The elevator wall should not reward only those who saw the first posting. It should remain truthful for every later encounter until removal.\n\nNone of this requires expensive technology or longer meetings. Four short lines and a four minute routine carry the improvement. The manager already knows the repair window when posting begins. The caretaker already passes the elevator during daily rounds. The all-clear check already happens when taps are tested after repair. Version C simply writes those existing facts into the genre. That modesty is part of the argument. Good endings are usually available at the beginning, waiting to be stated.\n\nA final check concerns the all-clear sheet itself. It should carry its own expiry moment and removal owner. Otherwise closure becomes another stale layer on the same wall. The building then replaces one ambiguity with a friendlier ambiguity. Recursive endings keep the wall honest after the repair story closes. Each temporary text leaves when its work is done. That discipline is the visible signature of trustworthy building manager communication.\n\nFuture work should test the framework with real notice walls and consent. Field records could measure delay between expiry and removal across buildings. Reader interviews could show how residents judge stale authority. Digital pinned notices deserve the same audit in chat groups. Safety notices require stricter succession rules and competent authority. Within those limits, the present conclusion stands. A notice that knows how to end deserves to be believed when it begins [1][10]."
+    }
+  ],
+  "slug": "elevator-pump-note-expiry-removal-stale-notice-trust-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Five criterion audit scores for three invented elevator water pump repair notice wordings.",
+      "rows": [
+        [
+          "Criterion",
+          "A bare warning",
+          "B dated expiry",
+          "C expiry removal closure"
+        ],
+        [
+          "Temporal anchoring",
+          "4",
+          "16",
+          "18"
+        ],
+        [
+          "Expiry clarity",
+          "1",
+          "17",
+          "19"
+        ],
+        [
+          "Removal responsibility",
+          "2",
+          "6",
+          "18"
+        ],
+        [
+          "All-clear closure",
+          "0",
+          "5",
+          "18"
+        ],
+        [
+          "Trust protection",
+          "5",
+          "12",
+          "18"
+        ],
+        [
+          "Total",
+          "12",
+          "56",
+          "91"
+        ]
+      ],
+      "source": "Invented teaching materials and scoring anchors stated in this article; each criterion ranges from 0 to 20 points."
+    },
+    {
+      "caption": "Invented reader exercise with sixty imagined residents per elevator notice version.",
+      "rows": [
+        [
+          "Outcome",
+          "A bare warning",
+          "B dated expiry",
+          "C expiry removal closure"
+        ],
+        [
+          "Act with a stated reason",
+          "17",
+          "36",
+          "51"
+        ],
+        [
+          "Hesitate before deciding",
+          "25",
+          "16",
+          "7"
+        ],
+        [
+          "Misread stale notice as current",
+          "18",
+          "8",
+          "2"
+        ],
+        [
+          "Total imagined residents",
+          "60",
+          "60",
+          "60"
+        ]
+      ],
+      "source": "Invented teaching counts declared in this article; not survey, building or field data."
+    }
+  ],
+  "title": "Expiry and Removal in the Elevator Notice Genre: Stale Water Pump Repair Wording and Resident Trust"
+}

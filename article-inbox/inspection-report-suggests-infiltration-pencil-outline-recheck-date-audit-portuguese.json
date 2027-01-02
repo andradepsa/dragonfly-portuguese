@@ -1,0 +1,341 @@
+{
+  "abstract": "The objective of this article is to audit modal calibration in an invented Portuguese inspection report. The method compares three versions of a bathroom-wall stain passage through ten answer slots and five scoring criteria. Version A says only that the mark suggests old infiltration. Version B adds size, a photograph and one moisture reading. Version C adds a dated pencil outline, reference readings, alternative causes and a thirty-day recheck threshold. The result is that version A scores eighteen points, version B fifty and version C ninety-one. The conclusion is that a hedge becomes accountable only when its evidence, boundary and expiry date are stated. The contribution is a new framework joining modal verb, evidence anchor and temporal test. The audit also separates observation, inference and dating, because a single visit can support those claims with very different strength. It treats the pencil line as a relocatable boundary record rather than as a drawing on a wall. Removable tape, an overlay or a scaled photograph can serve the same function where marking is not permitted. The framework is intended for teaching, editing and report design in Portuguese.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP007",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented report versions, slots, readings and scores described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the inspection report versions, stain, outline, readings, dates and scores are invented teaching materials, and the article gives no building, repair or legal advice for any real wall or dispute.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total = modal calibration + evidence anchoring + temporal testability + alternative-cause openness + actionability = 100 points maximum",
+    "Version A total: 6 + 3 + 2 + 4 + 3 = 18 points, with 1 of 10 slots closed",
+    "Version B total: 12 + 11 + 8 + 9 + 10 = 50 points, with 5 of 10 slots closed",
+    "Version C total: 19 + 19 + 18 + 17 + 18 = 91 points, with 10 of 10 slots closed",
+    "Gain decomposition: A to B = 50 minus 18 = 32 points; B to C = 91 minus 50 = 41 points; A to C = 73 points",
+    "Word counts: version A 7 words, version B 24 words, version C 62 words; C minus A = 55 additional words",
+    "Points per added word: A to B 32 points / 17 words = 1.88 approximately; B to C 41 points / 38 words = 1.08 approximately",
+    "Slot closure rates: A 1/10 = 10 percent, B 5/10 = 50 percent, C 10/10 = 100 percent",
+    "Moisture differences: centre 18 minus dry reference 9 = 9 units; edge 14 minus dry reference 9 = 5 units",
+    "Outline area: 42 x 31 = 1302 square centimetres; expanded outline 46 x 35 = 1610 square centimetres; increase 308 square centimetres = 23.7 percent approximately"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "laudo vistoria sugere infiltração antiga parede banheiro modalização português",
+    "inspection report suggests infiltration pencil outline recheck date audit Portuguese",
+    "modalização epistêmica evidencialidade sugere antiga contorno lápis rever",
+    "BNCC EM13LP07 modalização marcas posição enunciador laudo vistoria",
+    "modal calibration hedge expiry date evidence anchor Portuguese report",
+    "damage map boundary record moisture reading alternative cause threshold"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:03:50Z",
+  "references": [
+    {
+      "authors": "Nascimento, E. P. do",
+      "database": "crossref",
+      "source": "Fórum Linguístico",
+      "source_site": "https://doi.org/",
+      "title": "A modalização discursiva como índice de argumentatividade nos gêneros acadêmicos",
+      "url": "https://doi.org/10.5007/1984-8412.2018v15n4p3357",
+      "year": 2018
+    },
+    {
+      "authors": "Mello, H.; Carvalho, J.; Côrtes, P.",
+      "database": "periodicos ufmg",
+      "source": "Revista de Estudos da Linguagem",
+      "source_site": "https://periodicos.ufmg.br/",
+      "title": "Modalização na fala espontânea do português brasileiro: um primeiro mapeamento de índices morfolexicais",
+      "url": "https://periodicos.ufmg.br/index.php/relin/article/download/28663/22583/84992",
+      "year": 2010
+    },
+    {
+      "authors": "Silva, A. S. da",
+      "database": "crossref",
+      "source": "Linguística",
+      "source_site": "https://doi.org/",
+      "title": "Evidencialidade/mediatividade, modalidade epistémica e (inter)subjetividade",
+      "url": "https://doi.org/10.21747/16466195/ling2022v1a11",
+      "year": 2022
+    },
+    {
+      "authors": "Oliveira, T.",
+      "database": "crossref",
+      "source": "Belgian Journal of Linguistics",
+      "source_site": "https://doi.org/",
+      "title": "Between evidentiality and epistemic modality: The case of the future and the conditional in European Portuguese",
+      "url": "https://doi.org/10.1075/bjl.29.05oli",
+      "year": 2015
+    },
+    {
+      "authors": "Marques, R.",
+      "database": "crossref",
+      "source": "Journal of Portuguese Linguistics",
+      "source_site": "https://doi.org/",
+      "title": "Epistemic future and epistemic modal verbs in Portuguese",
+      "url": "https://doi.org/10.5334/jpl.243",
+      "year": 2020
+    },
+    {
+      "authors": "Cornillie, B.",
+      "database": "crossref",
+      "source": "Functions of Language",
+      "source_site": "https://doi.org/",
+      "title": "Evidentiality and epistemic modality: On the close relationship between two different categories",
+      "url": "https://doi.org/10.1075/fol.16.1.04cor",
+      "year": 2009
+    },
+    {
+      "authors": "Hyland, K.",
+      "database": "crossref",
+      "source": "Applied Linguistics",
+      "source_site": "https://doi.org/",
+      "title": "Writing without conviction? Hedging in science research articles",
+      "url": "https://doi.org/10.1093/applin/17.4.433",
+      "year": 1996
+    },
+    {
+      "authors": "Hyland, K.",
+      "database": "crossref",
+      "source": "Discourse Studies",
+      "source_site": "https://doi.org/",
+      "title": "Stance and engagement: A model of interaction in academic discourse",
+      "url": "https://doi.org/10.1177/1461445605050365",
+      "year": 2005
+    },
+    {
+      "authors": "Souza, C. N. de",
+      "database": "scielo",
+      "source": "Alfa",
+      "source_site": "https://doi.org/",
+      "title": "O desenvolvimento da expressão modalizadora pode ser: um caso de (inter)subjetivização no português",
+      "url": "https://doi.org/10.1590/1981-5794-1502-2",
+      "year": 2015
+    },
+    {
+      "authors": "Barbosa, L. de A.",
+      "database": "crossref",
+      "source": "Uniletras",
+      "source_site": "https://doi.org/",
+      "title": "O significado modal e o uso parentético: uma investigação dos verbos cognitivos no português",
+      "url": "https://doi.org/10.5212/Uniletras.v.43.17965.2021",
+      "year": 2021
+    },
+    {
+      "authors": "Gonçalves-Segundo, P. R.",
+      "database": "scielo",
+      "source": "Bakhtiniana",
+      "source_site": "https://doi.org/",
+      "title": "The functional configuration of epistemic argumentation: Reframing Toulmin layout of arguments in a multidisciplinary perspective",
+      "url": "https://doi.org/10.1590/2176-457347130",
+      "year": 2020
+    },
+    {
+      "authors": "Rocha, E. A.; Macedo, J. V. S.; Correia, P.; Monteiro, E. C. B.",
+      "database": "crossref",
+      "source": "Revista ALCONPAT",
+      "source_site": "https://doi.org/",
+      "title": "Adaptation of a damage map to historical buildings with pathological problems: Case study at the Church of Carmo in Olinda, Pernambuco",
+      "url": "https://doi.org/10.21041/ra.v8i1.198",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bathroom wall can carry a stain without carrying an explanation. The invented inspection report examined here contains one short Portuguese sentence. It says that the mark suggests old infiltration in the bathroom wall. That wording sounds careful because the verb avoids a flat assertion. Yet the adjective old quietly makes a second and stronger claim. It places the cause in the past before any dating evidence appears.\n\nThe central problem is therefore not caution itself. A cautious verb can protect a reader from an unsupported diagnosis. The problem begins when caution covers only one part of the sentence. In the invented sentence, suggests softens the link between stain and infiltration. Nothing softens the claim that the infiltration is old. Nothing states whether water is still entering the wall today.\n\nThat split matters because the practical decisions point in opposite directions. An old and inactive mark may need monitoring, cleaning and repainting. An active leak may need a plumber, access to pipes and urgent drying. A sentence that blends both possibilities can delay either response. It can also let each reader choose the meaning that costs less. Modalization research treats such choices as argumentative, not decorative [1].\n\nPortuguese offers many ways to mark the position of the enunciator. Verbs, adverbs, adjectives and impersonal constructions can grade commitment. Corpus work on Brazilian Portuguese finds verbs especially important as modal agents. It also finds epistemic modality more frequent than other modal types [2]. An inspection report is written rather than spontaneous speech, however. Its modal verbs therefore carry institutional weight beyond ordinary conversation.\n\nThe verb sugere is a useful example of that weight. It presents an inference drawn from something visible or measured. It does not, by itself, name the evidence behind the inference. Nor does it state how strongly rival explanations were excluded. Evidentiality concerns the source and reliability of information. Epistemic modality concerns commitment to the truth of a proposition [3].\n\nThose two questions can move independently in a report. A writer may have direct evidence but remain unsure about causation. A writer may also sound certain while relying on hearsay. Portuguese parecer and related forms show how source marking and commitment interact. They also show why the two dimensions should not be collapsed [3]. The pencil outline proposed here separates them in a visible way.\n\nThis article audits three invented versions of the same report passage. Version A contains only the short suggests sentence. Version B adds stain size, a photograph and one moisture reading. Version C adds a dated pencil outline and a fixed recheck date. It also adds reference readings, alternative causes and a decision threshold. The contribution is a new framework for modal calibration over time.\n\nThe framework asks whether a hedge can be tested later. A hedge that cannot be revisited is only a tone of caution. A hedge tied to an outline, a date and a threshold becomes accountable. It tells the next reader exactly what would strengthen or weaken the claim. That is the novel move examined in this theoretical audit. No real wall, tenant, owner or inspector was studied.\n\nThe invented scenario is deliberately small and fully declared. A stain appears low on a bathroom wall beside a shower. Its visible boundary measures forty-two centimetres by thirty-one centimetres. The paint is discoloured, but no pipe is opened during the visit. The inspector cannot see behind tiles, plaster or waterproofing layers. Those limits are part of the case, not an afterthought.\n\nSmallness is an advantage for linguistic analysis. One verb, one adjective and one missing date can be isolated. The audit can then ask what each added phrase actually buys. It can separate extra words from extra evidence. It can also separate evidence from the interpretation placed upon it. Technical writing often fails at exactly those boundaries.\n\nReaders of inspection reports rarely ask only what the writer believes. They ask what they should do before the next visit. They ask who should act, how soon, and at whose expense. A modal verb that answers none of those questions leaves work undone. The report may be linguistically cautious and practically empty at once. This article treats that combination as a quality failure.\n\nThe argument proceeds from language to measurement and back again. First, modalization, evidentiality and hedging are distinguished. Second, a ten-slot audit protocol is defined before scoring begins. Third, the three invented versions are compared slot by slot. Finally, the limits of pencil marks and moisture readings are stated. The conclusion returns to the single Portuguese verb sugere.\n\nA second reader problem follows from the first. The tenant may read old as proof that the damage predates the tenancy. The owner may read suggests as permission to wait another season. The inspector may later read both words as a noncommittal observation. Three readings survive because the sentence excludes none of them. Modalization guides conclusions even when the writer avoids deciding [1].\n\nThe bathroom setting intensifies that ambiguity. Bathrooms combine pipes, shower water, steam and waterproofing in one small room. A stain near a shower therefore has several plausible histories. Condensation can darken paint without any pipe failure. A leaking joint can wet plaster only during showers. Residual moisture can remain after the original source stops.\n\nEach history implies a different next action. Condensation asks for ventilation and surface treatment. A shower-joint failure asks for resealing and a water test. A pipe leak may ask for opening the wall. Residual moisture asks for drying and monitoring. One adjective cannot choose among those actions responsibly [2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Modalization names the marks through which an enunciator takes a position. Those marks may concern truth, obligation, evaluation or the scope of a claim. In Portuguese academic genres, modalizers guide readers toward particular conclusions. They can produce assimilation, distancing or evaluation in different contexts [1]. An inspection report is not an academic genre, but it also guides conclusions. Its conclusions simply concern repairs, money and responsibility.\n\nEpistemic modalization grades how certain a proposition is presented as being. Assertive forms present content as true and accept responsibility for it. Quasi-assertive forms present content as probable, possible or merely suggested. The difference is not a difference in politeness alone. It changes what a reader is entitled to infer from the text. It also changes what the writer can later deny having claimed [1].\n\nBrazilian Portuguese modalization is carried heavily by verbs. Mello, Carvalho and Côrtes mapped morpholexical indexes in spontaneous speech. They concluded that verbs were the major agents of modality. Epistemic modality covered more than half of the indexes found [2]. A report verb such as sugere therefore deserves close attention. It is not a minor stylistic choice placed before the real content.\n\nEvidentiality asks a different question from epistemic certainty. It asks where the information came from and how reliable that source is. Direct sight, measurement, inference and report are different sources. Silva argues that reliability does not necessarily equal speaker commitment [3]. A moisture meter reading can be reliable as a reading. It can still leave the source of the moisture uncertain.\n\nPortuguese future and conditional forms can carry evidential values. Oliveira describes inferential and reportative uses in European Portuguese journalism. Those uses mark reasoning or reported information rather than direct witnessing [4]. The present case uses a lexical verb instead of a tense form. The underlying distinction nevertheless remains the same. Inference should be labelled as inference, not dressed as observation.\n\nEpistemic modal verbs quantify over possible worlds in Marques account. The epistemic future, by contrast, signals lack of direct evidence. That contrast helps separate possibility from evidence source [5]. Sugere sits between those poles in ordinary report prose. It signals an inference while leaving its strength unspecified. The audit therefore asks what evidence would specify that strength.\n\nCornillie stresses the close relationship between evidentiality and epistemic modality. He also insists that the categories remain analytically distinct [6]. That distinction is practical in the bathroom wall case. The stain is observed, the infiltration is inferred, and the age is conjectured. Three epistemic levels hide inside one short sentence. Good report writing should not flatten them into one level.\n\nHedging research gives a further reason to respect qualification. Hyland showed that hedges express precision, caution and deference. They are not simply signs of weak conviction in scientific writing [7]. A report writer who writes suggests may be acting professionally. The failure lies elsewhere, in the missing test that follows. Precision requires a stated basis, not only a softer verb.\n\nStance and engagement add the reader to that picture. Writers position themselves toward claims and toward anticipated readers. Hedges withhold absolute commitment while boosters express assurance [8]. In a rental dispute, the anticipated readers may disagree sharply. Tenant, owner and inspector may each read suggests differently. The text must therefore constrain interpretation more than conversation does.\n\nPortuguese pode ser shows how a modal expression can regulate interaction. Souza describes it as a productive formula in discourse exchange. It marks an epistemic position and loosens commitment to propositional truth [9]. A report could write that the stain pode ser antiga. That wording would soften age as well as causation. It would still not say how age could ever be checked.\n\nCognitive verbs can also acquire epistemic modal meanings in Portuguese. Barbosa examines acreditar, pensar, imaginar and calcular in parenthetic uses. Such verbs can shield a speaker from challenges to an assertion [10]. Inspection prose rarely says eu acho in a formal finding. Its shielding is more impersonal and therefore easier to overlook. Sugere performs similar work without naming a thinking subject.\n\nImpersonalization deserves separate attention in this genre. The sentence does not say who observed the stain. It does not say who inferred infiltration from the stain. The grammatical subject is an implied mark or situation. Responsibility for the inference dissolves into the wall itself. That dissolution can look objective while hiding judgement.\n\nArgumentation theory helps locate the missing pieces. Gonçalves-Segundo reframes claim, data, warrant, backing, qualifier and rebuttal. The qualifier marks the strength with which a claim is advanced [11]. In version A, suggests is the qualifier and the stain is unstated data. The warrant linking stain to old infiltration is absent. Rebuttal conditions, such as expansion, are also absent.\n\nBuilding pathology contributes the material side of the framework. Damage mapping records symptoms so that diagnosis can be guided reliably. Rocha and colleagues used identification sheets during inspections of a historic church. Their damage map supported prophylaxis and more reliable treatment choices [12]. A pencil outline is a miniature damage map on one wall. It converts a vague boundary into a comparable record.\n\nMoisture itself is a symptom, not a complete diagnosis. Water may come from a pipe, a shower joint or condensation. It may also be residual moisture from an earlier event. Paint discoloration alone cannot date the last entry of water. Even a meter reading measures present condition at a point. It does not directly measure the history of the wall.\n\nTime is therefore the missing variable in the short sentence. Old is a temporal claim, but no temporal comparison is supplied. A single visit can establish a baseline for later comparison. It cannot establish stability without an earlier record. The recheck date turns one visit into the first point of a series. That transformation is linguistic as well as technical.\n\nThe theoretical claim can now be stated plainly. Modal calibration has three parts: verb, evidence and expiry. The verb states commitment at the moment of writing. The evidence states why that commitment is reasonable. The expiry states when the commitment must be renewed or withdrawn. Version A supplies only the first part, and only partially.\n\nDeontic modalization enters when the report recommends action. Forms equivalent to must, should and it is necessary impose obligation. A weak epistemic claim can still carry a strong deontic instruction. For example, a writer may only suggest infiltration yet demand immediate opening. That mismatch should be visible to the reader. Obligation strength should track evidence strength and risk [1].\n\nAppreciative or evaluative modalization adds a further layer. Words such as serious, minor, worrying or merely cosmetic judge importance. Those judgements can outrun the measurements beneath them. A small stain above electrical fittings may matter greatly. A larger stain on a drying wall may matter less. Evaluation needs a stated risk basis, not adjectives alone.\n\nDelimiting modalizers restrict the scope within which a claim holds. Phrases equivalent to on the visible surface or at this visit perform that work. They prevent a local observation from becoming a whole-building verdict. Version A has no delimiting phrase at all. Its claim floats over the wall, the bathroom and the past. Scope restriction is therefore another missing calibration device [1].\n\nGenre expectations explain why readers trust the short sentence. Inspection reports are expected to be based on visits and instruments. That expectation lends authority to every verb in the finding. A casual suggests in conversation carries less institutional force. The same verb in a signed report can move money. Genre raises the standard for evidence anchoring [8].\n\nNegation also shapes modal meaning in inspection prose. Saying that no active leak was found differs from silence. The first statement reports a search with a negative result. Silence may mean that nobody searched at all. Readers cannot distinguish those states without explicit wording. A complete finding states what was checked and not found [6].\n\nQuestions can carry modal force as well. A report that asks whether the shower joint was resealed invites action. It also shifts responsibility toward the person questioned. Declarative findings and interrogative prompts should not be mixed carelessly. Each form assigns knowledge and duty differently. The audit slots expose that assignment through the next-step question."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared theoretical audit of invented materials. The sample consists of three versions of one report passage. No real inspection, photograph, wall or moisture reading was examined. The selection criteria were fixed before any scoring took place. Each version had to concern the same stain and the same visit. Only the wording and the stated evidence could change between versions.\n\nVersion A is the bare modal sentence. In Portuguese, it reads: Sugere infiltração antiga na parede do banheiro. In English, it reads: It suggests old infiltration in the bathroom wall. The passage contains no measurement, date, photograph or next step. Its brevity is the object of analysis, not a caricature. Short findings of this kind are plausible in real reports.\n\nVersion B adds partial evidence without a temporal test. It states that a stain of about forty by thirty centimetres was photographed. It reports one moisture reading at the centre of the stain. It says the infiltration is probably old and should be rechecked. The word probably softens age, unlike version A. No recheck date, outline or expansion threshold is given, however.\n\nVersion C adds a dated pencil outline around the visible boundary. It records forty-two by thirty-one centimetres and a scaled photograph. It reports readings at the centre, the edge and a dry reference point. It names shower-joint failure and condensation as alternative causes. It fixes a recheck thirty days later, on a stated calendar date. It also states what change would trigger opening the wall.\n\nThe protocol uses ten answer slots for every version. The slots are boundary, dating basis, source location and activity status. They continue with evidence source, alternative cause and disconfirming test. They end with recheck date, expansion threshold and next step. A slot counts as closed only when a reader can answer it. Vague reassurance does not close a slot under this protocol.\n\nFive scoring criteria were defined before the versions were compared. Modal calibration asks whether commitment matches the stated evidence. Evidence anchoring asks whether observations are located and measured. Temporal testability asks whether change can be detected later. Alternative-cause openness asks whether rival explanations remain visible. Actionability asks whether the next step follows without overclaiming.\n\nEach criterion carries a maximum of twenty points. The audit total is therefore one hundred points. Scores judge textual completeness inside the declared framework. They do not estimate the probability that a real leak exists. They also do not measure reader behaviour, repair cost or legal liability. Those exclusions are stated so that the numbers are not overread.\n\nThe analysis step compares the three versions slot by slot. It then counts modal and temporal markers in each passage. It calculates slot closure rates with explicit denominators. It also calculates points gained per added word between versions. That calculation tests whether longer wording merely adds bulk. Review of the literature supplies the categories used in scoring [1].\n\nSource selection favoured peer-reviewed work on Portuguese modalization. It also included evidentiality, hedging, stance and epistemic argumentation. One building-pathology source supports the damage-mapping element [12]. References were checked against journal or publisher records. Digital object identifiers are given where the source has one. No reference was invented to fill a thematic gap.\n\nSeveral safeguards limit the interpretation of the scores. The same author wrote and scored the invented versions. That creates a risk of favouring the longest passage. The ten slots and five criteria were therefore fixed in advance. Word-count efficiency is reported beside raw score gains. A version can gain points and still be inefficient per word.\n\nThe pencil outline itself requires a procedural caution. Marking a rented wall may need permission from the owner. A removable tape boundary or scaled photograph may be preferable. The framework concerns a dated boundary record, not pencil as such. Any equivalent record must survive until the recheck date. It must also be relocatable by a different inspector.\n\nMoisture readings require a similar caution in the protocol. Meter scales differ between devices and wall materials. Readings are therefore treated as relative values within one visit. Centre, edge and dry-reference points must use the same device. The recheck should repeat the same points and settings. Absolute thresholds from another device would not be comparable.\n\nThe comparison also records what each version forbids. Version A forbids almost no interpretation of age or activity. Version B forbids certainty but permits indefinite postponement. Version C forbids calling the stain stable before the recheck. It also forbids treating expansion as irrelevant after the recheck. A good hedge should forbid some readings, not merely soften tone.\n\nThe scoring step treated each criterion independently. A version could score well on evidence and poorly on time. That independence prevents one strength from hiding another weakness. Version B illustrates exactly that pattern in the results. Its photograph helps anchoring but not temporal testability. Separate criteria make the diagnosis of the text more precise.\n\nA sensitivity check was built into the interpretation. If temporal testability were removed, version B would look adequate. If actionability were removed, version A would look merely brief. The five criteria therefore protect different reader interests. Removing any one criterion changes what counts as quality. That dependence is declared rather than hidden in a total.\n\nThe protocol also distinguishes absence from explicit uncertainty. Saying that age cannot be determined is informative. Omitting age while calling the infiltration old is not. Explicit uncertainty closes a slot by stating its limit. Silent omission leaves the reader to invent an answer. That distinction matters for scoring version C fairly.\n\nOne further step checked sentence and paragraph length. Long sentences can bury the modal verb and its scope. Short paragraphs keep observation and inference visually separate. That separation helps readers audit the claim themselves. Readability is therefore part of evidence presentation, not decoration."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is a steep difference between the three versions. Version A scores eighteen points out of one hundred. Version B scores fifty points under the same criteria. Version C scores ninety-one points, with all ten slots closed. The evidence shows that the largest gain comes from testability. It does not come from adding more cautious adjectives.\n\nVersion A closes only one of the ten slots. It identifies the bathroom wall as the general location. It does not delimit the stain boundary on that wall. It gives no basis for calling the infiltration old. It does not say whether water entry has stopped. A reader cannot tell what should happen next, or when.\n\nThe modal profile of version A is internally uneven. Sugere hedges the inference from stain to infiltration. Antiga then asserts age without any hedge at all. The sentence is cautious about cause and confident about time. That combination is the opposite of the available evidence. A single visit can support a present observation better than a history.\n\nVersion B improves the evidence anchor considerably. Stain size and a photograph locate the observation. One centre reading shows present moisture at a point. Probably softens the age claim that version A asserted. Those changes raise the score from eighteen to fifty. Five of the ten slots are closed in version B.\n\nYet version B still permits indefinite delay. Recheck later has no calendar date attached to it. The photograph has no scale or fixed boundary line. A later inspector cannot prove whether the stain expanded. Memory of a photograph angle is not a measurement protocol. The hedge remains a tone rather than a test.\n\nVersion C closes the temporal slots that B leaves open. The dated outline fixes the boundary on day zero. The recheck date fixes the comparison thirty days later. The expansion threshold states what change will matter. Together, those three elements give sugere an expiry date. The claim must be renewed, strengthened or withdrawn then.\n\nThe finding demonstrates a distinction between hedging and calibration. Hedging lowers commitment in the present sentence. Calibration ties commitment to evidence and to a future check. Hyland account of hedging as precision supports that distinction [7]. Precision is not achieved by probability words alone. It is achieved when the basis and limits are visible.\n\nStance is also redistributed across the three versions. Version A hides the inspector behind an impersonal verb. Version B implies an observer through photograph and reading. Version C makes the inspector accountable for a dated prediction. That accountability follows the stance and engagement model [8]. The reader is guided toward a specific future interpretation.\n\nAlternative causes change the meaning of the modal verb. In version A, infiltration is the only named explanation. In version C, shower-joint failure and condensation remain possible. Sugere then marks a ranking among rivals, not a lone guess. That ranking can be revised when the recheck evidence arrives. Openness to rivals is part of epistemic honesty [6].\n\nThe moisture readings in version C form a small gradient. The centre reads eighteen units on the invented meter scale. The edge reads fourteen units on the same scale. A dry reference point reads nine units nearby. The centre minus reference difference is nine units. The edge minus reference difference is five units.\n\nThose differences support present dampness, not old age. Indeed, they sit uneasily beside the adjective antiga. A currently damp centre may reflect an active source. It may also reflect slow drying after an earlier event. The readings cannot choose between those histories alone. That is exactly why the recheck comparison is necessary.\n\nThe outline dimensions permit a simple expansion calculation. The bounding rectangle is forty-two by thirty-one centimetres. Its area is one thousand three hundred and two square centimetres. A two-centimetre expansion on every side gives forty-six by thirty-five. That rectangle covers one thousand six hundred and ten square centimetres. The increase is three hundred and eight square centimetres.\n\nExpressed as a percentage, that increase is about twenty-three point seven percent. The threshold is therefore not a hairline judgement call. It is large enough to survive small tracing differences. A one-centimetre threshold would be harder to defend. Pencil width, paint texture and lighting could mimic growth. Threshold choice is part of modal calibration, not mere arithmetic.\n\nWord counts show that version C is longer but not wasteful. The audit equations report the exact invented passage lengths. Points gained per added word fall as the passage grows. That decline is expected once basic slots are closed. Early words that add a date buy more than later detail. Efficiency should be judged against slot closure, not brevity alone.\n\nA counterargument deserves direct treatment here. A busy inspector may say that reports cannot narrate every stain. That objection is correct about time, but not about this sentence. Version C adds a short paragraph, not a chapter. The dated outline takes less time than a later dispute. Brevity that creates ambiguity is false economy.\n\nAnother counterargument concerns the pencil mark itself. Owners may object to writing on a bathroom wall. Tenants may fear being charged for the mark. Those objections are practical and should be respected. Removable tape, a transparent overlay or a scaled photograph can substitute. The framework requires a relocatable boundary, not a specific tool.\n\nA third counterargument concerns false precision. Numbers can make a weak inference look scientific. A moisture reading without device, material or reference point misleads. Version C therefore states relative readings and a dry reference. It also states that readings do not date the infiltration. Numbers must carry their limits in the same paragraph.\n\nLegal and financial readings sharpen the stakes further. Old infiltration may be assigned to a previous occupant. Active infiltration may be assigned to current maintenance failure. A vague sentence lets each party select a favourable reading. Modalization then becomes a tool of cost shifting. The dated outline limits that strategic ambiguity.\n\nTeaching Portuguese modalization can use this case productively. Students can underline every marker of commitment in version A. They can then ask which claims remain unhedged. They can rewrite the passage with an expiry date. That exercise joins grammar to evidence and responsibility. It fits the enunciator-position focus of the curriculum skill.\n\nThe damage-mapping literature supports the boundary record. Rocha and colleagues recorded damage before proposing treatment [12]. Their context was heritage conservation, not a rented bathroom. The shared principle is that symptoms need stable records. Without a record, later diagnosis argues from memory. With a record, disagreement can focus on measured change.\n\nThe result also clarifies the role of impersonal constructions. Impersonality is not dishonest in itself. It becomes a problem when no agent owns the inference. Version C can remain impersonal in grammar. It still assigns the recheck, the threshold and the next step. Accountability can be procedural even when syntax is impersonal.\n\nWhat would disconfirm the old-infiltration reading? Expansion beyond the outline would count against stability. A rising centre reading after dry weather would also count. Growth after shower use would point toward the shower joint. No expansion and falling readings would support the old reading. Each outcome revises the modal claim in a stated direction.\n\nThat disconfirmation structure is the core contribution. A hedge without a disconfirming observation cannot lose. It survives every outcome because it predicted none. Sugere antiga can be repeated after any later finding. The dated outline makes the claim capable of being wrong. Capability of error is a mark of empirical seriousness.\n\nThe scores should not be mistaken for probabilities. Ninety-one points do not mean ninety-one percent certainty. They mean that the text closes the declared slots. A complete text can still reach a wrong diagnosis. An incomplete text can accidentally reach a right one. The audit judges report quality, not the hidden wall.\n\nThe slot pattern shows where each version fails. Version A fails on time, evidence and action together. Version B repairs evidence while leaving time unresolved. Version C repairs time by fixing boundary and date. The progression is not simply from short to long. It is from assertion to evidence to accountable prediction.\n\nThat progression mirrors the argumentation layout discussed earlier. Data appear first, then warrant, qualifier and rebuttal conditions [11]. Version A offers a qualifier without visible data. Version B offers data without a rebuttal test. Version C offers all three elements in one paragraph. Completeness of layout tracks the audit score closely.\n\nA possible objection is that outlines invite gaming. Someone could wipe the pencil line before the recheck. Someone could repaint the stain to hide expansion. Those risks are real in adversarial settings. A dated scaled photograph held by both parties reduces them. The framework should specify who keeps the baseline record.\n\nPhotographs bring their own modal problems, however. Lighting can exaggerate or hide discoloration between visits. Camera distance can change apparent stain size. A ruler in the frame controls scale but not colour. The outline controls boundary but not moisture content. Combining records is stronger than trusting any single record [12].\n\nSeason and use patterns also affect the recheck reading. A dry month may lower moisture without repairing a joint. Heavy shower use may raise moisture without a pipe leak. The recheck note should record weather and bathroom use. Without that context, change can be misread. Temporal comparison needs comparable conditions, or stated differences.\n\nThe framework can travel beyond bathroom walls. A crack can be marked at its ends and dated. A ceiling stain can be outlined before the rainy season. A musty cupboard can be photographed with a humidity record. In each case, suggests gains an expiry date. The linguistic principle remains the same across materials.\n\nThe strongest version still has a clear ceiling. It cannot see inside the wall without opening it. It cannot date the first entry of water. It cannot assign legal responsibility for repair costs. Those limits are stated instead of being smoothed over. A score of ninety-one therefore signals completeness, not omniscience.\n\nThat ceiling protects the framework from overclaiming. Some readers may want a binary verdict on the first visit. The honest answer may be that thirty days must pass. Waiting is then a method, not a failure to decide. The recheck date makes waiting accountable and finite. Indefinite waiting, by contrast, serves whoever benefits from delay.\n\nEditors can apply the same test to other genres. A medical notice, a weather forecast and a school report all hedge. Each should state evidence, scope and revision conditions. The bathroom wall is only the worked example here. Modal calibration is a general discipline of qualified claims [7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that sugere needs an expiry date. The verb hedges causation while antiga asserts age. That uneven modal profile misleads readers about the evidence. A dated outline and recheck date repair the imbalance. They convert caution into a testable commitment [1].\n\nVersion A scored eighteen points and closed one slot. Version B scored fifty points and closed five slots. Version C scored ninety-one points and closed ten slots. The decisive additions were boundary, date and threshold. Extra caution words alone did not produce the gain.\n\nPortuguese modalization research explains why the verb matters. Verbs carry much of the modal work in Brazilian Portuguese [2]. Evidentiality research explains why source must be named [3]. Hedging research explains why qualification can be precision [7]. The present framework joins those lessons to a calendar.\n\nInspectors should state observation, inference and age separately. They should record a relocatable boundary on the first visit. They should fix the recheck date before leaving the room. They should state what change will trigger stronger action. They should name at least one rival cause.\n\nReaders should ask three questions of any suggests sentence. What evidence supports the inference today? What observation would weaken it later? On what date will that observation be made? A report that cannot answer those questions is unfinished. Its caution protects the writer more than the reader.\n\nThe invented stain may be old, active or merely residual. This article does not decide that hidden question. It decides what a responsible sentence must contain. Sugere antiga, standing alone, does not contain enough. With an outline, a date and a threshold, it can.\n\nReport templates could encode the framework directly. Fields for boundary, evidence, rival cause and recheck date would help. A template field left blank is visible to reviewers. A missing sentence in prose is easy to overlook. Structure can protect modal honesty under time pressure.\n\nThe final lesson concerns respect for the reader. Readers deserve to know what is seen, inferred and unknown. They also deserve a date on which uncertainty will shrink. A hedge that offers neither is only self-protection. Calibration turns self-protection into shared evidence.\n\nStudents can test the framework on sentences from everyday life. A note saying that a roof probably leaked last winter invites questions. Where is the stain, and how large is it today? What would count as growth after the next rain? Who will look again, and on what date? Grammar becomes a tool for planning evidence.\n\nWriters can apply the same questions before signing a report. If the evidence is thin, the verb should say so. If the age is unknown, the adjective should disappear. If waiting is the method, the date should be printed. If action is urgent, the obligation should be explicit. Each choice aligns language with responsibility [8].\n\nThe pencil outline is a humble instrument with a serious function. It gives the future a fair chance to disagree. It prevents memory from quietly redrawing the past. It lets a cautious verb remain cautious without becoming empty. That is the standard this audit proposes. Sugere should point forward to a check, not backward to a guess."
+    }
+  ],
+  "slug": "inspection-report-suggests-infiltration-pencil-outline-recheck-date-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Ten answer slots in three invented versions of a Portuguese inspection report passage under the modal calibration audit.",
+      "rows": [
+        [
+          "Slot",
+          "A bare suggests",
+          "B partly evidenced",
+          "C outline and date"
+        ],
+        [
+          "Stain boundary",
+          "wall only",
+          "size and photo",
+          "dated pencil outline"
+        ],
+        [
+          "Dating basis for old",
+          "asserted",
+          "probably, no basis",
+          "baseline plus recheck"
+        ],
+        [
+          "Source location",
+          "bathroom wall",
+          "bathroom wall",
+          "wall, shower joint named"
+        ],
+        [
+          "Activity status",
+          "unstated",
+          "unstated",
+          "tested at recheck"
+        ],
+        [
+          "Evidence source",
+          "none stated",
+          "photo, one reading",
+          "scaled photo, three readings"
+        ],
+        [
+          "Alternative cause",
+          "absent",
+          "absent",
+          "joint failure, condensation"
+        ],
+        [
+          "Disconfirming test",
+          "none",
+          "none",
+          "expansion beyond outline"
+        ],
+        [
+          "Recheck date",
+          "absent",
+          "later, undated",
+          "thirty days, stated date"
+        ],
+        [
+          "Expansion threshold",
+          "absent",
+          "absent",
+          "two centimetres beyond line"
+        ],
+        [
+          "Next step",
+          "unstated",
+          "recheck sometime",
+          "open wall if threshold passed"
+        ]
+      ],
+      "source": "Invented teaching materials and ten-slot definition stated in the Approach section; no real wall, inspector, tenant or owner was examined."
+    },
+    {
+      "caption": "Criterion scores out of twenty for the three invented Portuguese inspection report versions under the declared theoretical framework.",
+      "rows": [
+        [
+          "Criterion",
+          "A bare suggests",
+          "B partly evidenced",
+          "C outline and date"
+        ],
+        [
+          "Modal calibration",
+          "6",
+          "12",
+          "19"
+        ],
+        [
+          "Evidence anchoring",
+          "3",
+          "11",
+          "19"
+        ],
+        [
+          "Temporal testability",
+          "2",
+          "8",
+          "18"
+        ],
+        [
+          "Alternative-cause openness",
+          "4",
+          "9",
+          "17"
+        ],
+        [
+          "Actionability without overclaim",
+          "3",
+          "10",
+          "18"
+        ],
+        [
+          "Total",
+          "18",
+          "50",
+          "91"
+        ]
+      ],
+      "source": "Author scoring inside the declared theoretical framework; scores judge textual completeness, not any real wall or leak."
+    },
+    {
+      "caption": "Invented moisture readings and outline dimensions in version C, with stated reference point and expansion threshold.",
+      "rows": [
+        [
+          "Record",
+          "Value",
+          "Reference",
+          "Interpretation limit"
+        ],
+        [
+          "Centre reading",
+          "18 units",
+          "dry point 9 units",
+          "present dampness only"
+        ],
+        [
+          "Edge reading",
+          "14 units",
+          "dry point 9 units",
+          "gradient, not age"
+        ],
+        [
+          "Dry reference",
+          "9 units",
+          "same device",
+          "relative scale only"
+        ],
+        [
+          "Outline size",
+          "42 x 31 cm",
+          "day zero",
+          "baseline boundary"
+        ],
+        [
+          "Expansion trigger",
+          "2 cm beyond line",
+          "recheck day thirty",
+          "open-wall decision rule"
+        ]
+      ],
+      "source": "Invented values declared in the Approach and Development sections; no real device, wall or moisture was measured."
+    }
+  ],
+  "title": "Suggests an Old Leak: Pencil Outline, Recheck Date and Modal Calibration in a Portuguese Inspection Report"
+}

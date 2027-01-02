@@ -1,0 +1,315 @@
+{
+  "abstract": "The objective of this article is to audit an invented Portuguese house listing that calls a small bedroom aconchegante, íntimo and acolhedor, and to test whether cozy tells a reader which furniture fits. The method compares three invented versions, adjectives only, dimensions added, and fit ledger added, against seven criteria and eight invented decision cases covering a double bed, a wardrobe, a desk, wheelchair turning, a cot, door swing, dressing space and a guest sofa bed. The result is a steep gradient from 11 points and no decidable case, through 45 points and two cases, to 93 points and all eight cases when bed size, wardrobe cap, passages, door arc and turning boundary are stated. The conclusion is that cozy evaluates warmth without arranging the room, so decidable listing copy must anchor its adjective with quotable furniture, circulation and accessibility lines that a reader can check before travelling to a visit.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP006",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented listing versions, decision cases and scores described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the listing versions, room, decision cases, fit ledger and scores are invented teaching materials, and no real house, seller, agent or buyer was examined. The invented dimensions are not building or accessibility advice for any real property.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total = adjective scope 15 + dimensions 15 + furniture fit 20 + circulation and door swing 15 + window light ventilation 10 + accessibility boundary 15 + visit threshold 10 = 100 points maximum",
+    "Version A total: 8 + 0 + 0 + 0 + 2 + 0 + 1 = 11 points, deciding 0 of 8 invented cases",
+    "Version B total: 10 + 14 + 7 + 3 + 7 + 0 + 4 = 45 points, deciding 2 of 8 invented cases",
+    "Version C total: 14 + 15 + 19 + 14 + 9 + 13 + 9 = 93 points, deciding 8 of 8 invented cases",
+    "Invented room area: 2.40 x 2.90 = 6.96 square metres",
+    "Side passage: 2.40 - 1.38 = 1.02 metres beside the double bed",
+    "Foot passage: 2.90 - 1.88 = 1.02 metres at the foot of the double bed",
+    "Gradient: 93 - 11 = 82 points between the fit-ledger version and the adjective-only version"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "cozy room aconchegante double bed wardrobe door swing fit ledger audit Portuguese expressive language",
+    "rhetoric real estate marketing euphemism hyperbole housing advertisements estate agent language",
+    "online classified property advertisements corpus discourse genre adjectives persuasion",
+    "gradable adjectives vagueness semantics euphemism appraisal evaluation advertising rhetoric",
+    "perceived spaciousness furnishing interior room size preference sequential experience",
+    "BNCC EM13LP06 efeitos sentido escolhas expressivas linguagem anuncio casa aconchegante comodo pequeno"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:10:56Z",
+  "references": [
+    {
+      "authors": "Pryce, G.; Oates, S.",
+      "database": "taylor francis",
+      "source": "Housing Studies",
+      "source_site": "https://doi.org/",
+      "title": "Rhetoric in the language of real estate marketing",
+      "url": "https://doi.org/10.1080/02673030701875105",
+      "year": 2008
+    },
+    {
+      "authors": "Hadfield, J.; Hadfield, C.",
+      "database": "oxford academic",
+      "source": "ELT Journal",
+      "source_site": "https://doi.org/",
+      "title": "Estate agent language",
+      "url": "https://doi.org/10.1093/elt/cci084",
+      "year": 2006
+    },
+    {
+      "authors": "Pierini, P.",
+      "database": "aisberg",
+      "source": "Linguistica e Filologia",
+      "source_site": "https://aisberg.unibg.it/bitstream/10446/25294/1/PIERINI.pdf",
+      "title": "'Fully refurbished end terraced house'. A corpus study of online classified ads",
+      "url": "https://aisberg.unibg.it/bitstream/10446/25294/1/PIERINI.pdf",
+      "year": 2011
+    },
+    {
+      "authors": "Kong, K. C. C.",
+      "database": "sage",
+      "source": "Discourse Studies",
+      "source_site": "https://doi.org/",
+      "title": "Property transaction report: news, advertisement or a new genre?",
+      "url": "https://doi.org/10.1177/1461445606069329",
+      "year": 2006
+    },
+    {
+      "authors": "Kennedy, C.",
+      "database": "springer",
+      "source": "Linguistics and Philosophy",
+      "source_site": "https://doi.org/",
+      "title": "Vagueness and grammar: the semantics of relative and absolute gradable adjectives",
+      "url": "https://doi.org/10.1007/s10988-006-9008-0",
+      "year": 2007
+    },
+    {
+      "authors": "Burridge, K.",
+      "database": "openedition",
+      "source": "Lexis",
+      "source_site": "https://doi.org/",
+      "title": "Euphemism and language change: the sixth and seventh ages",
+      "url": "https://doi.org/10.4000/lexis.355",
+      "year": 2012
+    },
+    {
+      "authors": "Allan, K.",
+      "database": "springer",
+      "source": "SpringerPlus",
+      "source_site": "https://doi.org/",
+      "title": "Pragmatics in language change and lexical creativity",
+      "url": "https://doi.org/10.1186/s40064-016-1836-y",
+      "year": 2016
+    },
+    {
+      "authors": "Martin, J. R.; White, P. R. R.",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "https://doi.org/",
+      "title": "The language of evaluation: appraisal in English",
+      "url": "https://doi.org/10.1057/9780230511910",
+      "year": 2005
+    },
+    {
+      "authors": "McQuarrie, E. F.; Mick, D. G.",
+      "database": "oxford academic",
+      "source": "Journal of Consumer Research",
+      "source_site": "https://doi.org/",
+      "title": "Figures of rhetoric in advertising language",
+      "url": "https://doi.org/10.1086/209459",
+      "year": 1996
+    },
+    {
+      "authors": "von Castell, C.; Oberfeld, D.; Hecht, H.",
+      "database": "plos",
+      "source": "PLoS ONE",
+      "source_site": "https://doi.org/",
+      "title": "The effect of furnishing on perceived spatial dimensions and spaciousness of interior space",
+      "url": "https://doi.org/10.1371/journal.pone.0113267",
+      "year": 2014
+    },
+    {
+      "authors": "Bokharaei, S.; Nasar, J. L.",
+      "database": "sage",
+      "source": "Human Factors",
+      "source_site": "https://doi.org/",
+      "title": "Perceived spaciousness and preference in sequential experience",
+      "url": "https://doi.org/10.1177/0018720816650068",
+      "year": 2016
+    },
+    {
+      "authors": "Albers, C.; Barth, M.; Renner, J. S.",
+      "database": "revistaacaoergonomica",
+      "source": "Revista Ação Ergonômica",
+      "source_site": "https://doi.org/",
+      "title": "\"Home, sweet home\": do residential projects provide accessibility for people with reduced mobility?",
+      "url": "https://doi.org/10.4322/rae.v15n2.e202101.en",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An invented Portuguese house listing can make a small bedroom sound like an embrace. It calls the room aconchegante, íntimo and acolhedor, words that suggest warmth, closeness and welcome. In English, the nearest rendering is cozy, intimate and welcoming, yet none of those words states a width. None states whether a double bed leaves a passage beside it. None states whether a wardrobe blocks the swing of the door. The reader is invited to feel the room before being allowed to measure it. That order matters, because feeling can send a buyer across town. Measurement, had it come first, might have saved the journey.\n\nHousing advertisements have long been known for this mixture of euphemism, hyperbole and superlative [1]. Estate agent language in other markets likewise turns smallness into a virtue with words such as bijou and compact [2]. Online classified advertisements for property combine informational description with directive, persuasive address to the reader [3]. Property transaction reports can even blend the voice of the agency with the voice of journalism [4]. The invented Portuguese listing in this article belongs to that family. Its novelty is not the adjective itself. Its problem is the decision the adjective is asked to carry alone.\n\nThe objective of this article is to audit that decision burden. The contribution is a new framework, the fit ledger, for testing cozy-room copy against furniture, circulation and door swing. The framework treats aconchegante as a claim that must survive contact with a tape measure. It asks what a reader can justifiably decide from three invented versions of one listing. Version A offers adjectives only. Version B adds the room dimensions and area. Version C adds a fit ledger with named furniture, clearances and explicit refusals. The comparison is theoretical and the materials are invented, so no real house, seller, agent or buyer is described.\n\nA cozy room is not necessarily a dishonest room. Small rooms can be warm, quiet, cheap to heat and pleasant for one person. A narrow bedroom may suit a single bed, a desk and a reader who likes enclosure. The audit therefore does not punish smallness. It punishes the substitution of mood for the measurements that mood depends on. If a listing says cozy and also gives the bed width that fits, the adjective becomes a summary. If it says cozy instead of giving that width, the adjective becomes a hiding place. The difference is visible only when decisions are specified in advance.\n\nEight invented decision cases give the audit its teeth. A couple asks whether both partners can leave a double bed from separate sides. A buyer asks whether a wardrobe one metre eighty wide can stand in the room. A home worker asks whether a desk and chair fit beside the bed. A wheelchair user asks whether a turning circle remains clear. A parent asks whether a cot fits beside the double bed. A renovator asks where the door swing must stay empty. Two adults ask whether they can dress at the same time. A host asks whether a sofa bed can open for a guest with a suitcase. Each case has one justified action, stated before scoring begins.\n\nThese cases are deliberately ordinary. They are not traps built from rare furniture or exotic architecture. Beds, wardrobes, desks, cots and doors are the normal furniture of a bedroom. A listing that calls a room a bedroom implicitly promises some relation to that furniture. The promise need not guarantee every arrangement. It should, however, let a reader discover which arrangements are excluded. Exclusion is information, and honest exclusion can protect both buyer and seller. A seller who states that only a one metre twenty wardrobe fits will receive fewer wasted visits. A buyer who needs a larger wardrobe can turn away without resentment.\n\nThe Portuguese wording sharpens the problem. Aconchegante carries the idea of shelter and snug comfort, not merely small size. Íntimo can praise privacy, but it can also excuse the absence of space between bodies. Acolhedor suggests that the room receives the person kindly. Together, the three adjectives answer a question nobody asked. They say how the room should feel, while the buyer asked how the room will work. Expressive language is doing real semantic work here. It selects warmth from the possible meanings of smallness and suppresses obstruction, delay and exclusion.\n\nThis article therefore separates three questions that listings often merge. First, is the adjective apt as an evaluation of atmosphere? Second, is it sufficient as evidence for a furniture decision? Third, what extra lines would make the same adjective decidable without killing its warmth? The first question can be answered generously. The second, as the audit shows, cannot. The third is the practical contribution, because it gives copywriters a repair rather than a ban. Keep aconchegante, the repair says, but anchor it. State the rectangle, the largest bed, the wardrobe limit, the door arc and the turning boundary in the same breath.\n\nThe invented room measures two metres forty by two metres ninety. Its area is six point nine six square metres. Those numbers are neither tiny nor generous for a second bedroom. They describe a room whose usefulness depends entirely on arrangement. A double bed fits, but only against one wall. A wardrobe fits, but only below a stated width. A desk fits, but only by surrendering another use. This dependence on arrangement is exactly what an adjective cannot express. Cozy names the result of a successful arrangement, while hiding the arrangement that produced it. The fit ledger restores the missing middle term between word and room."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Gradable adjectives are vague in their positive form because their standard shifts with context [5]. A room counts as cozy against one comparison class and cramped against another. A student room, a hotel room and a main bedroom invite different standards. The adjective also bundles several dimensions into one judgement. Warmth, quiet, light, enclosure, furnishing and size can all raise or lower the score. When one dimension is weak, another can compensate in the reader's imagination. A sunlit photograph can make an unmeasured room feel larger than its walls allow. Vagueness is therefore not a defect of the word alone. It becomes a defect when a transaction needs a threshold and the word supplies a mood.\n\nEuphemism research explains why the substitution is attractive. Euphemistic expressions soften a dispreferred description and protect the speaker from an unwelcome truth [6]. Lexical creativity can upgrade, downgrade, obfuscate or deceive, depending on the stance a writer wants to take [7]. Small is a dispreferred word in a sales listing, because buyers hear limitation. Cozy upgrades the same fact into shelter. The upgrade is not automatically false, since small rooms can indeed feel sheltered. Its danger lies in what it makes unnecessary to say. Once warmth has been asserted, dimensions can look cold, legalistic and uninviting. The listing gains charm by postponing arithmetic until the visit.\n\nAppraisal theory gives a name to this manoeuvre. Evaluative language expresses attitude, scales its intensity and aligns the reader with a preferred reading [8]. Aconchegante is appreciation of an object, but it also invokes affect, the feeling of being held by a place. Íntimo intensifies that alignment by promising privacy. Acolhedor completes the triad by personifying the room as a host. The reader who asks for metres can be made to feel crude, as if measurement insulted hospitality. That social pressure is part of the rhetoric. It raises the cost of the very question that would test the claim. A decidable listing lowers that cost by answering before the reader must ask.\n\nAdvertising rhetoric research shows that figurative and evaluative style invites elaboration and favourable response [9]. A cozy room is a small metaphor of embrace, even when no explicit comparison appears. The reader elaborates the metaphor with personal memories of warm rooms. Those memories supply furniture that the listing never mentioned. One reader imagines a reading chair, another a cot, another a desk by the window. Each imagined room is larger than the rectangle, because memory does not respect the door swing. Elaboration is pleasurable, and pleasure can be mistaken for evidence. The fit ledger interrupts elaboration at the right moment. It does not forbid imagination, but it fences the space in which imagination may build.\n\nPerceived spaciousness is not the same as measured size. Furnishing can change how high and how spacious a room appears, and presentation order can shift the judgement [10]. A room judged after a smaller or darker space can feel more spacious than the same room judged first [11]. Listing photographs exploit both effects, whether intentionally or not. A bed made with pale linen, a lamp in the corner and no wardrobe in frame can enlarge the apparent room. The photograph is not a floor plan, yet readers use it as one. When the text adds cozy, image and adjective confirm each other. Neither supplies the missing clearance beside the bed. Two weak evidences can feel like one strong proof when they agree in mood.\n\nAccessibility research supplies the hardest boundary case. Residential projects often fail people with reduced mobility through narrow doors, blocked circulation and rooms where a wheelchair cannot turn [12]. A listing that never mentions turning space leaves that failure to be discovered at the door. The discovery is not a minor disappointment, because the visitor may have travelled with assistance and hope. Honest copy can state the boundary plainly without stigmatising the room. It can say that the clear turning circle is not available with a double bed in place. That sentence excludes one use and protects one reader. Silence excludes the same reader later, at higher cost and with less dignity.\n\nThe theoretical claim of this article is that decidability is a linguistic property. A text is decidable for a case when a reader can derive the justified action from the text alone. Decidability is not the same as truth, beauty or persuasion. A true adjective can be undecidable, and a plain ledger can be decidable while sounding dull. Nor is decidability the same as completeness, since no listing can answer every question. The audit fixes eight cases and seven criteria in advance, so completeness has a declared scope. Within that scope, points are earned only by lines that change a decision. Decorative synonyms earn few points, however warm they sound. A refusal earns points when it prevents a wasted visit.\n\nThis claim reframes the ethics of expressive language. The question is not whether sellers may use beautiful words. They may, and buyers often enjoy them. The question is whether beauty is being used as a substitute for the measurements that beauty presupposes. A cozy room presupposes that somebody can enter, turn, dress, sleep and leave. If those verbs fail, the adjective has promised a scene the room cannot stage. The fit ledger is therefore a grammar of verbs disguised as furniture. Bed, wardrobe, desk, cot and door are nouns, but each stands for an action. Sleep, store, work, care and enter are the real subjects of the listing. Aconchegante should summarise those actions after they have been shown to fit.\n\nThree rival explanations must be considered before the audit begins. First, experienced buyers may already decode cozy as small, so no harm occurs. Decoding smallness, however, still does not reveal which furniture fits. Second, visits are the proper place to measure, so listings need only attract. Visits cost time and travel, and some readers cannot visit easily. Third, dimensions alone may be enough for a competent reader. Dimensions help, but arrangement, door swing and turning space still require calculation that many readers will not perform. The three versions test these rivals directly. If adjectives already decided the cases, version A would score well. If dimensions sufficed, version B would approach version C. The gradient between versions is the evidence."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of invented materials, stated here so that every score can be checked. The sample contains three invented Portuguese listing versions for one unnamed small bedroom. Version A says only that the room is aconchegante, íntimo and acolhedor, ideal for rest, with a warm photograph. Version B keeps those adjectives and adds the dimensions, two metres forty by two metres ninety, and the area. Version C keeps the adjectives and dimensions, then adds the fit ledger described below. No real listing, house, agent, seller or buyer was examined. The invented scenario is declared here and again in the declarations.\n\nThe fit ledger in version C states seven lines in plain language. The largest double bed is one metre thirty eight by one metre eighty eight, placed against the left wall. That placement leaves a side passage of one metre two and a foot passage of one metre two. The widest wardrobe is one metre twenty by fifty five centimetres, and a wider wardrobe must go elsewhere. The desk of one metre twenty by sixty centimetres fits only if the wardrobe moves out. The door is eighty centimetres wide, and its swing arc must stay empty. A clear wheelchair turning circle of one metre fifty is not available with the double bed in place. A cot beside the double bed leaves no safe passage, so the cot belongs in another room.\n\nThe selection criteria for the audit were fixed before scoring. Seven criteria share one hundred points, weighted by their power to change a decision. Adjective scope earns fifteen points when the text says what cozy covers and what it does not. Dimensions earn fifteen points for width, depth and area stated together. Furniture fit earns twenty points, the largest share, for named pieces with sizes and placements. Circulation and door swing earn fifteen points for passages and the empty arc. Window, light and ventilation earn ten points, because warmth without air is another euphemism. The accessibility boundary earns fifteen points for an explicit turning and entry statement. The visit threshold earns ten points when the text tells some readers not to come. Each criterion was scored for each version by the same protocol.\n\nThe data source for the cases is the invented room itself, not a survey. Eight decision cases were written with one justified action each, derived from the ledger geometry. A case counts as correct when the version lets a reader derive that action without guessing. It counts as partly decidable when the version narrows the options but leaves the decisive measurement unstated. It counts as undecidable when the reader must invent the missing fact. This procedure follows the decidability definition from the theoretical section [5]. It also respects the euphemism analysis, because soft words earn scope points only when their limits are named [6]. The analysis compares versions, not sellers, and no market claim is made.\n\nStep one of the protocol was to write the room geometry and check every subtraction. The width two metres forty minus the bed width one metre thirty eight leaves one metre two. The depth two metres ninety minus the bed length one metre eighty eight also leaves one metre two. The area is two point four times two point nine, which equals six point nine six square metres. A wardrobe fifty five centimetres deep in the foot passage leaves forty seven centimetres, below a comfortable passage. That subtraction is why the ledger moves the wardrobe to the side wall and caps its width. Numbers in the ledger are invented teaching numbers, not building advice for a real house.\n\nStep two was to write the three versions so that only information changed. The adjectives, the room and the photograph description stayed constant across versions. Version B added measurement without arrangement. Version C added arrangement, clearances and refusals without changing the measurements. This control matters for the comparison, because any gradient can then be attributed to information type. It cannot be attributed to a nicer room or a warmer adjective. The review of advertising rhetoric suggests that style alone can move response [9]. Holding style constant lets the audit isolate what measurement and ledger lines add beyond style.\n\nStep three was to score each version against the seven criteria and the eight cases. Scoring was deliberately ungenerous to implication. A photograph of a bed earned no furniture points, because its size was unstated. The word bedroom earned no accessibility points, because entry and turning were unstated. Area alone earned partial furniture points, because area does not reveal shape or obstruction. Explicit refusals earned full boundary points, following the accessibility evidence that silence hides exclusion [12]. The same rule was applied to all three versions, including the preferred ledger version. Version C loses points where its ledger remains silent, notably on noise and heating cost.\n\nThe method has declared limits. It is a theoretical audit, not a field study of buyers. It cannot show how real readers behave, how agents write, or how prices move. Its cases privilege furniture and circulation over light, sound, smell and neighbourhood. Its geometry assumes rectangular furniture in a rectangular room, with no alcove or sloping ceiling. Those limits are acceptable because the claim is narrow. The claim is that one adjective cannot decide eight ordinary cases, while a short ledger can. A field study could later test whether real readers use the ledger. This article supplies the instrument such a study would need, together with its scoring rules.\n\nReproducibility is part of the method. Another reader can take the three versions, the seven criteria and the eight cases, then rescore them. Disagreement would be informative, because it would locate the exact line whose meaning is disputed. That is already an advance over arguing about whether a room feels cozy. Feelings are hard to audit, but lines of text can be quoted. The protocol therefore asks copywriters to produce quotable lines. A reader should be able to point to the sentence that decided the wardrobe, the cot or the turning circle. If no sentence can be pointed to, the case is undecidable by definition. This quotability test is the heart of the new framework."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is a steep gradient across the three invented versions. Version A scores eleven points from a possible one hundred. Version B scores forty five points. Version C scores ninety three points. The finding shows that adjectives alone decide none of the eight cases. Dimensions alone decide two cases fully and leave the rest partly or wholly open. The fit ledger decides all eight cases, because each justified action can be quoted from a ledger line. Evidence of this kind is modest but exact. It demonstrates a property of the texts, not a property of real buyers. Within that scope, the demonstration is complete, because the cases and criteria were fixed in advance.\n\nVersion A earns its eleven points almost entirely from adjective scope and a hint of light. It says the room is warm and welcoming, so a reader knows the intended mood. It earns no dimension, furniture, circulation or accessibility points. A couple cannot tell whether both sides of a double bed are reachable. A buyer cannot tell whether the large wardrobe fits. A wheelchair user cannot tell whether turning is possible. Every case requires the reader to invent a measurement and then trust the invention. The adjective has not lied, exactly, because warmth was never measured. It has done something quieter. It has occupied the place where measurement should have been, and made the occupation feel like hospitality [8].\n\nVersion B improves the text in a way that should not be dismissed. Width, depth and area let a careful reader reject some fantasies. The large wardrobe of one metre eighty can be doubted, since the room is only two metres forty wide. The double bed can be imagined against a wall, leaving about a metre beside it. Yet the decisive facts remain unstated. The reader does not know where the door swings, where the window sits, or whether the wardrobe depth eats the foot passage. Dimensions describe the empty rectangle, while life happens in the furnished one. Perceived spaciousness research warns that furnishing changes the judged room [10]. Version B gives the empty room honestly and leaves the furnished room to imagination.\n\nThe two cases version B decides are the simplest ones. It decides that a double bed can physically enter the rectangle, because both bed dimensions are smaller than both room dimensions. It also decides that two adults dressing at once will be tight, although even there the wardrobe position is guessed. The cot case remains partly decidable, because side space can be estimated but safe passage cannot. The desk case remains partly decidable, because desk and bed areas can be added while chair movement cannot. The turning case remains undecidable, because a circle of one metre fifty needs clear floor, not just area. Area is a sum, while turning is a shape. That distinction is the clearest lesson of version B.\n\nVersion C earns ninety three points by converting shape into sentences. The bed line decides the couple case by stating one reachable side and one wall side. The wardrobe line decides the storage case by capping width at one metre twenty. The desk line decides the work case by making desk and wardrobe rivals for the same wall. The turning line decides the accessibility case by refusing to promise a clear circle. The cot line decides the care case by naming the missing safe passage. The door line decides the renovation case by protecting the swing arc. The dressing case is decided by the side passage width. The guest case is decided by the sofa bed opening only when the desk chair leaves. Each decision is quotable, which is the framework's test.\n\nThe seven lost points in version C are instructive. The ledger says nothing about noise from the street, so a light sleeper remains undecided. It says nothing about heating cost, although cozy often implies cheap warmth. It says little about the view or the hour of sunlight. Those omissions show that the ledger is a floor, not a ceiling. A better listing would add a window line with orientation and opening size. It would add a noise line and a heating line, each with the same quotability discipline. The framework generalises beyond furniture, because any warm adjective can be anchored. Bright needs orientation and window area. Quiet needs a noise source and a time. Private needs sight lines and a lockable door.\n\nThe gradient also answers the three rival explanations. Experienced decoding of cozy as small does not rescue version A, because smallness alone decided no case. The visit-as-measurement defence fails on cost, because version C prevents visits that version A invites. Dimensions alone do not suffice, because version B stalls at forty five points. Each rival contains a partial truth, and the audit preserves those truths. Decoding helps a reader suspect, visits help a reader confirm, and dimensions help a reader estimate. None of the three replaces the ledger line that states the arrangement. Suspicion, confirmation and estimation are weaker than decidability. A listing should aim at the stronger property when a decision is expensive.\n\nA possible objection is that the ledger makes copy ugly. The objection deserves a direct answer, because beauty is part of selling. Version C keeps aconchegante, íntimo and acolhedor in its first sentence. It simply refuses to let those words travel alone. The ledger lines that follow can be written gracefully, as a short paragraph rather than a table. Grace is a matter of rhythm, not of omission. Indeed, specificity can increase charm, because a room that honestly fits a desk and a bed sounds lived in. Vague warmth sounds like every other listing. The particular passage of one metre two is memorable precisely because it is particular. Copywriters who fear numbers may be underestimating their readers.\n\nAnother objection is that sellers cannot know every buyer's furniture. The ledger does not ask them to know it. It asks them to state the largest standard pieces that fit and the first piece that does not. That is a boundary, not a catalogue. Boundaries are cheap to state and expensive to omit. A boundary sentence also protects the seller from accusations of misdescription. If the listing said the wardrobe cap was one metre twenty, the buyer with a larger wardrobe was warned. If the listing said only cozy, the same buyer feels deceived at the door. Decidability is therefore a form of fairness in both directions. It distributes disappointment earlier, when it is cheaper and less personal.\n\nThe accessibility result deserves separate emphasis. In version A and version B, the turning case is undecidable, which in practice means the wheelchair user must ask or visit. Asking costs disclosure, and visiting costs travel and assistance. Version C states the boundary in public, where it can be read privately. That is the difference between exclusion by silence and exclusion by statement. Both exclude the same use, but only the second respects the reader's time and privacy. Accessibility research shows how often homes fail at doors and circulation [12]. Listing copy cannot widen a door, but it can stop pretending the door is wider than it is. Honest refusal is a small act of design.\n\nThe Portuguese dimension of the finding should not be lost. Aconchegante is a beautiful word, and this article does not propose banishing it. Portuguese expressive choices carry cultural warmth that a metric table cannot replace. The proposal is bilingual in spirit, joining the adjective to the arithmetic. A listing can say that the room is aconchegante because the bed fits with a metre to spare on one side. The because clause transforms evaluation into evidence. It also teaches readers a transferable skill for other listings. Once a reader has seen one anchored adjective, unanchored adjectives elsewhere look thinner. That educational effect may be the framework's largest contribution to language teaching. Students can audit listings by asking which sentence decided each case.\n\nThe result also clarifies what counts as a lie in expressive copy. A listing need not state a false dimension to mislead. It can mislead by selecting the dimension of meaning that flatters the room and omitting the dimension that decides. Euphemism theory predicts exactly this selection [6][7]. The audit makes the omission countable, in points and in undecidable cases. Counting does not settle every ethical question, but it prevents the discussion from dissolving into taste. Eleven points against ninety three is not a matter of taste. It is a measure of how much decision work the text performs and how much it dumps on the reader. That measure can be argued with, rescored and improved, which is what an instrument is for.\n\nLimitations remain, and they bound the conclusion. The room, versions, cases and scores are invented, so no market frequency is claimed. Real listings may already include ledgers, photographs with scale, or floor plans that change the scoring. Real readers may ignore ledgers, misread dimensions, or fall in love with a room anyway. The audit cannot rule on those behaviours. It shows only that decidability is available at low textual cost. Seven short lines moved the score by eighty two points. That cheapness is itself a finding, because it removes the excuse that honesty is impractical. If a repair costs seven lines, its absence is a choice. Choices in expressive language are exactly what the discipline studies.\n\nFuture work could test the ledger with real readers and real listings. A classroom version could ask students to score listings from their own neighbourhood. A market version could compare visit rates before and after ledger lines are added. A design version could extend the ledger to kitchens, bathrooms and balconies. Each extension should keep the quotability test at its centre. The test is simple enough for a school exercise and strict enough for a platform standard. Quote the sentence that decided the case, or admit the case is undecidable. Applied widely, that rule would change what cozy is allowed to mean in public. It would mean warmth that has survived measurement, which is the only warmth a buyer can move into.\n\nA further result concerns the order in which information should appear. Readers meet the adjective first, because listings open with atmosphere. That order is not neutral, since the first frame colours every later number. A dimension read after cozy can feel like a detail, while the same dimension read first feels like a fact. The ledger therefore works best when it follows the adjective immediately, before photographs and price take over. Proximity is a linguistic device, not a layout preference. It binds the evaluation to its evidence while both are still in working memory. Separated by ten lines of neighbourhood praise, the same ledger would decide less. Writers should treat the because clause as part of the adjective phrase itself. Aconchegante, with a metre beside the bed, is one claim. Aconchegante alone, with measurements in a footnote, is two claims competing for attention. The audit scores content, but placement decides whether content is used. That is why version C keeps its ledger in the room paragraph, not in an appendix. Evidence that arrives late arrives after the visit has already been imagined. Imagination, once furnished, resists eviction by arithmetic [9][10].\n\nThe cases also reveal a hierarchy of readers that listings rarely acknowledge. The couple, the home worker and the host can adapt their plans with some inconvenience. The wheelchair user and the parent with a cot face boundaries that adaptation cannot soften. A desk can move, but a turning circle cannot shrink. A suitcase can wait in the hall, but a cot cannot float above the passage. Decidable copy protects the least adaptable reader first. That priority is not sentimentality, because the least adaptable reader pays the highest price for silence. It is also good business, since boundaries stated early prevent the angriest visits. The framework therefore weights accessibility at fifteen points, equal to dimensions themselves. A listing that measures the room but hides the turning boundary has done only half its work. Measurement without boundary is still a form of selection. It selects the facts that flatter the rectangle and omits the fact that excludes a person [12]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to test aconchegante as a decision, not only as an image. The objective was to audit an invented Portuguese listing that called a small room cozy, intimate and welcoming. The method compared adjective-only, dimensions-added and fit-ledger versions against seven criteria and eight cases. The result was a gradient from eleven to forty five to ninety three points. Adjectives alone decided no case, dimensions decided two, and the ledger decided all eight. The conclusion is that cozy evaluates a room without arranging it. Decidable copy must anchor its warmth with bed, wardrobe, passage, door swing and turning lines.\n\nThe contribution is the fit ledger and its quotability test. A reader should be able to quote the sentence that decided each ordinary case. If no sentence can be quoted, the adjective is carrying weight it cannot bear. That test respects expressive language instead of banning it. Aconchegante may stay, provided it arrives with its because clause. The room is cozy because the bed fits, the passage remains, and the door still swings. Warmth that survives measurement is a promise. Warmth that replaces measurement is an invitation to a wasted journey [1][2].\n\nThree practical rules follow for writers of listings. First, never let a size adjective travel without the rectangle it summarises. Second, state the largest furniture that fits and the first that does not. Third, publish the accessibility boundary in the listing, not at the door. These rules cost a few lines and save visits, disclosures and resentment. They also make beauty more credible, because specific rooms are easier to imagine than vague ones [9][10]. A seller who follows them is not colder than a rival. That seller is warmer in the only sense a buyer can verify.\n\nThe invented scenario limits the claim, and the limit is declared. No real house was measured and no real reader was observed. What was shown is a property of three texts under fixed rules. That property is enough to justify the repair and to invite field testing. Teachers can use the audit to show how expressive choices distribute decision work. Platforms can use it to design listing forms that ask for ledger lines. Readers can use it tomorrow, by asking one question of any cozy room. Which sentence decided the bed, the wardrobe and the door? If the listing cannot answer, the tape measure must travel before the buyer does.\n\nOne final implication concerns teaching. Students often learn expressive language as a list of effects, detached from decisions. The fit ledger gives those effects a consequence that can be counted in a classroom. A class can rewrite one listing three ways and watch decidability change. That exercise joins grammar, semantics and citizenship in a single page. It also respects the beauty of Portuguese, because the adjective survives the exercise. What does not survive is the habit of letting beauty answer questions it never heard. A room, a reader and a tape measure are enough to teach that lesson. The lesson travels beyond housing, to any warm word that asks for money, time or trust. Ask which sentence decided the case. If none did, the word is still only weather, however cozy it sounds [5][6]."
+    }
+  ],
+  "slug": "cozy-room-double-bed-wardrobe-door-swing-fit-ledger-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Eight invented decision cases, the action each should derive from the house listing, and whether each invented version lets them derive it.",
+      "rows": [
+        [
+          "Decision case",
+          "Justified action",
+          "Version A",
+          "Version B",
+          "Version C"
+        ],
+        [
+          "couple leaving double bed",
+          "one side against wall, one side passage",
+          "undecidable",
+          "partly decidable",
+          "correct"
+        ],
+        [
+          "wardrobe 1.80 metres wide",
+          "choose 1.20 metre wardrobe or store elsewhere",
+          "undecidable",
+          "partly decidable",
+          "correct"
+        ],
+        [
+          "desk and chair beside bed",
+          "desk fits only if wardrobe moves out",
+          "undecidable",
+          "partly decidable",
+          "correct"
+        ],
+        [
+          "wheelchair turning circle",
+          "no clear 1.50 metre circle with double bed",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ],
+        [
+          "cot beside double bed",
+          "no safe passage, cot in another room",
+          "undecidable",
+          "partly decidable",
+          "correct"
+        ],
+        [
+          "door swing arc",
+          "keep 0.80 metre swing arc empty",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ],
+        [
+          "two adults dressing",
+          "dress one at a time in side passage",
+          "undecidable",
+          "correct",
+          "correct"
+        ],
+        [
+          "guest sofa bed opened",
+          "open only after desk chair leaves",
+          "undecidable",
+          "correct",
+          "correct"
+        ]
+      ],
+      "source": "Invented teaching materials and listing versions stated in the Approach section; no real house, seller, agent or buyer was examined."
+    },
+    {
+      "caption": "Criterion scores for the three invented listing versions, showing where points are lost.",
+      "rows": [
+        [
+          "Criterion",
+          "Maximum",
+          "Version A",
+          "Version B",
+          "Version C"
+        ],
+        [
+          "adjective scope",
+          "15",
+          "8",
+          "10",
+          "14"
+        ],
+        [
+          "dimensions",
+          "15",
+          "0",
+          "14",
+          "15"
+        ],
+        [
+          "furniture fit",
+          "20",
+          "0",
+          "7",
+          "19"
+        ],
+        [
+          "circulation and door swing",
+          "15",
+          "0",
+          "3",
+          "14"
+        ],
+        [
+          "window light ventilation",
+          "10",
+          "2",
+          "7",
+          "9"
+        ],
+        [
+          "accessibility boundary",
+          "15",
+          "0",
+          "0",
+          "13"
+        ],
+        [
+          "visit threshold",
+          "10",
+          "1",
+          "4",
+          "9"
+        ],
+        [
+          "total",
+          "100",
+          "11",
+          "45",
+          "93"
+        ]
+      ],
+      "source": "Scoring rules and invented versions stated in the Approach section; scores are audit judgements on invented copy, not measurements of a real house."
+    }
+  ],
+  "title": "Cozy Is Not a Floor Plan: A Fit-Ledger Audit of Aconchegante in a Portuguese House Listing"
+}

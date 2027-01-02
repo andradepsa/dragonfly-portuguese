@@ -1,0 +1,308 @@
+{
+  "abstract": "The objective of this article is to audit an invented Portuguese letter defending Saturday opening of a public library. A fictional councillor replies that everything is already on the phone. The method compares three invented letter versions against eight decision cases and six scoring criteria. The criteria separate beneficiaries, digital substitution, print and place needs, cost concession, pilot review and resident voice. The result shows that the praise only version scores 32 points and decides 1 case. Adding a concessive refutation scores 56 points and decides 4 cases. Naming beneficiaries and bounding the proposal scores 91 points and decides all 8 cases. The conclusion is that a strong letter concedes what the phone replaces. It then names who still needs the library door open on Saturday. The framework separates assistance from substitution, so digital services are welcomed without surrendering physical access. It also separates a bounded pilot from an unlimited promise, so caution about cost can support a test rather than block every change.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP005",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented library, council, letter versions, decision cases and scores described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the library, council, residents, letter versions, decision cases and scores are invented teaching materials.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total = beneficiaries 20 + digital substitute refutation 25 + print place and staff 20 + cost concession 15 + pilot and review 10 + clarity and voice 10 = 100 points maximum",
+    "Version A total: 12 + 4 + 6 + 2 + 0 + 8 = 32 points, deciding 1 of 8 invented cases",
+    "Version B total: 14 + 16 + 10 + 5 + 3 + 8 = 56 points, deciding 4 of 8 invented cases",
+    "Version C total: 19 + 23 + 18 + 13 + 9 + 9 = 91 points, deciding 8 of 8 invented cases",
+    "Refutation repair gain: 56 - 32 = 24 points for adding the concessive phone sentence",
+    "Negotiation repair gain: 91 - 56 = 35 points for naming beneficiaries and bounding the proposal",
+    "Case gradient: 8 - 1 = 7 more invented cases decided by the negotiated version than by the praise version",
+    "Pilot bound: 1 Saturday morning per week for 6 months, then 1 public review"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "Saturday library opening digital substitute refutation audit Portuguese",
+    "biblioteca pública sábado argumentação refutação concessão português",
+    "embora celular ajude não substitui biblioteca inclusão digital",
+    "public library opening hours digital divide access barriers",
+    "argumentação produção texto artigo opinião Ensino Médio Calidoscópio",
+    "BNCC EM13LP005 sustentação refutação negociação biblioteca"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:30:04Z",
+  "references": [
+    {
+      "authors": "Melo, B. O. R. de",
+      "database": "revistas unisinos",
+      "source": "Calidoscópio",
+      "source_site": "https://doi.org/",
+      "title": "Argumentação e produção de texto: desafios e possibilidades no Ensino Médio",
+      "url": "https://doi.org/10.4013/cld.2017.153.07",
+      "year": 2017
+    },
+    {
+      "authors": "Moore, C.",
+      "database": "emerald",
+      "source": "New Library World",
+      "source_site": "https://doi.org/",
+      "title": "Sunday opening: an investigation into accessible opening hours and Sunday opening in UK public libraries",
+      "url": "https://doi.org/10.1108/03074800910975241",
+      "year": 2009
+    },
+    {
+      "authors": "MacKenzie, K.",
+      "database": "journals library ualberta",
+      "source": "Evidence Based Library and Information Practice",
+      "source_site": "https://doi.org/",
+      "title": "Public libraries help patrons of color to bridge the digital divide, but barriers remain",
+      "url": "https://doi.org/10.18438/eblip30035",
+      "year": 2021
+    },
+    {
+      "authors": "Santos, M. B. dos",
+      "database": "periodicos ufsc",
+      "source": "Fórum Linguístico",
+      "source_site": "https://doi.org/",
+      "title": "Contra-argumentação e discurso: uma abordagem transdisciplinar",
+      "url": "https://doi.org/10.5007/1984-8412.2017v14n3p2233",
+      "year": 2017
+    },
+    {
+      "authors": "Costa, M. A. L.",
+      "database": "ojs revistacontribuciones",
+      "source": "Contribuciones a Las Ciencias Sociales",
+      "source_site": "https://doi.org/",
+      "title": "Ensino das orações subordinadas concessivas: a abordagem funcional centrada no uso como direcionamento às aulas de língua portuguesa",
+      "url": "https://doi.org/10.55905/revconv.17n.10-450",
+      "year": 2024
+    },
+    {
+      "authors": "Barreto, A. M.; Paradella, M. D.; Assis, S.",
+      "database": "scielo",
+      "source": "Ciência da Informação",
+      "source_site": "https://doi.org/",
+      "title": "Bibliotecas públicas e telecentros: ambientes democráticos e alternativos para a inclusão social",
+      "url": "https://doi.org/10.1590/S0100-19652008000100003",
+      "year": 2008
+    },
+    {
+      "authors": "Souza, L. G. S.; Dumont, L. M. M.",
+      "database": "redalyc",
+      "source": "Encontros Bibli: revista eletrônica de biblioteconomia e ciência da informação",
+      "source_site": "https://doi.org/",
+      "title": "Exclusão e inclusão digitais em bibliotecas públicas municipais da Região Metropolitana de Belo Horizonte: análise do serviço de acesso à internet disponibilizado pelas instituições para o exercício da cidadania",
+      "url": "https://doi.org/10.5007/1518-2924.2018v23n52p48",
+      "year": 2018
+    },
+    {
+      "authors": "Sang, Y.",
+      "database": "intellect",
+      "source": "International Journal of Media & Cultural Politics",
+      "source_site": "https://doi.org/",
+      "title": "The politics of ebooks",
+      "url": "https://doi.org/10.1386/macp.13.3.211_1",
+      "year": 2017
+    },
+    {
+      "authors": "Sisto, M. C.",
+      "database": "pmc",
+      "source": "Publishing Research Quarterly",
+      "source_site": "https://doi.org/",
+      "title": "Publishing and library e-lending: an analysis of the decade before Covid-19",
+      "url": "https://doi.org/10.1007/s12109-022-09880-7",
+      "year": 2022
+    },
+    {
+      "authors": "Grimes, N. D.; Porter, W.",
+      "database": "tandfonline",
+      "source": "Public Library Quarterly",
+      "source_site": "https://doi.org/",
+      "title": "Closing the digital divide through digital equity: the role of libraries and librarians",
+      "url": "https://doi.org/10.1080/01616846.2023.2251348",
+      "year": 2024
+    },
+    {
+      "authors": "Santos, J.; Nascimento, L. A. de L. do; Mata, M. L. da",
+      "database": "scielo",
+      "source": "Em Questão",
+      "source_site": "https://doi.org/",
+      "title": "A Biblioteca Pública brasileira sob o paradigma social da Ciência da Informação: por uma práxis engajada e de combate à desigualdade social",
+      "url": "https://doi.org/10.1590/1808-5245.31.142702",
+      "year": 2025
+    },
+    {
+      "authors": "Loynes, R.; Proctor, R.",
+      "database": "emerald",
+      "source": "Journal of Documentation",
+      "source_site": "https://doi.org/",
+      "title": "The effect of reductions in public library opening hours on book issues: a statistical analysis",
+      "url": "https://doi.org/10.1108/eum0000000007129",
+      "year": 2000
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A public library that closes on Saturday asks weekday workers to read on someone else's schedule. This article examines an invented argumentative letter in Portuguese defending Saturday opening. The letter is addressed to a fictional town council. Its central sentence is simple: a biblioteca deve abrir aos sábados. The library should open on Saturdays. The difficult sentence comes from the other side. A councillor replies that everything is already on the phone.\n\nThat reply sounds modern, economical and difficult to answer. If books, forms, news and courses travel through a screen, why heat a building? Why pay staff for a quiet Saturday morning? The invented letter must answer without pretending that digital access is worthless. It must also avoid pretending that a phone in a pocket equals a library. The audit in this article tests how well three versions perform that balancing act.\n\nThe scenario is invented from beginning to end. There is no real library, council, councillor, reader or letter in this article. The three letter versions, the eight decision cases and the scores are teaching materials. They were created to isolate one argumentative move. That move is the refutation of a digital substitute claim. The claim says that online access makes physical opening unnecessary.\n\nArgumentative writing in school is expected to do more than state a preference. Research on argumentation and text production in high school describes the opinion article as convincing an interlocutor. It also describes refuting divergent opinions as part of that work [1]. The invented letter follows that expectation. Its thesis is Saturday opening. Its divergent opinion is that the phone has already replaced the building.\n\nOpening hours are not a neutral administrative detail. An investigation of accessible opening hours and Sunday opening in public libraries treats weekend hours as a question of access [2]. Saturday is not Sunday, and the invented town is not the country studied there. The underlying point still travels. Hours decide whose working week the library fits. A service open only during paid work is open mainly to those already free.\n\nDigital access inside libraries also depends on hours. A review of research on public libraries and the digital divide reports inconvenient hours among the barriers. It notes particular difficulty for people holding daytime jobs or attending college [3]. That finding sharpens the invented dispute. The councillor invokes digital access against Saturday opening. Yet digital access in the library itself may require the very hours being refused.\n\nThe contribution of this article is a new framework for auditing substitute claims. The framework separates four questions that are often compressed into one. Who cannot come on a weekday? What can a phone actually replace? What still needs print, place, staff or quiet? What concession about cost makes the proposal governable? A letter that answers all four is harder to dismiss.\n\nThree invented versions are compared. Version A praises reading and asks for Saturday opening. Version B concedes that phones help and answers the substitute claim directly. Version C adds named beneficiaries, print and place needs, a cost concession and a review date. The comparison is deliberately narrow. It does not settle library policy for any real town. It shows which sentences change a council decision.\n\nThe Portuguese wording matters because small connectives carry the argument. Embora o celular ajude means although the phone helps. Ele não substitui a biblioteca means it does not replace the library. The first clause concedes something true. The second clause refuses the conclusion drawn from it. Without the concession, the letter sounds nostalgic. Without the refusal, the letter surrenders its thesis.\n\nA second phrase deserves attention: quem trabalha durante a semana. It means whoever works during the week. That phrase names the beneficiary more precisely than todos, everybody. Everybody may already include people free on Tuesday morning. The weekday worker is the reader for whom Saturday is not a luxury. Precision about the beneficiary turns a general wish into an access claim.\n\nThe letter also faces a reader who controls money. A council does not only ask whether reading is good. It asks who will staff the desk, what the morning will cost and when the decision will be reviewed. A purely lyrical defence leaves those questions to opponents. The audit therefore rewards a bounded proposal. Saturday morning, a pilot period and a review date are argumentative tools, not bureaucratic decoration.\n\nThere is a further reason to study this small text. The substitute claim now appears in many public debates. Online forms are said to replace counters. Recorded lessons are said to replace classrooms. Digital catalogues are said to replace shelves. Each claim may be partly true and still overreach. Learning to concede the true part while refusing the overreach is a civic skill. Portuguese lessons can teach that skill on a library letter.\n\nThe article proceeds in four moves. First, it grounds the audit in research on argumentation, concession, libraries and digital access. Second, it states the invented versions, cases, criteria and scoring rules. Third, it compares the versions case by case and criterion by criterion. Finally, it draws a practical rule for student authors. Concede the phone, then name what the phone cannot carry.\n\nOne more feature of the invented letter deserves notice. It is written by residents, not by librarians defending their own posts. That authorship changes the ethos of the text. The writers ask for a service they cannot reach during the week. They do not ask the council to admire books in the abstract. They ask for a door open at the hour their lives allow. The audit keeps that practical voice in view throughout.\n\nThe invented neighbourhood also contains a bus stop, a market and a school gate. Saturday morning already gathers residents for errands and family obligations. Opening the library then joins an existing rhythm instead of inventing a new one. That rhythm is part of the argument, even when the letter does not name it. A service placed inside weekly routines is easier to remember and defend. A service placed against those routines must explain every absence it creates."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Counter-argumentation can be understood as a responsive and dialogic process. It refuses, totally or partially, ideas placed in a determined context [4]. That definition fits the invented letter exactly. The councillor's sentence is already present before the letter begins. The letter does not argue in an empty room. It answers a voice that says the phone is enough. Partial refusal is the heart of the reply.\n\nPartial refusal differs from simple contradiction. A total refusal would deny that phones help readers at all. That denial would be false and easy to defeat. A partial refusal accepts the help and rejects the substitution. Embora muita coisa esteja no celular, nem tudo está. Although much is on the phone, not everything is. The sentence keeps faith with experience while protecting the thesis.\n\nConcessive clauses give that move a grammatical home in Portuguese. Work on teaching concessive subordinate clauses links concession to contrast and broken expectation [5]. The reader expects the phone clause to end the discussion. Instead, the main clause turns against that expectation. Embora ajude, não substitui. Although it helps, it does not replace. The grammar stages the negotiation before the evidence arrives.\n\nArgumentative sequences likewise contain both justification and counter-argument. Studies of student opinion texts draw on that two level description [1]. Version A contains justification without counter-argument. It says reading matters and Saturday would help. Version B adds the counter-argumentative level. Version C adds negotiation about cost, staffing and review. The audit scores that progression explicitly.\n\nPublic libraries have long been described as democratic spaces for access to information. Brazilian research on public libraries and telecentres presents both as organisms for social inclusion [6]. That literature refuses a simple opposition between building and technology. Telecentres and libraries can articulate with each other. The invented letter can therefore welcome digital services. Its claim is that welcome does not require closing the door on Saturday.\n\nDigital inclusion inside municipal public libraries is itself uneven. Research on municipal libraries in a Brazilian metropolitan region analysed internet access services for citizenship [7]. It found institutions offering access while facing obstacles to effective use. That nuance matters for the substitute claim. A service existing somewhere is not the same as a service reachable by a particular person. Hours, distance, skills and queues mediate every promise.\n\nEbooks complicate the picture further. The politics of ebooks involves licensing agreements that constrain public lending libraries [8]. A printed book bought by a library can circulate under familiar rules. An ebook may be licensed, limited, withdrawn or priced for institutions. Tudo está na internet, everything is on the internet, hides those conditions. The letter gains strength when it names one condition calmly.\n\nLibrary e-lending has its own contested history with publishers. An analysis of the decade before the pandemic documents that relationship in detail [9]. Digital lending expanded, but not as a frictionless replacement for print. Catalogues differ, licences differ and some titles are absent. A resident who cannot find a required book online has not been served by abundance elsewhere. The substitute claim must survive title by title, not only in slogans.\n\nDigital equity work by libraries is broader than lending files. Recent writing on closing the digital divide stresses the role of librarians beside connectivity [10]. Help with forms, passwords, printing and searching is part of access. A phone alone does not supply that help at the kitchen table. Saturday opening can bring the helper and the helped into the same room. That meeting is a service, not a sentimental extra.\n\nBrazilian public libraries are also discussed under a social paradigm of information science. Recent research links their practice to combating social inequality and promoting citizenship [11]. That framing supports the letter's beneficiary language. The question is not whether average residents own phones. The question is whether excluded residents can reach information, reading and help. Averages can hide exactly the people a public service exists to reach.\n\nReductions in opening hours have measurable consequences for use. A statistical analysis examined the effect of reduced public library hours on book issues [12]. The invented audit makes no statistical claim of its own. It borrows only the caution that hours and use are connected. Closing a day is not a neutral saving. It changes who can borrow, study, ask and return.\n\nThree layers of the letter can now be separated. The first layer is the thesis: open on Saturdays. The second layer is the refutation: the phone helps but does not substitute. The third layer is the negotiation: morning hours, shared staffing and a review date. Version A has the first layer and fragments of the second. Version B builds the second layer. Version C builds all three without losing warmth.\n\nEllipsis operates inside the substitute claim. Tudo está no celular leaves out whose phone, with what data plan and what skill. It leaves out the child sharing one device with siblings. It leaves out the grandmother who needs large print. It leaves out the worker whose form must be printed and signed. The audit scores whether the letter restores those omitted subjects. A universal word like tudo, everything, should trigger suspicion.\n\nPlace is the companion omission. A library is not only a warehouse for texts. It is a quiet table, a children's corner, a noticeboard and a staffed desk. Some needs are textual, and some are spatial. Studying for an examination needs silence more than bandwidth. A story hour needs a circle of children in one room. The phone can announce both activities. It cannot host either of them.\n\nThere is also a question of tone toward the opponent. Calling the councillor ignorant would feel satisfying and persuade nobody. The stronger letter treats the substitute claim as partly reasonable. It thanks the council for online services. It then shows the resident for whom those services arrive too late, too small or too alone. Respectful concession is not weakness. It is how a minority request becomes a majority decision.\n\nFinally, the letter must survive being quoted in a meeting. A single sentence may be read aloud without the rest. Embora o celular ajude, ele não substitui a biblioteca aos sábados survives quotation. It carries concession, refusal and proposal in one breath. Version C places that sentence near the opening and repeats its logic at the end. Circulation inside a council chamber is part of composition.\n\nNegotiation in argumentation is sometimes mistaken for surrender. In the invented letter, negotiation protects the thesis by limiting its first form. Saturday morning is less than Saturday all day, and a pilot is less than permanence. Those limits answer the budget objection before it hardens into refusal. The thesis remains recognisable because the door still opens when workers can come. A smaller yes that happens can teach more than a larger yes postponed forever.\n\nVoice also carries evidence in a resident letter. The pronoun nós, we, can include workers, parents and older readers in one civic subject. Used carelessly, nós hides disagreement inside the neighbourhood. Used precisely, it follows named groups and shows a coalition rather than a crowd. Version C earns its voice points by that order. First the groups are named, then the shared request can speak for them honestly."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured audit of invented materials. The first step was to fix the invented setting. A neighbourhood public library opens on weekday mornings and afternoons. It closes every Saturday. Residents write a letter in Portuguese to a fictional council. A councillor has replied that everything is already on the phone. That setting was chosen because the substitute claim is plausible.\n\nThe second step was to write three invented letter versions. The selection criteria were stated before scoring. Each version had to defend Saturday opening. Each version had to fit on one page written by residents. No version could name a real library, town, councillor or reader. The sample is therefore three invented texts, not a corpus of real letters. The data source is the wording stated in this section.\n\nVersion A says a leitura transforma vidas, reading transforms lives. It continues pedimos a abertura da biblioteca aos sábados. It adds muitas famílias seriam beneficiadas, many families would benefit. It closes by asking the council to value culture. In English, version A praises reading and requests Saturday opening. It never mentions the phone. It never names who cannot come on weekdays.\n\nVersion B keeps the request and answers the councillor directly. It says embora o celular ajude, ele não substitui a biblioteca. It adds that not every resident has internet, a computer or quiet at home. It names workers and students who are busy during the week. It still gives no staffing concession. It still proposes no pilot period or review date.\n\nVersion C separates beneficiaries, substitutes and negotiation. It names weekday workers, students sharing one phone and older readers needing print. It concedes online renewals, catalogues and some ebooks. It then lists large print, study tables, staff help and a children's story hour. It proposes Saturday morning only, for a six month pilot. It ends by asking for a public review of visits, loans and costs.\n\nEight invented decision cases were then defined. A worker cannot reach the library before weekday closing. A student shares one phone with two siblings. An older reader needs large print books. A jobseeker must complete and print an online form with help. A parent wants a Saturday story hour for a small child. A local history reader needs a printed archive not digitised. A councillor objects to staffing cost. A council asks when the decision will be reviewed.\n\nA version decides a case only when its wording justifies one council response. The justified response may be to open on Saturday morning. It may be to fund staff help rather than only connectivity. It may be to approve a pilot with a review date. What matters is that the letter answers the objection in the room. If the wording needs a sympathetic reader to complete it, the case is undecidable.\n\nThe scoring criteria mirror those cases. Naming beneficiaries and the weekday barrier carries 20 points. Refuting the digital substitute claim carries 25 points. Showing print, place and staff needs carries 20 points. Conceding cost and staffing limits carries 15 points. Proposing a pilot and review carries 10 points. Clarity and resident voice carry 10 points. The maximum total is therefore 100 points.\n\nThe analysis compares the three versions criterion by criterion. It also reviews research on argumentation, concession, opening hours and digital access. That literature justifies treating refutation, beneficiaries and negotiation as separate variables [1][4][6][10]. It does not supply the scores. The scores remain transparent judgements on invented wording. A reader who disagrees can point to the exact criterion. That reader can then change the score and watch the totals move.\n\nTwo safeguards were applied during scoring. The first safeguard was symmetry. The same criterion and maximum were applied to every version. The second safeguard was separation. A version received no refutation points merely for praising reading. It received no negotiation points merely for sounding reasonable. That separation is the methodological heart of the audit. Without it, version A would look stronger than it is.\n\nA fourth possibility was considered as a probe. The council could extend one weekday evening instead of opening on Saturday. That alternative would help some workers and students. The probe was not scored as a fourth version. The reason is that the catalogue variant asks for Saturday opening. The probe still shows what the letter must acknowledge. A good negotiation can mention evenings without surrendering Saturday family use.\n\nThe wording of each version was kept short enough for classroom comparison. Students can read all three letters in one lesson and mark the added sentences. That practical limit shaped the sample and the scoring alike. A longer municipal report might contain budgets, rotas and usage tables. Such a report would answer different questions with different evidence. The audit stays with the letter because the catalogue variant is an argumentative text."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is clear in the totals. Version A scores 32 points out of 100 and decides 1 of the 8 invented cases. Version B scores 56 points and decides 4 cases. Version C scores 91 points and decides all 8 cases. The evidence shows a real gain from answering the phone claim. It also shows a larger combined gain from naming beneficiaries and negotiating. The gain from version A to version B is 24 points. The gain from version B to version C is 35 points.\n\nVersion A decides only the easiest case. A parent who wants a story hour can feel recognised by the praise of culture. Even there, success owes more to prior sympathy than to wording. The letter never meets the objection that everything is on the phone. The finding is that version A works when the decision is already made. It fails exactly where argument is needed, against the substitute claim.\n\nBeneficiary naming is the first wide gap in the audit. Version A receives 12 of 20 points, because many families would benefit is vague. Version B receives 14 points for naming workers and students. Version C receives 19 points for separating workers, phone sharing students and older print readers. One point is withheld because no version names residents with disabilities explicitly. The audit rewards the repair without pretending it is complete.\n\nThat naming explains the worker case directly. A worker who leaves before opening and returns after closing is invisible in version A. The phrase muitas famílias could include that worker or not. Version B makes the weekday barrier visible. Version C adds Saturday morning as the precise remedy. The council is no longer asked to help everybody in general. It is asked to open at the hour a named group can come.\n\nThe student sharing one phone shows why averages mislead. A household may possess a phone and still lack study access. Two siblings, one device and homework deadlines create a queue at home. Version A says nothing about that queue. Version B mentions lack of internet and quiet. Version C names sharing itself as the barrier. The evidence shows that access is a matter of time and contention, not only ownership.\n\nRefutation of the substitute claim is where version B earns its gain. Version A receives 4 of 25 points, because silence leaves the councillor's sentence standing. Version B receives 16 points for the concessive sentence and the access limits. Version C receives 23 points for conceding renewals and ebooks before refusing substitution. Two points are withheld because no version cites local usage figures. Invented figures would be dishonest, so the ceiling is intentional.\n\nThe older reader needing large print tests that refutation concretely. A phone can enlarge some text, and the letter should admit it. Enlargement is not the whole need. The reader may lack a smartphone, data, passwords or confidence with updates. Large print on a shelf asks for none of those. Version C decides the case by naming print as a format, not a nostalgia. Version B gestures at access limits without naming the book in her hands.\n\nThe jobseeker and the online form cut in the opposite direction. Here digital access is genuinely necessary. The form lives online, and paper alone cannot submit it. Version C therefore does not oppose the digital service. It asks for Saturday staff help, a computer and a printer in one place. That request turns the councillor's argument around. If everything is online, residents need a public place to reach it with help.\n\nPrint, place and staff needs form the third criterion. Version A receives 6 of 20 points for invoking culture in general. Version B receives 10 points for mentioning quiet and access. Version C receives 18 points for large print, study tables, staff help and story hour. The local history archive case shows the value of that list. A printed archive not digitised cannot be summoned by a phone. Somebody must open the room where it sits.\n\nThe story hour case reveals a need that is social before it is textual. A recorded story on a phone can entertain one child. It cannot gather neighbours, teach turn taking or let a parent meet other parents. Version A praises culture and partly decides the case. Version C names the Saturday circle itself. The finding matters because councils often count only loans. A room full of children is also library use.\n\nCost concession is where version B stops helping. It receives 5 of 15 points, because answering the phone claim does not answer the budget. Version A receives 2 points for asking the council to value culture. Version C receives 13 points for Saturday morning only and a six month pilot. Two points are withheld because staffing rotation details remain unspecified. A resident letter can concede limits without designing the rota.\n\nThat concession has a quiet persuasive function. Councillors fear open ended commitments more than bounded ones. A pilot converts a permanent promise into a testable decision. Opponents can support the test without surrendering their caution. Supporters gain evidence instead of another year of assertion. The evidence shows that negotiation is not dilution. It is how a thesis survives contact with a budget.\n\nPilot and review form the smallest criterion with outsized effect. Version A receives no points, because it proposes no test or date. Version B receives 3 points for implying that Saturday use would prove itself. Version C receives 9 points for six months and a public review of visits, loans and costs. The review case is decided only by version C. A council that asks when it will judge the decision finally receives an answer.\n\nClarity and resident voice tell a different story. Version A receives 8 of 10 points, because its praise is fluent and warm. Version B also receives 8 points, because the concessive sentence is memorable. Version C receives 9 points. Its lists remain short and its closing request is concrete. The finding matters for teachers who fear that negotiation kills voice. In this audit, precision and warmth coexist without loss.\n\nA possible objection is that version C is longer and therefore unfairly advantaged. The objection misunderstands the audit. Length earns no points by itself. Each point is tied to a named objection that the wording removes. A long letter praising reading and never mentioning phones would score poorly. A short letter with concession, beneficiaries and a pilot could score well. The audit rewards answered objections, not verbosity.\n\nThree teaching consequences follow. The first consequence is to write the opponent's best sentence at the top of the page. The second consequence is to concede its true part in a concessive clause. The third consequence is to bound the proposal so a decision maker can say yes. Those three checks transfer to school uniforms, cycle lanes and lunch quality. Argument becomes negotiation without losing its thesis.\n\nThe limits of the article should be kept in view. The materials are invented and the scores are judgements. No claim is made about how often real councils refuse Saturday opening. No claim is made about any real library or resident. The literature cited supports the distinctions among argumentation, access and digital equity [2][3][6][10]. It does not validate the exact point values. Those values are a transparent teaching device.\n\nThe scores can also be read as a budget for a class with limited space. Suppose only two sentences can be added to version A. The audit says to spend them on concession and beneficiaries. Embora o celular ajude, quem trabalha na semana só pode vir no sábado would transform the letter. Suppose instead that the class adds more praise of reading. The letter would sound richer and decide nothing new. Beauty without refutation leaves the phone claim standing.\n\nA second reading concerns insider knowledge. Librarians and frequent readers may find version C obvious, even fussy. That reaction is evidence for the audit, not against it. What insiders call obvious is exactly what they supply from habit. The letter exists for decision makers who do not use the library. Counting only insider knowledge produces warm, fragile pages. Counting outsider objections produces pages that insiders can skim. Skimming is cheap, while a closed Saturday is not.\n\nThere is a related consequence for how students should revise. The usual classroom exercise corrects spelling, accents and capital letters. That exercise trains attention to the surface of the text. The audit suggests a second exercise beside it. Students keep the opening praise and add the opponent's sentence. Comparing the two revisions shows which repair changes the meeting. Correct spelling matters, and this article does not dismiss it. Correct spelling without refutation still loses the vote.\n\nThe archive case shows why the framework is also about equity. A resident with broadband can correct a closed library by searching at home. A resident without broadband must wait until Monday or go without. Vagueness about access therefore taxes poverty, and poverty often tracks working hours. Saturday opening does not shorten every distance. It does stop the timetable from adding a second, avoidable burden. That is a modest but real form of fairness in public communication.\n\nThe staffing objection adds a final nuance. Some councillors will refuse any new hours whatever the letter says. Version C does not promise to dissolve every constraint. It promises only that the constraint will be bounded and reviewed. A council that knows the pilot terms can judge evidence after six months. A council given only praise must judge competing slogans. Advance bounds preserve agency even when the answer is not yet yes. That agency is part of what a good argumentative letter owes its readers.\n\nThe worker and student cases together expose a hidden calendar inside access. Both readers may value the library and still never appear in weekday statistics. Their absence can then be quoted as lack of demand. Version C interrupts that circle by naming the calendar before counting the visits. A pilot review must therefore record who came, not only how many came. Otherwise the new Saturday readers remain invisible inside a total.\n\nThere is a related lesson about the word apenas, only. Opponents may say apenas algumas pessoas viriam, only a few people would come. Supporters may answer with an equally vague muitas, many. The audit prefers neither adverb without a named group and a review. Named groups make the prediction testable after six months. A testable prediction is fairer to both sides than competing adverbs in a meeting."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The invented letter defending Saturday opening is fluent and unfinished in version A. It praises reading and leaves the phone claim standing. Argumentative writing asks authors to justify a thesis and refute divergent opinions together [1]. Adding the concessive sentence raises the audit score from 32 to 56 points. That repair still decides only 4 of the 8 invented cases. Cost, staffing, archive and review remain unanswered.\n\nThe complete repair names beneficiaries, concedes digital help and bounds the proposal. The negotiated version reaches 91 points and settles every one of the 8 cases. Its advantage is not length. Its advantage is that each sentence answers a different council question. Beneficiaries say who cannot come on weekdays. Concession says what the phone genuinely replaces. Print and place say what it cannot carry. The pilot says how the decision will be judged.\n\nThe framework proposed here therefore separates substitution from assistance. That separation is the contribution of the article. It gives teachers and student authors a way to welcome digital services without surrendering physical access. It also gives them a way to demand Saturday opening without demanding unlimited hours. Two short clauses can carry the refutation. What matters is that the opponent's true point is conceded before it is refused.\n\nFor the classroom, the practical rule can be stated in one breath. Write the objection, concede its truth, then name who still needs the door. A letter that passes all three checks can stay warm without being fragile. A letter that passes only the praise check may sound cultured and still lose to a phone. The residents who wrote the page knew their working week by heart. The page must learn to say it in words [4][6].\n\nNone of this requires letters to list every service a library offers. It requires letters to name the needs that a screen cannot meet alone. Large print, quiet study, staff help and a children's circle share that property. Once Saturday passes, weekday workers cannot recover it by reading cheerfully on Monday. At the public library, that instant is the only free morning in the week. Naming it is a small act of respect for the next reader. It lets a resident letter gather its community in time, not only in praise [3][10].\n\nThe same rule can guide other school arguments. A cycle lane letter should concede traffic worries before answering them. A school lunch article should concede cost before defending quality. A uniform debate should concede family expense before defending equality. In each case, the fragile point is an opponent's partly true sentence. The audit framework asks one question at every such sentence. What must this decision maker not dismiss, and does the page answer it? A letter that answers that question can remain brief, resident voiced and useful.\n\nTeachers can use the audit as a revision game rather than a correction list. Students read a draft letter and play the part of a sceptical councillor. They must state the strongest objection and what evidence would change their vote. Disagreement among those answers reveals the missing sentences without blame. The class then adds the smallest lines that make the answers converge. That exercise joins argumentation, concession and empathy in one practical move. It also leaves the warmth, the local voice and the thesis intact.\n\nA final caution belongs to supporters as much as opponents. Saturday opening will not repair every barrier named in the letter. Transport, safety, caring duties and collection quality still matter after the door opens. The pilot review should listen for those barriers instead of declaring victory early. Honest limits strengthen the next request, whether it concerns evenings, transport or stock. Argument that admits its boundary can be trusted inside that boundary."
+    }
+  ],
+  "slug": "saturday-library-opening-digital-substitute-print-access-refutation-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Eight invented decision cases for a Saturday library opening letter, and whether each invented version answers them.",
+      "rows": [
+        [
+          "Decision case",
+          "Justified response",
+          "Version A",
+          "Version B",
+          "Version C"
+        ],
+        [
+          "worker cannot come on weekdays",
+          "open on Saturday morning",
+          "undecidable",
+          "correct",
+          "correct"
+        ],
+        [
+          "student shares one phone with siblings",
+          "provide study place and access",
+          "undecidable",
+          "correct",
+          "correct"
+        ],
+        [
+          "older reader needs large print",
+          "keep print shelves reachable",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ],
+        [
+          "jobseeker must complete and print a form",
+          "offer staff help and printing",
+          "undecidable",
+          "correct",
+          "correct"
+        ],
+        [
+          "parent wants a Saturday story hour",
+          "host children in the room",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        [
+          "local archive exists only in print",
+          "open the room holding it",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ],
+        [
+          "councillor objects to staffing cost",
+          "bound the hours and pilot",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ],
+        [
+          "council asks for a review date",
+          "review visits loans and costs",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ]
+      ],
+      "source": "Invented teaching materials and letter versions stated in the Approach section; no real library, council or resident was examined."
+    },
+    {
+      "caption": "Criterion scores for the three invented letter versions, showing where the digital substitute claim is answered.",
+      "rows": [
+        [
+          "Criterion",
+          "Maximum",
+          "Version A",
+          "Version B",
+          "Version C"
+        ],
+        [
+          "beneficiaries and weekday barrier",
+          "20",
+          "12",
+          "14",
+          "19"
+        ],
+        [
+          "digital substitute refutation",
+          "25",
+          "4",
+          "16",
+          "23"
+        ],
+        [
+          "print place and staff needs",
+          "20",
+          "6",
+          "10",
+          "18"
+        ],
+        [
+          "cost and staffing concession",
+          "15",
+          "2",
+          "5",
+          "13"
+        ],
+        [
+          "pilot and review proposal",
+          "10",
+          "0",
+          "3",
+          "9"
+        ],
+        [
+          "clarity and resident voice",
+          "10",
+          "8",
+          "8",
+          "9"
+        ],
+        [
+          "total",
+          "100",
+          "32",
+          "56",
+          "91"
+        ]
+      ],
+      "source": "Scoring rules and invented versions stated in the Approach section; scores are audit judgements on invented wording, not measurements of real councils."
+    }
+  ],
+  "title": "Although the Phone Helps, It Does Not Replace the Library: Refuting the Digital Substitute Claim for Saturday Opening in Portuguese"
+}

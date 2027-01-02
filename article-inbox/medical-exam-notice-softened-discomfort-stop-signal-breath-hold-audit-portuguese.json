@@ -1,0 +1,308 @@
+{
+  "abstract": "The objective of this article is to audit an invented Portuguese medical exam notice that softens words to avoid frightening the patient. The method compares three invented notice versions against eight decision cases and six scoring criteria. The criteria separate sensation anchors, counted time, stop signal, staff response, withdrawal clarity and calm plain tone. The result shows that the softened only version scores 21 points and decides 0 cases. Adding sensation anchors and breath counts scores 53 points and decides 4 cases. Adding a stop signal, response promise and withdrawal wording scores 93 points and decides all 8 cases. The conclusion is that softened words should calm fear without removing agency. A usable notice anchors sensation, counts time and prints the signal before courage is required. The framework separates reassurance from agency, so kindness is scored beside usability rather than instead of it. It also separates a counted breath hold from an open ended command to remain still. Teachers can reuse the audit on other notices without changing the criteria.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP006",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented clinic, exam notice versions, decision cases and scores described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the clinic, exam, patient, staff, notice versions, decision cases and scores are invented teaching materials.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total = sensation anchor 20 + counted time 15 + stop signal 25 + staff response 20 + withdrawal clarity 10 + calm plain tone 10 = 100 points maximum",
+    "Version A total: 6 + 3 + 0 + 2 + 1 + 9 = 21 points, deciding 0 of 8 invented cases",
+    "Version B total: 16 + 12 + 6 + 7 + 4 + 8 = 53 points, deciding 4 of 8 invented cases",
+    "Version C total: 19 + 14 + 24 + 18 + 9 + 9 = 93 points, deciding 8 of 8 invented cases",
+    "Anchoring repair gain: 53 - 21 = 32 points for naming pressure, duration and breath count",
+    "Agency repair gain: 93 - 53 = 40 points for adding signal, response promise and withdrawal wording",
+    "Case gradient: 8 - 0 = 8 more invented cases decided by the agency version than by the softened version",
+    "Breath hold bound: count to 10, then breathe; signal at any count pauses capture"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "medical exam notice softened discomfort stop signal breath hold audit Portuguese",
+    "aviso exame médico leve desconforto levante a mão pausar português",
+    "modalização pode sentir eufemismo paciente consentimento linguagem simples",
+    "health literacy plain language patient communication informed consent",
+    "radiographer communication patient expectations pain verbal suggestion",
+    "BNCC EM13LP006 efeitos sentido escolhas expressivas aviso exame"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:38:27Z",
+  "references": [
+    {
+      "authors": "Souza, C. N. de",
+      "database": "scielo",
+      "source": "Alfa",
+      "source_site": "https://doi.org/",
+      "title": "O desenvolvimento da expressão modalizadora “pode ser”: um caso de (inter)subjetivização no português",
+      "url": "https://doi.org/10.1590/1981-5794-1502-2",
+      "year": 2015
+    },
+    {
+      "authors": "Corbari, A. T.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://doi.org/",
+      "title": "Modalizadores: a negociação em artigo de opinião",
+      "url": "https://doi.org/10.1590/1982-4017-160106-3715",
+      "year": 2016
+    },
+    {
+      "authors": "Chehuen Neto, J. A.; Costa, L. A.; Estevanin, G. M.; Bignoto, T. C.; Vieira, C. I. R.; Pinto, F. A. R.; Ferreira, R. E.",
+      "database": "europe pmc",
+      "source": "Ciência & Saúde Coletiva",
+      "source_site": "https://doi.org/",
+      "title": "Functional health literacy in chronic cardiovascular patients",
+      "url": "https://doi.org/10.1590/1413-81232018243.02212017",
+      "year": 2019
+    },
+    {
+      "authors": "Beardmore, C.; England, A.; Cruwys, C.; Carrié, D.",
+      "database": "europe pmc",
+      "source": "Insights into Imaging",
+      "source_site": "https://doi.org/",
+      "title": "How can effective communication help radiographers meet the expectations of patients: a joint statement by the ESR and EFRS",
+      "url": "https://doi.org/10.1186/s13244-024-01868-5",
+      "year": 2024
+    },
+    {
+      "authors": "Ayre, J.; Bonner, C.; Muscat, D. M.; Cvejic, E.; Mac, O.; Mouwad, D.; Shepherd, H. L.; Aslani, P.; Dunn, A. G.; McCaffery, K. J.",
+      "database": "europe pmc",
+      "source": "JAMA Network Open",
+      "source_site": "https://doi.org/",
+      "title": "Online plain language tool and health information quality: a randomized clinical trial",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2024.37955",
+      "year": 2024
+    },
+    {
+      "authors": "Gainey, K.; Smith, J.; McCaffery, K.; Clifford, S.; Muscat, D.",
+      "database": "europe pmc",
+      "source": "BMJ Open",
+      "source_site": "https://doi.org/",
+      "title": "Are plain language summaries published in health journals written according to instructions and health literacy principles? A systematic environmental scan",
+      "url": "https://doi.org/10.1136/bmjopen-2024-086464",
+      "year": 2024
+    },
+    {
+      "authors": "Levy, D. A.; Jordan, H. S.; Lalor, J. P.; Smirnova, J. K.; Hu, W.; Liu, W.; Yu, H.",
+      "database": "europe pmc",
+      "source": "Health Policy and Technology",
+      "source_site": "https://doi.org/",
+      "title": "Individual factors that affect laypeople's understanding of definitions of medical jargon",
+      "url": "https://doi.org/10.1016/j.hlpt.2024.100932",
+      "year": 2024
+    },
+    {
+      "authors": "Rubanets, D.; Badzińska, J.; Kłosowska, J.; Bąbel, P.; Bajcar, E. A.",
+      "database": "europe pmc",
+      "source": "The Journal of Pain",
+      "source_site": "https://doi.org/",
+      "title": "Pain rating is worth a thousand words: nocebo hyperalgesia induced by verbal modeling prevails over the effects of symbolic modeling and verbal suggestion",
+      "url": "https://doi.org/10.1016/j.jpain.2023.11.025",
+      "year": 2024
+    },
+    {
+      "authors": "Feinberg, I. Z.; Gajra, A.; Hetherington, L.; McCarthy, K. S.",
+      "database": "europe pmc",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/",
+      "title": "Simplifying informed consent as a universal precaution",
+      "url": "https://doi.org/10.1038/s41598-024-64139-9",
+      "year": 2024
+    },
+    {
+      "authors": "Barlet, M. H.; Barks, M. C.; Ubel, P. A.; Davis, J. K.; Pollak, K. I.; Kaye, E. C.; Weinfurt, K. P.; Lemmon, M. E.",
+      "database": "europe pmc",
+      "source": "JAMA Network Open",
+      "source_site": "https://doi.org/",
+      "title": "Characterizing the language used to discuss death in family meetings for critically ill infants",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2022.33722",
+      "year": 2022
+    },
+    {
+      "authors": "Sonoda, B. M.; Bonadio, C. B.; Krauser, C.",
+      "database": "europe pmc",
+      "source": "Revista Brasileira de Enfermagem",
+      "source_site": "https://doi.org/",
+      "title": "Health literacy development of primary health care patients: qualitative research",
+      "url": "https://doi.org/10.1590/0034-7167-2024-0154",
+      "year": 2024
+    },
+    {
+      "authors": "Hosseinifar, S.; Afkhamzadeh, A.; Moayeri, H.; Ghaderi, S.; Mahmoodi, H.",
+      "database": "europe pmc",
+      "source": "BMC Medical Education",
+      "source_site": "https://doi.org/",
+      "title": "Teach back educational strategy on knowledge about breast cancer among low health literate women",
+      "url": "https://doi.org/10.1186/s12909-024-06430-x",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A medical exam notice in Portuguese often tries to calm the reader before it informs the reader. It says o exame é rapidinho, the exam is very quick. It says você pode sentir um leve desconforto, you may feel slight discomfort. It says fique tranquilo, stay calm. Each phrase is kind. Each phrase also hides a decision. How quick is quick, compared with what, and counted from when? How slight is slight, for whom, and at which moment of the exam? What should the patient do if calm becomes impossible halfway through?\n\nThis article examines an invented exam notice and three invented versions of its wording. The clinic, the exam, the patient, the staff and every score in this article are fictional teaching materials. No real notice was collected. No real patient was observed, interviewed or measured. The invented exam is deliberately generic. It involves lying still, holding the breath for short counted intervals and tolerating pressure or noise. That generic shape is enough to test the language. The question is not which machine is used. The question is what the words allow the patient to do.\n\nThe central claim is simple and practical. Softened words can protect a patient from fear, but softened words alone cannot protect a patient during the exam. A notice also needs an anchor for sensation, a count for time and a signal for stopping. Without those anchors, leve desconforto asks the patient to trust an adjective. With those anchors, the same adjective becomes part of an agreement. The patient knows what may be felt, how long it may last and how to ask for a pause. Calm then rests on information rather than on obedience.\n\nPortuguese modal language is well suited to this negotiation. Research on the modalizing expression pode ser in Brazilian Portuguese shows how a speaker marks an epistemic position toward what is said [1]. The invented notice uses a cousin of that move. Você pode sentir um leve desconforto means you may feel slight discomfort. The verb pode softens certainty. It neither promises pain nor promises its absence. That honesty is valuable. The problem begins when pode is asked to do all the work alone, with no scale, no duration and no reply channel.\n\nModalizers also negotiate the relationship between writer and reader. Work on modalizers in opinion articles separates emphatic negotiation from attenuated negotiation, with strong and weak assertion as different strategies [2]. An exam notice usually chooses attenuation. It weakens assertion to avoid frightening the reader. Attenuation becomes a problem only when it also weakens instruction. Pode sentir is attenuated and honest. Levante a mão se quiser pausar, raise your hand if you want to pause, is direct and kind. A good notice needs both registers, each in its proper place.\n\nHealth literacy research explains why that mixture matters. A Brazilian study of functional health literacy in chronic cardiovascular patients linked lower literacy with poorer comprehension of disease and medical instructions [3]. It also linked lower literacy with a rarer habit of questioning professionals. That second link is crucial here. A patient who rarely questions professionals needs the notice to ask the question in advance. The stop signal printed on paper gives permission before courage is required in the room. Permission given early is easier to use under stress.\n\nCommunication in imaging has its own professional literature. A joint statement on how effective communication helps radiographers meet patient expectations treats communication as part of the examination itself [4]. That framing supports the audit in this article. Words before the exam shape cooperation during the exam. A patient who understands the breath count can cooperate with it. A patient who only heard rapidinho must guess when stillness will end. Guessing is tiring, and tired patients move, breathe, panic or silently endure.\n\nThe contribution of this article is a new framework for auditing softened exam notices. The framework separates six jobs that notices often compress into one reassuring sentence. It asks whether sensation is anchored, whether time is counted and whether a stop signal exists. It asks whether staff response is promised, whether withdrawal is named and whether tone stays calm. A notice can score well on calm tone and badly on every other job. That separation is the point. Kindness and usability are related, but they are not the same variable.\n\nThree invented versions are compared. Version A softens only, with rapidinho, leve desconforto and fique tranquilo. Version B adds a sensation anchor, a duration estimate and a counted breath hold. Version C adds a stop signal, a staff response promise, pause consequences and a teach-back line. The comparison is narrow by design. It does not judge any real clinic, exam or professional. It shows which sentences change what an invented patient can decide in eight invented cases.\n\nThe Portuguese diminutive deserves special attention. Rapidinho is not merely fast. The suffix -inho adds affection and smallness. It shrinks the exam in the imagination. That shrinking can help a nervous reader begin. It can also make a twelve minute exam feel like a broken promise at minute four. The audit therefore treats diminutives as emotional tools with a factual cost. They may stay, but they should not travel alone. A number beside the diminutive keeps affection honest.\n\nA similar tension lives inside leve, slight. Slight compared with childbirth, surgery or a stubbed toe are different claims. Slight pressure, slight burning and slight dizziness ask for different responses. The adjective without a noun of sensation is almost empty. Pressão, pressure, tells the body what to expect. Dor aguda, sharp pain, tells the patient what should be reported at once. The notice that names both teaches discrimination. The patient can then distinguish expected discomfort from a warning sign.\n\nThere is also a question of voice. Many notices speak in impersonal forms. Será solicitado que o paciente permaneça imóvel means it will be requested that the patient remain still. Nobody asks, nobody listens and nobody pauses. The grammar removes both parties from the room. Version C restores them with você and nós. Você levanta a mão, you raise your hand. Nós pausamos e perguntamos, we pause and ask. Agency returns to both sides of the sentence. That return is not decoration. It is the mechanism of consent in miniature.\n\nThe article proceeds in four moves. First, it grounds the audit in research on modalization, health literacy, plain language and consent. Second, it states the invented versions, cases, criteria and scoring rules. Third, it compares the versions case by case and criterion by criterion. Finally, it draws a practical rule for writers of patient notices. The rule that emerges joins gentleness, concrete sensation, counted minutes and an agreed gesture.\n\nOne more feature of the invented notice deserves notice. It is read at home, often the night before, sometimes by a relative reading aloud. The reader may be tired, worried or in pain already. Sentences must survive that reading condition. Short lines, concrete nouns and one instruction at a time are not stylistic preferences here. They are access conditions. A notice that only works for a calm, literate reader at a desk has failed its real audience. The audit keeps that kitchen table reading in view throughout."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Modalization marks the position of the speaker toward what is said. The expression pode ser has been studied as a modalizing resource with epistemic value in Brazilian Portuguese [1]. Exam notices use related resources constantly. Pode sentir, may feel, marks possibility. Costuma ser rápido, is usually quick, marks habit. É normal sentir pressão, it is normal to feel pressure, marks expectedness. Each marker calibrates certainty. Calibration is honest when the underlying event really varies between patients. Calibration becomes evasion when it hides what the clinic actually knows.\n\nAttenuated negotiation is the second linguistic layer. Modalizers can soften assertion and manage the relationship with the interlocutor [2]. In an exam notice, attenuation protects the relationship between clinic and patient. Nobody wants a notice that sounds like a threat. Yet attenuation has a direction. It should soften predictions about sensation, not instructions about action. Você pode sentir pressão attenuates a prediction. Você pode levantar a mão grants a permission. The same verb pode does opposite work in the two sentences. The audit scores that difference explicitly.\n\nFunctional health literacy connects reading skill with comprehension of instructions. Brazilian research found inadequate functional health literacy in more than half of one cardiovascular outpatient sample [3]. Lower literacy was associated with impaired comprehension and with rarely questioning professionals. An exam notice cannot repair schooling in one page. It can, however, lower the cost of understanding. Concrete anchors, counts and signals are comprehension aids. They convert abstract reassurance into a sequence the reader can rehearse mentally before arriving.\n\nRadiographer communication guidance treats expectation management as clinical work. The joint statement by radiographer and radiology bodies links effective communication with meeting patient expectations [4]. Expectations are formed before the patient enters the room. The notice is where those expectations are first set. If the notice promises rapidinho and the exam lasts longer, trust is spent early. If the notice states an approximate duration and a breath count, the same minutes feel governed. Governed time is easier to endure than uncounted time.\n\nPlain language tools can improve health information quality. A randomized clinical trial tested an online plain language tool for health information [5]. The relevance here is not the tool itself. The relevance is the principle that wording changes are testable interventions. Replacing leve desconforto with pressão por alguns segundos is such an intervention. Adding levante a mão para pausar is another. Each change can be audited against cases before any patient is exposed to it. That is exactly what the invented audit does.\n\nPlain language summaries are also judged against health literacy principles. A systematic environmental scan asked whether summaries in health journals follow instructions and health literacy principles [6]. The scan found room between intention and practice. Exam notices face the same gap. A clinic may intend kindness and still print unusable vagueness. Intention does not reach the patient. Only the printed sentence reaches the patient. The audit therefore scores sentences, not intentions. That discipline keeps the analysis fair to kind writers with weak texts.\n\nMedical jargon adds a further barrier. Research on lay understanding of medical jargon definitions shows that individual factors shape comprehension [7]. Words such as contraste, sedação and jejum may be routine for staff and opaque for patients. Softening does not solve opacity. Um remedinho na veia, a little medicine in the vein, is soft and still unclear. Plain naming plus a plain consequence works better. The patient needs to know what enters the body, why, and what feeling may follow. Diminutives cannot substitute for that chain.\n\nExpectation itself can shape reported pain. Experimental work on nocebo hyperalgesia shows that verbal modelling and verbal suggestion can influence pain ratings [8]. That finding cuts in two directions. Alarming words may amplify expected pain. Unrealistically soft words may create a mismatch when sensation arrives. The mismatch can then be read as danger or betrayal. Anchored wording aims between alarm and false promise. It predicts a sensation, bounds its duration and offers a response. Prediction with an exit is calmer than prediction without one.\n\nInformed consent depends on comprehension, not only on signature. Simplifying informed consent has been proposed as a universal precaution [9]. A universal precaution assumes that any reader may struggle, without singling anyone out. That assumption fits exam notices perfectly. Every reader receives the anchor, the count and the signal. Nobody must confess low literacy to receive usable wording. Nobody must confess fear to receive a stop signal. Universality removes stigma from clarity. Clarity becomes the default register of the clinic.\n\nSoftened language around difficult topics is well documented in clinical talk. Research characterizing language used to discuss death in family meetings shows how wording choices carry emotional and ethical weight [10]. An exam notice is a far smaller stage. The mechanism is similar, though. Euphemism can protect feelings while obscuring the event. The ethical question is whether protection still leaves the person able to act. A patient who cannot tell pressure from warning pain cannot act well. Protection that removes discrimination has gone too far.\n\nHealth literacy also develops inside services, not only inside patients. Qualitative research on health literacy development among primary health care patients treats the service encounter as part of literacy itself [11]. That perspective reframes the notice. The notice is a teaching encounter before the exam encounter. It can teach the breath count, the signal and the vocabulary of sensation. Teaching early reduces teaching under pressure later. Staff then confirm understanding instead of introducing everything beside the machine. Confirmation is shorter, calmer and safer than first instruction.\n\nTeach-back closes the loop between printed words and understood words. A study of teach-back education among women with low health literacy reported gains in knowledge [12]. The invented notice borrows a modest version of that idea. Its final line invites the patient to repeat the signal at reception. Antes de começar, diga com suas palavras como vai pedir uma pausa. Before starting, say in your own words how you will ask for a pause. One sentence turns reading into rehearsal. Rehearsal is what survives nervousness.\n\nThree layers of the notice can now be separated. The first layer is reassurance: rapidinho, leve, tranquilo. The second layer is anchoring: pressure, seconds, breath counts and warning signs. The third layer is agency: signal, staff response, pause and withdrawal. Version A has only the first layer. Version B builds the second layer. Version C builds all three without losing warmth. The audit scores that progression criterion by criterion. Warmth is retained as a criterion so that clarity cannot win by becoming cold.\n\nEllipsis operates inside softened notices just as it operates inside slogans. Leve desconforto omits where, when and for how long. Fique tranquilo omits what to do when tranquillity fails. É rapidinho omits the starting point of the count. The audit scores whether each version restores those omitted elements. Restoring them is not pedantry. Each omission corresponds to a moment when the patient must improvise. Improvisation during a breath hold is exactly what a notice should prevent.\n\nFinally, the notice must survive being quoted by a relative at midnight. A single sentence may be read aloud without the rest. Se a pressão virar dor forte, levante a mão e nós pausamos survives quotation. If pressure becomes strong pain, raise your hand and we pause. It carries anchor, threshold, signal and response in one breath. Version C places that sentence in bold and repeats its logic at the end. Circulation inside a family is part of composition."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured audit of invented materials. The first step was to fix the invented setting. A fictional clinic sends a one page notice in Portuguese before a generic imaging style exam. The patient must lie still, hold the breath for counted intervals and tolerate pressure or noise. Staff may leave the immediate area during image capture while remaining able to hear or see the patient. That setting was chosen because softened wording is plausible there. It is also a setting where a stop signal must work without a long sentence.\n\nThe second step was to write three invented notice versions. The selection criteria were stated before scoring. Each version had to fit on one page and address the patient as você. No version could name a real clinic, exam, professional or patient. The sample is therefore three invented texts, not a corpus of real notices. The data source is the wording stated in this section. The protocol compares versions against the same cases and the same criteria. That symmetry is the methodological heart of the audit.\n\nVersion A says o exame é rapidinho e você pode sentir um leve desconforto. It continues fique tranquilo e permaneça imóvel durante o exame. In English, version A promises a very quick exam, slight discomfort, calm and stillness. It gives no duration in minutes. It gives no breath count in seconds. It names no sensation beyond discomfort. It offers no signal, no pause and no withdrawal wording. Its tone is warm and its instructions are almost empty.\n\nVersion B keeps the reassurance and adds anchors. It says o exame dura cerca de doze minutos, the exam lasts about twelve minutes. It says você vai sentir pressão por alguns segundos, you will feel pressure for a few seconds. It says segure o ar contando até dez, hold your breath counting to ten. It warns that sharp pain should be reported to staff. It still offers no agreed signal for use during capture. It still says nothing about pausing or stopping entirely.\n\nVersion C separates reassurance, anchoring and agency. It keeps the twelve minute estimate and the counted breath hold. It distinguishes expected pressure from strong or sharp pain. It states levante a mão ou diga pare para pausar, raise your hand or say stop to pause. It promises nós pausamos, perguntamos o que você sentiu e só continuamos com o seu sim. We pause, ask what you felt and continue only with your yes. It ends with a teach-back line for reception.\n\nEight invented decision cases were then defined. Pressure becomes sharp pain during capture. Panic rises while the patient must remain still. A breath hold feels longer than the patient can manage. The patient needs to cough or swallow. Dizziness appears after standing instructions begin. The patient freezes and cannot speak. Staff are outside the immediate area during capture. The patient wants to stop the exam entirely. Each case asks what the printed wording allows the patient to do next.\n\nA version decides a case only when its wording justifies one clear patient action. The justified action may be to raise a hand, say pare or report a warning sign. It may be to wait for a counted interval because the end is known. What matters is that the notice answers the moment in the room. If the wording needs a brave or inventive patient to complete it, the case is undecidable. Silence under softened wording is not counted as consent. Stillness is not counted as comfort.\n\nThe scoring criteria mirror those cases. Anchoring sensation and warning signs carries 20 points. Counting duration and breath holds carries 15 points. Providing a usable stop signal carries 25 points. Promising staff response and pause consequences carries 20 points. Naming withdrawal clearly carries 10 points. Calm tone and plain Portuguese carry 10 points. The maximum total is therefore 100 points. The weights privilege agency because reassurance without agency is the failure under study.\n\nThe analysis compares the three versions criterion by criterion. It also reviews research on modalization, health literacy, plain language and consent. That literature justifies treating reassurance, anchoring and agency as separate variables [1][3][5][9]. It does not supply the scores. The scores remain transparent judgements on invented wording. A reader who disagrees can point to the exact criterion. That reader can then change the score and watch the totals move. Transparency is preferred over false precision.\n\nTwo safeguards were applied during scoring. The first safeguard was symmetry. The same criterion and maximum were applied to every version. The second safeguard was separation. A version received no agency points merely for sounding kind. It received no anchoring points merely for using a diminutive. That separation prevents version A from looking stronger than it is. A fourth possibility was considered as a probe. A video link could show the exam in advance. The probe was not scored, because the catalogue variant concerns the written notice itself."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is clear in the totals. Version A scores 21 points out of 100 and decides 0 of the 8 invented cases. Version B scores 53 points and decides 4 cases. Version C scores 93 points and decides all 8 cases. The evidence shows a real gain from anchoring sensation and counting time. It also shows a larger gain from adding a signal, a response promise and withdrawal wording. The gain from version A to version B is 32 points. The gain from version B to version C is 40 points.\n\nVersion A decides none of the eight cases. A patient who feels mild pressure and stays calm can follow fique tranquilo, but that calm moment is not one of the decision cases. Success there owes more to the patient than to the wording. The notice never says how long stillness lasts. It never distinguishes pressure from warning pain. The finding is that version A works when nothing goes wrong. It fails exactly where a notice is needed, at the first unexpected sensation. Reassurance alone is a fair weather instrument.\n\nAnchoring sensation is the first wide gap in the audit. Version A receives 6 of 20 points, because leve desconforto names neither place nor quality. Version B receives 16 points for pressure, seconds and a sharp pain warning. Version C receives 19 points for adding a threshold sentence in bold. One point is withheld because no version illustrates sensation with a picture. The audit rewards the repair without pretending it is complete. A named sensation can be recognized when it arrives.\n\nThat anchoring explains the sharp pain case directly. In version A, sharp pain contradicts the promise of slight discomfort. The patient must decide whether the clinic was wrong or the body is in danger. That decision is frightening and slow. In version B, sharp pain is already named as reportable. In version C, sharp pain is also linked to a hand signal and a pause. The evidence shows that discrimination, not sedation of language, is what protects the patient. Expected and warning sensations must not share one adjective.\n\nCounting time is the second gap. Version A receives 3 of 15 points, because rapidinho shrinks time without measuring it. Version B receives 12 points for twelve minutes and a breath count to ten. Version C receives 14 points for repeating the count beside the pause rule. One point is withheld because no version states what happens if capture must be repeated. Uncounted time expands under anxiety. Counted time has edges, and edges can be waited for.\n\nThe breath hold case shows why counts matter in the body. Segure o ar without a number asks for open ended obedience. Segure o ar contando até dez gives the lungs a finish line. A patient who reaches seven knows the end is near. A patient who cannot reach ten needs a rule for that failure. Version C supplies the rule through the signal and the pause promise. Version B supplies the count but not the exit. The finding is that counts and exits belong in the same sentence.\n\nThe stop signal is where version C earns its largest gain. Version A receives no points, because no signal is printed. Version B receives 6 of 25 points, because reporting sharp pain is mentioned without a channel during capture. Version C receives 24 points for hand, voice, bold placement and repetition. One point is withheld because no version offers a squeeze ball for patients who cannot raise a hand. A signal must work when speech is difficult. That requirement should shape every future revision.\n\nThe freezing case tests that requirement most severely. A frightened patient may become silent and still. Version A reads that stillness as success, because permaneça imóvel was obeyed. Version B also lacks a nonverbal channel during capture. Version C gives the hand a job before fear arrives. Raising a hand is smaller than composing a sentence. Smaller actions survive panic better than polite explanations. The evidence demonstrates that agency must be designed for the worst minute, not the best one.\n\nStaff response and pause consequences form the fourth criterion. Version A receives 2 of 20 points, because nobody in the text responds to anything. Version B receives 7 points for implying that reported pain will be heard. Version C receives 18 points for pausing, asking and continuing only with a yes. Two points are withheld because rescheduling cost and timing remain unspecified. A signal without a promised response is only a gesture. The promise converts gesture into agreement.\n\nThat promise has a quiet persuasive function before the exam begins. Patients who know they can pause often need to pause less. Control reduces the urgency to escape. The notice can therefore be honest about discomfort without increasing refusal. Version A tries to prevent refusal by minimizing sensation. Version C tries to prevent refusal by guaranteeing response. The second strategy respects the patient as a party to the exam. Respect is not the opposite of efficiency here. It is a condition of cooperation.\n\nWithdrawal clarity is smaller in points and larger in principle. Version A receives 1 of 10 points, because stopping is never mentioned. Version B receives 4 points, because reporting pain implies some agency. Version C receives 9 points for naming pause, continuation only with consent and stopping entirely. One point is withheld because the notice does not state whom to contact after leaving. Consent that cannot be withdrawn in words will be withdrawn in panic. Printed withdrawal keeps the decision verbal and calm.\n\nCalm tone and plain Portuguese tell a different story. Version A receives 9 of 10 points, because its diminutives are warm and simple. Version B receives 8 points, because numbers slightly cool the tone. Version C also receives 9 points. Its bold threshold sentence remains short, concrete and kind. The finding matters for writers who fear that clarity must sound alarming. In this audit, precision and warmth coexist without loss. The coldest sentence in version A is arguably permaneça imóvel, remain still, with no exit attached.\n\nA possible objection is that version C is longer and therefore unfairly advantaged. The objection misunderstands the audit. Length earns no points by itself. Each point is tied to a named moment that the wording resolves. A long notice full of diminutives and no signal would score poorly. A short notice with anchor, count and signal could score well. The audit rewards answered moments, not verbosity. One page remains enough when each sentence has one job.\n\nThree teaching consequences follow for Portuguese lessons. The first consequence is to underline every softened word and ask what it hides. The second consequence is to add the missing anchor, count or signal beside it. The third consequence is to read the revision aloud as a frightened relative at midnight. Those three checks transfer to school notices, consent forms and workplace instructions. Language study becomes civic protection without leaving the text. Students learn modalization by repairing a real genre.\n\nThe limits of the article should be kept in view. The materials are invented and the scores are judgements. No claim is made about how often real clinics print weak notices. No claim is made about any real exam, patient or professional. The literature cited supports distinctions among modalization, literacy, plain language and consent [2][4][6][9]. It does not validate the exact point values. Those values are a transparent teaching device. Their purpose is comparison, not measurement of the world.\n\nThe scores can also be read as a budget for a notice with little space. Suppose only two sentences can be added to version A. The audit says to spend them on threshold and signal. Se a pressão virar dor forte, levante a mão e nós pausamos would transform the notice. Suppose instead that the clinic adds more reassurance. The notice would sound kinder and decide nothing new. Kindness without a channel leaves the patient alone with the adjective. That sentence is the whole argument in miniature.\n\nA second reading concerns insider knowledge. Staff who perform the exam daily may find version C obvious, even fussy. That reaction is evidence for the audit, not against it. What insiders call obvious is exactly what they supply from habit. The notice exists for the person who has never lain on that table. Counting only insider knowledge produces warm, fragile pages. Counting outsider moments produces pages that insiders can skim. Skimming is cheap, while panic during capture is not.\n\nThere is a related consequence for how students should revise. The usual classroom exercise corrects spelling, accents and capital letters. That exercise trains attention to the surface of the text. The audit suggests a second exercise beside it. Students keep the softened opening and add the missing signal. Comparing the two revisions shows which repair changes the room. Correct spelling matters, and this article does not dismiss it. Correct spelling without a stop signal still abandons the patient.\n\nThe dizziness case adds a final nuance about sequence. Instructions after the exam often begin while the patient is still lying down. Levante devagar, get up slowly, needs a reason and a waiting point. Version C links dizziness to sitting, waiting and calling staff before standing. Version A offers calm without sequence. Sequence is a form of care that adjectives cannot provide. First sit, then wait, then stand is a small narrative the body can follow. Notices should narrate the body in order.\n\nThe cough case exposes another hidden assumption. Stillness instructions often forget involuntary actions. A patient who must cough needs permission before the cough arrives. Version C treats coughing as a pause case rather than a failure. That framing protects image quality as well as dignity. A paused capture can be repeated calmly. A suppressed cough can ruin the image and shame the patient. The framework therefore counts bodily honesty as cooperation. The body is not an obstacle to the exam. It is the reason for the exam.\n\nA last comparison concerns the relative who reads the notice aloud. Version A gives that relative only reassurance to repeat at the kitchen table. Version B gives numbers and sensation words that can be rehearsed together. Version C gives a gesture that can be practised before leaving home. Practising a raised hand may look theatrical for ten seconds. It also makes the signal familiar before fear makes invention difficult. Familiarity is a quiet form of preparation. The notice that invites rehearsal treats the family as part of care, not as an audience for reassurance."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The invented exam notice is kind and unfinished in version A. It softens fear and leaves the patient without anchors, counts or a signal. Modal language can calibrate certainty honestly, as research on pode ser shows [1]. Calibration alone, however, does not tell a hand what to do. Adding anchors and counts raises the audit score from 21 to 53 points. That repair still decides only 4 of the 8 invented cases. Panic, freezing, absence and withdrawal remain unanswered.\n\nThe complete repair adds a stop signal, a staff response promise and withdrawal wording. The negotiated version reaches 93 points and settles every one of the 8 cases. Its advantage is not length. Its advantage is that each sentence answers a different moment in the room. Anchors say what may be felt. Counts say how long it may last. The signal says how to ask for a pause. The promise says what staff will do next.\n\nThe framework proposed here therefore separates reassurance from agency. That separation is the contribution of the article. It gives teachers, students and notice writers a way to keep softened words without surrendering usability. It also gives them a way to demand clarity without demanding alarming language. Two short clauses can carry the threshold and the signal. What matters is that permission is printed before courage is required. Permission printed early is consent made practical.\n\nFor the classroom, the practical rule can be stated in one breath. Soften the fear, anchor the sensation, count the time and print the signal. A notice that passes all four checks can stay warm without being fragile. A notice that passes only the softening check may sound caring and still fail at minute four. Communication guidance for radiographers treats expectation as part of the exam [4]. The notice is where that expectation is first written. Writing it well is clinical work in Portuguese.\n\nNone of this requires notices to list every risk a clinic can imagine. It requires notices to name the sensations that change patient action. Pressure, sharp pain, panic, cough and dizziness share that property. Simplifying consent as a universal precaution supports giving every reader the same usable wording [9]. Nobody should need to confess fear or low literacy to receive a signal. The signal belongs on the page for everyone. Universality is what makes clarity kind.\n\nThe same rule can guide other school and civic texts. A vaccination notice should anchor sensation and name the waiting time. A school trip form should print the contact signal beside the reassurance. A workplace instruction should count the interval and name the pause rule. In each case, the fragile point is a softened sentence with no exit. The audit framework asks one question at every such sentence. What must this reader do at the worst minute, and does the page answer it? A notice that answers that question can remain brief, warm and useful.\n\nThe hand raised in time is a small sentence spoken by the body. Portuguese lessons can teach students to write the words that make that sentence possible. Leve desconforto may remain on the page, provided pressure, count and signal stand beside it. Then softening protects the reader without abandoning the patient. That balance is the standard this audit proposes for every future notice [3][12].\n\nA notice revised in this way also teaches staff what to confirm at the door. Reception can ask about the signal, the breath count and the warning threshold in under a minute. That brief confirmation turns printed permission into shared expectation before capture begins. It costs little time and returns agency to the person on the table."
+    }
+  ],
+  "slug": "medical-exam-notice-softened-discomfort-stop-signal-breath-hold-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Eight invented decision cases for a softened medical exam notice, and whether each invented version answers them.",
+      "rows": [
+        [
+          "Decision case",
+          "Justified action",
+          "Version A",
+          "Version B",
+          "Version C"
+        ],
+        [
+          "pressure becomes sharp pain",
+          "signal and report warning pain",
+          "undecidable",
+          "correct",
+          "correct"
+        ],
+        [
+          "panic rises during stillness",
+          "pause with an agreed signal",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ],
+        [
+          "breath hold feels too long",
+          "count to ten or signal to pause",
+          "undecidable",
+          "correct",
+          "correct"
+        ],
+        [
+          "patient needs to cough",
+          "pause capture without shame",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ],
+        [
+          "dizziness after the exam",
+          "sit, wait and call staff",
+          "undecidable",
+          "correct",
+          "correct"
+        ],
+        [
+          "patient freezes and cannot speak",
+          "raise a hand instead of speaking",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ],
+        [
+          "staff are outside during capture",
+          "use hand or voice signal channel",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ],
+        [
+          "patient wants to stop entirely",
+          "withdraw consent in plain words",
+          "undecidable",
+          "correct",
+          "correct"
+        ]
+      ],
+      "source": "Invented teaching materials and notice versions stated in the Approach section; no real clinic, exam or patient was examined."
+    },
+    {
+      "caption": "Criterion scores for the three invented notice versions, showing where softened discomfort gains anchors and agency.",
+      "rows": [
+        [
+          "Criterion",
+          "Maximum",
+          "Version A",
+          "Version B",
+          "Version C"
+        ],
+        [
+          "sensation anchor and warning signs",
+          "20",
+          "6",
+          "16",
+          "19"
+        ],
+        [
+          "counted duration and breath hold",
+          "15",
+          "3",
+          "12",
+          "14"
+        ],
+        [
+          "usable stop signal",
+          "25",
+          "0",
+          "6",
+          "24"
+        ],
+        [
+          "staff response and pause consequences",
+          "20",
+          "2",
+          "7",
+          "18"
+        ],
+        [
+          "withdrawal clarity",
+          "10",
+          "1",
+          "4",
+          "9"
+        ],
+        [
+          "calm tone and plain Portuguese",
+          "10",
+          "9",
+          "8",
+          "9"
+        ],
+        [
+          "total",
+          "100",
+          "21",
+          "53",
+          "93"
+        ]
+      ],
+      "source": "Scoring rules and invented versions stated in the Approach section; scores are audit judgements on invented wording, not measurements of real clinics."
+    }
+  ],
+  "title": "Slight Discomfort, Raise Your Hand: Anchoring Sensation and Printing a Stop Signal in a Softened Medical Exam Notice in Portuguese"
+}

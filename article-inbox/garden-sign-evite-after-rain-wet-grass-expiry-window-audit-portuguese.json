@@ -1,0 +1,308 @@
+{
+  "abstract": "The objective of this article is to audit the missing expiry time on an invented garden sign in Portuguese. The sign says evite pisar na grama após a chuva, avoid stepping on the grass after the rain. The method compares three invented sign versions against eight decision cases and six scoring criteria. The criteria separate directive force, the start of the restricted window, the expiry test, the named surface condition, the alternative route and permanence on a fixed support. The result shows that the evite version scores 28 points and decides 2 cases. The proibido version scores 34 points and also decides 2 cases, because stronger force does not supply a re-entry time. The version that names wet grass, a stone path and a dry and firm touch test scores 92 points and decides all 8 cases. The conclusion is that a permanent sign cannot carry a clock-based expiry by itself. It must either name an observable condition that visitors can test, or be paired with an updateable notice that states when the restriction ends.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP006",
+  "classification": [
+    "Portuguese"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit scoring.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented garden, sign versions, decision cases and scores described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the garden, lawn, stone path, visitors, sign versions, decision cases and scores are invented teaching materials, and no real sign was photographed.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Portuguese",
+  "equations": [
+    "Audit total = directive force 15 + window start 15 + expiry test 25 + surface condition 15 + alternative route 15 + support permanence 15 = 100 points maximum",
+    "Version A total: 8 + 6 + 3 + 5 + 0 + 6 = 28 points, deciding 2 of 8 invented cases",
+    "Version B total: 14 + 6 + 3 + 5 + 0 + 6 = 34 points, deciding 2 of 8 invented cases",
+    "Version C total: 12 + 14 + 23 + 14 + 15 + 14 = 92 points, deciding 8 of 8 invented cases",
+    "Force repair gain: 34 - 28 = 6 points for replacing evite with proibido alone",
+    "Boundedness gain: 92 - 34 = 58 points for naming wet grass, the stone path and the touch test",
+    "Case gradient: 8 - 2 = 6 more invented cases decided by the bounded version than by either rain version",
+    "Window count: 1 temporal phrase, após a chuva, opening 1 restricted window with 0 stated expiry tests in versions A and B"
+  ],
+  "journal": "Dragonfly Journal of Portuguese",
+  "keywords": [
+    "garden sign evite evitar pisar grama após chuva expiry window wet grass Portuguese directive",
+    "sinalização placas aviso aderência vias públicas paisagem linguística espaços urbanos redes enunciativas",
+    "modalizadores negociação modalização deôntica interpretação português brasileiro obrigação ought-to-be",
+    "flavors obligation deontic deve modal verb dever gramaticalização português brasil",
+    "order temporal adverbials Portuguese discourse motivations after rain temporal frame expiry",
+    "atenuação atos fala diretivos prohibition discourse signs linguistic landscape BNCC EM13LP006"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:12:43Z",
+  "references": [
+    {
+      "authors": "Sousa-e-Silva, M. C. P. de; Gabriel, E. G.",
+      "database": "seer ufu",
+      "source": "Domínios de Lingu@gem",
+      "source_site": "https://doi.org/",
+      "title": "Um muro de batalhas: pichação, sinalização e aderência em vias públicas",
+      "url": "https://doi.org/10.14393/DLv19a2025-26",
+      "year": 2025
+    },
+    {
+      "authors": "Corbari, A. T.",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "https://doi.org/",
+      "title": "Modalizadores: a negociação em artigo de opinião",
+      "url": "https://doi.org/10.1590/1982-4017-160106-3715",
+      "year": 2016
+    },
+    {
+      "authors": "Rech, N. F.; Soares, E. C.; Guesser, S.",
+      "database": "revistas uminho",
+      "source": "Diacrítica",
+      "source_site": "https://doi.org/",
+      "title": "A interpretação deôntica no Português Brasileiro: um estudo de natureza experimental",
+      "url": "https://doi.org/10.21814/diacritica.416",
+      "year": 2019
+    },
+    {
+      "authors": "Oliveira, R. P. de; Rech, N. F.",
+      "database": "pucrs",
+      "source": "Letras de Hoje",
+      "source_site": "https://doi.org/",
+      "title": "Flavors of obligation: the syntax/semantics of deontic deve in Brazilian Portuguese",
+      "url": "https://doi.org/10.15448/1984-7726.2016.3.25455",
+      "year": 2016
+    },
+    {
+      "authors": "Casimiro, S.",
+      "database": "periodicos uesb",
+      "source": "Estudos da Língua(gem)",
+      "source_site": "https://doi.org/",
+      "title": "Mudança linguística e gramaticalização: o modal verbo dever no Português do Brasil",
+      "url": "https://doi.org/10.22481/el.v16i1.4875",
+      "year": 2018
+    },
+    {
+      "authors": "Sá, É. C. I. de; Paiva, M. C. A. de; Cezário, M. M.",
+      "database": "periodicos ufrj",
+      "source": "Revista Linguística",
+      "source_site": "https://doi.org/",
+      "title": "Order of temporal adverbials in Portuguese and French: discourse motivations",
+      "url": "https://doi.org/10.31513/linguistica.2020.v16nesp.a21490",
+      "year": 2020
+    },
+    {
+      "authors": "Seargeant, P.; Giaxoglou, K.",
+      "database": "cambridge university press",
+      "source": "The Handbook of Discourse Studies",
+      "source_site": "https://doi.org/",
+      "title": "Discourse and the Linguistic Landscape",
+      "url": "https://doi.org/10.1017/9781108348195.015",
+      "year": 2019
+    },
+    {
+      "authors": "Silva, I. da; Santos, M. E. P.; Jung, N. M.",
+      "database": "seer ufu",
+      "source": "Domínios de Lingu@gem",
+      "source_site": "https://doi.org/",
+      "title": "Multilinguismo e política linguística: análise de uma paisagem linguística transfronteiriça",
+      "url": "https://doi.org/10.14393/DL27-v10n4a2016-4",
+      "year": 2016
+    },
+    {
+      "authors": "Wijana, I. D. P.",
+      "database": "journal of pragmatics research",
+      "source": "Journal of Pragmatics Research",
+      "source_site": "https://doi.org/",
+      "title": "Discourse of Littering Prohibition in Indonesia",
+      "url": "https://doi.org/10.18326/jopr.v5i1.1-20",
+      "year": 2023
+    },
+    {
+      "authors": "Marcos, P.; Pinheiro-Correa, P.",
+      "database": "linguarum arena",
+      "source": "Linguarum Arena",
+      "source_site": "https://doi.org/",
+      "title": "Atenuação de atos de fala diretivos em livros de PLE: os procedimentos acompanhantes",
+      "url": "https://doi.org/10.21747/1647-8770/are12v3",
+      "year": 2021
+    },
+    {
+      "authors": "Rech, N. F.; Guesser, S.",
+      "database": "scielo",
+      "source": "Alfa: Revista de Linguística",
+      "source_site": "https://doi.org/",
+      "title": "Sobre a sintaxe de construções ought-to-be com e sem addressee específico",
+      "url": "https://doi.org/10.1590/1981-5794-e14270",
+      "year": 2022
+    },
+    {
+      "authors": "Dias, L. F.",
+      "database": "periodicos sbu unicamp",
+      "source": "Revista Rua",
+      "source_site": "https://doi.org/",
+      "title": "Redes enunciativas em espaços urbanos",
+      "url": "https://doi.org/10.20396/rua.v31i2.8681793",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An invented garden sign can be polite, grammatical and still leave every visitor guessing. The invented sign in this article stands at the entrance of a small public garden. It says evite pisar na grama após a chuva. In English, that wording is close to avoid stepping on the grass after the rain. The sentence sounds careful. It names an action, a surface and a weather event. Yet a visitor who reads it on a bright morning faces an immediate problem. The rain may have ended one hour ago, yesterday, or three days ago. The sign does not say which of those mornings the visitor is standing in.\n\nThe problem is temporal before it is moral. Most readers understand that wet grass and soft soil are easily damaged. Most readers also accept that a garden may ask them to keep off for a while. The uncertain part is the length of that while. Does após a chuva mean during the first hour after the rain stops? Does it mean on the same day, whatever the hour? Does it mean until the grass looks dry, until the soil feels firm, or until a gardener removes the sign? Each answer sends the visitor to a different decision at the same gate.\n\nPublic signs are not read in a vacuum. A notice fixed to a wall or a post keeps speaking after the situation that produced it has changed. Research on warning signs in public space shows how such texts adhere to their support and keep addressing passers-by over time [1]. That permanence is useful for a standing rule. It is dangerous for a temporary rule. A permanent board that announces a temporary restriction needs a way to expire. Without an expiry device, the temporary rule quietly becomes permanent, or visitors learn to ignore it.\n\nThe verb evite adds a second layer of uncertainty. Modalizers mark the position of the speaker toward what is said and toward the reader [2]. Evite presents the restriction as advice rather than as a ban. Advice can be weighed against other reasons. A visitor carrying a child, chasing a ball or crossing to the far gate may treat advice as negotiable. The stronger word proibido removes that negotiation. It does not, however, answer the temporal question. A visitor can know that stepping is forbidden and still not know whether the forbidden period has ended.\n\nThis article therefore builds a small audit of invented sign wordings. The contribution is a new framework for separating the force of a directive from the life span of a directive. Force asks how strongly the sign speaks. Life span asks when the restriction begins, what condition keeps it alive, and what test lets a visitor know that it has ended. A sign can be strong and short-lived, weak and permanent, or polite and precisely bounded. School reading often treats the choice between evite and proibido as the whole question. The audit shows that the missing expiry time can matter more than that choice.\n\nThree invented versions are compared. Version A says evite pisar na grama após a chuva, avoid stepping on the grass after the rain. Version B says proibido pisar na grama após a chuva, stepping on the grass after the rain is forbidden. Version C names the wet grass, offers a stone path, and gives a touch test at the edge of the lawn. Version C is longer, but length earns no points by itself. Each added element must remove one named uncertainty. The audit asks which uncertainties remain for a visitor who arrives during rain, after rain, or days later.\n\nThe scenario is invented and deliberately narrow. There is one garden, one lawn, one stone path and one entrance sign. No real garden, visitor, gardener or municipality was examined. The scores are audit judgements on invented wording. They are not measurements of obedience in a population. That limit matters because sign research often uses photographs, fieldwork and interviews. This article borrows distinctions from that research. It does not borrow authority for numbers that were never collected. The numbers make the reasoning inspectable, criterion by criterion.\n\nThe question also matters for teaching Portuguese. Learners are often asked whether evite is softer than proibido. That is a real question about expressive choice. It is not the only question a reader must answer. A complete reading also asks who is addressed, what action is restricted, where the reader should go instead, and when the restriction stops applying. The garden sign is a small text with all five questions inside it. Reading it well means noticing that one of the five has no answer. The missing answer is the expiry time, and no change of verb alone can supply it.\n\nThe garden gate is a useful place to study small texts because the decision cannot be postponed. A reader of a novel may pause, reread and reflect. A visitor at a gate has feet, weather, companions and a queue behind. The sign must convert words into a step, or into a refusal to step, within seconds. That pressure reveals weaknesses that a quiet classroom reading can hide. In the classroom, após a chuva sounds like a clear time expression. At the gate, the same expression asks for a weather history that the visitor may not possess. The difference between those two readings is the subject of this audit.\n\nThere is also a fairness problem hidden inside the temporal problem. Visitors who live beside the garden know when the rain stopped. Visitors from another neighbourhood do not. A sign that depends on local weather memory quietly privileges insiders. The same sign appears neutral because it addresses everyone in the same words. Its information, however, is not equally available to everyone who reads it. A testable condition repairs that inequality as well. Wet grass can be seen by the newcomer and the neighbour alike. The audit therefore treats observability as a matter of equal access, not only of clarity."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Deontic modality concerns obligation, permission and prohibition. It belongs to the domain of conduct, of what should or must happen. Studies of modalizers in Portuguese describe deontic marking as part of the negotiation between a text producer and a reader [2]. A garden sign negotiates with strangers. It cannot explain itself, answer questions or soften its tone for a particular visitor. Every choice of verb therefore carries the whole relationship. Evite casts the visitor as a partner in care. Proibido casts the visitor as a possible offender. Neither casting states when the grass may be used again.\n\nExperimental work on deontic interpretation in Brazilian Portuguese distinguishes kinds of obligation [3]. One kind is directed at an agent who must perform an action. Another kind describes a state of affairs that ought to hold. The garden sign mixes those two kinds. Evite pisar addresses an agent and asks for restraint. The underlying aim, however, is a state of the lawn. The grass ought to recover without footprints, mud and torn roots. When the sign names only the agent and the rain, the desired state stays hidden. Version C names that state directly, as dry and firm grass.\n\nResearch on the deontic verb deve in Brazilian Portuguese shows that obligation has flavours [4]. The same modal form can point to a rule, a goal, a circumstance or an authority. That variety helps explain why visitors argue with signs. One visitor hears a rule issued by the garden management. Another hears practical advice about muddy shoes. A third hears a request made for the sake of the plants. The wording após a chuva does not choose among those flavours. It also does not say whose judgement ends the restriction. The visitor is left to supply both the authority and the clock.\n\nThe modal verb dever has a long history of change in Brazilian Portuguese [5]. Its deontic values shade into epistemic values, where the speaker estimates what is probably true. A similar shading affects the garden sign. Evite begins as guidance about conduct. Read three days after the rain, it becomes a guess about the present state of the soil. The visitor must estimate whether the ground is still soft. That estimate is epistemic work forced on the reader by a deontic text. A well bounded sign would do that work itself, by naming a test the visitor can perform.\n\nTemporal adverbials do more than decorate a clause. Work on temporal adverbials in Portuguese and French shows that their position and form help build temporal frames for the reader [6]. The phrase após a chuva builds a frame that opens after an event. It does not close that frame. In narrative, an open frame is normal, because later sentences move time forward. On a fixed sign, there are no later sentences. The frame opened by após stays open every day the board remains in place. The grammar is correct. The temporal architecture is unfinished.\n\nLinguistic landscape research treats public signs as part of the social organisation of space [7]. Signs announce who may do what, where, and under whose authority. A garden entrance is a threshold where those announcements are tested by feet. The visitor must decide in a few seconds, often while others wait behind. A sign that requires weather history is poorly matched to that moment. The visitor may not know when it last rained in that neighbourhood. A sign that requires only present observation fits the threshold better. Wet, dry, puddled and firm can all be checked on the spot.\n\nStudies of linguistic landscapes in Portuguese-speaking settings likewise read signs as evidence of policy and practice in public space [8]. That reading cuts both ways. A sign that nobody can apply teaches a policy lesson of its own. It teaches that official words are approximate and may be discounted. Visitors who cross dry grass under an expired warning learn to discount the next warning too. The cost of a missing expiry time is therefore not only one lawn. The cost is the credibility of the next sign, including signs that protect genuinely dangerous places.\n\nProhibition signs have their own discourse patterns. Research on littering prohibition signs describes direct and indirect strategies, explicit and implied wording, and the social factors behind those choices [9]. The garden sign sits between strategies. Evite is indirect enough to sound friendly. Após a chuva is explicit enough to sound precise. That combination can mislead a careful reader. The wording feels specific because it mentions rain. In fact, the mention of rain is the least usable part of the message. Rain is an event in the past. The visitor needs a condition in the present.\n\nDirective speech acts can be attenuated by accompanying procedures [10]. A reason, an alternative or a thank-you can soften a command without weakening its content. Version C uses that possibility. It keeps the soft verb evite, but it adds a stone path and a recovery test. The softness is then supported by information. Version A is soft without support, so visitors must guess. Version B is hard without support, so visitors must guess under threat. Attenuation and information are separate variables. Confusing them leads managers to choose between politeness and clarity, as if both could not be present.\n\nThe syntax of obligation without a specific addressee is also relevant [11]. A sign addresses everyone and no one. Proibido pisar has no named subject, so every visitor must decide whether the ban includes them. That generality is normal for public rules. It becomes a problem only when exceptions matter, such as a gardener crossing to repair a tap. The invented audit does not score exceptions, because none of the three versions names one. The point is narrower. Even for the ordinary visitor, with no exception in play, the temporal boundary remains undecidable in versions A and B.\n\nUrban signage also forms networks of enunciation across facades, walls and streets [12]. One sign is read against the others nearby. A garden that posts opening hours, a map and a list of rules has already taught visitors to expect precise information. Against that background, após a chuva looks like a rule with a missing line. The network raises the standard that each sign must meet. A dated notice beside the permanent board would meet that standard. So would a condition that visitors can test. The audit compares wording alone, so it rewards the testable condition.\n\nThe distinction between an event and a condition deserves one more step of attention. Rain is an event with a beginning and an end. Wetness is a condition that begins during the event and fades after it. Damage to a lawn depends on the condition, not directly on the event. Feet tear soft soil and crush wet blades. Dry grass after rain is not harmed by the memory of rain. A sign that names the event therefore points at the cause. A sign that names the condition points at the mechanism of harm. Readers act more reliably when the mechanism is the thing they are asked to inspect.\n\nThat point also explains why a precise number of hours can be less honest than a rough test. Soil, shade, drainage and grass species change the recovery time from lawn to lawn. A universal rule of twenty-four hours would be exact and often wrong. It would forbid a sandy lawn that recovered by noon. It would release a shaded clay lawn that stayed soft for two days. The touch test is approximate in form and accurate in target. It asks about this grass, at this edge, on this morning. Approximation aimed at the right variable beats precision aimed at the wrong one.\n\nPoliteness research adds a final caution about soft verbs. A soft verb can protect the reader's face while still carrying a firm expectation. It can also be heard as a mere suggestion that stronger reasons may override. Which hearing occurs depends on the information around the verb. Evite beside a route and a test sounds like guidance from a competent host. Evite beside an open-ended time phrase sounds like a wish. The verb has not changed. The supporting structure has changed what the verb can credibly do. Force, in other words, is partly built by the sentences around the directive."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured audit of invented materials. The first step was to fix the invented setting. The setting is a small public garden with one lawn, one stone path and one entrance sign. That setting was chosen because the restricted action is easy to picture. It was also chosen because the weather changes while the sign does not. The second step was to write three invented sign versions. Version A uses evite with the phrase após a chuva. Version B uses proibido with the same temporal phrase. Version C names wet grass, the stone path and a dry and firm touch test.\n\nThe selection criteria were stated before scoring. Each version had to fit on one entrance board. Each version had to address the same lawn and the same weather problem. No version could name a real garden, a real gardener or a real municipality. The sample is therefore three invented sign texts, not a photographic corpus. The data source is the wording stated in this section. That limit follows the theoretical design of the article. The protocol compares wordings under controlled temporal ambiguity. It does not estimate how often Brazilian gardens use each wording.\n\nEight invented decision cases were then defined. The visitor arrives during the rain. The visitor arrives one hour after the rain, with the grass still wet. The visitor arrives the next morning, when the surface looks dry but the soil is soft. The visitor arrives after three dry days. The visitor arrives after light drizzle, with damp grass and no puddles. The visitor arrives after a heavy storm, with puddles on the lawn. The visitor must cross the garden to reach the far gate. The visitor receives a photograph of the sign one week later, on a dry day.\n\nA version decides a case only when its wording justifies one action without further information. The justified action may be to keep off the grass. It may also be to use the grass, or to take the stone path. What matters is that the visitor need not ask a gardener, check a weather record, or guess the age of the rain. That definition is strict on purpose. A sign at a threshold must work for a stranger with no local knowledge. If the wording needs a conversation to complete it, the case is undecidable. The audit counts that incompleteness instead of excusing it.\n\nThe scoring criteria mirror those cases. Directive force carries 15 points, because evite and proibido distribute authority differently. The start of the restricted window carries 15 points. The expiry or re-entry test carries 25 points, because it is the missing element under study. The named surface condition carries 15 points. The alternative route carries 15 points. Permanence on a fixed support carries 15 points, including survival in a forwarded photograph. The maximum total is therefore 100 points. Each criterion is scored separately for every version.\n\nThe analysis compares the three versions criterion by criterion. It also reviews research on modalization, deontic interpretation, temporal adverbials and public signage. That literature justifies treating force, temporal framing and support permanence as separate variables [1][2][6]. It does not supply the scores. The scores remain transparent judgements on the invented wording. A reader who disagrees with a score can point to the exact criterion. That reader can then change the score and watch the totals move. Transparency is the purpose of the numbers.\n\nTwo safeguards were applied during scoring. The first safeguard was symmetry. The same criterion and the same maximum were applied to every version. The second safeguard was separation. A version received no expiry points merely for sounding strict. It received no force points merely for being easy to obey. That separation is the methodological heart of the audit. Without it, version B would look like a complete repair. With it, version B is exposed as a stronger voice saying the same unfinished sentence.\n\nA fourth possibility was considered as a probe. A manager could keep version A and add a dated card stating when the rain ended. The card could also state the hour when the lawn reopens. That probe was not scored as a fourth version. The reason is that a dated card changes the support, not only the wording. It requires staff, updates and removal after expiry. The probe is still useful in the discussion. It shows that a clock-based expiry is possible, but only as a maintained system. A permanent board alone cannot keep a clock promise.\n\nThe decision cases were ordered from the obvious to the borderline for a reason. Obvious cases check that a version is not absurd. Borderline cases check whether the version can govern real mornings. A sign that only decides obvious cases adds little to what the scene already tells the visitor. The audit therefore gives no extra credit for agreeing with puddles. It asks what the wording contributes when the scene is ambiguous. That contribution is the true measure of a public text. It is also the contribution that a teacher can train students to look for in any short directive.\n\nOne further rule governed the scoring of the touch test. The test had to be performable without entering the restricted area. A test that required walking to the centre of the lawn would defeat its own purpose. Version C therefore places the test at the edge, beside the stone path. The visitor can bend, touch the grass at the border, and decide. That placement is part of the wording being audited, not a decorative detail. It also explains the small deduction from the expiry score. The edge is a sample, and samples can mislead when shade or drainage varies across the lawn."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is clear in the totals. Version A scores 28 points out of 100 and decides 2 of the 8 invented cases. Version B scores 34 points and also decides 2 cases. Version C scores 92 points and decides all 8 cases. The evidence shows a small gap between soft advice and a hard ban. It also shows a large gap between both of those versions and a version with an expiry test. The gain from version A to version B is 6 points. The gain from version B to version C is 58 points. Force is therefore the smaller variable. Temporal boundedness is the larger one.\n\nVersion A decides the two easiest cases. One hour after the rain, with wet grass, a reasonable visitor keeps off. After a heavy storm, with puddles, the same visitor keeps off. Those decisions succeed because the present condition is obvious, not because the wording is precise. The sign and the scene agree, so the ambiguity stays hidden. The finding is that version A works exactly when it is least needed. When the grass is visibly soaked, almost any wording would do. The sign earns its keep in the borderline cases, and there it fails.\n\nThe borderline cases expose the missing expiry time. The next morning, the surface may look dry while the soil remains soft. Version A does not say whether that morning counts as após a chuva. After three dry days, the phrase still describes the calendar, since every day is after some rain. After light drizzle, the grass is damp but there are no puddles. Version A gives no threshold between damp and damaging. Each of those visitors must invent a private expiry rule. Different visitors will invent different rules at the same gate.\n\nDirective force is where version B improves. It receives 14 of 15 points for force, against 8 points for version A. Proibido leaves little room to treat the restriction as optional. That improvement is real, and a manager facing deliberate damage may need it. The audit nevertheless gives version B the same 3 of 25 points for the expiry test. A ban without an end is still a ban without an end. The visitor who respects proibido most carefully is punished longest. That visitor may avoid dry grass for a week, while a careless visitor crosses on the first morning.\n\nThat inversion is the main finding of the article. It demonstrates that strengthening a directive can reward the least careful reader. The careful reader waits for an expiry that never arrives. The careless reader treats the sign as background decoration. Over time, the sign trains exactly the behaviour it was meant to prevent. Research on warning signs and their supports helps explain that training effect [1]. A text that keeps speaking after its moment has passed teaches readers to discount it. Discounting then spreads to other signs in the same space [12].\n\nThe start of the window is also weak in versions A and B. Each receives 6 of 15 points for that criterion. Após a chuva suggests that the restriction begins when the rain ends. It does not clearly cover the period during the rain itself. A visitor arriving in heavy rain might argue that the sign concerns later, not now. That argument is pedantic, but signs invite pedantry when they are vague. Version C receives 14 points for the start of the window. Wet grass is a present condition, so the restriction plainly applies while the grass is wet, whenever that is.\n\nThe named surface condition separates the versions further. Versions A and B receive 5 of 15 points, because chuva names an event rather than a surface. Version C receives 14 points, because grama molhada names what the visitor must inspect. That shift from event to condition is the linguistic heart of the repair. Modalization research shows how wording positions the reader toward the content [2]. Here, the positioning changes from historian to inspector. The visitor no longer needs to know the past. The visitor needs to look at the grass in front of the gate.\n\nThe expiry test carries the largest weight, and the gap there is the widest. Versions A and B receive 3 of 25 points. Version C receives 23 points for the dry and firm touch test at the edge of the lawn. The test is not perfect. A visitor may not want to touch wet grass, and the edge may dry before the centre. Those imperfections cost version C 2 points. Even so, a test that can be performed today beats a clock that nobody can read. The evidence shows that observability, not precision in hours, is what a fixed sign can honestly offer.\n\nThe alternative route shows a similar pattern. Versions A and B receive no points, because they forbid or discourage without directing. A visitor who must cross to the far gate is given a problem and no solution. Version C receives the full 15 points for naming the stone path. Directive research shows that accompanying procedures can soften a command while keeping its content [10]. The stone path does that work here. It turns restraint into a route. The visitor is not merely stopped. The visitor is shown where feet are welcome.\n\nPermanence on a fixed support is the final criterion. Versions A and B receive 6 of 15 points. Their wording survives physically, but its meaning decays as the weather changes. A photograph of version A, forwarded one week later, carries no usable time reference. Version C receives 14 points. Its condition and test travel with the photograph. A reader who receives that image on a dry day can still apply it. Linguistic landscape research treats such circulation as part of how signs organise space [7][8]. A sign that cannot travel through time cannot organise a changing garden.\n\nThe dated-card probe clarifies the limits of wording. A card stating that rain ended at 8 in the morning, with reopening at 8 the next morning, would decide every temporal case. It would also require a person to write, post and remove the card. If the card stayed up for a week, it would become worse than version A. It would assert a false present with official authority. The probe therefore supports the main claim from the opposite side. Clock expiry is a maintenance commitment. Condition expiry is a wording commitment. A garden must choose which commitment it can actually keep.\n\nThree teaching consequences follow. The first consequence is to read evite and proibido as choices about force, not as complete readings of a sign. The second consequence is to ask every temporary directive for its expiry device. That device may be a date, an hour, a removable card or an observable test. The third consequence is to check whether the reader is given somewhere to go. A restriction without a route produces improvisation. Those three checks transfer to school notices, library rules and workplace messages with deadlines hidden inside polite verbs.\n\nA possible objection is that version C is longer and therefore unfairly advantaged. The objection misunderstands the audit. Length earns no points by itself. Each point is tied to a named uncertainty that the wording removes. A long sign praising the garden, listing its history and still saying após a chuva would score poorly. A short sign naming wet grass and the stone path could score well. For example, grama molhada: use o caminho de pedras is brief and decides most cases. The audit rewards boundedness, not verbosity. That distinction keeps the framework usable for real boards with little space.\n\nThe limits of the article should be kept in view. The materials are invented and the scores are judgements. No claim is made about how often visitors obey each wording. No claim is made about how quickly a real lawn recovers after rain. The literature cited supports the distinctions among force, temporal framing, attenuation and sign permanence [3][6][9]. It does not validate the exact point values. Those values are a transparent teaching device. Their purpose is to force separate judgements and to show where a stronger verb stops helping.\n\nThe scores can also be read as a budget for a manager with limited board space. Suppose only ten words can be added to version A. The audit says to spend those words on condition, route and test, not on a stronger verb. Grama molhada, use o caminho, seca e firme ao toque would transform the sign. Suppose instead that the manager spends the same space on authority, naming the department and a fine. The sign would become more frightening and no more decidable. Visitors would still invent private expiry rules, now with resentment added. The budget reading makes the framework practical for real boards.\n\nA second reading concerns maintenance. Version C asks nothing of staff after installation. Its test renews itself every morning, because the grass reports its own state. The dated card asks for daily attention and fails silently when attention lapses. Managers often prefer the card because it looks precise in a photograph. The audit suggests the opposite preference. A system that fails silently is worse than a wording that admits its own test. Reliability over a season matters more than precision on the day of installation. That is a general lesson for temporary rules in public space.\n\nThe photograph case deserves separate emphasis because signs now circulate as images. A visitor may send the sign to a friend who plans to come tomorrow. A teacher may project the sign in a classroom next month. In both settings, the weather that produced the sign is absent. Version A becomes a riddle about an unknown rain. Version C remains an instruction that can be applied wherever wet grass and a path are found. Circulation is not an accident that happens to signs. It is one of the normal lives of a public text, and wording should be built to survive it.\n\nThere is a related consequence for how students should be taught to rewrite signs. The usual classroom exercise replaces a soft verb with a hard one, or the reverse. That exercise trains attention to tone. The audit suggests a second exercise beside it. Students keep the verb and repair the window, the condition and the route. Comparing the two rewrites shows which repair changes behaviour at the gate. Tone matters, and this article does not dismiss it. Tone without boundedness, however, leaves the central decision untouched. Students who learn both repairs read public language with two eyes instead of one."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The invented sign evite pisar na grama após a chuva is polite, grammatical and temporally unfinished. It softens a restriction into advice, as modalizers in Portuguese can do [2]. It opens a temporal frame after the rain and never closes that frame [6]. Replacing evite with proibido strengthens the voice and gains 6 points in the audit. It still decides only 2 of the 8 invented cases. The missing expiry time remains missing, however firmly the sign speaks.\n\nThe complete repair names a condition, a route and a test. The bounded version reaches 92 points in the audit and settles every one of the 8 cases. Its advantage is not length. Its advantage is boundedness. Wet grass tells the visitor when the restriction applies. The stone path tells the visitor where to walk instead. Dry and firm grass at the edge tells the visitor when the restriction has expired. Each element removes one uncertainty that a stranger at the gate would otherwise have to guess.\n\nThe framework proposed here therefore separates force from life span. That separation is the contribution of the article. It gives teachers, managers and writers a way to praise a polite verb without mistaking politeness for completeness. It also gives them a way to demand firmness without pretending that firmness supplies a clock. A permanent sign cannot carry a clock-based expiry by itself. It must name an observable condition, or be paired with an updateable notice that staff actually maintain.\n\nFor the classroom, the practical rule can be stated in one breath. Check the verb, then check the window, then check the way through. A sign that passes all three checks can be short without being fragile. A sign that passes only the first check may sound careful, or sound strict, and still leave every visitor inventing a private expiry time at the garden gate.\n\nThe result also reframes what a careful reader owes a sign. Care is often imagined as obedience. The audit suggests that care also includes noticing when obedience has no decidable object. A visitor who asks when the restriction ends is not being difficult. That visitor is reading the temporal structure of the text accurately. Managers and teachers should welcome that question. It identifies the exact line that the next version of the sign must add. In that sense, the missing expiry time is not a small omission. It is the place where the text stops governing and guessing begins.\n\nNone of this requires longer signs everywhere. It requires signs whose temporary parts can expire in public. A condition that visitors can test expires by itself. A date that staff maintain expires by administration. A phrase tied to a past event, fixed on a permanent board, expires by neither route. That third option is the one the invented garden chose, and it is the one real notices choose whenever após, depois or em breve is left without a boundary. Naming the boundary is a small act of respect for strangers. It lets the next visitor decide at the gate, with the grass itself as the final witness [1][7]."
+    }
+  ],
+  "slug": "garden-sign-evite-after-rain-wet-grass-expiry-window-audit-portuguese",
+  "tables": [
+    {
+      "caption": "Eight invented decision cases at a garden entrance after rain, and whether each invented sign version lets the visitor decide them.",
+      "rows": [
+        [
+          "Decision case",
+          "Justified action",
+          "Version A",
+          "Version B",
+          "Version C"
+        ],
+        [
+          "arrive during the rain",
+          "keep off wet grass",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ],
+        [
+          "one hour after rain, grass wet",
+          "keep off wet grass",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        [
+          "next morning, dry surface, soft soil",
+          "wait until firm",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ],
+        [
+          "after three dry days",
+          "use the grass",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ],
+        [
+          "after drizzle, damp grass, no puddles",
+          "use the stone path",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ],
+        [
+          "after a storm, puddles on the lawn",
+          "keep off wet grass",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        [
+          "cross the garden to the far gate",
+          "take the stone path",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ],
+        [
+          "photograph received one week later, dry day",
+          "apply the touch test",
+          "undecidable",
+          "undecidable",
+          "correct"
+        ]
+      ],
+      "source": "Invented teaching materials and sign versions stated in the Approach section; no real garden, visitor or municipality was examined."
+    },
+    {
+      "caption": "Criterion scores for the three invented sign versions, showing where the expiry time is lost.",
+      "rows": [
+        [
+          "Criterion",
+          "Maximum",
+          "Version A",
+          "Version B",
+          "Version C"
+        ],
+        [
+          "directive force",
+          "15",
+          "8",
+          "14",
+          "12"
+        ],
+        [
+          "start of restricted window",
+          "15",
+          "6",
+          "6",
+          "14"
+        ],
+        [
+          "expiry or re-entry test",
+          "25",
+          "3",
+          "3",
+          "23"
+        ],
+        [
+          "named surface condition",
+          "15",
+          "5",
+          "5",
+          "14"
+        ],
+        [
+          "alternative route",
+          "15",
+          "0",
+          "0",
+          "15"
+        ],
+        [
+          "permanence on fixed support",
+          "15",
+          "6",
+          "6",
+          "14"
+        ],
+        [
+          "total",
+          "100",
+          "28",
+          "34",
+          "92"
+        ]
+      ],
+      "source": "Scoring rules and invented versions stated in the Approach section; scores are audit judgements on invented wording, not measurements of real visitors."
+    }
+  ],
+  "title": "Avoid Stepping After the Rain: The Missing Expiry Time on a Garden Sign in Portuguese"
+}
